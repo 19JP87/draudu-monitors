@@ -90,7 +90,7 @@ button{font:inherit;min-height:44px;border-radius:22px;border:0;padding:0 18px;f
 
 <section id="news" class="band">
  <h2>Ziņas par drošību</h2>
- <p class="sm mute" style="margin:-6px 0 12px">No LSM un ERR plūsmām, atlasītas pēc atslēgvārdiem. Par sarkanajām ntfy paziņo uzreiz.</p>
+ <p class="sm mute" style="margin:-6px 0 12px">No 10 Baltijas un neatkarīgiem medijiem un Telegram, atlasītas pēc atslēgvārdiem. Par sarkanajām paziņo uzreiz, norādot, cik avotu to apstiprina.</p>
  <div id="newslist"><p class="mute">Ielādē ziņas…</p></div>
  <button class="btn2" id="newsmore" style="display:none">Rādīt vairāk</button>
 </section>
@@ -310,7 +310,7 @@ function renderStatus(s,info){
 let newsAll=[],newsShown=8;
 function renderNews(info){
  if(!newsAll.length){$('newslist').innerHTML=`<p class="mute">${info&&info.lastRun?'Pēdējās ziņās nav nekā par drošību Baltijā.':'Ziņas vēl nav ielādētas. Pārbaudi interneta savienojumu.'}</p>`;$('newsmore').style.display='none';return}
- $('newslist').innerHTML=newsAll.slice(0,newsShown).map((n,i)=>`<a class="ni${n.urgent?' urg':''}" href="${okUrl(n.u)?esc(n.u):'#'}"><b>${n.urgent?'<span class="tg">Svarīgi</span>':''}${esc(n.t)}</b><small>${esc(n.src)}${n.at?' · '+esc(ago(n.at)):''}</small></a>`).join('');
+ $('newslist').innerHTML=newsAll.slice(0,newsShown).map((n,i)=>`<a class="ni${n.urgent?' urg':''}" href="${okUrl(n.u)?esc(n.u):'#'}"><b>${n.urgent?'<span class="tg">Svarīgi</span>':''}${esc(n.t)}</b><small>${esc(n.src)}${n.at?' · '+esc(ago(n.at)):''}${(n.conf|0)>1?' · <b style="display:inline;font-size:13px;color:var(--ink)">apstiprina '+(n.conf|0)+' avoti</b>':''}</small></a>`).join('');
  $('newsmore').style.display=newsAll.length>newsShown?'':'none';
 }
 $('newsmore').onclick=()=>{newsShown+=10;renderNews()};

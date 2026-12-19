@@ -16,10 +16,18 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATE = os.path.join(ROOT, "state")
 PAGE = "https://19jp87.github.io/draudu-monitors/"
 
+# (label, publisher, url). The publisher groups feeds of one newsroom for corroboration.
 FEEDS = [
-    ("LSM", "https://www.lsm.lv/rss/"),
-    ("LSM English", "https://eng.lsm.lv/rss/"),
-    ("ERR News", "https://news.err.ee/rss"),
+    ("LSM", "LSM", "https://www.lsm.lv/rss/"),
+    ("LSM English", "LSM", "https://eng.lsm.lv/rss/"),
+    ("Delfi", "Delfi", "https://www.delfi.lv/rss/index.xml"),
+    ("TVNET", "TVNET", "https://www.tvnet.lv/rss"),
+    ("TVNET RUS", "TVNET", "https://rus.tvnet.lv/rss"),
+    ("ERR News", "ERR", "https://news.err.ee/rss"),
+    ("Postimees", "Postimees", "https://news.postimees.ee/rss"),
+    ("LRT English", "LRT", "https://www.lrt.lt/en/news-in-english?rss"),
+    ("Baltic Times", "Baltic Times", "https://www.baltictimes.com/rss/"),
+    ("Meduza", "Meduza", "https://meduza.io/rss/en/all"),
 ]
 
 # Public Telegram channels read through their web preview (t.me/s/<name>). Unverified sources.
@@ -57,6 +65,60 @@ URGENT_RU = re.compile(
     r"безпілотник\w* (впав|збит|залетів)|вторж|вторгл|вторгн|нарушил\w* воздушн|порушив\w* повітрян|"
     r"воздушн\w* тревог|повітрян\w* тривог|мобилизац|мобілізац|чрезвычайн\w* положени|надзвичайн\w* стан|"
     r"эвакуац|евакуац|взрыв|вибух|сирен|атак\w* на (латви|эстони|литв|прибалт|балти))", I)
+
+# Event signature: (place, event) keys recognised in Latvian, English, Russian and Ukrainian,
+# used to tell when different publishers report the same event.
+SIG_PLACES = {
+    "latgale": r"latgal|латгал",
+    "rezekne": r"rēzekn|rezekne|резекне",
+    "daugavpils": r"daugavpil|даугавпилс",
+    "kraslava": r"krāslav|kraslava|краслав",
+    "ludza": r"ludz|лудз",
+    "balvi": r"balv|балв",
+    "aluksne": r"alūksn|aluksne|алуксн",
+    "riga": r"rīg|\briga|рига|риге|ригу|ризьк",
+    "latvia": r"latvij|latvia|латви|латві",
+    "estonia": r"igaunij|estonia|эстони|естоні",
+    "narva": r"narv|нарв",
+    "lithuania": r"lietuv|lithuania|литв|литов",
+    "kaliningrad": r"kaļiņingrad|kaliningrad|калининград|калінінград",
+    "baltic": r"baltij|baltic|прибалт|балти|балті",
+}
+SIG_EVENTS = {
+    "drone": r"dron|drone|дрон|беспилот|бпла|безпілот",
+    "airspace": r"gaisa telp|airspace|воздушн\w* пространств|повітрян\w* простір",
+    "alert": r"šūnu apraid|sirēn|trauksm|cell broadcast|siren|air raid|тревог|тривог|сирен",
+    "mobilization": r"mobilizāc|mobiliz|мобилизац|мобілізац",
+    "emergency": r"izņēmuma stāvok|ārkārtas stāvok|state of emergency|чрезвычайн|надзвичайн",
+    "invasion": r"iebruk|invasion|incursion|вторж|вторгл|вторгн",
+    "sabotage": r"sabotāž|diversij|dedzināšan|sabotage|arson|сабот|диверс|поджог|підпал",
+    "explosion": r"sprādzien|explosion|взрыв|вибух",
+    "evacuation": r"evakuāc|evacuat|эвакуац|евакуац",
+    "gps": r"gps|jamming|глушени|глушіння",
+}
+SIG_PLACES = {k: re.compile(v, re.I) for k, v in SIG_PLACES.items()}
+SIG_EVENTS = {k: re.compile(v, re.I) for k, v in SIG_EVENTS.items()}
+GENERIC = {"latvia", "baltic", "estonia", "lithuania"}
+
+
+def signatures(text):
+    places = {k for k, r in SIG_PLACES.items() if r.search(text)}
+    events = {k for k, r in SIG_EVENTS.items() if r.search(text)}
+    specific = places - GENERIC
+    return {f"{p}/{e}" for p in (specific or places) for e in events}
+
+
+def is_place(text):
+    return bool(PLACE.search(text) or PLACE_RU.search(text))
+
+
+def is_threat(text):
+    return bool(THREAT.search(text) or THREAT_RU.search(text))
+
+
+def is_urgent(text):
+    return bool(URGENT.search(text) or URGENT_RU.search(text))
+
 
 NAMES = ["Normāls", "Paaugstināta modrība", "Saspīlējums", "Augsts risks", "Akūts"]
 
@@ -191,9 +253,9 @@ def main():
         sent_ids.append(aid)
     save(sent_path, sent_ids[-200:])
 
-    # 2. News
-    relevant, errors, sent = [], [], 0
-    for src, url in FEEDS:
+    # 2. News: collect every relevant item first, then corroborate across publishers
+    relevant, errors, cands = [], [], []
+    for src, pub, url in FEEDS:
         try:
             xml = get(url)
         except Exception as e:
@@ -204,22 +266,19 @@ def main():
             guid = src + ":" + (tag(it, "guid") or link)
             t = when(tag(it, "pubDate"))
             text = title + " " + desc
-            place, threat, actor = bool(PLACE.search(text)), bool(THREAT.search(text)), bool(ACTOR.search(text))
-            if not (threat and (place or actor)):
+            if not (is_threat(text) and (is_place(text) or ACTOR.search(text))):
                 continue
-            urgent = bool(PLACE.search(title) and URGENT.search(title))
-            relevant.append({"t": title, "d": desc[:237] + "…" if len(desc) > 240 else desc,
-                             "u": link if link.startswith("https://") else "", "src": src, "at": t, "urgent": urgent})
-            if urgent and guid not in seen_set:
-                fresh = t == 0 or now - t < 6 * 3600 * 1000
-                if not first_run and fresh and sent < 3:
-                    ntfy(f"{src}: {title}", desc, link if link.startswith("https://") else PAGE, 5, ["rotating_light"])
-                    sent += 1
+            urgent = bool(is_place(title) and is_urgent(title))
+            item = {"t": title, "d": desc[:237] + "…" if len(desc) > 240 else desc,
+                    "u": link if link.startswith("https://") else "", "src": src, "pub": pub, "at": t,
+                    "urgent": urgent, "sig": sorted(signatures(title + " " + desc[:300]))}
+            relevant.append(item)
+            if urgent and guid not in seen_set and t and now - t < 6 * 3600 * 1000:
+                cands.append((item, guid, False))
             if guid not in seen_set:
                 seen.append(guid)
                 seen_set.add(guid)
 
-    tg_sent = 0
     for src, name in TELEGRAM:
         try:
             posts = telegram_posts(name)
@@ -228,24 +287,75 @@ def main():
             continue
         for pid, text, link, t in posts:
             guid = "tg:" + pid
-            place = bool(PLACE_RU.search(text) or PLACE.search(text))
-            if not (place and (THREAT_RU.search(text) or THREAT.search(text))):
+            if not (is_place(text) and is_threat(text)):
                 continue
-            urgent = bool(URGENT_RU.search(text) or URGENT.search(text))
+            urgent = is_urgent(text)
             title = text if len(text) <= 160 else text[:157] + "…"
-            label = "Telegram: " + src
-            relevant.append({"t": title, "d": "", "u": link, "src": label + " (nepārbaudīts)", "at": t, "urgent": urgent})
-            if urgent and guid not in seen_set:
-                fresh = t != 0 and now - t < 3 * 3600 * 1000
-                if not first_run and fresh and tg_sent < 2:
-                    ntfy("Telegram (nepārbaudīts): " + src, text[:600], link, 4, ["warning"])
-                    tg_sent += 1
+            item = {"t": title, "d": "", "u": link, "src": "Telegram: " + src + " (nepārbaudīts)",
+                    "pub": "Telegram: " + src, "at": t, "urgent": urgent, "sig": sorted(signatures(text[:400]))}
+            relevant.append(item)
+            if urgent and guid not in seen_set and t and now - t < 3 * 3600 * 1000:
+                cands.append((item, guid, True))
             if guid not in seen_set:
                 seen.append(guid)
                 seen_set.add(guid)
 
+    # Corroboration: other publishers with the same event signature within 12 hours
+    def backers(item):
+        pubs = []
+        for o in relevant:
+            if o is item or not o["sig"] or not item["sig"]:
+                continue
+            if set(o["sig"]) & set(item["sig"]) and abs((o["at"] or now) - (item["at"] or now)) < 12 * 3600 * 1000:
+                if o["pub"] != item["pub"] and o["pub"] not in pubs:
+                    pubs.append(o["pub"])
+        return pubs
+
+    for it in relevant:
+        b = backers(it)
+        it["conf"] = 1 + len(b)
+        it["by"] = b[:6]
+
+    sig_sent = load(os.path.join(STATE, "sig_sent.json"), {})
+    sig_sent = {k: v for k, v in sig_sent.items() if now - v.get("at", 0) < 24 * 3600 * 1000}
+    sent = 0
+    for item, guid, unverified in cands:
+        if first_run or sent >= 4:
+            break
+        b = item["by"]
+        media = [x for x in b if not x.startswith("Telegram")]
+        sigs = item["sig"]
+        known = [sig_sent[k] for k in sigs if k in sig_sent]
+        if known:
+            # same event already notified: only send a confirmation if it was unverified and now has media backing
+            if any(k.get("unverified") for k in known) and (media or not unverified) and not any(k.get("confirmed") for k in known):
+                names = ([item["pub"]] if not unverified else []) + media
+                ntfy("Apstiprināts: " + item["t"][:150], "Par šo notikumu ziņo arī: " + ", ".join(names[:5]) + ".",
+                     item["u"] or PAGE, 4, ["white_check_mark"])
+                for k in sigs:
+                    if k in sig_sent:
+                        sig_sent[k]["confirmed"] = True
+                sent += 1
+            continue
+        weak = unverified and not media
+        if unverified:
+            head = "Telegram (nepārbaudīts): " + item["pub"].replace("Telegram: ", "") if weak else \
+                   "Telegram, apstiprina " + ", ".join(media[:3])
+        else:
+            head = item["src"]
+        line = ("Avoti: " + ", ".join([item["pub"]] + b[:4]) + ".") if b else \
+               ("Vēl neapstiprināts citos avotos." if weak else "Pagaidām viens avots.")
+        body = (item["d"] or item["t"])[:500] + "\n" + line
+        ntfy(head + ": " + item["t"][:150] if not unverified else head, body if not unverified else item["t"][:500] + "\n" + line,
+             item["u"] or PAGE, 4 if weak else 5, ["warning"] if weak else ["rotating_light"])
+        for k in sigs:
+            sig_sent[k] = {"at": now, "unverified": weak, "confirmed": not weak}
+        sent += 1
+    save(os.path.join(STATE, "sig_sent.json"), sig_sent)
+    tg_sent = sum(1 for c in cands if c[2])
+
     relevant.sort(key=lambda x: x["at"], reverse=True)
-    items = relevant[:40]
+    items = [{k: v for k, v in x.items() if k not in ("sig", "pub")} for x in relevant[:40]]
     news_path = os.path.join(ROOT, "news.json")
     old = load(news_path, {})
     if items and items != old.get("items"):
