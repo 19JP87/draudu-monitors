@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Draudu monitors: drošības situācijas novērtējums, ziņas un rīcības ieteikumi">
+<meta name="theme-color" content="#8a1c2c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Draudi">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<title>Draudu monitors</title>
+<style>
+:root{color-scheme:light dark;--bg:#faf7f6;--ink:#1d1517;--mute:#6a5d60;--line:#e7dcdd;--card:#fff;--alt:#f1eaea;--warn:#fff3cd;--car:#8a1c2c;--l1:#3b7ca3;--l2:#d9a300;--l3:#e2661a;--l4:#c8102e;--l5:#5a0c1d}
+@media (prefers-color-scheme:dark){:root{--bg:#140d0f;--ink:#f2ebec;--mute:#b5a8ab;--line:#35282b;--card:#1d1517;--alt:#1a1214;--warn:#2a2208;--car:#6e1522}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;padding-bottom:env(safe-area-inset-bottom);background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,Roboto,sans-serif;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+h1,h2,h3{font-family:"sans-serif-condensed","Roboto Condensed","Arial Narrow",sans-serif;line-height:1.08;margin:0;font-weight:700}
+h2{font-size:28px;margin-bottom:12px}
+a{color:inherit}
+.band{padding:24px 18px}
+.mute{color:var(--mute)}
+.sm{font-size:14px}
+button{font:inherit;min-height:44px;border-radius:22px;border:0;padding:0 18px;font-weight:600;cursor:pointer}
+.btn{background:var(--car);color:#fff}
+.btn2{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+:focus-visible{outline:3px solid var(--l2);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+#hero{background:var(--car);color:#fff;padding-top:calc(20px + env(safe-area-inset-top))}
+#hero .top{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+#hero .top span{font-size:13px;opacity:.85}
+#lvl{display:flex;align-items:center;gap:16px;margin:18px 0 8px}
+#num{font:700 104px/.85 "sans-serif-condensed","Roboto Condensed",sans-serif}
+#lname{font:700 34px/1.02 "sans-serif-condensed","Roboto Condensed",sans-serif}
+#trend{font-size:15px;opacity:.9;margin-top:4px}
+#scale{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin-top:14px}
+#scale div{height:12px;border-radius:3px;opacity:.35}
+#scale div.on{opacity:1;height:20px;outline:2px solid #fff;outline-offset:2px}
+#scale div.past{opacity:.85}
+#scalelab{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;font-size:12px;opacity:.85;margin-top:6px}
+#head{font-weight:600;font-size:20px;line-height:1.25;margin:18px 0 8px}
+#sum{margin:0;opacity:.95}
+#gauge{margin-top:14px;display:flex;align-items:center;gap:10px;font-size:14px}
+#gauge .bar{flex:1;height:8px;background:rgba(255,255,255,.25);border-radius:4px;overflow:hidden}
+#gauge .bar i{display:block;height:100%;background:#fff;width:0}
+#stale{display:none;margin-top:12px;background:#fff;color:#8a1c2c;padding:10px 12px;border-radius:8px;font-weight:600;font-size:15px}
+#src{margin-top:10px;font-size:13px;opacity:.8}
+</style>
+</head>
+<body>
+
+<header id="hero" class="band">
+ <div class="top"><h1 style="font-size:24px">Draudu monitors</h1><span id="upd"></span></div>
+ <div id="lvl"><div id="num">–</div><div><div id="lname">Ielādē</div><div id="trend"></div></div></div>
+ <div id="scale"></div>
+ <div id="scalelab"><span>Normāls</span><span>Modrība</span><span>Saspīl.</span><span>Augsts</span><span>Akūts</span></div>
+ <p id="head"></p>
+ <p id="sum"></p>
+ <div id="gauge" style="display:none"><span>Indekss</span><div class="bar"><i id="gbar"></i></div><b id="gval"></b></div>
+ <div id="stale"></div>
+ <div id="src"></div>
+</header>
+
+<style>
+#alert{background:var(--warn);border-bottom:1px solid var(--line);padding:14px 18px}
+#alert p{margin:0 0 10px}
+#alert .row{display:flex;gap:10px;flex-wrap:wrap}
+</style>
+<section id="alert">
+ <p><b>Oficiāls brīdinājums vienmēr ir svarīgāks par šo lietotni.</b> Ja saņem šūnu apraides paziņojumu vai dzirdi sirēnu, ieslēdz Latvijas Radio 1, LTV vai LSM.lv un rīkojies pēc dienestu norādēm.</p>
+ <div class="row"><button class="btn" id="b112">Zvanīt 112</button><button class="btn2" id="blsm">Atvērt LSM.lv</button></div>
+</section>
+
+<style>
+#news{background:var(--alt)}
+.ni{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:8px}
+.ni.urg{border-left:5px solid var(--l4)}
+.ni b{display:block;font-size:16px;line-height:1.3}
+.ni small{display:block;color:var(--mute);font-size:13px;margin-top:4px}
+.ni .tg{display:inline-block;background:var(--l4);color:#fff;font-size:12px;font-weight:700;padding:1px 7px;border-radius:9px;margin-right:6px}
+#newsmore{margin-top:4px}
+</style>
+<section id="news" class="band">
+ <h2>Ziņas par drošību</h2>
+ <p class="sm mute" style="margin:-6px 0 12px">No LSM un ERR plūsmām, atlasītas pēc atslēgvārdiem. Par sarkanajām ntfy paziņo uzreiz.</p>
+ <div id="newslist"><p class="mute">Ielādē ziņas…</p></div>
+ <button class="btn2" id="newsmore" style="display:none">Rādīt vairāk</button>
+</section>
+
+<style>
+#act ol{margin:0;padding-left:22px}
+#act li{margin-bottom:9px}
+.zs{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-top:18px}
+.zs h3{font-size:22px;margin-bottom:6px}
+.zs ul{margin:0;padding-left:20px}
+.zs li{margin-bottom:7px}
+details.low{margin-top:12px}
+details.low summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+</style>
+<section id="act" class="band">
+ <h2 id="acth">Ko darīt tagad</h2>
+ <ol id="actlist"></ol>
+ <details class="low" id="lowbox"><summary>Arī zemāko līmeņu pasākumi</summary><ol id="actlow"></ol></details>
+ <div class="zs"><h3>Zemessargiem</h3><ul id="zslist"></ul><p class="sm mute" style="margin:8px 0 0">Noteicošie ir vienības komandiera rīkojumi un apziņošanas kārtība.</p></div>
+</section>
+
+<style>
+#ind{background:var(--alt)}
+.ic{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.ic .t{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.ic h3{font-size:19px}
+.pill{flex:none;font-size:12px;font-weight:700;padding:3px 9px;border-radius:99px;color:#fff;white-space:nowrap}
+.pill.s1{color:#1d1517}
+.ic p{margin:6px 0 0;font-size:15px}
+.ic .src{font-size:13px;color:var(--mute);margin-top:6px;display:flex;flex-wrap:wrap;gap:4px 12px}
+.grp{font-size:12px;color:var(--mute)}
+#legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin:-4px 0 14px;font-size:13px}
+#legend span{display:flex;align-items:center;gap:6px}
+#legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
+#watch ul{margin:0;padding-left:20px}
+#watch li{margin-bottom:6px}
+</style>
+<section id="ind" class="band">
+ <h2>Indikatori</h2>
+ <div id="legend"></div>
+ <div id="indlist"></div>
+ <div id="watch" style="display:none;margin-top:20px"><h2 style="font-size:24px">Ko vērot</h2><ul id="watchlist"></ul></div>
+</section>
+
+<style>
+#prog{display:flex;align-items:center;gap:12px;margin:-4px 0 10px}
+#prog .bar{flex:1;height:10px;background:var(--line);border-radius:5px;overflow:hidden}
+#prog .bar i{display:block;height:100%;background:var(--car);width:0}
+.chk label{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);min-height:44px}
+.chk input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--car)}
+.chk small{display:block;color:var(--mute);font-size:13px}
+</style>
+<section id="prep" class="band">
+ <h2>72 stundu gatavība</h2>
+ <div id="prog"><div class="bar"><i id="pbar"></i></div><b id="pval"></b></div>
+ <div class="chk" id="chk"></div>
+ <p class="sm mute">Pēc VUGD un Aizsardzības ministrijas bukleta "Kā rīkoties krīzes gadījumā".</p>
+</section>
+
+<style>
+#lv .st{display:grid;grid-template-columns:48px minmax(0,1fr);gap:12px;align-items:start;padding:10px 0;border-bottom:1px solid var(--line)}
+#lv .st b.n{font:700 34px/1 "sans-serif-condensed",sans-serif;color:#fff;border-radius:8px;text-align:center;padding:6px 0}
+#lv .st h3{font-size:20px}
+#lv .st p{margin:3px 0 0;font-size:15px}
+#lv .st.cur{background:var(--card);outline:2px solid var(--ink);border-radius:8px;padding-inline:8px}
+.c{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:var(--card);margin-bottom:10px}
+.c h3{font-size:19px;margin-bottom:3px}
+.c p{margin:0;font-size:15px}
+</style>
+<section id="lv" class="band" style="background:var(--alt)">
+ <h2>Līmeņu skala</h2>
+ <div id="steps"></div>
+</section>
+
+<section id="ch" class="band">
+ <h2>Oficiālie signāli</h2>
+ <div class="c"><h3>Trauksmes sirēna</h3><p>Ieslēdz radio vai TV un neizslēdz. Seko LR1, LTV un LSM.lv. Pārbaudes notiek divreiz gadā, un par tām paziņo iepriekš.</p></div>
+ <div class="c"><h3>Šūnu apraide: dzeltens</h3><p>Informatīvs paziņojums. Tūlītēja rīcība nav vajadzīga, bet seko informācijai.</p></div>
+ <div class="c"><h3>Šūnu apraide: oranžs</h3><p>Konstatēts apdraudējums, piemēram, drons. Paliec iekštelpās, aizver logus un durvis. Ja esi ceļā, patveries ēkā vai mežā un gaidi atcelšanu.</p></div>
+ <div class="c"><h3>Šūnu apraide: sarkans</h3><p>Ārkārtējs valdības paziņojums. Rīkojies tieši pēc tajā dotajām norādēm.</p></div>
+ <div class="c"><h3>Lietotne "112 Latvija"</h3><p>Brīdinājumi un publisko patvertņu karte. Uzstādi to iepriekš.</p></div>
+ <div class="c"><h3>Uzticami avoti</h3><p><a href="https://www.lsm.lv">LSM.lv</a> · <a href="https://www.sargs.lv/lv/tema/72stundas">sargs.lv/72stundas</a> · <a href="https://www.mil.lv">mil.lv</a> · <a href="https://www.vugd.gov.lv">vugd.gov.lv</a> · <a href="https://www.vdd.gov.lv">vdd.gov.lv</a></p></div>
+</section>
+
+<style>
+#set{background:var(--alt)}
+#set .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+#set ol{padding-left:22px;margin:8px 0}
+#set li{margin-bottom:6px}
+#info{font-size:14px;margin-top:12px;white-space:pre-line}
+</style>
+<section id="set" class="band">
+ <h2>Paziņojumi un atjaunošana</h2>
+ <p id="notifline" class="sm" style="margin:0 0 8px">Brīdinājumi uz iPhone nāk caur bezmaksas lietotni <b>ntfy</b> no App Store. Novērtējums atjaunojas četras reizes dienā, ziņas aptuveni ik 15 minūtes.</p>
+ <ol class="sm">
+  <li>Uzstādi ntfy no App Store.</li>
+  <li>ntfy lietotnē spied "+" un ievadi tēmas nosaukumu, ko tev iedeva ģimenes loceklis.</li>
+  <li>Atļauj ntfy paziņojumus.</li>
+ </ol>
+ <div class="row"><button class="btn" id="bref">Atjaunot tagad</button></div>
+ <p id="info" class="mute"></p>
+</section>
+
+<footer class="band sm mute">
+ <p style="margin:0">Privāts analītisks rīks, kas balstīts uz publisku informāciju. Tas nav oficiāls valsts brīdinājums un nevar paredzēt pēkšņu uzbrukumu. Par aizdomīgām darbībām ziņo 112 vai Valsts drošības dienestam.</p>
+</footer>
+
+<script>
+{
+const COL=['var(--l1)','var(--l2)','var(--l3)','var(--l4)','var(--l5)'];
+const LV=[
+ {n:'Normāls',d:'Draudi pastāv, bet nav akūtu pazīmju. Pietiek ar ikdienas gatavību.'},
+ {n:'Paaugstināta modrība',d:'Hibrīdaktivitāte pieaug: droni, sabotāža, kiberuzbrukumi, provokācijas. Konvencionāls uzbrukums ir maz ticams.'},
+ {n:'Saspīlējums',d:'Parādās militāras pazīmes: spēku koncentrācija pie Baltijas robežām, mobilizācija, diplomātiska eskalācija.'},
+ {n:'Augsts risks',d:'Vairāki kritiski indikatori vienlaikus vai Latvijas iestāžu publisks brīdinājums par militāru apdraudējumu.'},
+ {n:'Akūts',d:'Oficiāla trauksme, izņēmuma stāvoklis vai notiek uzbrukums. Rīkojies tikai pēc valsts norādēm.'}
+];
+const ACT=[
+ ['Izlasi bukletu "Kā rīkoties krīzes gadījumā" un rokasgrāmatu "Kā rīkoties kara gadījumā" (sargs.lv/72stundas).','Uzstādi lietotni "112 Latvija" un pārbaudi, vai telefons saņem šūnu apraides paziņojumus.','Izveido mājās 72 stundu krājumus (saraksts zemāk) un sagatavo ārkārtas somu.','Vienojies ar ģimeni par rīcības plānu: kā sazināties, ja nav sakaru, un kur satikties.'],
+ ['Pārbaudi krājumu derīguma termiņus, zāles un dokumentu kopijas plastmasas maciņā.','Turi mājās skaidru naudu mazās banknotēs (5, 10, 20 €).','Esi kritisks pret ziņām un video, it īpaši "nepārbaudītiem" ierakstiem. Pirms dalies, pārbaudi informāciju LSM.lv.','Ja redzi aizdomīgas darbības pie infrastruktūras (dzelzceļš, kabeļi, enerģētika), zvani 112 vai ziņo VDD.','Pierobežā zini, kā rīkoties pēc oranža dronu brīdinājuma: palikt iekštelpās, prom no logiem.'],
+ ['Turi automašīnas degvielas tvertni vismaz pusē un ārējās baterijas uzlādētas.','Papildini zāļu krājumus, it īpaši pastāvīgi lietojamos medikamentus.','Atrodi tuvāko patvertni lietotnē "112 Latvija" un izej maršrutu līdz tai.','Seko oficiālajiem kanāliem katru dienu, nevis anonīmiem Telegram vai X kontiem.','Pārrunā ģimenes plānu vēlreiz, arī ar bērniem: ko darīt, ja esat šķirti.'],
+ ['Ārkārtas somu turi gatavu pie durvīm.','Atliec nebūtiskus braucienus uz austrumu pierobežu un uz ārvalstīm.','Klausies LR1 un seko LSM.lv vairākas reizes dienā. Sagatavo radio ar baterijām.','Karaspēka pārvietošanos nefilmē un nepublicē sociālajos tīklos. Ziņo iestādēm.','Ievēro valdības un pašvaldības norādījumus par evakuāciju vai palikšanu uz vietas.'],
+ ['Rīkojies tikai pēc oficiālajām norādēm: šūnu apraide, sirēnas, LR1, LTV.','Apšaudes vai uzlidojuma laikā ej uz pagrabu vai patvertni, prom no logiem, vismaz divu sienu attālumā no ārsienas.','Nesadarbojies ar agresoru. Informācija par padošanos vai nepretošanos ir viltus.','Ziņo iestādēm par ienaidnieka vai diversantu darbībām, aizdomīgām zīmēm un raidītājiem.','Ķīmiska vai kodolapdraudējuma gadījumā aizver logus un ventilāciju un paliec iekštelpās vismaz 24 stundas.']
+];
+const ZS=[
+ ['Pārliecinies, ka tava vienība var tevi sasniegt: tālrunis, adrese un rezerves kontakts ir aktuāli.','Zini savas vienības apziņošanas kārtību un pulcēšanās vietu.','Uzturi personīgo ekipējumu kārtībā.'],
+ ['Ievēro operacionālo drošību: neapspried dienesta lietas sociālajos tīklos un neizplati nepārbaudītus video.','Pārrunā ar ģimeni, kā viņi rīkosies, ja tev būs jāierodas vienībā.'],
+ ['Ekipējums un personīgās lietas gatavas īsā laikā.','Telefons uzlādēts un ieslēgts. Esi sasniedzams.','Ģimenes 72 stundu krājumi pabeigti, lai tev nav par to jādomā.'],
+ ['Gatavība ierasties pēc pirmā izsaukuma. Seko tikai oficiālajiem vienības kanāliem.','Neveic patstāvīgas darbības bez rīkojuma.'],
+ ['Rīkojies saskaņā ar vienības apziņošanas kārtību un komandiera rīkojumiem.']
+];
+const CHECK=[
+ ['w','Ūdens vismaz 3 dienām','~3 l dienā uz pieaugušo + ūdens higiēnai'],
+ ['f','Ilgi glabājama pārtika','konservi, putraimi, sausiņi, rieksti, nav jāvāra'],
+ ['k','Gatavošana bez elektrības','sausā spirta plītiņa, filtrs, termoss'],
+ ['m','Mājas aptieciņa un personīgās zāles','pārbaudīti derīguma termiņi'],
+ ['d','Dokumentu kopijas ūdensdrošā maciņā','pase, ID, vadītāja apliecība, svarīgi tālruņi'],
+ ['c','Skaidra nauda','5, 10, 20 € banknotēs'],
+ ['r','Radio ar baterijām vai rokas dinamo',''],
+ ['l','Lukturis, rezerves baterijas, sērkociņi, sveces',''],
+ ['p','Ārējā baterija un lādētāji',''],
+ ['b','Ārkārtas soma sagatavota','silts apģērbs, guļammaiss, higiēna, ūdens, uzkodas'],
+ ['map','Papīra Latvijas ceļu karte',''],
+ ['a','Lietotne "112 Latvija" uzstādīta','patvertņu karte, brīdinājumi'],
+ ['g','Ģimenes rīcības plāns','kontakti, satikšanās vieta, kas ko dara'],
+ ['h','Zinu tuvāko patvertni',''],
+ ['fuel','Degviela tvertnē vismaz pusē',''],
+ ['pet','Mājdzīvnieku barība un zāles','ja attiecas']
+];
+const SN=[{n:'Mierīgs',c:'var(--l1)'},{n:'Vērojams',c:'var(--l2)'},{n:'Paaugstināts',c:'var(--l3)'},{n:'Kritisks',c:'var(--l4)'}];
+const LS={get:k=>{try{return localStorage.getItem('dm-'+k)||''}catch(e){return ''}},set:(k,v)=>{try{localStorage.setItem('dm-'+k,v)}catch(e){}}};
+const store={status:LS.get('status'),news:LS.get('news')||'[]',info:{}};
+const A={getStatus:()=>store.status||'{}',getNews:()=>store.news,getInfo:()=>JSON.stringify(store.info),getPref:LS.get,setPref:LS.set,
+ refresh:()=>load(),openUrl:u=>{window.open(u,'_blank','noopener')},dial112:()=>{location.href='tel:112'}};
+async function load(){
+ const errs=[];
+ try{const r=await fetch('status.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);const t=await r.text();JSON.parse(t);store.status=t;LS.set('status',t);store.info.statusFetched=Date.now()}catch(e){errs.push('novērtējums nav ielādēts')}
+ try{const r=await fetch('news.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);const j=await r.json();store.news=JSON.stringify(Array.isArray(j.items)?j.items:[]);LS.set('news',store.news);store.info.lastRun=j.updated||0}catch(e){errs.push('ziņas nav ielādētas')}
+ store.info.errors=errs.length?errs.join(', ')+(navigator.onLine===false?' (nav interneta)':''):'';
+ store.info.remote=!!store.status;
+ window.onData();
+}
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const okUrl=u=>typeof u==='string'&&u.startsWith('https://');
+const fmt=t=>{const d=new Date(t);return isNaN(d)||!t?'':d.toLocaleString('lv-LV',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})};
+const ago=t=>{if(!t)return '';const m=Math.round((Date.now()-t)/6e4);return m<1?'tikko':m<60?`pirms ${m} min`:m<1440?`pirms ${Math.round(m/60)} h`:fmt(t)};
+const parse=(s,d)=>{try{return JSON.parse(s)}catch(e){return d}};
+const open=u=>{if(okUrl(u))A.openUrl(u)};
+
+$('scale').innerHTML=COL.map((c,i)=>`<div style="background:${c}" data-i="${i+1}"></div>`).join('');
+$('steps').innerHTML=LV.map((l,i)=>`<div class="st" data-i="${i+1}"><b class="n" style="background:${COL[i]}">${i+1}</b><div><h3>${l.n}</h3><p>${l.d}</p></div></div>`).join('');
+$('legend').innerHTML=SN.map(s=>`<span><i style="background:${s.c}"></i>${s.n}</span>`).join('')+'<span><i style="background:var(--line)"></i>Nav datu</span>';
+
+function renderLevel(L){
+ const k=Math.min(5,Math.max(1,L|0))-1;
+ $('acth').textContent=`Ko darīt tagad: ${k+1}. līmenis`;
+ $('actlist').innerHTML=ACT[k].map(a=>`<li>${esc(a)}</li>`).join('');
+ const low=ACT.slice(0,k).flat();
+ $('actlow').innerHTML=low.map(a=>`<li>${esc(a)}</li>`).join('');
+ $('lowbox').style.display=low.length?'':'none';
+ $('zslist').innerHTML=ZS.slice(0,k+1).reverse().flat().map(a=>`<li>${esc(a)}</li>`).join('');
+ document.querySelectorAll('#scale div').forEach(d=>{const i=+d.dataset.i;d.classList.toggle('on',i===k+1);d.classList.toggle('past',i<k+1)});
+ document.querySelectorAll('#steps .st').forEach(d=>d.classList.toggle('cur',+d.dataset.i===k+1));
+}
+
+function renderStatus(s,info){
+ if(!s||!s.level){$('lname').textContent='Ielādē…';return}
+ const L=Math.min(5,Math.max(1,Number(s.level)||1));
+ $('num').textContent=L;
+ $('lname').textContent=LV[L-1].n;
+ $('trend').textContent={up:'↑ Tendence: pieaug',down:'↓ Tendence: mazinās',flat:'→ Tendence: stabila'}[s.trend]||'';
+ $('head').textContent=s.headline||'';
+ $('sum').textContent=s.summary||'';
+ $('upd').textContent=s.updated?'Novērtēts '+fmt(s.updated):'';
+ const age=(Date.now()-new Date(s.updated))/36e5;
+ const st=$('stale');
+ if(age>30){st.style.display='block';st.textContent=`Novērtējums ir ${Math.round(age)} stundas vecs.`}else st.style.display='none';
+ $('src').textContent=info&&info.statusFetched?'':'Rādīts pēdējais saglabātais novērtējums';
+ renderLevel(L);
+ const ind=Array.isArray(s.indicators)?s.indicators:[];
+ let num=0,den=0;
+ ind.forEach(x=>{const v=Number(x.status),w=Number(x.weight)||1;if(v>=0){num+=v*w;den+=3*w}});
+ if(den){const p=Math.round(num/den*100);$('gauge').style.display='flex';$('gbar').style.width=p+'%';$('gval').textContent=p+'/100'}
+ const sorted=[...ind].sort((a,b)=>(Number(b.status)-Number(a.status))||((Number(b.weight)||1)-(Number(a.weight)||1)));
+ $('indlist').innerHTML=sorted.map(x=>{
+  const v=Number(x.status),sn=SN[v];
+  const pill=sn?`<span class="pill s${v}" style="background:${sn.c}">${sn.n}</span>`:'<span class="pill" style="background:var(--line);color:var(--ink)">Nav datu</span>';
+  const src=(Array.isArray(x.sources)?x.sources:[]).filter(q=>okUrl(q&&q.u)).map(q=>`<a href="${esc(q.u)}">${esc(q.t||'avots')}</a>`).join('');
+  return `<article class="ic"><div class="t"><div><div class="grp">${esc(x.group)}</div><h3>${esc(x.name)}</h3></div>${pill}</div><p>${esc(x.note)}</p>${src?`<div class="src">${src}</div>`:''}</article>`}).join('')||'<p class="mute">Indikatoru nav.</p>';
+ const w=Array.isArray(s.watch)?s.watch:[];
+ $('watch').style.display=w.length?'':'none';
+ $('watchlist').innerHTML=w.map(t=>`<li>${esc(t)}</li>`).join('');
+}
+
+let newsAll=[],newsShown=8;
+function renderNews(info){
+ if(!newsAll.length){$('newslist').innerHTML=`<p class="mute">${info&&info.lastRun?'Pēdējās ziņās nav nekā par drošību Baltijā.':'Ziņas vēl nav ielādētas. Pārbaudi interneta savienojumu.'}</p>`;$('newsmore').style.display='none';return}
+ $('newslist').innerHTML=newsAll.slice(0,newsShown).map((n,i)=>`<a class="ni${n.urgent?' urg':''}" href="${okUrl(n.u)?esc(n.u):'#'}"><b>${n.urgent?'<span class="tg">Svarīgi</span>':''}${esc(n.t)}</b><small>${esc(n.src)}${n.at?' · '+esc(ago(n.at)):''}</small></a>`).join('');
+ $('newsmore').style.display=newsAll.length>newsShown?'':'none';
+}
+$('newsmore').onclick=()=>{newsShown+=10;renderNews()};
+
+function renderInfo(info){
+ const lines=[];
+ if(info&&info.lastRun)lines.push('Ziņas atjauninātas: '+ago(info.lastRun));
+ if(info&&info.statusFetched)lines.push('Novērtējums ielādēts: '+ago(info.statusFetched));
+ if(info&&info.errors)lines.push('Problēma: '+info.errors);
+ $('info').textContent=lines.join('\n');
+}
+
+window.onData=function(){
+ const info=parse(A.getInfo(),{});
+ renderStatus(parse(A.getStatus(),{}),info);
+ newsAll=parse(A.getNews(),[]);if(!Array.isArray(newsAll))newsAll=[];
+ renderNews(info);renderInfo(info);
+};
+
+/* checklist */
+let saved=parse(A?A.getPref('chk'):'{}',{})||{};
+$('chk').innerHTML=CHECK.map(([id,t,s])=>`<label><input type="checkbox" id="c-${id}" ${saved[id]?'checked':''}><span>${esc(t)}${s?`<small>${esc(s)}</small>`:''}</span></label>`).join('');
+const prog=()=>{const n=CHECK.filter(([id])=>saved[id]).length;$('pbar').style.width=(n/CHECK.length*100)+'%';$('pval').textContent=`${n} no ${CHECK.length}`};
+prog();
+$('chk').addEventListener('change',e=>{saved[e.target.id.slice(2)]=e.target.checked;if(A)A.setPref('chk',JSON.stringify(saved));prog()});
+
+/* buttons */
+$('b112').onclick=()=>A.dial112();
+$('blsm').onclick=()=>open('https://www.lsm.lv/');
+$('bref').onclick=()=>{$('info').textContent='Ielādē…';load()};
+document.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(!a)return;const h=a.getAttribute('href');e.preventDefault();if(h&&h!=='#')open(h)});
+
+window.onData();
+load();
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')load()});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>
