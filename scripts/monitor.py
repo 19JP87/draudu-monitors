@@ -173,6 +173,24 @@ def main():
         last["level"] = level
         last["crit"] = crit
 
+    # 1b. Alerts written by the scheduled Claude task (alerts.json), sent once each
+    sent_path = os.path.join(STATE, "alerts_sent.json")
+    sent_ids = load(sent_path, [])
+    alerts = load(os.path.join(ROOT, "alerts.json"), [])
+    for a in alerts if isinstance(alerts, list) else []:
+        aid = str(a.get("id", ""))
+        if not aid or aid in sent_ids:
+            continue
+        try:
+            import datetime
+            at = int(datetime.datetime.fromisoformat(str(a.get("at", "")).replace("Z", "+00:00")).timestamp() * 1000)
+        except Exception:
+            at = 0
+        if at and now - at < 24 * 3600 * 1000:
+            ntfy(str(a.get("title", "Draudu monitors"))[:200], str(a.get("message", ""))[:1000], PAGE, 4, ["warning"])
+        sent_ids.append(aid)
+    save(sent_path, sent_ids[-200:])
+
     # 2. News
     relevant, errors, sent = [], [], 0
     for src, url in FEEDS:

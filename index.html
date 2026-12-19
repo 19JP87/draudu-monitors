@@ -83,6 +83,11 @@ button{font:inherit;min-height:44px;border-radius:22px;border:0;padding:0 18px;f
 .ni .tg{display:inline-block;background:var(--l4);color:#fff;font-size:12px;font-weight:700;padding:1px 7px;border-radius:9px;margin-right:6px}
 #newsmore{margin-top:4px}
 </style>
+<section id="alerts" class="band" style="display:none;background:var(--card);border-bottom:1px solid var(--line)">
+ <h2>Brīdinājumi</h2>
+ <div id="alertlist"></div>
+</section>
+
 <section id="news" class="band">
  <h2>Ziņas par drošību</h2>
  <p class="sm mute" style="margin:-6px 0 12px">No LSM un ERR plūsmām, atlasītas pēc atslēgvārdiem. Par sarkanajām ntfy paziņo uzreiz.</p>
@@ -237,11 +242,12 @@ const CHECK=[
 ];
 const SN=[{n:'Mierīgs',c:'var(--l1)'},{n:'Vērojams',c:'var(--l2)'},{n:'Paaugstināts',c:'var(--l3)'},{n:'Kritisks',c:'var(--l4)'}];
 const LS={get:k=>{try{return localStorage.getItem('dm-'+k)||''}catch(e){return ''}},set:(k,v)=>{try{localStorage.setItem('dm-'+k,v)}catch(e){}}};
-const store={status:LS.get('status'),news:LS.get('news')||'[]',info:{}};
+const store={status:LS.get('status'),news:LS.get('news')||'[]',info:{},alerts:(()=>{try{return JSON.parse(LS.get('alerts')||'[]')}catch(e){return []}})()};
 const A={getStatus:()=>store.status||'{}',getNews:()=>store.news,getInfo:()=>JSON.stringify(store.info),getPref:LS.get,setPref:LS.set,
  refresh:()=>load(),openUrl:u=>{window.open(u,'_blank','noopener')},dial112:()=>{location.href='tel:112'}};
 async function load(){
  const errs=[];
+ try{const r=await fetch('alerts.json?t='+Date.now(),{cache:'no-store'});if(r.ok){const j=await r.json();store.alerts=Array.isArray(j)?j:[];LS.set('alerts',JSON.stringify(store.alerts))}}catch(e){}
  try{const r=await fetch('status.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);const t=await r.text();JSON.parse(t);store.status=t;LS.set('status',t);store.info.statusFetched=Date.now()}catch(e){errs.push('novērtējums nav ielādēts')}
  try{const r=await fetch('news.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);const j=await r.json();store.news=JSON.stringify(Array.isArray(j.items)?j.items:[]);LS.set('news',store.news);store.info.lastRun=j.updated||0}catch(e){errs.push('ziņas nav ielādētas')}
  store.info.errors=errs.length?errs.join(', ')+(navigator.onLine===false?' (nav interneta)':''):'';
@@ -318,6 +324,9 @@ function renderInfo(info){
 }
 
 window.onData=function(){
+ const al=(store.alerts||[]).filter(x=>x&&x.at&&Date.now()-new Date(x.at)<7*864e5).slice(-5).reverse();
+ $('alerts').style.display=al.length?'':'none';
+ $('alertlist').innerHTML=al.map(x=>`<div class="ni urg" style="cursor:default"><b>${esc(x.title)}</b><small style="color:var(--ink);font-size:15px;margin-top:6px">${esc(x.message)}</small><small>${esc(fmt(new Date(x.at).getTime()))}</small></div>`).join('');
  const info=parse(A.getInfo(),{});
  renderStatus(parse(A.getStatus(),{}),info);
  newsAll=parse(A.getNews(),[]);if(!Array.isArray(newsAll))newsAll=[];

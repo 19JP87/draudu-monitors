@@ -5,7 +5,7 @@ on:
     - cron: "*/15 * * * *"
   push:
     branches: [main]
-    paths: ["status.json"]
+    paths: ["status.json", "alerts.json"]
   workflow_dispatch:
     inputs:
       test:
