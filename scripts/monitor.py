@@ -22,6 +22,12 @@ FEEDS = [
     ("ERR News", "https://news.err.ee/rss"),
 ]
 
+# Public Telegram channels read through their web preview (t.me/s/<name>). Unverified sources.
+TELEGRAM = [
+    ("Ateo Breaking", "ateobreaking"),
+    ("NEXTA Live", "nexta_live"),
+]
+
 I = re.IGNORECASE
 PLACE = re.compile(
     r"(latvij|latgal|baltij|igaunij|lietuv|rīg|narv|daugavpil|rēzekn|ludz|krāslav|balv|alūksn|kaļiņingrad|"
@@ -38,6 +44,19 @@ URGENT = re.compile(
     r"airspace (violation|threat|incursion)|violated .{0,30}airspace|incursion|invasion|state of emergency|"
     r"mobiliz|drones? (crash|enter|shot|explod|spotted|attack)|evacuat|air raid|siren)", I)
 ACTOR = re.compile(r"(krievij|baltkrievij|nato|kreml|putin|russia|belarus|kremlin)", I)
+
+PLACE_RU = re.compile(
+    r"(латви|латві|прибалт|балти[йк]|балті|эстони|естоні|литв|литов|рига|риге|ригу|ризьк|нарв|даугавпилс|"
+    r"резекне|латгал|калининград|калінінград|балтийск|балтійськ)", I)
+THREAT_RU = re.compile(
+    r"(дрон|беспилотник|бпла|безпілотник|атак|удар|вторж|вторгл|вторгн|вторгненн|воздушн|повітрян|тревог|тривог|"
+    r"мобилизац|мобілізац|чрезвычайн|надзвичайн|эвакуац|евакуац|взрыв|вибух|сирен|сабот|диверс|войск|військ|"
+    r"граница|кордон|учени|навчанн|нато|провокац)", I)
+URGENT_RU = re.compile(
+    r"(дрон\w* (упал|сбит|залетел|влетел|атак)|(упал|сбит|залетел|залетевш|влетел)\w* (дрон|беспилотник|бпла)|залетевш\w* (из|с) (росси|беларус|белорусс)|беспилотник\w* (упал|сбит|залетел|влетел)|"
+    r"безпілотник\w* (впав|збит|залетів)|вторж|вторгл|вторгн|нарушил\w* воздушн|порушив\w* повітрян|"
+    r"воздушн\w* тревог|повітрян\w* тривог|мобилизац|мобілізац|чрезвычайн\w* положени|надзвичайн\w* стан|"
+    r"эвакуац|евакуац|взрыв|вибух|сирен|атак\w* на (латви|эстони|литв|прибалт|балти))", I)
 
 NAMES = ["Normāls", "Paaugstināta modrība", "Saspīlējums", "Augsts risks", "Akūts"]
 
@@ -64,6 +83,28 @@ def when(s):
         return int(email.utils.parsedate_to_datetime(s).timestamp() * 1000)
     except Exception:
         return 0
+
+
+def telegram_posts(name):
+    """Posts from a public channel preview: (id, text, url, time_ms)."""
+    page = get("https://t.me/s/" + name)
+    out = []
+    for b in re.findall(r'<div class="tgme_widget_message_wrap.*?(?=<div class="tgme_widget_message_wrap|\Z)', page, re.S):
+        post = re.search(r'data-post="([^"]+)"', b)
+        m = re.search(r'<div class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</div>', b, re.S)
+        if not post or not m:
+            continue
+        text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<br\s*/?>", " ", re.sub(r"<(?!br)[^>]+>", "", m.group(1))))).strip()
+        tm = re.search(r'<time[^>]*datetime="([^"]+)"', b)
+        t = 0
+        if tm:
+            try:
+                import datetime
+                t = int(datetime.datetime.fromisoformat(tm.group(1)).timestamp() * 1000)
+            except Exception:
+                t = 0
+        out.append((post.group(1), text, "https://t.me/" + post.group(1), t))
+    return out
 
 
 def load(path, default):
@@ -160,6 +201,31 @@ def main():
                 seen.append(guid)
                 seen_set.add(guid)
 
+    tg_sent = 0
+    for src, name in TELEGRAM:
+        try:
+            posts = telegram_posts(name)
+        except Exception as e:
+            errors.append(f"Telegram {src}: {e}")
+            continue
+        for pid, text, link, t in posts:
+            guid = "tg:" + pid
+            place = bool(PLACE_RU.search(text) or PLACE.search(text))
+            if not (place and (THREAT_RU.search(text) or THREAT.search(text))):
+                continue
+            urgent = bool(URGENT_RU.search(text) or URGENT.search(text))
+            title = text if len(text) <= 160 else text[:157] + "…"
+            label = "Telegram: " + src
+            relevant.append({"t": title, "d": "", "u": link, "src": label + " (nepārbaudīts)", "at": t, "urgent": urgent})
+            if urgent and guid not in seen_set:
+                fresh = t != 0 and now - t < 3 * 3600 * 1000
+                if not first_run and fresh and tg_sent < 2:
+                    ntfy("Telegram (nepārbaudīts): " + src, text[:600], link, 4, ["warning"])
+                    tg_sent += 1
+            if guid not in seen_set:
+                seen.append(guid)
+                seen_set.add(guid)
+
     relevant.sort(key=lambda x: x["at"], reverse=True)
     items = relevant[:40]
     news_path = os.path.join(ROOT, "news.json")
@@ -170,7 +236,7 @@ def main():
     save(last_path, last)
     for e in errors:
         print("error:", e, file=sys.stderr)
-    print(f"relevant={len(relevant)} sent={sent} first_run={first_run}")
+    print(f"relevant={len(relevant)} sent={sent} tg_sent={tg_sent} first_run={first_run}")
 
 
 if __name__ == "__main__":
