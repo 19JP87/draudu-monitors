@@ -7,6 +7,11 @@ on:
     branches: [main]
     paths: ["status.json"]
   workflow_dispatch:
+    inputs:
+      test:
+        description: "Nosūtīt testa paziņojumu uz ntfy"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -26,6 +31,7 @@ jobs:
         run: python3 scripts/monitor.py
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TEST_NTFY: ${{ inputs.test && '1' || '' }}
 
       - name: Saglabāt izmaiņas
         run: |

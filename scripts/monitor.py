@@ -105,6 +105,8 @@ def main():
     seen_path = os.path.join(STATE, "seen.json")
     last_path = os.path.join(STATE, "last.json")
     first_run = not os.path.exists(seen_path)
+    if os.environ.get("TEST_NTFY") == "1":
+        ntfy("Draudu monitors: pārbaude", "Paziņojumi strādā. Šis ir tikai tests.", PAGE, 3, ["white_check_mark"])
     seen = load(seen_path, [])
     seen_set = set(seen)
     last = load(last_path, {})
