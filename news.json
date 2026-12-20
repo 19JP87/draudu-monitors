@@ -1,6 +1,26 @@
 {
- "updated": 1797723326656,
+ "updated": 1797749601534,
  "items": [
+  {
+   "t": "Ieva Ilvesa: Kiberdrošība 2027. Mazāk panikas, vairāk pārvaldības",
+   "d": "Atskatoties uz 2026. gadu kiberdrošībā Latvijā un pasaulē, nākamo gadu gribētos sākt bez panikas. Latvijā kiberincidenta dēļ amatus zaudēja valsts uzņēmuma – Ceļu satiksmes drošības direkcijas – valde un padome. Pasaule nav kļuvusi drošā…",
+   "u": "https://www.delfi.lv/898102/versijas/120146998/ieva-ilvesa-kiberdrosiba-2027-mazak-panikas-vairak-parvaldibas",
+   "src": "Delfi",
+   "at": 1797742830000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "\"Ļoti mazs kopējā portfelī\" – aizsardzības industrijas pārstāve par LMT militāro segmentu",
+   "d": "Diskusijās par SIA \"Latvijas mobilais telefons\" (LMT) nākotni jautājums par uzņēmuma militārā biznesa attīstību ir \"nedaudz uzpūsts\", izteicies Ministru prezidents Andris Kulbergs (AS). Viņš norādīja, ka arī uzņēmuma paša iesniegtie fina…",
+   "u": "https://www.delfi.lv/video/53950177/spried-ar-delfi/120147182/loti-mazs-kopeja-portfeli-aizsardzibas-industrijas-parstave-par-lmt-militaro-segmentu",
+   "src": "Delfi",
+   "at": 1797741039000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Krievijas iebrukums Ukrainā kļuvis par vienu no asiņainākajiem kariem vēsturē",
    "d": "Agresīvajā karā pret Ukrainu bojā gājuši 0,4-0,7% Krievijas pieaugušo iedzīvotāju. Lielāks kādas valsts dzīvā spēka zaudējums no iedzīvotāju skaita kopš Otrā pasaules kara beigām fiksēts vien četros citos bruņotos konfliktos.",
@@ -17,16 +37,6 @@
    "u": "https://rus.tvnet.lv/8603205/sergey-grey-wiese-gotovitsya-k-uchebe-v-rige-s-chego-on-nachal-i-kak-o-nem-otzyvaetsya-rektor",
    "src": "TVNET RUS",
    "at": 1797717600000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Ukrainas armija piektdien nogalinājusi vai ievainojusi 1778 Krievijas karavīrus",
-   "d": "Krievijas karaspēka dzīvā spēka zaudējumi Ukrainā līdz sestdienas rītam sasnieguši 1 694 757 karavīrus, ziņo Ukrainas armijas ģenerālštābs.",
-   "u": "https://www.tvnet.lv/8604720/ukrainas-armija-piektdien-nogalinajusi-vai-ievainojusi-1778-krievijas-karavirus",
-   "src": "TVNET",
-   "at": 1797707517000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -387,16 +397,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3139159/baltics-and-poland-urge-nato-to-shoot-down-missiles-over-ukraine-would-it-work",
    "src": "LRT English",
    "at": 1796882400000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuanian authorities stop 120 migrants packed into truck from Latvia",
-   "d": "Lithuanian police and border guards have detained 120 migrants found packed inside a covered truck transported from Latvia, the State Border Guard Service (VSAT) said Wednesday.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3139276/lithuanian-authorities-stop-120-migrants-packed-into-truck-from-latvia",
-   "src": "LRT English",
-   "at": 1796819640000,
    "urgent": false,
    "conf": 1,
    "by": []
