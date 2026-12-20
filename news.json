@@ -1,5 +1,5 @@
 {
- "updated": 1797768946810,
+ "updated": 1797769860259,
  "items": [
   {
    "t": "Ziedojot Ukrainai, palīdzam arī sev. Saruna ar «Ziedot.lv» vadītāju Rūtu Dimantu",
@@ -7,6 +7,16 @@
    "u": "https://www.lsm.lv/raksts/zinas/latvija/20.12.2026-ziedojot-ukrainai-palidzam-ari-sev-saruna-ar-ziedotlv-vaditaju-rutu-dimantu.a676827/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM",
    "at": 1797768600000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Pastiprinātās robežapsardzības režīmu Baltkrievijas pierobežā plāno pagarināt līdz nākamā gada vasarai",
+   "d": "Valdība nākamnedēļ lems, vai līdz līdz 2027. gada 30. jūnijam pagarināt pastiprinātu robežapsardzības režīmu Ludzas, Krāslavas, Augšdaugavas, Rēzeknes novados un Daugavpilī, noskaidroja aģentūra LETA.",
+   "u": "https://www.tvnet.lv/8604882/pastiprinatas-robezapsardzibas-rezimu-baltkrievijas-pierobeza-plano-pagarinat-lidz-nakama-gada-vasarai",
+   "src": "TVNET",
+   "at": 1797768456000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -387,16 +397,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3144144/lithuanian-pm-questions-rush-to-buy-palantir-military-ai-system",
    "src": "LRT English",
    "at": 1797238320000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuania to seek additional measures for safer skies during EU presidency",
-   "d": "Lithuania will seek additional measures to strengthen regional airspace security and defence during its presidency of the Council of the European Union, Prime Minister Mindaugas Sinkevičius said on Friday.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3141310/lithuania-to-seek-additional-measures-for-safer-skies-during-eu-presidency",
-   "src": "LRT English",
-   "at": 1796994780000,
    "urgent": false,
    "conf": 1,
    "by": []
