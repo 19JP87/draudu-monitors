@@ -1,6 +1,16 @@
 {
- "updated": 1797752671843,
+ "updated": 1797757906981,
  "items": [
+  {
+   "t": "Narva businesses skeptical government aid measures will offset border closure",
+   "d": "Narva's tourism businesses are highly skeptical of the government's measures to mitigate the impact of the border closure. It remains unclear when and how the support will reach the city and why tourism marketing is preferable to direct …",
+   "u": "https://news.err.ee/1610230022/narva-businesses-skeptical-government-aid-measures-will-offset-border-closure",
+   "src": "ERR News",
+   "at": 1797752700000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Roboti palīdz ukraiņu karavīriem noturēt fronti. LTV reportāža no Ukrainas",
    "d": "Lai noturētos pret Krievijas spiedienu frontē, Ukrainā arvien lielāku nozīmi iegūst robotizēti sauszemes bezpilota kompleksi, un to loma būtiski pieaug gan kaujās, gan armijas apgādē. Galvenais ieguvums – tie palīdz pasargāt karavīru dzī…",
@@ -387,16 +397,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3140125/russian-attack-destroys-lithuanian-owned-cardboard-factory-in-ukraine",
    "src": "LRT English",
    "at": 1796892840000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuanian president rejects tighter border controls with Latvia",
-   "d": "Lithuanian President Gitanas Nausėda said Wednesday he did not want Lithuania to tighten border controls with Latvia after 120 migrants brought into the country by truck from its northern neighbour were detained in Pasvalys district.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3140069/lithuanian-president-rejects-tighter-border-controls-with-latvia",
-   "src": "LRT English",
-   "at": 1796887620000,
    "urgent": false,
    "conf": 1,
    "by": []
