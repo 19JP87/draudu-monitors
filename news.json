@@ -1,5 +1,5 @@
 {
- "updated": 1797778872666,
+ "updated": 1797779756423,
  "items": [
   {
    "t": "💥️️️️️️ Только за первую половину декабря украинские воины более 26 000 раз ударили по оккупантам И это — только подтверждённые видеозаписями случаи, заявил …",
@@ -107,16 +107,6 @@
    "u": "https://www.delfi.lv/video/53950177/spried-ar-delfi/120147182/loti-mazs-kopeja-portfeli-aizsardzibas-industrijas-parstave-par-lmt-militaro-segmentu",
    "src": "Delfi",
    "at": 1797741039000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Krievijas iebrukums Ukrainā kļuvis par vienu no asiņainākajiem kariem vēsturē",
-   "d": "Agresīvajā karā pret Ukrainu bojā gājuši 0,4-0,7% Krievijas pieaugušo iedzīvotāju. Lielāks kādas valsts dzīvā spēka zaudējums no iedzīvotāju skaita kopš Otrā pasaules kara beigām fiksēts vien četros citos bruņotos konfliktos.",
-   "u": "https://www.tvnet.lv/8602896/krievijas-iebrukums-ukraina-kluvis-par-vienu-no-asinainakajiem-kariem-vesture",
-   "src": "TVNET",
-   "at": 1797717720000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -397,6 +387,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3141310/lithuania-to-seek-additional-measures-for-safer-skies-during-eu-presidency",
    "src": "LRT English",
    "at": 1796994780000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuania sees no change in border crossings after Estonia closes Russian border, PM says",
+   "d": "Lithuania has seen no significant changes in border crossings following Estonia's closure of its border with Russia, Prime Minister Mindaugas Sinkevičius said on Friday.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3141256/lithuania-sees-no-change-in-border-crossings-after-estonia-closes-russian-border-pm-says",
+   "src": "LRT English",
+   "at": 1796988060000,
    "urgent": false,
    "conf": 1,
    "by": []
