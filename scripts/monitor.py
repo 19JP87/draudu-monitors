@@ -28,6 +28,8 @@ FEEDS = [
     ("LRT English", "LRT", "https://www.lrt.lt/en/news-in-english?rss"),
     ("Baltic Times", "Baltic Times", "https://www.baltictimes.com/rss/"),
     ("Meduza", "Meduza", "https://meduza.io/rss/en/all"),
+    ("Yle News", "Yle", "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS"),
+    ("Igaunijas Aizsardzības spēki", "EDF", "https://mil.ee/en/feed/"),
 ]
 
 # Public Telegram channels read through their web preview (t.me/s/<name>). Unverified sources.
@@ -79,6 +81,7 @@ SIG_PLACES = {
     "riga": r"rīg|\briga|рига|риге|ригу|ризьк",
     "latvia": r"latvij|latvia|латви|латві",
     "estonia": r"igaunij|estonia|эстони|естоні",
+    "finland": r"somij|finland|финлянд|фінлянд",
     "narva": r"narv|нарв",
     "lithuania": r"lietuv|lithuania|литв|литов",
     "kaliningrad": r"kaļiņingrad|kaliningrad|калининград|калінінград",
