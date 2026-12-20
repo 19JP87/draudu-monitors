@@ -1,0 +1,7 @@
+{
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apk": "https://raw.githubusercontent.com/19JP87/draudu-monitors/main/android/Draudu-monitors.apk",
+  "sha256": "f1fd806e62caaea7a7e09f05dc31dd6ffa6ef1b2dce19f1f80934d53da2d6411",
+  "notes": "Atjauninājumu pārbaude no lietotnes; paziņojumu tēma tiek ievadīta iestatījumos."
+}
