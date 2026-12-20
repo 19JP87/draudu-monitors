@@ -1,5 +1,5 @@
 {
- "updated": 1797804944035,
+ "updated": 1797805859006,
  "items": [
   {
    "t": "Из-за нехватки координаторов в Восточной больнице часть онкопациентов остается без их помощи",
@@ -22,16 +22,6 @@
    "by": []
   },
   {
-   "t": "Ukrainas armija sestdien nogalinājusi vai ievainojusi 1867 Krievijas iebrucējus",
-   "d": "Krievijas karaspēka dzīvā spēka zaudējumi Ukrainā līdz svētdienas rītam sasnieguši 1 696 624 karavīrus, ziņo Ukrainas armijas ģenerālštābs.",
-   "u": "https://www.tvnet.lv/8604958/ukrainas-armija-sestdien-nogalinajusi-vai-ievainojusi-1867-krievijas-iebrucejus",
-   "src": "TVNET",
-   "at": 1797781367000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "💥️️️️️️ Только за первую половину декабря украинские воины более 26 000 раз ударили по оккупантам И это — только подтверждённые видеозаписями случаи, заявил …",
    "d": "",
    "u": "https://t.me/nexta_live/128456",
@@ -47,16 +37,6 @@
    "u": "https://www.lsm.lv/raksts/zinas/latvija/20.12.2026-ziedojot-ukrainai-palidzam-ari-sev-saruna-ar-ziedotlv-vaditaju-rutu-dimantu.a676827/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM",
    "at": 1797768600000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Pastiprinātās robežapsardzības režīmu Baltkrievijas pierobežā plāno pagarināt līdz nākamā gada vasarai",
-   "d": "Valdība nākamnedēļ lems, vai līdz līdz 2027. gada 30. jūnijam pagarināt pastiprinātu robežapsardzības režīmu Ludzas, Krāslavas, Augšdaugavas, Rēzeknes novados un Daugavpilī, noskaidroja aģentūra LETA.",
-   "u": "https://www.tvnet.lv/8604882/pastiprinatas-robezapsardzibas-rezimu-baltkrievijas-pierobeza-plano-pagarinat-lidz-nakama-gada-vasarai",
-   "src": "TVNET",
-   "at": 1797768456000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -397,6 +377,26 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3141256/lithuania-sees-no-change-in-border-crossings-after-estonia-closes-russian-border-pm-says",
    "src": "LRT English",
    "at": 1796988060000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuania returns 120 migrants to Latvia after truck interception",
+   "d": "Lithuanian border guards have returned 120 undocumented migrants from 11 countries to Latvia after detaining them in a truck in the Pasvalys district on Wednesday night, the State Border Guard Service said.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3140171/lithuania-returns-120-migrants-to-latvia-after-truck-interception",
+   "src": "LRT English",
+   "at": 1796896560000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Russian attack destroys Lithuanian-owned cardboard factory in Ukraine",
+   "d": "A Russian missile and drone attack overnight December 10 completely destroyed a corrugated cardboard factory owned by Lithuanian paper and packaging group Grigeo Group in northern Ukraine, the company said Thursday.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3140125/russian-attack-destroys-lithuanian-owned-cardboard-factory-in-ukraine",
+   "src": "LRT English",
+   "at": 1796892840000,
    "urgent": false,
    "conf": 1,
    "by": []
