@@ -1,5 +1,5 @@
 {
-  "headline": "Hibrīddraudi pieaug, bet pazīmju par gatavošanos konvencionālam uzbrukumam Latvijai nav.",
+  "headline": "Paaugstināta modrība: kopš nakts jaunu draudu pazīmju Latvijai nav, hibrīddraudi saglabājas augsti.",
   "indicators": [
     {
       "group": "Militārie",
@@ -37,15 +37,37 @@
       "group": "Militārie",
       "id": "ukr",
       "name": "Karš Ukrainā un spēku atbrīvošanās",
-      "note": "Norunāti īsi svētku pamieri (24.–26.12., 31.12.–1.1., 6.–8.1.), bet ilgstoša pamiera nav. Ilgstošs pamiers atbrīvotu Krievijas spēkus, un tad šis indikators pieaugtu.",
+      "note": "Norunāti īsi svētku pamieri (24.–26.12., 31.12.–1.1., 6.–8.1.), bet ilgstoša pamiera nav. 20.12. rītā gan Krievijas, gan Ukrainas Telegram kanāli ziņo par jaunu masveida dronu un raķešu uzbrukumu Krimas tiltam un satiksmes apturēšanu (neapstiprināts). Ilgstošs pamiers atbrīvotu Krievijas spēkus, un tad šis indikators pieaugtu.",
       "sources": [
+        {
+          "t": "Defense Post 19.12.",
+          "u": "https://thedefensepost.com/2026/12/19/zelensky-wants-holiday-ceasefires-with-russia-extended-beyond-january-8/"
+        },
         {
           "t": "Al Jazeera 16.12.",
           "u": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war"
         },
         {
-          "t": "Defense Post 19.12.",
-          "u": "https://thedefensepost.com/2026/12/19/zelensky-wants-holiday-ceasefires-with-russia-extended-beyond-january-8/"
+          "t": "Dva Majora 20.12. (neapstiprināts)",
+          "u": "https://t.me/dva_majors/103695"
+        }
+      ],
+      "status": 1,
+      "weight": 2
+    },
+    {
+      "group": "Militārie",
+      "id": "blr",
+      "name": "Baltkrievija",
+      "note": "Putins 17.12. paziņoja par Krievijas–Baltkrievijas kopīgām mācībām \"Savienības vairogs 2027\" nākamgad. Uz Latvijas–Baltkrievijas robežas pēdējās nedēļās incidentu maz (novembrī mazāk par 400 robežpārkāpēju), operācija \"Vilkatis\" beigsies 31.12. Pazīmju par jaunu Krievijas spēku koncentrāciju Baltkrievijā šajā pārbaudē nav atrasts.",
+      "sources": [
+        {
+          "t": "LSM 18.12.",
+          "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-no-plans-to-extend-operation-werewolf-in-latvia.a676754/"
+        },
+        {
+          "t": "Charter97 17.12.",
+          "u": "https://charter97.org/en/news/2026/12/17/709312/"
         }
       ],
       "status": 1,
@@ -73,11 +95,15 @@
       "group": "Oficiālie vērtējumi",
       "id": "allies",
       "name": "Sabiedroto izlūkdienestu brīdinājumi",
-      "note": "Ziņots, ka CIP vasaras beigās brīdināja Eiropas partnerus par iespējamu ierobežotu Krievijas iebrukumu NATO robežu pārbaudei. Eiropas dienestu viedokļi dalās.",
+      "note": "Ziņots, ka CIP vasaras beigās brīdināja Eiropas partnerus par iespējamu ierobežotu Krievijas iebrukumu NATO robežu pārbaudei; Eiropas dienestu viedokļi dalās. ES komisārs Kubiļus (15.12.): Krievijai ir spējas, bet pierādījumu par politisku lēmumu uzbrukt kaimiņiem nav.",
       "sources": [
         {
           "t": "Irish Examiner (Guardian) 19.12.",
           "u": "https://www.irishexaminer.com/world/arid-41952490.html"
+        },
+        {
+          "t": "LRT 15.12.",
+          "u": "https://www.lrt.lt/en/news-in-english/19/3145083/eu-commissioner-kubilius-no-evidence-putin-plans-to-attack-neighbours"
         }
       ],
       "status": 2,
@@ -101,65 +127,15 @@
       "group": "Retorika",
       "id": "blog",
       "name": "Militāro blogeru eskalācijas aicinājumi",
-      "note": "Rybar (19.12.) aicina uz \"kontrolētu eskalāciju\" pret Eiropu, minot triecienus kuģiem un demonstratīvu kodolizmēģinājumu, lai piespiestu sarunām.",
+      "note": "Rybar (19.12.) aicina uz \"kontrolētu eskalāciju\" pret Eiropu, minot triecienus kuģiem un demonstratīvu kodolizmēģinājumu. 20.12. rītā jaunu eskalācijas aicinājumu pret Baltiju nav; blogeri noliedz Krievijas saistību ar sprādzieniem Serbijas munīcijas rūpnīcā Baričā.",
       "sources": [
         {
           "t": "Rybar 19.12.",
           "u": "https://t.me/rybar/85455"
         },
         {
-          "t": "Rybar par Novaja Zemļu",
-          "u": "https://t.me/rybar/85302"
-        }
-      ],
-      "status": 2,
-      "weight": 1
-    },
-    {
-      "group": "Hibrīddraudi",
-      "id": "hybrid",
-      "name": "Hibrīdincidenti Latvijā",
-      "note": "2026. gadā vairākkārt droni Latgalē (notriekts 8.6., nokrituši Rēzeknē 7.5., neidentificēts drons 27.11.). SAB sagaida vairāk un lielākus hibrīduzbrukumus un brīdina par viltus karoga provokācijām.",
-      "sources": [
-        {
-          "t": "LSM 08.06.",
-          "u": "https://www.lsm.lv/raksts/zinas/latvija/08.06.2026-latvija-pirmo-reizi-notriec-no-arzemem-ielidojusu-dronu.a650545/"
-        },
-        {
-          "t": "Bloomberg 16.12.",
-          "u": "https://www.bloomberg.com/news/articles/2026-12-16/latvia-s-spy-agency-warns-of-russian-false-flag-plots-in-europe"
-        }
-      ],
-      "status": 2,
-      "weight": 2
-    },
-    {
-      "group": "Hibrīddraudi",
-      "id": "sea",
-      "name": "Jūras drošība un Kaļiņingrada",
-      "note": "18.12. Krievijas droni trāpīja trim kuģiem pie Sulinas (Rumānija). Putins solīja pastiprināt Kaļiņingradas aizsardzību. Blogeri ierosina \"simetriskas\" NATO kuģu pārbaudes Baltijā.",
-      "sources": [
-        {
-          "t": "Rybar 19.12.",
-          "u": "https://t.me/rybar/85448"
-        },
-        {
-          "t": "Два майора par Kaļiņingradu",
-          "u": "https://t.me/dva_majors/103279"
-        }
-      ],
-      "status": 2,
-      "weight": 2
-    },
-    {
-      "group": "Hibrīddraudi",
-      "id": "cyber",
-      "name": "Kiberdraudi",
-      "note": "SAB: kiberapdraudējums Latvijā 2026. gadā augsts, incidentu skaits kopš 2022. gada seškāršojies.",
-      "sources": [
-        {
-          "t": "LSM 16.12.",
-          "u": "https://eng.lsm.lv/article/society/defence/16.12.2026-latvian-security-service-chief-the-number-and-scale-of-russias-hybrid-attacks-will-increase.a676427/"
+          "t": "Rybar 20.12.",
+          "u": "https://t.me/rybar/85464"
         }
       ],
       "status": 2,
@@ -169,7 +145,7 @@
       "group": "Retorika",
       "id": "nuke",
       "name": "Kodolsignāli",
-      "note": "Publiski aicinājumi uz izmēģinājumu Novaja Zemļā. Reāla izmēģinājuma vai jaunu izvietojumu pie Baltijas nav.",
+      "note": "Militārie blogeri publiski aicina uz kodolizmēģinājumu Novaja Zemļā. Ziņu par reālu izmēģinājumu vai jauniem kodolieroču izvietojumiem pie Baltijas līdz 20.12. rītam nav atrasts.",
       "sources": [
         {
           "t": "Rybar",
@@ -180,19 +156,72 @@
       "weight": 2
     },
     {
-      "group": "Militārie",
-      "id": "blr",
-      "name": "Baltkrievija",
-      "note": "Šajā pārbaudē netika vērtēts. Nākamā pārbaude ietvers Krievijas spēkus Baltkrievijā, mācības un robežas incidentus.",
-      "sources": [],
-      "status": -1,
+      "group": "Hibrīddraudi",
+      "id": "hybrid",
+      "name": "Hibrīdincidenti Latvijā",
+      "note": "SAB (16.12.) sagaida vairāk un lielākus hibrīduzbrukumus un brīdina par viltus karoga provokācijām; VDD 09.12. rosināja kriminālvajāšanu pret divām personām par spiegošanu Krievijas GRU labā. 2026. gadā vairākkārt droni Latgalē (pēdējais neidentificētais 27.11.). Kanālā \"Антифашисты Прибалтики\" kopš 19.12. vakara tikai propaganda un apvainojumi, bez jauna draudoša satura (19.12. ražotnes nosaukšana par \"likumīgu mērķi\" jau atzīmēta).",
+      "sources": [
+        {
+          "t": "VDD 09.12.",
+          "u": "https://vdd.gov.lv/en"
+        },
+        {
+          "t": "Bloomberg 16.12.",
+          "u": "https://www.bloomberg.com/news/articles/2026-12-16/latvia-s-spy-agency-warns-of-russian-false-flag-plots-in-europe"
+        },
+        {
+          "t": "LSM 08.06.",
+          "u": "https://www.lsm.lv/raksts/zinas/latvija/08.06.2026-latvija-pirmo-reizi-notriec-no-arzemem-ielidojusu-dronu.a650545/"
+        }
+      ],
+      "status": 2,
       "weight": 2
+    },
+    {
+      "group": "Hibrīddraudi",
+      "id": "sea",
+      "name": "Jūras drošība un Kaļiņingrada",
+      "note": "18.12. droni trāpīja tirdzniecības kuģiem Rumānijas ūdeņos, un Rumānija 19.12. par to vainoja Krieviju. Putins solīja pastiprināt Kaļiņingradas aizsardzību; Lietuvas premjers 17.12. pieļāva daļas spēku pārvietošanu no Āfrikas uz Kaļiņingradu, bet lielu karaspēka koncentrāciju tur Lietuvas armija tuvākajā laikā nesagaida.",
+      "sources": [
+        {
+          "t": "LSM 19.12.",
+          "u": "https://www.lsm.lv/raksts/zinas/arzemes/19.12.2026-rumanija-vaino-krieviju-dronu-uzbrukumos-tirdzniecibas-kugiem-melnaja-jura.a676938/"
+        },
+        {
+          "t": "LRT 17.12.",
+          "u": "https://www.lrt.lt/en/news-in-english/19/3147264/lithuania-s-pm-says-russia-may-move-some-forces-from-africa-to-kaliningrad"
+        },
+        {
+          "t": "LRT 15.12.",
+          "u": "https://www.lrt.lt/en/news-in-english/19/3145217/lithuanian-military-says-russian-troop-buildup-in-kaliningrad-unlikely-soon"
+        }
+      ],
+      "status": 2,
+      "weight": 2
+    },
+    {
+      "group": "Hibrīddraudi",
+      "id": "cyber",
+      "name": "Kiberdraudi",
+      "note": "SAB: kiberapdraudējums Latvijā 2026. gadā augsts, incidentu skaits kopš 2022. gada seškāršojies. 17.12. kiberuzbrukums Polijas \"Orlen\" uz laiku apturēja visas 30 tās degvielas uzpildes stacijas Lietuvā; uzbrucējs publiski nav nosaukts.",
+      "sources": [
+        {
+          "t": "LSM 16.12.",
+          "u": "https://eng.lsm.lv/article/society/defence/16.12.2026-latvian-security-service-chief-the-number-and-scale-of-russias-hybrid-attacks-will-increase.a676427/"
+        },
+        {
+          "t": "LRT 18.12.",
+          "u": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack"
+        }
+      ],
+      "status": 2,
+      "weight": 1
     },
     {
       "group": "Diplomātiskie",
       "id": "dipl",
       "name": "Vēstniecību evakuācija un brīdinājumi pilsoņiem",
-      "note": "Nav atrastas ziņas par vēstniecību evakuāciju vai ārvalstu brīdinājumiem pilsoņiem pamest Baltiju.",
+      "note": "Līdz 20.12. rītam nav atrasts ziņu par vēstniecību evakuāciju vai ārvalstu brīdinājumiem pilsoņiem pamest Baltiju.",
       "sources": [],
       "status": 0,
       "weight": 3
@@ -213,16 +242,16 @@
     }
   ],
   "level": 2,
-  "next": "2026-12-20T06:30:00Z",
-  "summary": "Latvijas drošības dienesti 2027. gadā sagaida vairāk un lielākus Krievijas hibrīduzbrukumus, arī viltus karoga provokācijas, bet konvencionāla uzbrukuma iespēju vērtē kā zemu. Krievija paplašina militāro infrastruktūru pie Somijas un Igaunijas robežām, un tās amatpersonas un militārie blogeri asina retoriku pret NATO. Dati par uzbrukuma grupējuma veidošanu pie Baltijas robežām nav atrasti.",
-  "trend": "up",
-  "updated": "2026-12-19T21:35:00Z",
+  "next": "2026-12-20T13:20:00Z",
+  "summary": "Kopš iepriekšējās pārbaudes (20.12. naktī) jaunu būtisku notikumu, kas skartu Latviju, nav atrasts. Latvijas drošības dienesti sagaida vairāk Krievijas hibrīduzbrukumu, bet konvencionāla uzbrukuma iespēju vērtē kā zemu. Krievija paplašina militāro infrastruktūru pie NATO robežām, taču uzbrukuma grupējums pie Baltijas robežām nav konstatēts. Karā Ukrainā 20.12. rītā ziņots par jaunu uzbrukumu Krimas tiltam, ilgstoša pamiera nav.",
+  "trend": "flat",
+  "updated": "2026-12-20T07:30:00Z",
   "watch": [
     "Vai svētku pamieri Ukrainā pāraug ilgstošā pamierā, kas atbrīvotu Krievijas spēkus.",
-    "Incidenti Baltijas jūrā: kuģu pārbaudes, triecieni kuģiem, Kaļiņingradas apgādes ceļi.",
-    "Jebkāda kodolizmēģinājuma gatavošana Novaja Zemļā.",
+    "Incidenti Baltijas jūrā un Kaļiņingradas spēku pārvietošana.",
+    "Mācību \"Savienības vairogs 2027\" detaļas un Krievijas spēki Baltkrievijā.",
     "Dronu un GPS traucējumu incidenti Latgalē un Vidzemē.",
-    "Krievijas spēku un mācību aktivitāte Baltkrievijā.",
+    "Kiberuzbrukumi Baltijas enerģētikas un degvielas uzņēmumiem.",
     "Jauni SAB, VDD vai NBS paziņojumi."
   ]
 }
