@@ -1,5 +1,5 @@
 {
- "updated": 1797771695024,
+ "updated": 1797771817671,
  "items": [
   {
    "t": "Ziedojot Ukrainai, palīdzam arī sev. Saruna ar «Ziedot.lv» vadītāju Rūtu Dimantu",
@@ -242,6 +242,16 @@
    "by": []
   },
   {
+   "t": "Seven of Orlen’s 30 petrol stations in Lithuania resume operations after cyberattack",
+   "d": "Seven of Orlen’s 30 petrol stations in Lithuania resumed operations on Friday morning after a cyberattack on the Polish energy group disrupted fuel distribution, with supplies restarting late on Thursday.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
+   "src": "LRT English",
+   "at": 1797581820000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "Ukrainian forces attack Crimean Bridge again. Train service across it suspended.",
    "d": "Ukrainian drones attacked occupied Crimea overnight on December 18. Ukrainian monitoring Telegram channels (1, 2, 3), Z-bloggers, and Alexander Talipov, an adviser to Sergei Aksyonov, the Kremlin-installed head of the peninsula, reported…",
    "u": "https://meduza.io/en/news/2026/12/18/ukrainian-forces-attack-crimean-bridge-again-train-service-across-it-suspended",
@@ -292,6 +302,36 @@
    "by": []
   },
   {
+   "t": "Orlen shuts down its petrol stations in Lithuania following cyberattack in Poland",
+   "d": "Polish energy company Orlen temporarily suspended operations at all 30 of its petrol stations in Lithuania on Thursday following a major cyberattack targeting one of the group’s key companies in Poland.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3147343/orlen-shuts-down-its-petrol-stations-in-lithuania-following-cyberattack-in-poland",
+   "src": "LRT English",
+   "at": 1797514320000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuania’s PM says Russia may move some forces from Africa to Kaliningrad",
+   "d": "Lithuanian Prime Minister Mindaugas Sinkevičius says Russia may transfer some military capabilities from Africa to its Kaliningrad exclave, but he does not expect the move to involve significant numbers of troops or equipment.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3147264/lithuania-s-pm-says-russia-may-move-some-forces-from-africa-to-kaliningrad",
+   "src": "LRT English",
+   "at": 1797508440000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuania’s security chief warns of growing recruitment for sabotage through Telegram",
+   "d": "People in Lithuania are increasingly being recruited through social networks, particularly the Telegram messaging platform, to carry out activities on behalf of hostile intelligence services, State Security Department Director Remigijus …",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3146367/lithuania-s-security-chief-warns-of-growing-recruitment-for-sabotage-through-telegram",
+   "src": "LRT English",
+   "at": 1797434640000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "Latvian security service chief: 'The number and scale of Russia’s hybrid attacks will increase'",
    "d": "Egils Zviedris, the director of Constitution Protection Bureau (SAB), which is one of Latvia's three security services, has published&nbsp;an&nbsp;assessment of the current regional&nbsp;security situation together with some speculation …",
    "u": "https://eng.lsm.lv/article/society/defence/16.12.2026-latvian-security-service-chief-the-number-and-scale-of-russias-hybrid-attacks-will-increase.a676427/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -302,101 +342,61 @@
    "by": []
   },
   {
-   "t": "ERKKI KOORT ⟩ A destroyed bridge, a sunken warship, and a lost city: why even Moscow's military bloggers no longer believe in victory",
-   "d": "Frustration is deepening in Moscow because the Kremlin has essentially forged the Ukrainian state, trained the Ukrainian army into a formidable force, and seems to be inadvertently doing everything to ensure that Kyiv emerges as a force …",
-   "u": "https://news.postimees.ee/8597341/erkki-koort-a-destroyed-bridge-a-sunken-warship-and-a-lost-city-why-even-moscow-s-military-bloggers-no-longer-believe-in-victory",
-   "src": "Postimees",
-   "at": 1796705795000,
+   "t": "Lithuanian military says Russian troop buildup in Kaliningrad unlikely soon",
+   "d": "There are no 40,000 Russian troops stationed in the Kaliningrad region, and such a deployment is unlikely in the near future because of Russia’s war against Ukraine, the Lithuanian military said Monday.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3145217/lithuanian-military-says-russian-troop-buildup-in-kaliningrad-unlikely-soon",
+   "src": "LRT English",
+   "at": 1797332820000,
    "urgent": false,
    "conf": 1,
    "by": []
   },
   {
-   "t": "MART KULDKEPP ⟩ The Ghost of the Submarine Orzeł in Estonian Airspace",
-   "d": "On 23 November, the Russian Foreign Ministry summoned Estonia's chargé d'affaires and presented a series of accusations: the Estonian government is allegedly allowing Ukrainian drones to use Estonian territory to attack Russia, Russian s…",
-   "u": "https://news.postimees.ee/8595073/mart-kuldkepp-the-ghost-of-the-submarine-orzel-in-estonian-airspace",
-   "src": "Postimees",
-   "at": 1796306052000,
+   "t": "EU Commissioner Kubilius: No evidence Putin plans to attack neighbours",
+   "d": "Russia has the military capability to launch aggression against neighbouring countries, but there is no evidence that President Vladimir Putin has made a political decision to do so, European Commissioner for Defence and Space Andrius Ku…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3145083/eu-commissioner-kubilius-no-evidence-putin-plans-to-attack-neighbours",
+   "src": "LRT English",
+   "at": 1797319860000,
    "urgent": false,
    "conf": 1,
    "by": []
   },
   {
-   "t": "EDITORIAL ⟩ Estonia's Extraordinary Opportunity in Narva",
-   "d": "The closure of the Estonian-Russian border crossing points in Narva turned into quite a spectacle in foreign media, amplifying primarily the views of those who took the border closure hard. On Tuesday morning, when the cameras and microp…",
-   "u": "https://news.postimees.ee/8594745/editorial-estonia-s-extraordinary-opportunity-in-narva",
-   "src": "Postimees",
-   "at": 1796292000000,
+   "t": "Police detain suspect in racist attack on 11-year-old girl aboard Vilnius trolleybus",
+   "d": "Lithuanian police have detained one man suspected of racially abusing an 11-year-old girl aboard a trolleybus in Vilnius last week, while the search for a second suspect is continuing, police said.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3144213/police-detain-suspect-in-racist-attack-on-11-year-old-girl-aboard-vilnius-trolleybus",
+   "src": "LRT English",
+   "at": 1797245700000,
    "urgent": false,
    "conf": 1,
    "by": []
   },
   {
-   "t": "MEELIS OIDSALU ⟩ Estonia's border closing decision has received hypocritical criticism from the north, east, and south",
-   "d": "Critics of Estonia's border closing in Moscow, Riga, and Helsinki tend to forget both the chronology of events and their own past decisions and positions. In containing Russia, we must not fall out with our allies, but there is no reason…",
-   "u": "https://news.postimees.ee/8594378/meelis-oidsalu-estonia-s-border-closing-decision-has-received-hypocritical-criticism-from-the-north-east-and-south",
-   "src": "Postimees",
-   "at": 1796229120000,
+   "t": "Lithuania rejects Kyiv’s claim of planned Russian troop buildup in Kaliningrad",
+   "d": "Lithuania has no intelligence indicating that Russia plans to deploy more than 40,000 additional troops to its Kaliningrad exclave in the near future, President Gitanas Nausėda’s chief national security adviser Deividas Matulionis said M…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3144204/lithuania-rejects-kyiv-s-claim-of-planned-russian-troop-buildup-in-kaliningrad",
+   "src": "LRT English",
+   "at": 1797243840000,
    "urgent": false,
    "conf": 1,
    "by": []
   },
   {
-   "t": "Estonia closed land border crossing points with Russia",
-   "d": "At 19.00 today, 30 November, the Police and Border Guard Board closed the Narva, Koidula, Luhamaa and Saatse border crossing points. As of 1 December, all land border crossing points between Estonia and Russia will be closed, and neither…",
-   "u": "https://news.postimees.ee/8592954/estonia-closed-land-border-crossing-points-with-russia",
-   "src": "Postimees",
-   "at": 1796064313000,
+   "t": "Lithuanian PM questions rush to buy Palantir military AI system",
+   "d": "Lithuanian Prime Minister Mindaugas Sinkevičius has questioned the need to rush into acquiring an artificial intelligence system developed by US company Palantir for the military, arguing that increased competition could eventually bring…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3144144/lithuanian-pm-questions-rush-to-buy-palantir-military-ai-system",
+   "src": "LRT English",
+   "at": 1797238320000,
    "urgent": false,
    "conf": 1,
    "by": []
   },
   {
-   "t": "INTERVIEW ⟩ Latvian foreign minister says Estonia is right to close border with Russia",
-   "d": "Latvian Foreign Minister Ģirts Jaunzems, who took his oath of office just two weeks ago, acknowledged that after meeting with his Estonian counterpart, he better understands the decision to close the road border crossings with Russia. At…",
-   "u": "https://news.postimees.ee/8592888/interview-latvian-foreign-minister-says-estonia-is-right-to-close-border-with-russia",
-   "src": "Postimees",
-   "at": 1796055990000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "PHOTOS ⟩ Last open day at Koidula border crossing point was calm",
-   "d": "It was significantly calmer than usual at the Koidula border crossing point on the Estonian-Russian border at midday on Monday. In Southern Estonia, there were more journalists who had come to cover the story of the border's last open da…",
-   "u": "https://news.postimees.ee/8592865/photos-last-open-day-at-koidula-border-crossing-point-was-calm",
-   "src": "Postimees",
-   "at": 1796053439000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "EDITORIAL ⟩ A bully can't stand being stood up to",
-   "d": "The Russian Foreign Ministry's reaction to Estonia's decision to close the Estonian-Russian border crossing points is part of the usual propaganda war. Keep calm and carry on as usual.",
-   "u": "https://news.postimees.ee/8590863/editorial-a-bully-can-t-stand-being-stood-up-to",
-   "src": "Postimees",
-   "at": 1795708140000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "EDITORIAL ⟩ The War Has Reached the Baltic Sea",
-   "d": "This November, Ukrainian drones have already hit two Russian ships in the Gulf of Finland. On 11 November, the missile ship Naro-Fominsk was hit, and on the morning of 21 November, the dry cargo ship Sparta II, which is sanctioned for tr…",
-   "u": "https://news.postimees.ee/8588306/editorial-the-war-has-reached-the-baltic-sea",
-   "src": "Postimees",
-   "at": 1795428500000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Estonian-Russian border to be closed from December 1 for an initial six months",
-   "d": "Russia has recently carried out several consecutive attacks against Estonia, and the hostile activity is not abating. Therefore, the government decided to suspend border crossings at all five Estonian-Russian land border crossing points …",
-   "u": "https://news.postimees.ee/8587116/estonian-russian-border-to-be-closed-from-december-1-for-an-initial-six-months",
-   "src": "Postimees",
-   "at": 1795174527000,
+   "t": "Lithuania to seek additional measures for safer skies during EU presidency",
+   "d": "Lithuania will seek additional measures to strengthen regional airspace security and defence during its presidency of the Council of the European Union, Prime Minister Mindaugas Sinkevičius said on Friday.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3141310/lithuania-to-seek-additional-measures-for-safer-skies-during-eu-presidency",
+   "src": "LRT English",
+   "at": 1796994780000,
    "urgent": false,
    "conf": 1,
    "by": []
