@@ -1,5 +1,5 @@
 {
- "updated": 1797779756423,
+ "updated": 1797780656273,
  "items": [
   {
    "t": "💥️️️️️️ Только за первую половину декабря украинские воины более 26 000 раз ударили по оккупантам И это — только подтверждённые видеозаписями случаи, заявил …",
@@ -107,16 +107,6 @@
    "u": "https://www.delfi.lv/video/53950177/spried-ar-delfi/120147182/loti-mazs-kopeja-portfeli-aizsardzibas-industrijas-parstave-par-lmt-militaro-segmentu",
    "src": "Delfi",
    "at": 1797741039000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Сергей Grey Wiese готовится к учебе в Риге: с чего он начал и как о нем отзывается ректор?",
-   "d": "Блогер и певец Сергей Grey Wiese поступает в докторантуру в один из рижских университетов. TVNET+ пообщался с ректором выбранного им вуза, чтобы подробнее узнать о процессе поступления, обучении и возможной преподавательской деятельности…",
-   "u": "https://rus.tvnet.lv/8603205/sergey-grey-wiese-gotovitsya-k-uchebe-v-rige-s-chego-on-nachal-i-kak-o-nem-otzyvaetsya-rektor",
-   "src": "TVNET RUS",
-   "at": 1797717600000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -397,6 +387,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3141256/lithuania-sees-no-change-in-border-crossings-after-estonia-closes-russian-border-pm-says",
    "src": "LRT English",
    "at": 1796988060000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuania returns 120 migrants to Latvia after truck interception",
+   "d": "Lithuanian border guards have returned 120 undocumented migrants from 11 countries to Latvia after detaining them in a truck in the Pasvalys district on Wednesday night, the State Border Guard Service said.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3140171/lithuania-returns-120-migrants-to-latvia-after-truck-interception",
+   "src": "LRT English",
+   "at": 1796896560000,
    "urgent": false,
    "conf": 1,
    "by": []
