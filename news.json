@@ -1,5 +1,5 @@
 {
- "updated": 1797799542663,
+ "updated": 1797802258045,
  "items": [
   {
    "t": "Из-за нехватки координаторов в Восточной больнице часть онкопациентов остается без их помощи",
@@ -67,16 +67,6 @@
    "u": "https://www.tvnet.lv/8604882/pastiprinatas-robezapsardzibas-rezimu-baltkrievijas-pierobeza-plano-pagarinat-lidz-nakama-gada-vasarai",
    "src": "TVNET",
    "at": 1797768456000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "NYT: ASV saskata Krievijas militārā izlūkdienesta saistību ar sprādzienu sprāgstvielu rūpnīcā Serbijā",
-   "d": "ASV izlūkdienestu vērtējumā par eksploziju Baričas sprāgstvielu rūpnīcā Serbijā atbildīgs ir Krievijas militārais izlūkdienests, vēstīja laikraksts \"New York Times\".",
-   "u": "https://www.tvnet.lv/8604875/nyt-asv-saskata-krievijas-militara-izlukdienesta-saistibu-ar-spradzienu-spragstvielu-rupnica-serbija",
-   "src": "TVNET",
-   "at": 1797767308000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -397,6 +387,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3144144/lithuanian-pm-questions-rush-to-buy-palantir-military-ai-system",
    "src": "LRT English",
    "at": 1797238320000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuania to seek additional measures for safer skies during EU presidency",
+   "d": "Lithuania will seek additional measures to strengthen regional airspace security and defence during its presidency of the Council of the European Union, Prime Minister Mindaugas Sinkevičius said on Friday.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3141310/lithuania-to-seek-additional-measures-for-safer-skies-during-eu-presidency",
+   "src": "LRT English",
+   "at": 1796994780000,
    "urgent": false,
    "conf": 1,
    "by": []
