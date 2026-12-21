@@ -1,5 +1,5 @@
 {
- "updated": 1797858949400,
+ "updated": 1797859730235,
  "items": [
   {
    "t": "Pastiprinot pretgaisa aizsardzību, pie Sanktpēterburgas uzbūvēts moderns radars",
@@ -117,16 +117,6 @@
    "u": "https://news.err.ee/1610230570/pilots-of-two-generations-weigh-what-estonia-needs-from-light-fighter-jets",
    "src": "ERR News",
    "at": 1797847080000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Aizturēti biedrības \"Tavi draugi\" ēkas dedzinātāji",
-   "d": "Valsts drošības dienesta (VDD) izmeklētajā krimināllietā par biedrības \"Tavi draugi\" ēkas ļaunprātīgu dedzināšanu Krievijas militārā izlūkdienesta (GRU) uzdevumā aizturētas trīs personas.",
-   "u": "https://www.tvnet.lv/8605234/aiztureti-biedribas-tavi-draugi-ekas-dedzinataji",
-   "src": "TVNET",
-   "at": 1797842363000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -403,6 +393,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3144144/lithuanian-pm-questions-rush-to-buy-palantir-military-ai-system",
    "src": "LRT English",
    "at": 1797238320000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuania to seek additional measures for safer skies during EU presidency",
+   "d": "Lithuania will seek additional measures to strengthen regional airspace security and defence during its presidency of the Council of the European Union, Prime Minister Mindaugas Sinkevičius said on Friday.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3141310/lithuania-to-seek-additional-measures-for-safer-skies-during-eu-presidency",
+   "src": "LRT English",
+   "at": 1796994780000,
    "urgent": false,
    "conf": 1,
    "by": []
