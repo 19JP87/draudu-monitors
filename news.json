@@ -1,6 +1,16 @@
 {
- "updated": 1797856264823,
+ "updated": 1797857144888,
  "items": [
+  {
+   "t": "Video: Ukraiņu sauszemes robots notriec krievu optiskās šķiedras dronu",
+   "d": "Ukraiņu sauszemes robots ar speciālu tīkla šāviņu notriecis Krievijas optiskās šķiedras dronu, atsaucoties uz bataljona \"Signum\" ziņoto, vēsta medijs \"Kyiv Independent\".",
+   "u": "https://www.delfi.lv/46713439/arzemes/120147343/video-ukrainu-sauszemes-robots-notriec-krievu-optiskas-skiedras-dronu",
+   "src": "Delfi",
+   "at": 1797856273000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "🇱🇻 Откуда в Латвии взялся русский язык? Он появился на территории современной Латвии задолго до СССР, однако его массовое распространение стало прежде всего …",
    "d": "",
@@ -393,16 +403,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3144213/police-detain-suspect-in-racist-attack-on-11-year-old-girl-aboard-vilnius-trolleybus",
    "src": "LRT English",
    "at": 1797245700000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuania rejects Kyiv’s claim of planned Russian troop buildup in Kaliningrad",
-   "d": "Lithuania has no intelligence indicating that Russia plans to deploy more than 40,000 additional troops to its Kaliningrad exclave in the near future, President Gitanas Nausėda’s chief national security adviser Deividas Matulionis said M…",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3144204/lithuania-rejects-kyiv-s-claim-of-planned-russian-troop-buildup-in-kaliningrad",
-   "src": "LRT English",
-   "at": 1797243840000,
    "urgent": false,
    "conf": 1,
    "by": []
