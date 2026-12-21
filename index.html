@@ -30,8 +30,10 @@ button{font:inherit;min-height:44px;border-radius:22px;border:0;padding:0 18px;f
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
 #hero{background:var(--car);color:#fff;padding-top:calc(20px + env(safe-area-inset-top))}
-#hero .top{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
-#hero .top span{font-size:13px;opacity:.85}
+#hero .top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+#hero .times{text-align:right;font-size:13px;line-height:1.35;flex:none}
+#hero .times span{display:block;opacity:.85}
+#hero .times #nxt{opacity:1;font-weight:600}
 #lvl{display:flex;align-items:center;gap:16px;margin:18px 0 8px}
 #num{font:700 104px/.85 "sans-serif-condensed","Roboto Condensed",sans-serif}
 #lname{font:700 34px/1.02 "sans-serif-condensed","Roboto Condensed",sans-serif}
@@ -53,7 +55,7 @@ button{font:inherit;min-height:44px;border-radius:22px;border:0;padding:0 18px;f
 <body>
 
 <header id="hero" class="band">
- <div class="top"><h1 style="font-size:24px">Draudu monitors</h1><span id="upd"></span></div>
+ <div class="top"><h1 style="font-size:22px;white-space:nowrap">Draudu monitors</h1><div class="times"><span id="upd"></span><span id="nxt"></span></div></div>
  <div id="lvl"><div id="num">–</div><div><div id="lname">Ielādē</div><div id="trend"></div></div></div>
  <div id="scale"></div>
  <div id="scalelab"><span>Normāls</span><span>Modrība</span><span>Saspīl.</span><span>Augsts</span><span>Akūts</span></div>
@@ -258,6 +260,27 @@ const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const okUrl=u=>typeof u==='string'&&u.startsWith('https://');
 const fmt=t=>{const d=new Date(t);return isNaN(d)||!t?'':d.toLocaleString('lv-LV',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})};
+const hm=d=>d.toLocaleTimeString('lv-LV',{hour:'2-digit',minute:'2-digit'});
+const dayKey=d=>d.getFullYear()+'-'+d.getMonth()+'-'+d.getDate();
+const when=t=>{const d=new Date(t);if(!t||isNaN(d))return '';const n=new Date(),y=new Date(n),m=new Date(n);y.setDate(n.getDate()-1);m.setDate(n.getDate()+1);
+ const k=dayKey(d);return k===dayKey(n)?'šodien '+hm(d):k===dayKey(y)?'vakar '+hm(d):k===dayKey(m)?'rīt '+hm(d):fmt(d)};
+/* nākamais novērtējums: no novērtējuma lauka "next", citādi pēc grafika 03:20, 09:20, 15:20, 21:20 */
+function nextRun(s){
+ const now=Date.now(),n=new Date(s&&s.next);
+ if(!isNaN(n)&&n>now)return {t:n};
+ if(!isNaN(n)&&now-n<25*6e4)return {busy:true};
+ const d=new Date();
+ for(let add=0;add<2;add++)for(const h of [3,9,15,21]){const t=new Date(d.getFullYear(),d.getMonth(),d.getDate()+add,h,20);if(t>now)return {t}}
+ return {};
+}
+let lastStatus={};
+function renderTimes(){
+ const s=lastStatus;
+ $('upd').textContent=s.updated?'Novērtēts '+when(s.updated):'';
+ const n=nextRun(s);
+ $('nxt').textContent=!s.updated?'':n.busy?'Nākamais: tiek gatavots':n.t?'Nākamais '+when(n.t):'';
+}
+setInterval(()=>renderTimes(),60000);
 const ago=t=>{if(!t)return '';const m=Math.round((Date.now()-t)/6e4);return m<1?'tikko':m<60?`pirms ${m} min`:m<1440?`pirms ${Math.round(m/60)} h`:fmt(t)};
 const parse=(s,d)=>{try{return JSON.parse(s)}catch(e){return d}};
 const open=u=>{if(okUrl(u))A.openUrl(u)};
@@ -286,7 +309,7 @@ function renderStatus(s,info){
  $('trend').textContent={up:'↑ Tendence: pieaug',down:'↓ Tendence: mazinās',flat:'→ Tendence: stabila'}[s.trend]||'';
  $('head').textContent=s.headline||'';
  $('sum').textContent=s.summary||'';
- $('upd').textContent=s.updated?'Novērtēts '+fmt(s.updated):'';
+ lastStatus=s;renderTimes();
  const age=(Date.now()-new Date(s.updated))/36e5;
  const st=$('stale');
  if(age>30){st.style.display='block';st.textContent=`Novērtējums ir ${Math.round(age)} stundas vecs.`}else st.style.display='none';
