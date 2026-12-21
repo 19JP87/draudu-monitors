@@ -1,5 +1,5 @@
 {
- "updated": 1797866147134,
+ "updated": 1797866428466,
  "items": [
   {
    "t": "⚡️ Польша готова отправить своих военных в Литву Военное присутствие в соседней стране может быть разным — от участия польских военнослужащих в учениях до по…",
@@ -17,6 +17,16 @@
    "u": "https://meduza.io/en/feature/2026/12/21/ukrainian-strikes-bring-traffic-across-the-crimean-bridge-to-a-complete-halt-with-both-road-and-rail-links-now-out-of-service",
    "src": "Meduza",
    "at": 1797863003000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Polish envoy urges Lithuania to buy more of Polish defence products",
+   "d": "Poland is ready to strengthen defence cooperation with Lithuania, consider various forms of Polish military involvement in bolstering Lithuania’s defences and encourage the Lithuanian military to make greater use of Polish defence indust…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3151336/polish-envoy-urges-lithuania-to-buy-more-of-polish-defence-products",
+   "src": "LRT English",
+   "at": 1797860760000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -117,16 +127,6 @@
    "u": "https://www.delfi.lv/46713439/arzemes/120147325/uzbrukums-krimas-tiltam-krasnodaras-novada-otro-diennakti-stav-vilcieni",
    "src": "Delfi",
    "at": 1797849850000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Pie Sanktpēterburgas uzbūvēts moderns radars",
-   "d": "Krievija Ļeņingradas apgabalā netālu no Sanktpēterburgas uzbūvējusi modernu radaru \"Holm\", lai pastiprinātu reģiona pretgaisa aizsardzību, vēsta Ukrainas militāro ziņu un analītikas vietne \"Militarnyi\".",
-   "u": "https://www.tvnet.lv/8605383/pie-sanktpeterburgas-uzbuvets-moderns-radars",
-   "src": "TVNET",
-   "at": 1797849646000,
    "urgent": false,
    "conf": 1,
    "by": []
