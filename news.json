@@ -1,6 +1,16 @@
 {
- "updated": 1797850878693,
+ "updated": 1797851750805,
  "items": [
+  {
+   "t": "Thousands left without heating in Russia’s Far East amid freezing temperatures. In one city, a detention center has gone three days without heat in −30°C weather.",
+   "d": "Blagoveshchensk, where nighttime temperatures have dropped to minus 30 degrees Celsius (-22 degrees Fahrenheit), declared a state of emergency after utility failures struck for three straight days starting December 18. More than 130 apar…",
+   "u": "https://meduza.io/en/news/2026/12/21/thousands-left-without-heating-in-russia-s-far-east-amid-freezing-temperatures-in-one-city-a-detention-center-has-gone-three-days-without-heat-in-30-c-weather",
+   "src": "Meduza",
+   "at": 1797851148000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "В Польше задержали четырёх подозреваемых в работе на российское ГРУ По данным польских спецслужб, двое из них готовили поджог склада в Гданьске, где хранилис…",
    "d": "",
@@ -283,16 +293,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
    "src": "LRT English",
    "at": 1797581820000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Ukrainian forces attack Crimean Bridge again. Train service across it suspended.",
-   "d": "Ukrainian drones attacked occupied Crimea overnight on December 18. Ukrainian monitoring Telegram channels (1, 2, 3), Z-bloggers, and Alexander Talipov, an adviser to Sergei Aksyonov, the Kremlin-installed head of the peninsula, reported…",
-   "u": "https://meduza.io/en/news/2026/12/18/ukrainian-forces-attack-crimean-bridge-again-train-service-across-it-suspended",
-   "src": "Meduza",
-   "at": 1797581388000,
    "urgent": false,
    "conf": 1,
    "by": []
