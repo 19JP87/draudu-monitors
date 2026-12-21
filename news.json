@@ -1,6 +1,16 @@
 {
- "updated": 1797866428466,
+ "updated": 1797867060880,
  "items": [
+  {
+   "t": "Baidens un Masks apturēja Ukrainas pretuzbrukumu pie Hersonas, apgalvo Sikorskis",
+   "d": "Sabiedrotie nav ļāvuši Ukrainai pilnībā izmantot iespējas uzvarēt Krieviju, intervijā laikrakstam “Gazeta Wyborcza” paziņojis Polijas ārlietu ministrs Radoslavs Sikorskis.",
+   "u": "https://www.delfi.lv/46713439/arzemes/120147384/baidens-un-masks-aptureja-ukrainas-pretuzbrukumu-pie-hersonas-apgalvo-sikorskis",
+   "src": "Delfi",
+   "at": 1797866142000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "⚡️ Польша готова отправить своих военных в Литву Военное присутствие в соседней стране может быть разным — от участия польских военнослужащих в учениях до по…",
    "d": "",
@@ -393,16 +403,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3144204/lithuania-rejects-kyiv-s-claim-of-planned-russian-troop-buildup-in-kaliningrad",
    "src": "LRT English",
    "at": 1797243840000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuanian PM questions rush to buy Palantir military AI system",
-   "d": "Lithuanian Prime Minister Mindaugas Sinkevičius has questioned the need to rush into acquiring an artificial intelligence system developed by US company Palantir for the military, arguing that increased competition could eventually bring…",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3144144/lithuanian-pm-questions-rush-to-buy-palantir-military-ai-system",
-   "src": "LRT English",
-   "at": 1797238320000,
    "urgent": false,
    "conf": 1,
    "by": []
