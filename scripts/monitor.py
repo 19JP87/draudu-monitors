@@ -110,6 +110,9 @@ SIG_EVENTS = {
 }
 SIG_PLACES = {k: re.compile(v, re.I) for k, v in SIG_PLACES.items()}
 SIG_EVENTS = {k: re.compile(v, re.I) for k, v in SIG_EVENTS.items()}
+# Telegram round-up posts ("the main news of the day") repeat earlier posts and are skipped.
+DIGEST = re.compile(r"о главном за (день|сутки|неделю)|главное за (день|сутки|неделю)|итоги (дня|суток|недели)"
+                    r"|головне за (день|добу|тиждень)|підсумки (дня|доби|тижня)|дайджест", re.I)
 GENERIC = {"latvia", "baltic", "estonia", "lithuania", "poland", "belarus"}
 
 
@@ -302,6 +305,8 @@ def main():
         for pid, text, link, t in posts:
             guid = "tg:" + pid
             if not (is_place(text) and is_threat(text)):
+                continue
+            if DIGEST.search(text[:400]):  # daily round-ups repeat earlier posts
                 continue
             urgent = is_urgent(text)
             title = text if len(text) <= 160 else text[:157] + "…"
