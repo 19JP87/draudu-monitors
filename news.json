@@ -1,5 +1,5 @@
 {
- "updated": 1797894084275,
+ "updated": 1797894944631,
  "items": [
   {
    "t": "Rumānija sākusi notriekt tās gaisa telpā ielidojošos Krievijas dronus",
@@ -48,9 +48,21 @@
    "t": "⚡️ Польша готовится заминировать границу с Калининградской областью И это — далеко не единственная преграда, с которой столкнётся российская бронетехника в с…",
    "d": "",
    "u": "https://t.me/nexta_live/128513",
-   "src": "Telegram: NEXTA Live (nepārbaudīts)",
+   "src": "Telegram: NEXTA Live (apstiprina Reuters)",
    "at": 1797878016000,
    "urgent": true,
+   "conf": 2,
+   "by": [
+    "Reuters"
+   ]
+  },
+  {
+   "t": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG5UUUg3cHhsTi1OQW1URi1yODNZLTFrRUxNbGpDaEJlQmd1dVZkN0ZGOVF1T0Q0anVmRUw1ZzA0YVhpQnNKMVZVOTVZeFNjbVhjUW9iOUNuU0xmbDEycW8wTlNTNnI3Ymc4WVpYaE8wV2IyaTE5bTlHcVN3QW1WZUxUbjFHendJNmhaSzBwWVl3UW1aVHFLcDJiUlp2NTliaVdwQUNNSURfMnZHTHZj?oc=5",
+   "src": "Reuters",
+   "at": 1797876052000,
+   "urgent": false,
    "conf": 1,
    "by": []
   },
@@ -118,6 +130,16 @@
    "by": []
   },
   {
+   "t": "In Kharkiv's streets, residents feel hunted by Russian drones",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUmxLbHdJQzkxMERzbmFZbDd6THdwc09JREo1V3hvM0ZoN3BvbWxFYkdydkpmeGxiT2JoMUZhTkpyTmE1bERjVWFZa1NhZkRWN3E3WjNjUkR1YnZNajdveU5URVNFdEljLXlraVlaVlhzcXlhYVYwZmRCM1k5RnpLY2UtdXFUUERtUGYxcVFScXZ6S2hGNGxsblc0MDZIa0dKVDdQNTZ5NENidVp1U0R5UGFRRy05UWNNbGhR?oc=5",
+   "src": "Reuters",
+   "at": 1797864396000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "⚡️ Польша готова отправить своих военных в Литву Военное присутствие в соседней стране может быть разным — от участия польских военнослужащих в учениях до по…",
    "d": "",
    "u": "https://t.me/nexta_live/128500",
@@ -138,6 +160,16 @@
    "by": []
   },
   {
+   "t": "Polish envoy urges Lithuania to buy more of Polish defence products",
+   "d": "Poland is ready to strengthen defence cooperation with Lithuania, consider various forms of Polish military involvement in bolstering Lithuania’s defences and encourage the Lithuanian military to make greater use of Polish defence indust…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3151336/polish-envoy-urges-lithuania-to-buy-more-of-polish-defence-products",
+   "src": "LRT English",
+   "at": 1797860760000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "Pastiprinot pretgaisa aizsardzību, pie Sanktpēterburgas uzbūvēts moderns radars",
    "d": "Krievija Ļeņingradas apgabalā netālu no Sanktpēterburgas uzbūvējusi modernu radaru \"Holm\", lai pastiprinātu reģiona pretgaisa aizsardzību, vēsta Ukrainas militāro ziņu un analītikas vietne \"Militarnyi\".",
    "u": "https://www.delfi.lv/46713439/arzemes/120147349/pastiprinot-pretgaisa-aizsardzibu-pie-sanktpeterburgas-uzbuvets-moderns-radars",
@@ -153,6 +185,28 @@
    "u": "https://www.delfi.lv/46713439/arzemes/120147343/video-ukrainu-sauszemes-robots-notriec-krievu-optiskas-skiedras-dronu",
    "src": "Delfi",
    "at": 1797856273000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Poland works to secure NATO's border with Russian exclave",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWDB3cVdQSG9NcWIxMjJnSG1uU1FVWWxNVEV3Vm5jOHktRlBVX2JOMHJVcEY1QkUtWktHTUFXaXZPMzFXS1FJdFl2X2w4RFdEbWNHZzhBMWVVcWxQVEk3WGF0aE1JNUZKR0hWS1F5MV9fRDBrcFFxVjd4NW8tMGR4N1Exc0VqVmRVeFR0UDJrcG9KSEpGYmxaNE55YTFBem14dGc4cENHaVpYeVNlZDZnNUhyZmdxYmM?oc=5",
+   "src": "Reuters",
+   "at": 1797855566000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "Telegram: NEXTA Live"
+   ]
+  },
+  {
+   "t": "Expert: Europe must react to Russian hybrid attacks lest they continue",
+   "d": "Security expert Rainer Saks told ERR that Europe must act quickly to respond to Russia's hybrid attacks against NATO countries, otherwise the attacks will continue.",
+   "u": "https://news.err.ee/1610230615/expert-europe-must-react-to-russian-hybrid-attacks-lest-they-continue",
+   "src": "ERR News",
+   "at": 1797853920000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -188,11 +242,31 @@
    "by": []
   },
   {
+   "t": "NATO aircrews plan Christmas week flights in Estonia, risking sonic booms",
+   "d": "NATO air defense aircraft stationed in the Baltic states will conduct low-level and supersonic training flights in Estonian airspace starting today, December 21.",
+   "u": "https://news.err.ee/1610230747/nato-aircrews-plan-christmas-week-flights-in-estonia-risking-sonic-booms",
+   "src": "ERR News",
+   "at": 1797850140000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "Uzbrukums Krimas tiltam: Krasnodaras novadā otro diennakti stāv vilcieni",
    "d": "Krievijas Krasnodaras novadā jau otro diennakti stāv vilcieni, kas devās uz okupēto Krimas pussalu, taču dzelzceļa satiksme pār Krimas tiltu ir apturēta pēc nesenajiem Ukrainas uzbrukumiem, pirmdien televīzijas kanāla \"Kyiv 24\" ēterā paz…",
    "u": "https://www.delfi.lv/46713439/arzemes/120147325/uzbrukums-krimas-tiltam-krasnodaras-novada-otro-diennakti-stav-vilcieni",
    "src": "Delfi",
    "at": 1797849850000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Pilots of two generations weigh what Estonia needs from light fighter jets",
+   "d": "Estonia plans to buy six light fighter jets, primarily to counter drones, raising questions over training, basing and weapons systems for its developing air force.",
+   "u": "https://news.err.ee/1610230570/pilots-of-two-generations-weigh-what-estonia-needs-from-light-fighter-jets",
+   "src": "ERR News",
+   "at": 1797847080000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -247,6 +321,26 @@
    ]
   },
   {
+   "t": "Defense minister: No immediate threat at border, but long-term risk grows",
+   "d": "There is no pressing military threat on the eastern border, though Russia is growing more aggressive in the longer term, Defense Minister Martin Herem said.",
+   "u": "https://news.err.ee/1610230474/defense-minister-no-immediate-threat-at-border-but-long-term-risk-grows",
+   "src": "ERR News",
+   "at": 1797837360000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Narva businesses skeptical government aid measures will offset border closure",
+   "d": "Narva's tourism businesses are highly skeptical of the government's measures to mitigate the impact of the border closure. It remains unclear when and how the support will reach the city and why tourism marketing is preferable to direct …",
+   "u": "https://news.err.ee/1610230022/narva-businesses-skeptical-government-aid-measures-will-offset-border-closure",
+   "src": "ERR News",
+   "at": 1797752700000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad",
    "d": "NATO could deploy up to 300,000 troops near Russia’s western borders within a month, Valery Gerasimov, the chief of Russia’s General Staff, said at a briefing for foreign military attachés.",
    "u": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad",
@@ -257,11 +351,51 @@
    "by": []
   },
   {
+   "t": "EDF intel chief: Russia waging an information war in the Baltic",
+   "d": "Russia continues to launch large-scale attacks on Ukraine's energy infrastructure and wage an active information war in the Baltic Sea region, Col. Ants Kiviselg, head of the EDF Intelligence Center, said.",
+   "u": "https://news.err.ee/1610228815/edf-intel-chief-russia-waging-an-information-war-in-the-baltic",
+   "src": "ERR News",
+   "at": 1797605880000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Gallery: Estonia finishes eastern border construction",
+   "d": "Estonia's eastern border construction project, which lasted more than a decade, has been completed, with all planned work along the land border and Narva River finished. The reconstruction of the Luhamaa border guard station also include…",
+   "u": "https://news.err.ee/1610229013/gallery-estonia-finishes-eastern-border-construction",
+   "src": "ERR News",
+   "at": 1797604920000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Estonia to build €1.7 million electronic warfare center at Kiltsi airfield",
+   "d": "The Ministry of Defense is setting up a controlled electronic warfare and drone testing center at Kiltsi airfield near Haapsalu, due to open in 2029.",
+   "u": "https://news.err.ee/1610228773/estonia-to-build-1-7-million-electronic-warfare-center-at-kiltsi-airfield",
+   "src": "ERR News",
+   "at": 1797603120000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "'Safe place' signs available for public buildings in Latvia",
    "d": "To ensure that, in the event of an air raid, everyone can quickly recognise and find a place of refuge, the State Fire and Rescue Service (VUGD) has developed newly designed safe-place signs and standardised directions to them, as well a…",
    "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-safe-place-signs-available-for-public-buildings-in-latvia.a676805/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM English",
    "at": 1797588018000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Seven of Orlen’s 30 petrol stations in Lithuania resume operations after cyberattack",
+   "d": "Seven of Orlen’s 30 petrol stations in Lithuania resumed operations on Friday morning after a cyberattack on the Polish energy group disrupted fuel distribution, with supplies restarting late on Thursday.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
+   "src": "LRT English",
+   "at": 1797581820000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -282,136 +416,6 @@
    "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-no-plans-to-extend-operation-werewolf-in-latvia.a676754/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM English",
    "at": 1797573840000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "ERKKI KOORT ⟩ A destroyed bridge, a sunken warship, and a lost city: why even Moscow's military bloggers no longer believe in victory",
-   "d": "Frustration is deepening in Moscow because the Kremlin has essentially forged the Ukrainian state, trained the Ukrainian army into a formidable force, and seems to be inadvertently doing everything to ensure that Kyiv emerges as a force …",
-   "u": "https://news.postimees.ee/8597341/erkki-koort-a-destroyed-bridge-a-sunken-warship-and-a-lost-city-why-even-moscow-s-military-bloggers-no-longer-believe-in-victory",
-   "src": "Postimees",
-   "at": 1796705795000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "MART KULDKEPP ⟩ The Ghost of the Submarine Orzeł in Estonian Airspace",
-   "d": "On 23 November, the Russian Foreign Ministry summoned Estonia's chargé d'affaires and presented a series of accusations: the Estonian government is allegedly allowing Ukrainian drones to use Estonian territory to attack Russia, Russian s…",
-   "u": "https://news.postimees.ee/8595073/mart-kuldkepp-the-ghost-of-the-submarine-orzel-in-estonian-airspace",
-   "src": "Postimees",
-   "at": 1796306052000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "EDITORIAL ⟩ Estonia's Extraordinary Opportunity in Narva",
-   "d": "The closure of the Estonian-Russian border crossing points in Narva turned into quite a spectacle in foreign media, amplifying primarily the views of those who took the border closure hard. On Tuesday morning, when the cameras and microp…",
-   "u": "https://news.postimees.ee/8594745/editorial-estonia-s-extraordinary-opportunity-in-narva",
-   "src": "Postimees",
-   "at": 1796292000000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "MEELIS OIDSALU ⟩ Estonia's border closing decision has received hypocritical criticism from the north, east, and south",
-   "d": "Critics of Estonia's border closing in Moscow, Riga, and Helsinki tend to forget both the chronology of events and their own past decisions and positions. In containing Russia, we must not fall out with our allies, but there is no reason…",
-   "u": "https://news.postimees.ee/8594378/meelis-oidsalu-estonia-s-border-closing-decision-has-received-hypocritical-criticism-from-the-north-east-and-south",
-   "src": "Postimees",
-   "at": 1796229120000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Estonia closed land border crossing points with Russia",
-   "d": "At 19.00 today, 30 November, the Police and Border Guard Board closed the Narva, Koidula, Luhamaa and Saatse border crossing points. As of 1 December, all land border crossing points between Estonia and Russia will be closed, and neither…",
-   "u": "https://news.postimees.ee/8592954/estonia-closed-land-border-crossing-points-with-russia",
-   "src": "Postimees",
-   "at": 1796064313000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "INTERVIEW ⟩ Latvian foreign minister says Estonia is right to close border with Russia",
-   "d": "Latvian Foreign Minister Ģirts Jaunzems, who took his oath of office just two weeks ago, acknowledged that after meeting with his Estonian counterpart, he better understands the decision to close the road border crossings with Russia. At…",
-   "u": "https://news.postimees.ee/8592888/interview-latvian-foreign-minister-says-estonia-is-right-to-close-border-with-russia",
-   "src": "Postimees",
-   "at": 1796055990000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "PHOTOS ⟩ Last open day at Koidula border crossing point was calm",
-   "d": "It was significantly calmer than usual at the Koidula border crossing point on the Estonian-Russian border at midday on Monday. In Southern Estonia, there were more journalists who had come to cover the story of the border's last open da…",
-   "u": "https://news.postimees.ee/8592865/photos-last-open-day-at-koidula-border-crossing-point-was-calm",
-   "src": "Postimees",
-   "at": 1796053439000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "EDITORIAL ⟩ A bully can't stand being stood up to",
-   "d": "The Russian Foreign Ministry's reaction to Estonia's decision to close the Estonian-Russian border crossing points is part of the usual propaganda war. Keep calm and carry on as usual.",
-   "u": "https://news.postimees.ee/8590863/editorial-a-bully-can-t-stand-being-stood-up-to",
-   "src": "Postimees",
-   "at": 1795708140000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "EDITORIAL ⟩ The War Has Reached the Baltic Sea",
-   "d": "This November, Ukrainian drones have already hit two Russian ships in the Gulf of Finland. On 11 November, the missile ship Naro-Fominsk was hit, and on the morning of 21 November, the dry cargo ship Sparta II, which is sanctioned for tr…",
-   "u": "https://news.postimees.ee/8588306/editorial-the-war-has-reached-the-baltic-sea",
-   "src": "Postimees",
-   "at": 1795428500000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Estonian-Russian border to be closed from December 1 for an initial six months",
-   "d": "Russia has recently carried out several consecutive attacks against Estonia, and the hostile activity is not abating. Therefore, the government decided to suspend border crossings at all five Estonian-Russian land border crossing points …",
-   "u": "https://news.postimees.ee/8587116/estonian-russian-border-to-be-closed-from-december-1-for-an-initial-six-months",
-   "src": "Postimees",
-   "at": 1795174527000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "INTERVIEW ⟩ Will Latvia and Lithuania also close the border with Russia? Taro: I would say the probability is 50-60",
-   "d": "The Council of Elders of the Seto Congress sent a letter to the government asking for a compensation package to be put together for border municipalities in connection with the closure of the eastern border. Minister of the Interior Igor…",
-   "u": "https://news.postimees.ee/8586568/interview-will-latvia-and-lithuania-also-close-the-border-with-russia-taro-i-would-say-the-probability-is-50-60",
-   "src": "Postimees",
-   "at": 1795098750000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "INTERVIEW ⟩ Defence industry association representative: Threod was prepared for such an incident",
-   "d": "The course of the attack against Threod in the early hours of Sunday showed that the company was prepared for such a risk, says Rene Ehasalu, cluster manager of the Estonian Defence and Aerospace Industry Association (EDIA).",
-   "u": "https://news.postimees.ee/8584996/interview-defence-industry-association-representative-threod-was-prepared-for-such-an-incident",
-   "src": "Postimees",
-   "at": 1794913580000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "ANALYSIS ⟩ Russian sabotage becomes an internal political battle in Estonia",
-   "d": "The attempted attack in Viimsi, attributed to Russian military intelligence, was thwarted, but Estonia's plan to close its eastern border has triggered a new political debate. Some see the painful impact of the decision on Narva, while o…",
-   "u": "https://news.postimees.ee/8584955/analysis-russian-sabotage-becomes-an-internal-political-battle-in-estonia",
-   "src": "Postimees",
-   "at": 1794911314000,
    "urgent": false,
    "conf": 1,
    "by": []
