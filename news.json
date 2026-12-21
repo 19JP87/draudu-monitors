@@ -1,16 +1,6 @@
 {
- "updated": 1797888662346,
+ "updated": 1797889545281,
  "items": [
-  {
-   "t": "❤️ Польша готова заминировать границу с РФ, Нарышкин грозит новой «СВО», а у Трампа обнаружены нацистские корни Коротко — о главном за день: 🔵Город пополам? …",
-   "d": "",
-   "u": "https://t.me/nexta_live/128519",
-   "src": "Telegram: NEXTA Live (nepārbaudīts)",
-   "at": 1797886553000,
-   "urgent": true,
-   "conf": 1,
-   "by": []
-  },
   {
    "t": "Rumānija sākusi notriekt tās gaisa telpā ielidojošos Krievijas dronus",
    "d": "Rumānija šogad sākusi notriekt Krievijas bezpilota lidaparātus, kas ielido tās gaisa telpā, un jau ir notriekusi vismaz septiņus dronus, atklāja ziņu aģentūras \"Reuters\" avots Rumānijas valdībā.",
@@ -43,6 +33,16 @@
     "LSM",
     "Delfi"
    ]
+  },
+  {
+   "t": "Krievijas specdienestu savervēti noziedznieki. Jaunas detaļas par uzbrukumu biedrībai \"Tavi draugi\"",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUjRUWmpINlpNN0pfeFRUYUMxZXNQcDBNOHBFVXByUHhXZ3Z3QlhkZWZQWlc4TDc5N1FsNVVhcFo5eW05dlJ2R09QUmlsakNnWGRYZ1Zoc0dCMGo5SDlwOWVOaFdpajYxM1J5TFlsLXhwMEhXVjRweVgteHJQUHFUc1QwbzBodmF6OFZTRUlsX0VTRGxsMDJVMjdqT3hCU2lFa0NMNmpwS3Y3WHVpbl96MlhrTXRGdzA2YjJJQ1h6QWpIWDJH?oc=5",
+   "src": "TV3",
+   "at": 1797878457000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
   },
   {
    "t": "⚡️ Польша готовится заминировать границу с Калининградской областью И это — далеко не единственная преграда, с которой столкнётся российская бронетехника в с…",
@@ -311,6 +311,16 @@
    ]
   },
   {
+   "t": "Krievija apgalvo, ka Ukraina esot pirmo reizi uzbrukusi Maskavai ar ballistiskajām raķetēm",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQkZFdGxkblpSMTdhbnd2QVk4bWF1Z2p6TGRFbzgzOHhCSmltbWFLb2luQlcxUmJPWGFtcU9HRG1rYTZaUmlITUhwY091UUJxUFJSWFk0bGQxVWpaWFBZNmlEZzJBU2FEYWxKekVRSDFyXzVPME85YTV3cXpOMFhWN2R5T0U2UlNMNlMwdkRSNXlKdWM2X3c4VzZsOV9iRkZ6eWlVMVI3VDAyVS1CRl95Y29JNkFISW9XM2JfSVFn?oc=5",
+   "src": "TV3",
+   "at": 1797840732000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "Polijā un Latvijā aiztur biedrības «Tavi draugi» ēkas dedzinātājus; aizdomas par Krievijas dienestu pasūtījumu",
    "d": "Valsts drošības dienesta (VDD) izmeklētajā krimināllietā par biedrības \"Tavi draugi\" ēkas ļaunprātīgo dedzināšanu novembrī aizturētas trīs personas, informēja VDD. Dienesta vērtējumā ugunsgrēks ēkā tika izraisīts Krievijas militārā izlūk…",
    "u": "https://www.lsm.lv/raksts/zinas/latvija/21.12.2026-polija-un-latvija-aiztur-biedribas-tavi-draugi-ekas-dedzinatajus-aizdomas-par-krievijas-dienestu-pasutijumu.a677044/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -409,16 +419,6 @@
    "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-latvia-to-continue-growing-military-capabilities-next-year.a676763/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM English",
    "at": 1797575733000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "No plans to extend Operation Werewolf in Latvia",
-   "d": "It has been a tense year for border guards on the Latvian-Belarusian border, but a relative calm has now set in. In recent weeks, incidents of people crossing the border illegally have been rare. The Chief of the State Border Guard, Gene…",
-   "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-no-plans-to-extend-operation-werewolf-in-latvia.a676754/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM English",
-   "at": 1797573840000,
    "urgent": false,
    "conf": 1,
    "by": []
