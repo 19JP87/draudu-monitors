@@ -1,12 +1,12 @@
 {
- "updated": 1797841860423,
+ "updated": 1797842744791,
  "items": [
   {
-   "t": "Ukrainian aid warehouse arsonists detained in Latvia, Poland",
+   "t": "Suspected Ukrainian aid warehouse arsonists detained in Latvia, Poland",
    "d": "Three people were arrested in November in connection with a criminal case investigated by the State Security Service (VDD) concerning the arson attack on the building of the Ukrainian aid&nbsp;association “Tavi draugi”, the VDD reported.",
-   "u": "https://eng.lsm.lv/article/society/crime/21.12.2026-ukrainian-aid-warehouse-arsonists-detained-in-latvia-poland.a677049/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "u": "https://eng.lsm.lv/article/society/crime/21.12.2026-suspected-ukrainian-aid-warehouse-arsonists-detained-in-latvia-poland.a677049/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM English",
-   "at": 1797841576000,
+   "at": 1797841560000,
    "urgent": false,
    "conf": 2,
    "by": [
@@ -141,16 +141,6 @@
    "u": "https://www.delfi.lv/video/53950177/spried-ar-delfi/120147182/loti-mazs-kopeja-portfeli-aizsardzibas-industrijas-parstave-par-lmt-militaro-segmentu",
    "src": "Delfi",
    "at": 1797741039000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Igaunijas pasūtītā kara simulācija: Krievijas ofensīva apsīkst trīs dienās",
-   "d": "Viena no pasaulē ietekmīgākajām drošības politikas domnīcām kopā ar Igaunijas un citu Ziemeļatlantijas līguma organizācijas (NATO) dalībvalstu pārstāvjiem pēc Igaunijas pasūtījuma izspēlējusi, kas varētu notikt, ja Krievija militāri uzbr…",
-   "u": "https://www.delfi.lv/46713439/arzemes/120146775/igaunijas-pasutita-kara-simulacija-krievijas-ofensiva-apsikst-tris-dienas",
-   "src": "Delfi",
-   "at": 1797624029000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -401,6 +391,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3141256/lithuania-sees-no-change-in-border-crossings-after-estonia-closes-russian-border-pm-says",
    "src": "LRT English",
    "at": 1796988060000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuania returns 120 migrants to Latvia after truck interception",
+   "d": "Lithuanian border guards have returned 120 undocumented migrants from 11 countries to Latvia after detaining them in a truck in the Pasvalys district on Wednesday night, the State Border Guard Service said.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3140171/lithuania-returns-120-migrants-to-latvia-after-truck-interception",
+   "src": "LRT English",
+   "at": 1796896560000,
    "urgent": false,
    "conf": 1,
    "by": []
