@@ -1,5 +1,5 @@
 {
- "updated": 1797884146051,
+ "updated": 1797885063790,
  "items": [
   {
    "t": "Krievija decembrī būtiski palielinājusi militāros lidojumus uz Kēnigsbergu",
@@ -294,16 +294,6 @@
    ]
   },
   {
-   "t": "ASV izlūkdienesti uzskata, ka sprādzienus Serbijas sprāgstvielu rūpnīcā sarīkojuši Krievijas militārie izlūki",
-   "d": "ASV izlūkdienesti secinājuši, ka Krievijas militārais izlūkdienests (GRU) ir atbildīgs par sprādzieniem vienā no Eiropas lielākajām trotila ražotnēm Serbijā, kuros gāja bojā vismaz 16 cilvēki, bet vairāk nekā 1700 guva ievainojumus, vēst…",
-   "u": "https://www.delfi.lv/46713439/arzemes/120147220/asv-izlukdienesti-uzskata-ka-spradzienus-serbijas-spragstvielu-rupnica-sarikojusi-krievijas-militarie-izluki",
-   "src": "Delfi",
-   "at": 1797761716000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad",
    "d": "NATO could deploy up to 300,000 troops near Russia’s western borders within a month, Valery Gerasimov, the chief of Russia’s General Staff, said at a briefing for foreign military attachés.",
    "u": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad",
@@ -419,6 +409,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3144204/lithuania-rejects-kyiv-s-claim-of-planned-russian-troop-buildup-in-kaliningrad",
    "src": "LRT English",
    "at": 1797243840000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuanian PM questions rush to buy Palantir military AI system",
+   "d": "Lithuanian Prime Minister Mindaugas Sinkevičius has questioned the need to rush into acquiring an artificial intelligence system developed by US company Palantir for the military, arguing that increased competition could eventually bring…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3144144/lithuanian-pm-questions-rush-to-buy-palantir-military-ai-system",
+   "src": "LRT English",
+   "at": 1797238320000,
    "urgent": false,
    "conf": 1,
    "by": []
