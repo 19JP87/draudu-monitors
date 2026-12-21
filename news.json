@@ -1,6 +1,16 @@
 {
- "updated": 1797851750805,
+ "updated": 1797852666360,
  "items": [
+  {
+   "t": "U.S. intelligence suspects Russia’s GRU was behind blasts at a Serbian explosives plant. Bloomberg reports the facility was on a Russian intelligence target list.",
+   "d": "U.S. intelligence agencies have concluded that Russia’s military intelligence service, the GRU (the General Staff’s Main Directorate), was behind the explosions at the Prva Iskra explosives plant near Belgrade, Serbia. The New York Times…",
+   "u": "https://meduza.io/en/feature/2026/12/21/u-s-intelligence-suspects-russia-s-gru-was-behind-blasts-at-a-serbian-explosives-plant-bloomberg-reports-the-facility-was-on-a-russian-intelligence-target-list",
+   "src": "Meduza",
+   "at": 1797852546000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Thousands left without heating in Russia’s Far East amid freezing temperatures. In one city, a detention center has gone three days without heat in −30°C weather.",
    "d": "Blagoveshchensk, where nighttime temperatures have dropped to minus 30 degrees Celsius (-22 degrees Fahrenheit), declared a state of emergency after utility failures struck for three straight days starting December 18. More than 130 apar…",
@@ -273,16 +283,6 @@
    "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-safe-place-signs-available-for-public-buildings-in-latvia.a676805/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM English",
    "at": 1797588018000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Russian hacker sentenced to more than eight years in U.S. prison for cyberattacks targeting oil and gas infrastructure",
-   "d": "A court in California sentenced Russian citizen Artem Revenskii, 31, to 100 months (eight years and four months) in prison over cyberattacks on critical oil and gas infrastructure in the United States and other countries.",
-   "u": "https://meduza.io/en/news/2026/12/18/russian-hacker-sentenced-to-more-than-eight-years-in-u-s-prison-for-cyberattacks-targeting-oil-and-gas-infrastructure",
-   "src": "Meduza",
-   "at": 1797582343000,
    "urgent": false,
    "conf": 1,
    "by": []
