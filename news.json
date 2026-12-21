@@ -1,5 +1,5 @@
 {
- "updated": 1797814867387,
+ "updated": 1797822947414,
  "items": [
   {
    "t": "Из-за нехватки координаторов в Восточной больнице часть онкопациентов остается без их помощи",
@@ -62,16 +62,6 @@
    "by": []
   },
   {
-   "t": "Narva businesses skeptical government aid measures will offset border closure",
-   "d": "Narva's tourism businesses are highly skeptical of the government's measures to mitigate the impact of the border closure. It remains unclear when and how the support will reach the city and why tourism marketing is preferable to direct …",
-   "u": "https://news.err.ee/1610230022/narva-businesses-skeptical-government-aid-measures-will-offset-border-closure",
-   "src": "ERR News",
-   "at": 1797752700000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Roboti palīdz ukraiņu karavīriem noturēt fronti. LTV reportāža no Ukrainas",
    "d": "Lai noturētos pret Krievijas spiedienu frontē, Ukrainā arvien lielāku nozīmi iegūst robotizēti sauszemes bezpilota kompleksi, un to loma būtiski pieaug gan kaujās, gan armijas apgādē. Galvenais ieguvums – tie palīdz pasargāt karavīru dzī…",
    "u": "https://www.lsm.lv/raksts/zinas/arzemes/20.12.2026-roboti-palidz-ukrainu-karaviriem-noturet-fronti-ltv-reportaza-no-ukrainas.a676961/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -127,36 +117,6 @@
    "u": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad",
    "src": "Meduza",
    "at": 1797617143000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "EDF intel chief: Russia waging an information war in the Baltic",
-   "d": "Russia continues to launch large-scale attacks on Ukraine's energy infrastructure and wage an active information war in the Baltic Sea region, Col. Ants Kiviselg, head of the EDF Intelligence Center, said.",
-   "u": "https://news.err.ee/1610228815/edf-intel-chief-russia-waging-an-information-war-in-the-baltic",
-   "src": "ERR News",
-   "at": 1797605880000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Gallery: Estonia finishes eastern border construction",
-   "d": "Estonia's eastern border construction project, which lasted more than a decade, has been completed, with all planned work along the land border and Narva River finished. The reconstruction of the Luhamaa border guard station also include…",
-   "u": "https://news.err.ee/1610229013/gallery-estonia-finishes-eastern-border-construction",
-   "src": "ERR News",
-   "at": 1797604920000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Estonia to build €1.7 million electronic warfare center at Kiltsi airfield",
-   "d": "The Ministry of Defense is setting up a controlled electronic warfare and drone testing center at Kiltsi airfield near Haapsalu, due to open in 2029.",
-   "u": "https://news.err.ee/1610228773/estonia-to-build-1-7-million-electronic-warfare-center-at-kiltsi-airfield",
-   "src": "ERR News",
-   "at": 1797603120000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -227,26 +187,6 @@
    "u": "https://meduza.io/en/news/2026/12/18/ukrainian-forces-attack-crimean-bridge-again-train-service-across-it-suspended",
    "src": "Meduza",
    "at": 1797581388000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Baltic Sea ministers urge faster intel sharing to thwart Russian sabotage",
-   "d": "Interior ministers from the Baltic Sea nations meeting in Tallinn called for European states to share intelligence faster to foil Russian sabotage and hybrid attacks.",
-   "u": "https://news.err.ee/1610228536/baltic-sea-ministers-urge-faster-intel-sharing-to-thwart-russian-sabotage",
-   "src": "ERR News",
-   "at": 1797578760000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Estonia to introduce additional flight restrictions to protect critical infrastructure",
-   "d": "The government today approved an order tightening permanent flight restrictions across Estonia for both manned and unmanned aircraft, or drones.",
-   "u": "https://news.err.ee/1610227636/estonia-to-introduce-additional-flight-restrictions-to-protect-critical-infrastructure",
-   "src": "ERR News",
-   "at": 1797577620000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -397,6 +337,66 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3140125/russian-attack-destroys-lithuanian-owned-cardboard-factory-in-ukraine",
    "src": "LRT English",
    "at": 1796892840000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuanian president rejects tighter border controls with Latvia",
+   "d": "Lithuanian President Gitanas Nausėda said Wednesday he did not want Lithuania to tighten border controls with Latvia after 120 migrants brought into the country by truck from its northern neighbour were detained in Pasvalys district.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3140069/lithuanian-president-rejects-tighter-border-controls-with-latvia",
+   "src": "LRT English",
+   "at": 1796887620000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Baltics and Poland urge NATO to shoot down missiles over Ukraine. Would it work?",
+   "d": "NATO has become accustomed to a new reality of near-constant drone threats. But after three Russian cruise missiles landed in Poland in November, calls have resurfaced for NATO to shoot down missiles over Ukraine. But what would that act…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3139159/baltics-and-poland-urge-nato-to-shoot-down-missiles-over-ukraine-would-it-work",
+   "src": "LRT English",
+   "at": 1796882400000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuanian authorities stop 120 migrants packed into truck from Latvia",
+   "d": "Lithuanian police and border guards have detained 120 migrants found packed inside a covered truck transported from Latvia, the State Border Guard Service (VSAT) said Wednesday.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3139276/lithuanian-authorities-stop-120-migrants-packed-into-truck-from-latvia",
+   "src": "LRT English",
+   "at": 1796819640000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuania selects three teams to develop air defence prototypes",
+   "d": "Consortiums led by Lithuanian companies Aktyvus Photonics and IT Logika, as well as US drone maker Mach Industries, will develop prototypes and compete for a 2.3-million-euro contract, the Economy and Innovation Ministry announced on Tue…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3138389/lithuania-selects-three-teams-to-develop-air-defence-prototypes",
+   "src": "LRT English",
+   "at": 1796744760000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "150 French-German brigade troops to join NATO exercises in Lithuania, not border patrols",
+   "d": "A contingent of 150 soldiers from the Franco-German Brigade will take part in NATO exercises in Lithuania next spring and will not be involved in border protection duties, the French Embassy in Vilnius said.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3138249/150-french-german-brigade-troops-to-join-nato-exercises-in-lithuania-not-border-patrols",
+   "src": "LRT English",
+   "at": 1796731500000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuania ends military assistance to border guards along Kaliningrad frontier",
+   "d": "Lithuania has withdrawn military personnel who had been helping border guards patrol the country’s border with Russia, but troops could be redeployed if the security situation changes, Interior Minister Martynas Katelynas said Tuesday.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3138131/lithuania-ends-military-assistance-to-border-guards-along-kaliningrad-frontier",
+   "src": "LRT English",
+   "at": 1796719980000,
    "urgent": false,
    "conf": 1,
    "by": []
