@@ -13,10 +13,10 @@
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <title>Draudu monitors</title>
 <style>
-:root{color-scheme:light dark;--bg:#faf7f6;--ink:#1d1517;--mute:#6a5d60;--line:#e7dcdd;--card:#fff;--alt:#f1eaea;--warn:#fff3cd;--car:#8a1c2c;--l1:#3b7ca3;--l2:#d9a300;--l3:#e2661a;--l4:#c8102e;--l5:#5a0c1d}
-@media (prefers-color-scheme:dark){:root{--bg:#140d0f;--ink:#f2ebec;--mute:#b5a8ab;--line:#35282b;--card:#1d1517;--alt:#1a1214;--warn:#2a2208;--car:#6e1522}}
+:root{color-scheme:light dark;--bg:#faf7f6;--ink:#1d1517;--mute:#6a5d60;--line:#e7dcdd;--card:#fff;--alt:#f1eaea;--warn:#fff3cd;--car:#8a1c2c;--acc:#8a1c2c;--accbg:rgba(138,28,44,.12);--l1:#3b7ca3;--l2:#d9a300;--l3:#e2661a;--l4:#c8102e;--l5:#5a0c1d}
+@media (prefers-color-scheme:dark){:root{--bg:#140d0f;--ink:#f2ebec;--mute:#b5a8ab;--line:#35282b;--card:#1d1517;--alt:#1a1214;--warn:#2a2208;--car:#6e1522;--acc:#f3a0ad;--accbg:rgba(243,160,173,.16)}}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;padding-bottom:env(safe-area-inset-bottom);background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,Roboto,sans-serif;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,Roboto,sans-serif;overflow-x:hidden;-webkit-tap-highlight-color:transparent;padding-bottom:calc(92px + env(safe-area-inset-bottom));-webkit-text-size-adjust:100%}
 h1,h2,h3{font-family:"sans-serif-condensed","Roboto Condensed","Arial Narrow",sans-serif;line-height:1.08;margin:0;font-weight:700}
 h2{font-size:28px;margin-bottom:12px}
 a{color:inherit}
@@ -29,6 +29,25 @@ button{font:inherit;min-height:44px;border-radius:22px;border:0;padding:0 18px;f
 :focus-visible{outline:3px solid var(--l2);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
+/* tabs */
+.tab{display:none}
+.tab.on{display:block}
+.th{background:var(--car);color:#fff;padding:calc(16px + env(safe-area-inset-top)) 18px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.th h1{font-size:28px}
+.lvchip{flex:none;display:flex;align-items:center;gap:7px;background:rgba(255,255,255,.14);border-radius:99px;padding:4px 12px 4px 5px;font-size:14px;font-weight:600;white-space:nowrap}
+.lvchip b{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;color:#fff;font:700 15px/1 "sans-serif-condensed",sans-serif;box-shadow:0 0 0 2px rgba(255,255,255,.7)}
+
+#tabs{position:fixed;left:0;right:0;bottom:0;z-index:10;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:end;background:var(--card);border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(0,0,0,.07);padding:6px 2px calc(8px + env(safe-area-inset-bottom))}
+#tabs button{position:relative;background:none;border:0;border-radius:14px;min-height:58px;padding:2px 0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px;color:var(--mute);font-size:11.5px;font-weight:600;letter-spacing:0;line-height:1.1}
+#tabs .ico{width:56px;height:32px;border-radius:16px;display:grid;place-items:center;transition:background .15s}
+#tabs svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#tabs button.on{color:var(--acc)}
+#tabs button.on .ico{background:var(--accbg)}
+#tabs .mid .disc{width:62px;height:62px;margin-top:-30px;border-radius:50%;display:grid;place-items:center;background:var(--lc,var(--l2));color:#fff;font:700 32px/1 "sans-serif-condensed","Roboto Condensed",sans-serif;border:4px solid var(--card);box-shadow:0 3px 10px rgba(0,0,0,.28);transition:transform .15s}
+#tabs .mid.on .disc{transform:scale(1.06);box-shadow:0 0 0 3px var(--acc),0 3px 10px rgba(0,0,0,.28)}
+#tabs .bdg{position:absolute;top:0;left:calc(50% + 6px);min-width:19px;height:19px;padding:0 5px;border-radius:10px;background:var(--l4);color:#fff;font-size:11.5px;font-weight:700;line-height:19px;text-align:center;border:2px solid var(--card);box-sizing:content-box}
+
+/* hero */
 #hero{background:var(--car);color:#fff;padding-top:calc(20px + env(safe-area-inset-top))}
 #hero .top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
 #hero .times{text-align:right;font-size:13px;line-height:1.35;flex:none}
@@ -50,10 +69,92 @@ button{font:inherit;min-height:44px;border-radius:22px;border:0;padding:0 18px;f
 #gauge .bar i{display:block;height:100%;background:#fff;width:0}
 #stale{display:none;margin-top:12px;background:#fff;color:#8a1c2c;padding:10px 12px;border-radius:8px;font-weight:600;font-size:15px}
 #src{margin-top:10px;font-size:13px;opacity:.8}
+
+#alert{background:var(--warn);border-bottom:1px solid var(--line);padding:14px 18px}
+#alert p{margin:0 0 10px}
+#alert .row{display:flex;gap:10px;flex-wrap:wrap}
+
+/* summary cards on the main tab */
+#glance{padding:18px 18px 6px;display:grid;gap:12px}
+.card{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--ink);font-weight:400;min-height:0}
+.card .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:10px}
+.card .hd h3{font-size:20px}
+.card .hd span{font-size:14px;font-weight:600;color:var(--acc);white-space:nowrap}
+#strip{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:3px}
+#strip i{height:22px;border-radius:3px}
+#counts{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;margin-top:10px}
+#counts span{display:flex;align-items:center;gap:6px}
+#counts i{width:10px;height:10px;border-radius:2px;display:inline-block}
+#latest .li{padding:8px 0;border-top:1px solid var(--line)}
+#latest .li:first-child{border-top:0;padding-top:0}
+#latest .li b{display:block;font-size:15px;line-height:1.3;font-weight:600}
+#latest .li small{color:var(--mute);font-size:13px}
+#watch{padding:12px 18px 6px}
+#watch ul{margin:0;padding-left:20px}
+#watch li{margin-bottom:6px}
+
+/* news */
+#news{background:var(--alt);min-height:60vh}
+.ni{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:8px}
+.ni.urg{border-left:5px solid var(--l4)}
+.ni b{display:block;font-size:16px;line-height:1.3}
+.ni small{display:block;color:var(--mute);font-size:13px;margin-top:4px}
+.tg{display:inline-block;background:var(--l4);color:#fff;font-size:12px;font-weight:700;padding:1px 7px;border-radius:9px;margin-right:6px;vertical-align:1px}
+#newsmore{margin-top:4px}
+
+/* actions */
+#act ol{margin:0;padding-left:22px}
+#act li{margin-bottom:9px}
+.zs{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-top:18px}
+.zs h3{font-size:22px;margin-bottom:6px}
+.zs ul{margin:0;padding-left:20px}
+.zs li{margin-bottom:7px}
+details.low{margin-top:12px}
+details.low summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+
+/* indicators */
+#ind{background:var(--alt)}
+.ic{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.ic .t{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.ic h3{font-size:19px}
+.pill{flex:none;font-size:12px;font-weight:700;padding:3px 9px;border-radius:99px;color:#fff;white-space:nowrap}
+.pill.s1{color:#1d1517}
+.ic p{margin:6px 0 0;font-size:15px}
+.ic .src{font-size:13px;color:var(--mute);margin-top:6px;display:flex;flex-wrap:wrap;gap:4px 12px}
+.grp{font-size:12px;color:var(--mute)}
+#legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 14px;font-size:13px}
+#legend span{display:flex;align-items:center;gap:6px}
+#legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
+
+/* preparedness */
+#prog{display:flex;align-items:center;gap:12px;margin:-4px 0 10px}
+#prog .bar{flex:1;height:10px;background:var(--line);border-radius:5px;overflow:hidden}
+#prog .bar i{display:block;height:100%;background:var(--car);width:0}
+.chk label{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);min-height:44px}
+.chk input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--car)}
+.chk small{display:block;color:var(--mute);font-size:13px}
+
+#lv .st{display:grid;grid-template-columns:48px minmax(0,1fr);gap:12px;align-items:start;padding:10px 0;border-bottom:1px solid var(--line)}
+#lv .st b.n{font:700 34px/1 "sans-serif-condensed",sans-serif;color:#fff;border-radius:8px;text-align:center;padding:6px 0}
+#lv .st h3{font-size:20px}
+#lv .st p{margin:3px 0 0;font-size:15px}
+#lv .st.cur{background:var(--card);outline:2px solid var(--ink);border-radius:8px;padding-inline:8px}
+.c{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:var(--card);margin-bottom:10px}
+.c h3{font-size:19px;margin-bottom:3px}
+.c p{margin:0;font-size:15px}
+
+/* settings */
+#set{background:var(--alt)}
+#set label{display:block;font-weight:600;margin:14px 0 6px}
+#set input[type=url]{width:100%;font:inherit;font-size:16px;min-height:44px;padding:8px 12px;border-radius:8px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+#set .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+#info{font-size:14px;margin-top:12px;white-space:pre-line}
 </style>
 </head>
 <body>
 
+<!-- ============ NOVĒRTĒJUMS (galvenā) ============ -->
+<div class="tab on" id="t-main">
 <header id="hero" class="band">
  <div class="top"><h1 style="font-size:22px;white-space:nowrap">Draudu monitors</h1><div class="times"><span id="upd"></span><span id="nxt"></span></div></div>
  <div id="lvl"><div id="num">–</div><div><div id="lname">Ielādē</div><div id="trend"></div></div></div>
@@ -66,108 +167,58 @@ button{font:inherit;min-height:44px;border-radius:22px;border:0;padding:0 18px;f
  <div id="src"></div>
 </header>
 
-<style>
-#alert{background:var(--warn);border-bottom:1px solid var(--line);padding:14px 18px}
-#alert p{margin:0 0 10px}
-#alert .row{display:flex;gap:10px;flex-wrap:wrap}
-</style>
 <section id="alert">
  <p><b>Oficiāls brīdinājums vienmēr ir svarīgāks par šo lietotni.</b> Ja saņem šūnu apraides paziņojumu vai dzirdi sirēnu, ieslēdz Latvijas Radio 1, LTV vai LSM.lv un rīkojies pēc dienestu norādēm.</p>
  <div class="row"><button class="btn" id="b112">Zvanīt 112</button><button class="btn2" id="blsm">Atvērt LSM.lv</button></div>
 </section>
 
-<style>
-#news{background:var(--alt)}
-.ni{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:8px}
-.ni.urg{border-left:5px solid var(--l4)}
-.ni b{display:block;font-size:16px;line-height:1.3}
-.ni small{display:block;color:var(--mute);font-size:13px;margin-top:4px}
-.ni .tg{display:inline-block;background:var(--l4);color:#fff;font-size:12px;font-weight:700;padding:1px 7px;border-radius:9px;margin-right:6px}
-#newsmore{margin-top:4px}
-</style>
-<section id="alerts" class="band" style="display:none;background:var(--card);border-bottom:1px solid var(--line)">
- <h2>Brīdinājumi</h2>
+<section id="alerts" class="band" style="display:none;background:var(--card);border-bottom:1px solid var(--line);padding-bottom:14px">
+ <h2 style="font-size:24px">Brīdinājumi</h2>
  <div id="alertlist"></div>
 </section>
 
-<section id="news" class="band">
- <h2>Ziņas par drošību</h2>
- <p class="sm mute" style="margin:-6px 0 12px">No 10 Baltijas un neatkarīgiem medijiem un Telegram, atlasītas pēc atslēgvārdiem. Par sarkanajām paziņo uzreiz, norādot, cik avotu to apstiprina.</p>
- <div id="newslist"><p class="mute">Ielādē ziņas…</p></div>
- <button class="btn2" id="newsmore" style="display:none">Rādīt vairāk</button>
-</section>
+<div id="glance">
+ <button class="card" data-go="ind">
+  <div class="hd"><h3>Indikatori</h3><span>Visi →</span></div>
+  <div id="strip"></div>
+  <div id="counts"></div>
+ </button>
+ <button class="card" data-go="news" id="latestcard">
+  <div class="hd"><h3>Jaunākās ziņas</h3><span>Visas →</span></div>
+  <div id="latest"><p class="mute" style="margin:0">Ielādē…</p></div>
+ </button>
+</div>
 
-<style>
-#act ol{margin:0;padding-left:22px}
-#act li{margin-bottom:9px}
-.zs{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-top:18px}
-.zs h3{font-size:22px;margin-bottom:6px}
-.zs ul{margin:0;padding-left:20px}
-.zs li{margin-bottom:7px}
-details.low{margin-top:12px}
-details.low summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
-</style>
+<div id="watch" style="display:none"><h2 style="font-size:24px">Ko vērot</h2><ul id="watchlist"></ul></div>
+
 <section id="act" class="band">
  <h2 id="acth">Ko darīt tagad</h2>
  <ol id="actlist"></ol>
  <details class="low" id="lowbox"><summary>Arī zemāko līmeņu pasākumi</summary><ol id="actlow"></ol></details>
  <div class="zs"><h3>Zemessargiem</h3><ul id="zslist"></ul><p class="sm mute" style="margin:8px 0 0">Noteicošie ir vienības komandiera rīkojumi un apziņošanas kārtība.</p></div>
 </section>
+</div>
 
-<style>
-#ind{background:var(--alt)}
-.ic{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
-.ic .t{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
-.ic h3{font-size:19px}
-.pill{flex:none;font-size:12px;font-weight:700;padding:3px 9px;border-radius:99px;color:#fff;white-space:nowrap}
-.pill.s1{color:#1d1517}
-.ic p{margin:6px 0 0;font-size:15px}
-.ic .src{font-size:13px;color:var(--mute);margin-top:6px;display:flex;flex-wrap:wrap;gap:4px 12px}
-.grp{font-size:12px;color:var(--mute)}
-#legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin:-4px 0 14px;font-size:13px}
-#legend span{display:flex;align-items:center;gap:6px}
-#legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
-#watch ul{margin:0;padding-left:20px}
-#watch li{margin-bottom:6px}
-</style>
-<section id="ind" class="band">
- <h2>Indikatori</h2>
- <div id="legend"></div>
- <div id="indlist"></div>
- <div id="watch" style="display:none;margin-top:20px"><h2 style="font-size:24px">Ko vērot</h2><ul id="watchlist"></ul></div>
+<!-- ============ ZIŅAS ============ -->
+<div class="tab" id="t-news">
+<div class="th"><h1>Ziņas</h1><span class="lvchip"></span></div>
+<section id="news" class="band">
+ <p class="sm mute" style="margin:0 0 12px">Drošības ziņas no Baltijas, Ziemeļvalstu un starptautiskiem medijiem (arī Reuters) un Telegram, atlasītas pēc atslēgvārdiem. Par sarkanajām paziņo uzreiz, norādot, cik avotu to apstiprina.</p>
+ <div id="newslist"><p class="mute">Ielādē ziņas…</p></div>
+ <button class="btn2" id="newsmore" style="display:none">Rādīt vairāk</button>
 </section>
+</div>
 
-<style>
-#prog{display:flex;align-items:center;gap:12px;margin:-4px 0 10px}
-#prog .bar{flex:1;height:10px;background:var(--line);border-radius:5px;overflow:hidden}
-#prog .bar i{display:block;height:100%;background:var(--car);width:0}
-.chk label{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);min-height:44px}
-.chk input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--car)}
-.chk small{display:block;color:var(--mute);font-size:13px}
-</style>
+<!-- ============ GATAVĪBA ============ -->
+<div class="tab" id="t-prep">
+<div class="th"><h1>Gatavība</h1><span class="lvchip"></span></div>
 <section id="prep" class="band">
  <h2>72 stundu gatavība</h2>
  <div id="prog"><div class="bar"><i id="pbar"></i></div><b id="pval"></b></div>
  <div class="chk" id="chk"></div>
  <p class="sm mute">Pēc VUGD un Aizsardzības ministrijas bukleta "Kā rīkoties krīzes gadījumā".</p>
 </section>
-
-<style>
-#lv .st{display:grid;grid-template-columns:48px minmax(0,1fr);gap:12px;align-items:start;padding:10px 0;border-bottom:1px solid var(--line)}
-#lv .st b.n{font:700 34px/1 "sans-serif-condensed",sans-serif;color:#fff;border-radius:8px;text-align:center;padding:6px 0}
-#lv .st h3{font-size:20px}
-#lv .st p{margin:3px 0 0;font-size:15px}
-#lv .st.cur{background:var(--card);outline:2px solid var(--ink);border-radius:8px;padding-inline:8px}
-.c{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:var(--card);margin-bottom:10px}
-.c h3{font-size:19px;margin-bottom:3px}
-.c p{margin:0;font-size:15px}
-</style>
-<section id="lv" class="band" style="background:var(--alt)">
- <h2>Līmeņu skala</h2>
- <div id="steps"></div>
-</section>
-
-<section id="ch" class="band">
+<section id="ch" class="band" style="background:var(--alt)">
  <h2>Oficiālie signāli</h2>
  <div class="c"><h3>Trauksmes sirēna</h3><p>Ieslēdz radio vai TV un neizslēdz. Seko LR1, LTV un LSM.lv. Pārbaudes notiek divreiz gadā, un par tām paziņo iepriekš.</p></div>
  <div class="c"><h3>Šūnu apraide: dzeltens</h3><p>Informatīvs paziņojums. Tūlītēja rīcība nav vajadzīga, bet seko informācijai.</p></div>
@@ -176,17 +227,26 @@ details.low summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;
  <div class="c"><h3>Lietotne "112 Latvija"</h3><p>Brīdinājumi un publisko patvertņu karte. Uzstādi to iepriekš.</p></div>
  <div class="c"><h3>Uzticami avoti</h3><p><a href="https://www.lsm.lv">LSM.lv</a> · <a href="https://www.sargs.lv/lv/tema/72stundas">sargs.lv/72stundas</a> · <a href="https://www.mil.lv">mil.lv</a> · <a href="https://www.vugd.gov.lv">vugd.gov.lv</a> · <a href="https://www.vdd.gov.lv">vdd.gov.lv</a></p></div>
 </section>
+</div>
 
-<style>
-#set{background:var(--alt)}
-#set .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
-#set ol{padding-left:22px;margin:8px 0}
-#set li{margin-bottom:6px}
-#info{font-size:14px;margin-top:12px;white-space:pre-line}
-</style>
+<!-- ============ INDIKATORI ============ -->
+<div class="tab" id="t-ind">
+<div class="th"><h1>Indikatori</h1><span class="lvchip"></span></div>
+<section id="ind" class="band">
+ <div id="legend"></div>
+ <div id="indlist"></div>
+</section>
+<section id="lv" class="band">
+ <h2>Līmeņu skala</h2>
+ <div id="steps"></div>
+</section>
+</div>
+
+<!-- ============ IESTATĪJUMI ============ -->
+<div class="tab" id="t-set">
+<div class="th"><h1>Iestatījumi</h1><span class="lvchip"></span></div>
 <section id="set" class="band">
- <h2>Paziņojumi un atjaunošana</h2>
- <p id="notifline" class="sm" style="margin:0 0 8px">Brīdinājumi uz iPhone nāk caur bezmaksas lietotni <b>ntfy</b> no App Store. Novērtējums atjaunojas četras reizes dienā, ziņas aptuveni ik 15 minūtes.</p>
+ <p class="sm" style="margin:0 0 8px">Brīdinājumi uz iPhone nāk caur bezmaksas lietotni <b>ntfy</b> no App Store. Novērtējums atjaunojas četras reizes dienā, ziņas aptuveni ik 15 minūtes.</p>
  <ol class="sm">
   <li>Uzstādi ntfy no App Store.</li>
   <li>ntfy lietotnē spied "+" un ievadi tēmas nosaukumu, ko tev iedeva ģimenes loceklis.</li>
@@ -195,23 +255,33 @@ details.low summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;
  <div class="row"><button class="btn" id="bref">Atjaunot tagad</button></div>
  <p id="info" class="mute"></p>
 </section>
-
 <footer class="band sm mute">
  <p style="margin:0">Privāts analītisks rīks, kas balstīts uz publisku informāciju. Tas nav oficiāls valsts brīdinājums un nevar paredzēt pēkšņu uzbrukumu. Par aizdomīgām darbībām ziņo 112 vai Valsts drošības dienestam.</p>
 </footer>
+</div>
+
+<nav id="tabs" aria-label="Sadaļas">
+ <button data-tab="news"><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M7.5 9h6M7.5 12.5h6M7.5 16h4"/></svg></span>Ziņas<span class="bdg" id="nbdg" style="display:none"></span></button>
+ <button data-tab="prep"><span class="ico"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="m8.5 12 2.2 2.2L15.5 9.5"/><path d="M8.5 17.5h7"/></svg></span>Gatavība</button>
+ <button data-tab="main" class="mid on" aria-label="Novērtējums"><span class="disc" id="tabnum">–</span>Novērtējums</button>
+ <button data-tab="ind"><span class="ico"><svg viewBox="0 0 24 24"><path d="M5 20V14M10 20V9M15 20v-7M20 20V5"/><path d="M3 20h19"/></svg></span>Indikatori</button>
+ <button data-tab="set"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></span>Iestatījumi</button>
+</nav>
 
 <script>
 {
+const PANEL='https://claude.ai/artifact/Rk8kfGr9DDbNCS1eyjKYrb';
 const COL=['var(--l1)','var(--l2)','var(--l3)','var(--l4)','var(--l5)'];
+const SLOTS=[3,9,15,21]; // novērtējumi Rīgas laikā, :20
 const LV=[
- {n:'Normāls',d:'Draudi pastāv, bet nav akūtu pazīmju. Pietiek ar ikdienas gatavību.'},
- {n:'Paaugstināta modrība',d:'Hibrīdaktivitāte pieaug: droni, sabotāža, kiberuzbrukumi, provokācijas. Konvencionāls uzbrukums ir maz ticams.'},
- {n:'Saspīlējums',d:'Parādās militāras pazīmes: spēku koncentrācija pie Baltijas robežām, mobilizācija, diplomātiska eskalācija.'},
- {n:'Augsts risks',d:'Vairāki kritiski indikatori vienlaikus vai Latvijas iestāžu publisks brīdinājums par militāru apdraudējumu.'},
- {n:'Akūts',d:'Oficiāla trauksme, izņēmuma stāvoklis vai notiek uzbrukums. Rīkojies tikai pēc valsts norādēm.'}
+ {n:'Normāls',s:'Normāls',d:'Draudi pastāv, bet nav akūtu pazīmju. Pietiek ar ikdienas gatavību.'},
+ {n:'Paaugstināta modrība',s:'Modrība',d:'Hibrīdaktivitāte pieaug: droni, sabotāža, kiberuzbrukumi, provokācijas. Konvencionāls uzbrukums ir maz ticams.'},
+ {n:'Saspīlējums',s:'Saspīlējums',d:'Parādās militāras pazīmes: spēku koncentrācija pie Baltijas robežām, mobilizācija, diplomātiska eskalācija.'},
+ {n:'Augsts risks',s:'Augsts risks',d:'Vairāki kritiski indikatori vienlaikus vai Latvijas iestāžu publisks brīdinājums par militāru apdraudējumu.'},
+ {n:'Akūts',s:'Akūts',d:'Oficiāla trauksme, izņēmuma stāvoklis vai notiek uzbrukums. Rīkojies tikai pēc valsts norādēm.'}
 ];
 const ACT=[
- ['Izlasi bukletu "Kā rīkoties krīzes gadījumā" un rokasgrāmatu "Kā rīkoties kara gadījumā" (sargs.lv/72stundas).','Uzstādi lietotni "112 Latvija" un pārbaudi, vai telefons saņem šūnu apraides paziņojumus.','Izveido mājās 72 stundu krājumus (saraksts zemāk) un sagatavo ārkārtas somu.','Vienojies ar ģimeni par rīcības plānu: kā sazināties, ja nav sakaru, un kur satikties.'],
+ ['Izlasi bukletu "Kā rīkoties krīzes gadījumā" un rokasgrāmatu "Kā rīkoties kara gadījumā" (sargs.lv/72stundas).','Uzstādi lietotni "112 Latvija" un pārbaudi, vai telefons saņem šūnu apraides paziņojumus.','Izveido mājās 72 stundu krājumus (saraksts cilnē "Gatavība") un sagatavo ārkārtas somu.','Vienojies ar ģimeni par rīcības plānu: kā sazināties, ja nav sakaru, un kur satikties.'],
  ['Pārbaudi krājumu derīguma termiņus, zāles un dokumentu kopijas plastmasas maciņā.','Turi mājās skaidru naudu mazās banknotēs (5, 10, 20 €).','Esi kritisks pret ziņām un video, it īpaši "nepārbaudītiem" ierakstiem. Pirms dalies, pārbaudi informāciju LSM.lv.','Ja redzi aizdomīgas darbības pie infrastruktūras (dzelzceļš, kabeļi, enerģētika), zvani 112 vai ziņo VDD.','Pierobežā zini, kā rīkoties pēc oranža dronu brīdinājuma: palikt iekštelpās, prom no logiem.'],
  ['Turi automašīnas degvielas tvertni vismaz pusē un ārējās baterijas uzlādētas.','Papildini zāļu krājumus, it īpaši pastāvīgi lietojamos medikamentus.','Atrodi tuvāko patvertni lietotnē "112 Latvija" un izej maršrutu līdz tai.','Seko oficiālajiem kanāliem katru dienu, nevis anonīmiem Telegram vai X kontiem.','Pārrunā ģimenes plānu vēlreiz, arī ar bērniem: ko darīt, ja esat šķirti.'],
  ['Ārkārtas somu turi gatavu pie durvīm.','Atliec nebūtiskus braucienus uz austrumu pierobežu un uz ārvalstīm.','Klausies LR1 un seko LSM.lv vairākas reizes dienā. Sagatavo radio ar baterijām.','Karaspēka pārvietošanos nefilmē un nepublicē sociālajos tīklos. Ziņo iestādēm.','Ievēro valdības un pašvaldības norādījumus par evakuāciju vai palikšanu uz vietas.'],
@@ -264,26 +334,34 @@ const hm=d=>d.toLocaleTimeString('lv-LV',{hour:'2-digit',minute:'2-digit'});
 const dayKey=d=>d.getFullYear()+'-'+d.getMonth()+'-'+d.getDate();
 const when=t=>{const d=new Date(t);if(!t||isNaN(d))return '';const n=new Date(),y=new Date(n),m=new Date(n);y.setDate(n.getDate()-1);m.setDate(n.getDate()+1);
  const k=dayKey(d);return k===dayKey(n)?'šodien '+hm(d):k===dayKey(y)?'vakar '+hm(d):k===dayKey(m)?'rīt '+hm(d):fmt(d)};
+const ago=t=>{if(!t)return '';const m=Math.round((Date.now()-t)/6e4);return m<1?'tikko':m<60?`pirms ${m} min`:m<1440?`pirms ${Math.round(m/60)} h`:fmt(t)};
+const parse=(s,d)=>{try{return JSON.parse(s)}catch(e){return d}};
+const open=u=>{if(!okUrl(u))return;if(A)A.openUrl(u);else location.href=u};
+
 /* nākamais novērtējums: no novērtējuma lauka "next", citādi pēc grafika 03:20, 09:20, 15:20, 21:20 */
 function nextRun(s){
  const now=Date.now(),n=new Date(s&&s.next);
  if(!isNaN(n)&&n>now)return {t:n};
  if(!isNaN(n)&&now-n<25*6e4)return {busy:true};
  const d=new Date();
- for(let add=0;add<2;add++)for(const h of [3,9,15,21]){const t=new Date(d.getFullYear(),d.getMonth(),d.getDate()+add,h,20);if(t>now)return {t}}
+ for(let add=0;add<2;add++)for(const h of SLOTS){const t=new Date(d.getFullYear(),d.getMonth(),d.getDate()+add,h,20);if(t>now)return {t}}
  return {};
 }
-let lastStatus={};
-function renderTimes(){
- const s=lastStatus;
- $('upd').textContent=s.updated?'Novērtēts '+when(s.updated):'';
- const n=nextRun(s);
- $('nxt').textContent=!s.updated?'':n.busy?'Nākamais: tiek gatavots':n.t?'Nākamais '+when(n.t):'';
+
+/* ---------- cilnes ---------- */
+const TABS=['news','prep','main','ind','set'];
+let cur='main';const scroll={};
+function go(t,push){
+ if(!TABS.includes(t)||t===cur)return;
+ scroll[cur]=window.scrollY;
+ $('t-'+cur).classList.remove('on');$('t-'+t).classList.add('on');
+ document.querySelectorAll('#tabs button').forEach(b=>{const on=b.dataset.tab===t;b.classList.toggle('on',on);b.setAttribute('aria-current',on?'page':'false')});
+ cur=t;window.scrollTo(0,scroll[t]||0);
+ if(t==='news'&&A)A.setPref('newsSeen',String(Date.now())),badge();
 }
-setInterval(()=>renderTimes(),60000);
-const ago=t=>{if(!t)return '';const m=Math.round((Date.now()-t)/6e4);return m<1?'tikko':m<60?`pirms ${m} min`:m<1440?`pirms ${Math.round(m/60)} h`:fmt(t)};
-const parse=(s,d)=>{try{return JSON.parse(s)}catch(e){return d}};
-const open=u=>{if(okUrl(u))A.openUrl(u)};
+document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{if(b.dataset.tab===cur)window.scrollTo({top:0,behavior:'smooth'});else go(b.dataset.tab)});
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+window.goBack=()=>{if(cur!=='main'){go('main');return true}return false};
 
 $('scale').innerHTML=COL.map((c,i)=>`<div style="background:${c}" data-i="${i+1}"></div>`).join('');
 $('steps').innerHTML=LV.map((l,i)=>`<div class="st" data-i="${i+1}"><b class="n" style="background:${COL[i]}">${i+1}</b><div><h3>${l.n}</h3><p>${l.d}</p></div></div>`).join('');
@@ -299,21 +377,32 @@ function renderLevel(L){
  $('zslist').innerHTML=ZS.slice(0,k+1).reverse().flat().map(a=>`<li>${esc(a)}</li>`).join('');
  document.querySelectorAll('#scale div').forEach(d=>{const i=+d.dataset.i;d.classList.toggle('on',i===k+1);d.classList.toggle('past',i<k+1)});
  document.querySelectorAll('#steps .st').forEach(d=>d.classList.toggle('cur',+d.dataset.i===k+1));
+ const tabs=$('tabs');tabs.style.setProperty('--lc',COL[k]);$('tabnum').textContent=k+1;
+ document.querySelectorAll('.lvchip').forEach(c=>c.innerHTML=`<b style="background:${COL[k]}">${k+1}</b>${esc(LV[k].s)}`);
+}
+
+let lastStatus={};
+function renderTimes(){
+ const s=lastStatus;
+ $('upd').textContent=s.updated?'Novērtēts '+when(s.updated):'';
+ const n=nextRun(s);
+ $('nxt').textContent=n.busy?'Nākamais: tiek gatavots':n.t?'Nākamais '+when(n.t):'';
 }
 
 function renderStatus(s,info){
  if(!s||!s.level){$('lname').textContent='Ielādē…';return}
+ lastStatus=s||{};
  const L=Math.min(5,Math.max(1,Number(s.level)||1));
  $('num').textContent=L;
  $('lname').textContent=LV[L-1].n;
  $('trend').textContent={up:'↑ Tendence: pieaug',down:'↓ Tendence: mazinās',flat:'→ Tendence: stabila'}[s.trend]||'';
  $('head').textContent=s.headline||'';
  $('sum').textContent=s.summary||'';
- lastStatus=s;renderTimes();
+ renderTimes();
  const age=(Date.now()-new Date(s.updated))/36e5;
  const st=$('stale');
- if(age>30){st.style.display='block';st.textContent=`Novērtējums ir ${Math.round(age)} stundas vecs.`}else st.style.display='none';
- $('src').textContent=info&&info.statusFetched?'':'Rādīts pēdējais saglabātais novērtējums';
+ if(age>30){st.style.display='block';st.textContent=`Novērtējums ir ${Math.round(age)} stundas vecs.`+(info&&info.errors?' '+info.errors+'.':'')}else st.style.display='none';
+ $('src').textContent='';
  renderLevel(L);
  const ind=Array.isArray(s.indicators)?s.indicators:[];
  let num=0,den=0;
@@ -325,16 +414,31 @@ function renderStatus(s,info){
   const pill=sn?`<span class="pill s${v}" style="background:${sn.c}">${sn.n}</span>`:'<span class="pill" style="background:var(--line);color:var(--ink)">Nav datu</span>';
   const src=(Array.isArray(x.sources)?x.sources:[]).filter(q=>okUrl(q&&q.u)).map(q=>`<a href="${esc(q.u)}">${esc(q.t||'avots')}</a>`).join('');
   return `<article class="ic"><div class="t"><div><div class="grp">${esc(x.group)}</div><h3>${esc(x.name)}</h3></div>${pill}</div><p>${esc(x.note)}</p>${src?`<div class="src">${src}</div>`:''}</article>`}).join('')||'<p class="mute">Indikatoru nav.</p>';
+ /* kopsavilkuma josla galvenajā cilnē */
+ $('strip').innerHTML=sorted.map(x=>{const sn=SN[Number(x.status)];return `<i style="background:${sn?sn.c:'var(--line)'}"></i>`}).join('');
+ $('strip').style.gridTemplateColumns=`repeat(${Math.max(sorted.length,1)},minmax(0,1fr))`;
+ const cnt=[3,2,1,0].map(v=>[v,ind.filter(x=>Number(x.status)===v).length]).filter(([,c])=>c);
+ $('counts').innerHTML=cnt.map(([v,c])=>`<span><i style="background:${SN[v].c}"></i>${c} ${SN[v].n.toLowerCase()}</span>`).join('')||'<span class="mute">Nav datu</span>';
  const w=Array.isArray(s.watch)?s.watch:[];
  $('watch').style.display=w.length?'':'none';
  $('watchlist').innerHTML=w.map(t=>`<li>${esc(t)}</li>`).join('');
 }
 
 let newsAll=[],newsShown=8;
+const meta=n=>`${esc(n.src)}${n.at?' · '+esc(ago(n.at)):''}${(n.conf|0)>1?' · <b style="display:inline;font-size:13px;color:var(--ink)">apstiprina '+(n.conf|0)+' avoti</b>':''}`;
+function badge(){
+ const seen=Number(A?A.getPref('newsSeen'):0)||0;
+ const k=newsAll.filter(n=>n.urgent&&n.at&&n.at>seen&&Date.now()-n.at<864e5).length;
+ const b=$('nbdg');b.textContent=k>9?'9+':k;b.style.display=k&&cur!=='news'?'':'none';
+}
 function renderNews(info){
- if(!newsAll.length){$('newslist').innerHTML=`<p class="mute">${info&&info.lastRun?'Pēdējās ziņās nav nekā par drošību Baltijā.':'Ziņas vēl nav ielādētas. Pārbaudi interneta savienojumu.'}</p>`;$('newsmore').style.display='none';return}
- $('newslist').innerHTML=newsAll.slice(0,newsShown).map((n,i)=>`<a class="ni${n.urgent?' urg':''}" href="${okUrl(n.u)?esc(n.u):'#'}"><b>${n.urgent?'<span class="tg">Svarīgi</span>':''}${esc(n.t)}</b><small>${esc(n.src)}${n.at?' · '+esc(ago(n.at)):''}${(n.conf|0)>1?' · <b style="display:inline;font-size:13px;color:var(--ink)">apstiprina '+(n.conf|0)+' avoti</b>':''}</small></a>`).join('');
+ if(!newsAll.length){
+  const t=info&&info.lastRun?'Pēdējās ziņās nav nekā par drošību Baltijā.':'Ziņas vēl nav ielādētas. Pārbaudi interneta savienojumu.';
+  $('newslist').innerHTML=`<p class="mute">${t}</p>`;$('latest').innerHTML=`<p class="mute" style="margin:0">${t}</p>`;$('newsmore').style.display='none';badge();return}
+ $('newslist').innerHTML=newsAll.slice(0,newsShown).map(n=>`<a class="ni${n.urgent?' urg':''}" href="${okUrl(n.u)?esc(n.u):'#'}"><b>${n.urgent?'<span class="tg">Svarīgi</span>':''}${esc(n.t)}</b><small>${meta(n)}</small></a>`).join('');
  $('newsmore').style.display=newsAll.length>newsShown?'':'none';
+ $('latest').innerHTML=newsAll.slice(0,3).map(n=>`<div class="li"><b>${n.urgent?'<span class="tg">Svarīgi</span>':''}${esc(n.t)}</b><small>${meta(n)}</small></div>`).join('');
+ badge();
 }
 $('newsmore').onclick=()=>{newsShown+=10;renderNews()};
 
@@ -355,6 +459,7 @@ window.onData=function(){
  newsAll=parse(A.getNews(),[]);if(!Array.isArray(newsAll))newsAll=[];
  renderNews(info);renderInfo(info);
 };
+setInterval(renderTimes,60000);
 
 /* checklist */
 let saved=parse(A?A.getPref('chk'):'{}',{})||{};
