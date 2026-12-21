@@ -1,5 +1,5 @@
 {
- "updated": 1797880566528,
+ "updated": 1797881422682,
  "items": [
   {
    "t": "⚡️ Польша готовится заминировать границу с Калининградской областью И это — далеко не единственная преграда, с которой столкнётся российская бронетехника в с…",
@@ -123,6 +123,16 @@
    "u": "https://meduza.io/en/feature/2026/12/21/ukrainian-strikes-bring-traffic-across-the-crimean-bridge-to-a-complete-halt-with-both-road-and-rail-links-now-out-of-service",
    "src": "Meduza",
    "at": 1797863003000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Polish envoy urges Lithuania to buy more of Polish defence products",
+   "d": "Poland is ready to strengthen defence cooperation with Lithuania, consider various forms of Polish military involvement in bolstering Lithuania’s defences and encourage the Lithuanian military to make greater use of Polish defence indust…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3151336/polish-envoy-urges-lithuania-to-buy-more-of-polish-defence-products",
+   "src": "LRT English",
+   "at": 1797860760000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -347,6 +357,16 @@
    "by": []
   },
   {
+   "t": "Seven of Orlen’s 30 petrol stations in Lithuania resume operations after cyberattack",
+   "d": "Seven of Orlen’s 30 petrol stations in Lithuania resumed operations on Friday morning after a cyberattack on the Polish energy group disrupted fuel distribution, with supplies restarting late on Thursday.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
+   "src": "LRT English",
+   "at": 1797581820000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "Latvia to continue growing military capabilities next year",
    "d": "The National Armed Forces (NBS) are expecting deliveries of several weapon systems next year in accordance with previously concluded contracts.&nbsp; There is no shortage of plans for the State Border Guard (VRS) either – infrastructure …",
    "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-latvia-to-continue-growing-military-capabilities-next-year.a676763/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -367,51 +387,31 @@
    "by": []
   },
   {
-   "t": "ERKKI KOORT ⟩ A destroyed bridge, a sunken warship, and a lost city: why even Moscow's military bloggers no longer believe in victory",
-   "d": "Frustration is deepening in Moscow because the Kremlin has essentially forged the Ukrainian state, trained the Ukrainian army into a formidable force, and seems to be inadvertently doing everything to ensure that Kyiv emerges as a force …",
-   "u": "https://news.postimees.ee/8597341/erkki-koort-a-destroyed-bridge-a-sunken-warship-and-a-lost-city-why-even-moscow-s-military-bloggers-no-longer-believe-in-victory",
-   "src": "Postimees",
-   "at": 1796705795000,
+   "t": "Orlen shuts down its petrol stations in Lithuania following cyberattack in Poland",
+   "d": "Polish energy company Orlen temporarily suspended operations at all 30 of its petrol stations in Lithuania on Thursday following a major cyberattack targeting one of the group’s key companies in Poland.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3147343/orlen-shuts-down-its-petrol-stations-in-lithuania-following-cyberattack-in-poland",
+   "src": "LRT English",
+   "at": 1797514320000,
    "urgent": false,
    "conf": 1,
    "by": []
   },
   {
-   "t": "MART KULDKEPP ⟩ The Ghost of the Submarine Orzeł in Estonian Airspace",
-   "d": "On 23 November, the Russian Foreign Ministry summoned Estonia's chargé d'affaires and presented a series of accusations: the Estonian government is allegedly allowing Ukrainian drones to use Estonian territory to attack Russia, Russian s…",
-   "u": "https://news.postimees.ee/8595073/mart-kuldkepp-the-ghost-of-the-submarine-orzel-in-estonian-airspace",
-   "src": "Postimees",
-   "at": 1796306052000,
+   "t": "Lithuania’s PM says Russia may move some forces from Africa to Kaliningrad",
+   "d": "Lithuanian Prime Minister Mindaugas Sinkevičius says Russia may transfer some military capabilities from Africa to its Kaliningrad exclave, but he does not expect the move to involve significant numbers of troops or equipment.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3147264/lithuania-s-pm-says-russia-may-move-some-forces-from-africa-to-kaliningrad",
+   "src": "LRT English",
+   "at": 1797508440000,
    "urgent": false,
    "conf": 1,
    "by": []
   },
   {
-   "t": "EDITORIAL ⟩ Estonia's Extraordinary Opportunity in Narva",
-   "d": "The closure of the Estonian-Russian border crossing points in Narva turned into quite a spectacle in foreign media, amplifying primarily the views of those who took the border closure hard. On Tuesday morning, when the cameras and microp…",
-   "u": "https://news.postimees.ee/8594745/editorial-estonia-s-extraordinary-opportunity-in-narva",
-   "src": "Postimees",
-   "at": 1796292000000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "MEELIS OIDSALU ⟩ Estonia's border closing decision has received hypocritical criticism from the north, east, and south",
-   "d": "Critics of Estonia's border closing in Moscow, Riga, and Helsinki tend to forget both the chronology of events and their own past decisions and positions. In containing Russia, we must not fall out with our allies, but there is no reason…",
-   "u": "https://news.postimees.ee/8594378/meelis-oidsalu-estonia-s-border-closing-decision-has-received-hypocritical-criticism-from-the-north-east-and-south",
-   "src": "Postimees",
-   "at": 1796229120000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Estonia closed land border crossing points with Russia",
-   "d": "At 19.00 today, 30 November, the Police and Border Guard Board closed the Narva, Koidula, Luhamaa and Saatse border crossing points. As of 1 December, all land border crossing points between Estonia and Russia will be closed, and neither…",
-   "u": "https://news.postimees.ee/8592954/estonia-closed-land-border-crossing-points-with-russia",
-   "src": "Postimees",
-   "at": 1796064313000,
+   "t": "Lithuania’s security chief warns of growing recruitment for sabotage through Telegram",
+   "d": "People in Lithuania are increasingly being recruited through social networks, particularly the Telegram messaging platform, to carry out activities on behalf of hostile intelligence services, State Security Department Director Remigijus …",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3146367/lithuania-s-security-chief-warns-of-growing-recruitment-for-sabotage-through-telegram",
+   "src": "LRT English",
+   "at": 1797434640000,
    "urgent": false,
    "conf": 1,
    "by": []
