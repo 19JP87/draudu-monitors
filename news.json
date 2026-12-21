@@ -1,6 +1,16 @@
 {
- "updated": 1797857144888,
+ "updated": 1797858082060,
  "items": [
+  {
+   "t": "Pastiprinot pretgaisa aizsardzību, pie Sanktpēterburgas uzbūvēts moderns radars",
+   "d": "Krievija Ļeņingradas apgabalā netālu no Sanktpēterburgas uzbūvējusi modernu radaru \"Holm\", lai pastiprinātu reģiona pretgaisa aizsardzību, vēsta Ukrainas militāro ziņu un analītikas vietne \"Militarnyi\".",
+   "u": "https://www.delfi.lv/46713439/arzemes/120147349/pastiprinot-pretgaisa-aizsardzibu-pie-sanktpeterburgas-uzbuvets-moderns-radars",
+   "src": "Delfi",
+   "at": 1797857426000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Video: Ukraiņu sauszemes robots notriec krievu optiskās šķiedras dronu",
    "d": "Ukraiņu sauszemes robots ar speciālu tīkla šāviņu notriecis Krievijas optiskās šķiedras dronu, atsaucoties uz bataljona \"Signum\" ziņoto, vēsta medijs \"Kyiv Independent\".",
@@ -393,16 +403,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3145083/eu-commissioner-kubilius-no-evidence-putin-plans-to-attack-neighbours",
    "src": "LRT English",
    "at": 1797319860000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Police detain suspect in racist attack on 11-year-old girl aboard Vilnius trolleybus",
-   "d": "Lithuanian police have detained one man suspected of racially abusing an 11-year-old girl aboard a trolleybus in Vilnius last week, while the search for a second suspect is continuing, police said.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3144213/police-detain-suspect-in-racist-attack-on-11-year-old-girl-aboard-vilnius-trolleybus",
-   "src": "LRT English",
-   "at": 1797245700000,
    "urgent": false,
    "conf": 1,
    "by": []
