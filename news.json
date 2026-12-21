@@ -1,6 +1,16 @@
 {
- "updated": 1797845467991,
+ "updated": 1797846344697,
  "items": [
+  {
+   "t": "Минобороны Латвии хочет отказаться от строительства оружейного завода немецкого концерна Rheinmetall, который должен производить снаряды на 300 миллионов евр…",
+   "d": "",
+   "u": "https://t.me/Ateobreaking/183089",
+   "src": "Telegram: Ateo Breaking (nepārbaudīts)",
+   "at": 1797845998000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Aizturēti biedrības \"Tavi draugi\" ēkas dedzinātāji",
    "d": "Valsts drošības dienesta (VDD) izmeklētajā krimināllietā par biedrības \"Tavi draugi\" ēkas ļaunprātīgu dedzināšanu Krievijas militārā izlūkdienesta (GRU) uzdevumā aizturētas trīs personas.",
@@ -393,16 +403,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3141256/lithuania-sees-no-change-in-border-crossings-after-estonia-closes-russian-border-pm-says",
    "src": "LRT English",
    "at": 1796988060000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuania returns 120 migrants to Latvia after truck interception",
-   "d": "Lithuanian border guards have returned 120 undocumented migrants from 11 countries to Latvia after detaining them in a truck in the Pasvalys district on Wednesday night, the State Border Guard Service said.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3140171/lithuania-returns-120-migrants-to-latvia-after-truck-interception",
-   "src": "LRT English",
-   "at": 1796896560000,
    "urgent": false,
    "conf": 1,
    "by": []
