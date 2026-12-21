@@ -1,6 +1,29 @@
 {
- "updated": 1797868878041,
+ "updated": 1797870667035,
  "items": [
+  {
+   "t": "European officials fear Russia could attack NATO within weeks. Putin calls the warnings ‘nonsense,’ while NATO says it sees no signs of an impending attack.",
+   "d": "European countries have long feared a direct confrontation between Russia and NATO, but by late December those fears had reached a peak. One of the main threats seen in Europe is the possibility that Russia could attack NATO countries un…",
+   "u": "https://meduza.io/en/feature/2026/12/21/european-officials-fear-russia-could-attack-nato-within-weeks-putin-calls-the-warnings-nonsense-while-nato-says-it-sees-no-signs-of-an-impending-attack",
+   "src": "Meduza",
+   "at": 1797870468000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Biedrības \"Tavi draugi\" dedzināšanas lietā aizturētais itālis saistīts arī ar plāniem Gdaņskā",
+   "d": "Latvijā biedrības \"Tavi draugi\" ēkas dedzināšanas lietā apcietinātais Itālijas pilsonis, iespējams, pastarpināti arī koordinējis potenciālu sabotāžas aktu pret objektu Gdaņskā.",
+   "u": "https://www.tvnet.lv/8605667/biedribas-tavi-draugi-dedzinasanas-lieta-aizturetais-italis-saistits-ari-ar-planiem-gdanska",
+   "src": "TVNET",
+   "at": 1797868928000,
+   "urgent": false,
+   "conf": 3,
+   "by": [
+    "LSM",
+    "Delfi"
+   ]
+  },
   {
    "t": "Possessor не будет оспаривать решение Регистра предприятий об увольнении Пукиса из правления LMT",
    "d": "Оспаривание решения Регистра предприятий не регистрировать освобождение Ингмара Пукиса от должности члена правления ООО Latvijas mobilais telefons (LMT) сейчас неактуально, поскольку LMT и бывшие члены правления компании достигли взаимно…",
@@ -168,9 +191,10 @@
    "src": "LSM English",
    "at": 1797841560000,
    "urgent": false,
-   "conf": 2,
+   "conf": 3,
    "by": [
-    "Delfi"
+    "Delfi",
+    "TVNET"
    ]
   },
   {
@@ -180,9 +204,10 @@
    "src": "Delfi",
    "at": 1797841154000,
    "urgent": false,
-   "conf": 2,
+   "conf": 3,
    "by": [
-    "LSM"
+    "LSM",
+    "TVNET"
    ]
   },
   {
@@ -192,9 +217,10 @@
    "src": "LSM",
    "at": 1797840720000,
    "urgent": false,
-   "conf": 2,
+   "conf": 3,
    "by": [
-    "Delfi"
+    "Delfi",
+    "TVNET"
    ]
   },
   {
@@ -383,26 +409,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3145217/lithuanian-military-says-russian-troop-buildup-in-kaliningrad-unlikely-soon",
    "src": "LRT English",
    "at": 1797332820000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "EU Commissioner Kubilius: No evidence Putin plans to attack neighbours",
-   "d": "Russia has the military capability to launch aggression against neighbouring countries, but there is no evidence that President Vladimir Putin has made a political decision to do so, European Commissioner for Defence and Space Andrius Ku…",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3145083/eu-commissioner-kubilius-no-evidence-putin-plans-to-attack-neighbours",
-   "src": "LRT English",
-   "at": 1797319860000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Police detain suspect in racist attack on 11-year-old girl aboard Vilnius trolleybus",
-   "d": "Lithuanian police have detained one man suspected of racially abusing an 11-year-old girl aboard a trolleybus in Vilnius last week, while the search for a second suspect is continuing, police said.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3144213/police-detain-suspect-in-racist-attack-on-11-year-old-girl-aboard-vilnius-trolleybus",
-   "src": "LRT English",
-   "at": 1797245700000,
    "urgent": false,
    "conf": 1,
    "by": []
