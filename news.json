@@ -1,5 +1,5 @@
 {
- "updated": 1797858082060,
+ "updated": 1797858949400,
  "items": [
   {
    "t": "Pastiprinot pretgaisa aizsardzību, pie Sanktpēterburgas uzbūvēts moderns radars",
@@ -122,16 +122,6 @@
    "by": []
   },
   {
-   "t": "Минобороны Латвии хочет отказаться от строительства оружейного завода немецкого концерна Rheinmetall, который должен производить снаряды на 300 миллионов евр…",
-   "d": "",
-   "u": "https://t.me/Ateobreaking/183089",
-   "src": "Telegram: Ateo Breaking (nepārbaudīts)",
-   "at": 1797845998000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Aizturēti biedrības \"Tavi draugi\" ēkas dedzinātāji",
    "d": "Valsts drošības dienesta (VDD) izmeklētajā krimināllietā par biedrības \"Tavi draugi\" ēkas ļaunprātīgu dedzināšanu Krievijas militārā izlūkdienesta (GRU) uzdevumā aizturētas trīs personas.",
    "u": "https://www.tvnet.lv/8605234/aiztureti-biedribas-tavi-draugi-ekas-dedzinataji",
@@ -166,16 +156,6 @@
    ]
   },
   {
-   "t": "Novērsti 46 migrantu mēģinājumi iekļūt Latvijā no Baltkrievijas",
-   "d": "Valsts robežsardze svētdien novērsusi 46 cilvēku mēģinājumus nelikumīgi šķērsot Latvijas un Baltkrievijas valsts robežu no Baltkrievijas, informēja robežsardzē.",
-   "u": "https://www.tvnet.lv/8605200/noversti-46-migrantu-meginajumi-ieklut-latvija-no-baltkrievijas",
-   "src": "TVNET",
-   "at": 1797840953000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Polijā un Latvijā aiztur biedrības «Tavi draugi» ēkas dedzinātājus; aizdomas par Krievijas dienestu pasūtījumu",
    "d": "Valsts drošības dienesta (VDD) izmeklētajā krimināllietā par biedrības \"Tavi draugi\" ēkas ļaunprātīgo dedzināšanu novembrī aizturētas trīs personas, informēja VDD. Dienesta vērtējumā ugunsgrēks ēkā tika izraisīts Krievijas militārā izlūk…",
    "u": "https://www.lsm.lv/raksts/zinas/latvija/21.12.2026-polija-un-latvija-aiztur-biedribas-tavi-draugi-ekas-dedzinatajus-aizdomas-par-krievijas-dienestu-pasutijumu.a677044/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -193,16 +173,6 @@
    "u": "https://news.err.ee/1610230474/defense-minister-no-immediate-threat-at-border-but-long-term-risk-grows",
    "src": "ERR News",
    "at": 1797837360000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "😼 Украинский кот оставил дрон без противообледенительной защиты Военные бригады К-2 смазали пропеллеры беспилотника салом, чтобы защитить их от обледенения. …",
-   "d": "",
-   "u": "https://t.me/nexta_live/128475",
-   "src": "Telegram: NEXTA Live (nepārbaudīts)",
-   "at": 1797834618000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -403,6 +373,36 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3145083/eu-commissioner-kubilius-no-evidence-putin-plans-to-attack-neighbours",
    "src": "LRT English",
    "at": 1797319860000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Police detain suspect in racist attack on 11-year-old girl aboard Vilnius trolleybus",
+   "d": "Lithuanian police have detained one man suspected of racially abusing an 11-year-old girl aboard a trolleybus in Vilnius last week, while the search for a second suspect is continuing, police said.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3144213/police-detain-suspect-in-racist-attack-on-11-year-old-girl-aboard-vilnius-trolleybus",
+   "src": "LRT English",
+   "at": 1797245700000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuania rejects Kyiv’s claim of planned Russian troop buildup in Kaliningrad",
+   "d": "Lithuania has no intelligence indicating that Russia plans to deploy more than 40,000 additional troops to its Kaliningrad exclave in the near future, President Gitanas Nausėda’s chief national security adviser Deividas Matulionis said M…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3144204/lithuania-rejects-kyiv-s-claim-of-planned-russian-troop-buildup-in-kaliningrad",
+   "src": "LRT English",
+   "at": 1797243840000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuanian PM questions rush to buy Palantir military AI system",
+   "d": "Lithuanian Prime Minister Mindaugas Sinkevičius has questioned the need to rush into acquiring an artificial intelligence system developed by US company Palantir for the military, arguing that increased competition could eventually bring…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3144144/lithuanian-pm-questions-rush-to-buy-palantir-military-ai-system",
+   "src": "LRT English",
+   "at": 1797238320000,
    "urgent": false,
    "conf": 1,
    "by": []
