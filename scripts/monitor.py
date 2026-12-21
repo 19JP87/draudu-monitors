@@ -33,6 +33,8 @@ FEEDS = [
     # Reuters has no public RSS; its headlines come through a Google News search limited to reuters.com.
     ("Reuters", "Reuters", "https://news.google.com/rss/search?q=site:reuters.com+(Latvia+OR+Baltic+OR+Estonia+OR+Lithuania"
      "+OR+Kaliningrad+OR+Belarus+OR+NATO+OR+Finland)+when:2d&hl=en-US&gl=US&ceid=US:en"),
+    # TV3 blocks automated readers; its headlines also come through Google News.
+    ("TV3", "TV3", "https://news.google.com/rss/search?q=site:tv3.lv+when:2d&hl=lv&gl=LV&ceid=LV:lv"),
 ]
 
 # Public Telegram channels read through their web preview (t.me/s/<name>). Unverified sources.
@@ -87,7 +89,9 @@ SIG_PLACES = {
     "finland": r"somij|finland|финлянд|фінлянд",
     "narva": r"narv|нарв",
     "lithuania": r"lietuv|lithuania|литв|литов",
-    "kaliningrad": r"kaļiņingrad|kaliningrad|калининград|калінінград",
+    "kaliningrad": r"kaļiņingrad|kaliningrad|калининград|калінінград|exclave|eksklāv|эксклав|ексклав",
+    "poland": r"polij|poland|polish|польш|польск|польщ",
+    "belarus": r"baltkrievij|belarus|беларус|белорус|білорус",
     "baltic": r"baltij|baltic|прибалт|балти|балті",
 }
 SIG_EVENTS = {
@@ -101,10 +105,12 @@ SIG_EVENTS = {
     "explosion": r"sprādzien|explosion|взрыв|вибух",
     "evacuation": r"evakuāc|evacuat|эвакуац|евакуац",
     "gps": r"gps|jamming|глушени|глушіння",
+    "border": r"robež|border|frontier|границ|кордон|мин(ир|н)|заминир|landmine|minefield",
+    "missile": r"raķet|missile|ракет",
 }
 SIG_PLACES = {k: re.compile(v, re.I) for k, v in SIG_PLACES.items()}
 SIG_EVENTS = {k: re.compile(v, re.I) for k, v in SIG_EVENTS.items()}
-GENERIC = {"latvia", "baltic", "estonia", "lithuania"}
+GENERIC = {"latvia", "baltic", "estonia", "lithuania", "poland", "belarus"}
 
 
 def signatures(text):
@@ -269,8 +275,8 @@ def main():
             continue
         for it in re.findall(r"<item>(.*?)</item>", xml, re.S):
             title, desc, link = tag(it, "title"), tag(it, "description"), tag(it, "link")
-            if pub == "Reuters":  # Google News: "Headline - Reuters", description repeats the headline
-                title, desc = re.sub(r"\s+-\s+Reuters\s*$", "", title), ""
+            if "news.google.com" in url:  # Google News: "Headline - Source", description repeats the headline
+                title, desc = re.sub(r"\s+-\s+[^-]{2,40}$", "", title), ""
             guid = src + ":" + (tag(it, "guid") or link)
             t = when(tag(it, "pubDate"))
             text = title + " " + desc
@@ -323,6 +329,9 @@ def main():
         b = backers(it)
         it["conf"] = 1 + len(b)
         it["by"] = b[:6]
+        media = [x for x in b if not x.startswith("Telegram")]
+        if it["pub"].startswith("Telegram") and media:  # a Telegram post that media also report is no longer unverified
+            it["src"] = it["pub"] + " (apstiprina " + ", ".join(media[:2]) + ")"
 
     sig_sent = load(os.path.join(STATE, "sig_sent.json"), {})
     sig_sent = {k: v for k, v in sig_sent.items() if now - v.get("at", 0) < 24 * 3600 * 1000}
