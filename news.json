@@ -1,5 +1,5 @@
 {
- "updated": 1797874263783,
+ "updated": 1797875148488,
  "items": [
   {
    "t": "🇪🇪 Эстония закрывается от России — подписан закон Война закончится — а угроза останется. И Россия сможет очень быстро пополнить свои запасы. Министр обороны …",
@@ -277,16 +277,6 @@
    "by": []
   },
   {
-   "t": "Ieva Ilvesa: Kiberdrošība 2027. Mazāk panikas, vairāk pārvaldības",
-   "d": "Atskatoties uz 2026. gadu kiberdrošībā Latvijā un pasaulē, nākamo gadu gribētos sākt bez panikas. Latvijā kiberincidenta dēļ amatus zaudēja valsts uzņēmuma – Ceļu satiksmes drošības direkcijas – valde un padome. Pasaule nav kļuvusi drošā…",
-   "u": "https://www.delfi.lv/898102/versijas/120146998/ieva-ilvesa-kiberdrosiba-2027-mazak-panikas-vairak-parvaldibas",
-   "src": "Delfi",
-   "at": 1797742830000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad",
    "d": "NATO could deploy up to 300,000 troops near Russia’s western borders within a month, Valery Gerasimov, the chief of Russia’s General Staff, said at a briefing for foreign military attachés.",
    "u": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad",
@@ -412,6 +402,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3145083/eu-commissioner-kubilius-no-evidence-putin-plans-to-attack-neighbours",
    "src": "LRT English",
    "at": 1797319860000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Police detain suspect in racist attack on 11-year-old girl aboard Vilnius trolleybus",
+   "d": "Lithuanian police have detained one man suspected of racially abusing an 11-year-old girl aboard a trolleybus in Vilnius last week, while the search for a second suspect is continuing, police said.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3144213/police-detain-suspect-in-racist-attack-on-11-year-old-girl-aboard-vilnius-trolleybus",
+   "src": "LRT English",
+   "at": 1797245700000,
    "urgent": false,
    "conf": 1,
    "by": []
