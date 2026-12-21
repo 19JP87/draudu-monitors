@@ -1,6 +1,16 @@
 {
- "updated": 1797867060880,
+ "updated": 1797868878041,
  "items": [
+  {
+   "t": "Possessor не будет оспаривать решение Регистра предприятий об увольнении Пукиса из правления LMT",
+   "d": "Оспаривание решения Регистра предприятий не регистрировать освобождение Ингмара Пукиса от должности члена правления ООО Latvijas mobilais telefons (LMT) сейчас неактуально, поскольку LMT и бывшие члены правления компании достигли взаимно…",
+   "u": "https://rus.tvnet.lv/8605651/possessor-ne-budet-osparivat-reshenie-registra-predpriyatiy-ob-uvolnenii-pukisa-iz-pravleniya-lmt",
+   "src": "TVNET RUS",
+   "at": 1797867900000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Baidens un Masks apturēja Ukrainas pretuzbrukumu pie Hersonas, apgalvo Sikorskis",
    "d": "Sabiedrotie nav ļāvuši Ukrainai pilnībā izmantot iespējas uzvarēt Krieviju, intervijā laikrakstam “Gazeta Wyborcza” paziņojis Polijas ārlietu ministrs Radoslavs Sikorskis.",
@@ -393,16 +403,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3144213/police-detain-suspect-in-racist-attack-on-11-year-old-girl-aboard-vilnius-trolleybus",
    "src": "LRT English",
    "at": 1797245700000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuania rejects Kyiv’s claim of planned Russian troop buildup in Kaliningrad",
-   "d": "Lithuania has no intelligence indicating that Russia plans to deploy more than 40,000 additional troops to its Kaliningrad exclave in the near future, President Gitanas Nausėda’s chief national security adviser Deividas Matulionis said M…",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3144204/lithuania-rejects-kyiv-s-claim-of-planned-russian-troop-buildup-in-kaliningrad",
-   "src": "LRT English",
-   "at": 1797243840000,
    "urgent": false,
    "conf": 1,
    "by": []
