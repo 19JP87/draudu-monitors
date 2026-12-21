@@ -1,6 +1,16 @@
 {
- "updated": 1797830144508,
+ "updated": 1797831058418,
  "items": [
+  {
+   "t": "Krievijas uzbrukumā Zaporižjai pieci bojāgājušie, cietušas arī trīs skolas",
+   "d": "Krievijas gaisa triecienos Ukrainas dienvidaustrumu pilsētai Zaporižjai svētdien nogalināti pieci un ievainoti 14 cilvēki, paziņoja vietējās amatpersonas.",
+   "u": "https://www.tvnet.lv/8605057/krievijas-uzbrukuma-zaporizjai-pieci-bojagajusie-cietusas-ari-tris-skolas",
+   "src": "TVNET",
+   "at": 1797829861000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Medijs: Bažās par ASV sadarbību ar Maskavu Eiropas izlūkdienesti ierobežo informācijas apmaiņu",
    "d": "Dažu Eiropas valstu izlūkdienesti sākuši ierobežot informācijas apmaiņu ar ASV par Ukrainas plānotajiem triecieniem Krievijas teritorijā. Šāds lēmums pieņemts, bažījoties, ka Vašingtona varētu mēģināt šos uzbrukumus novērst vai informēt …",
@@ -387,16 +397,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3140171/lithuania-returns-120-migrants-to-latvia-after-truck-interception",
    "src": "LRT English",
    "at": 1796896560000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Russian attack destroys Lithuanian-owned cardboard factory in Ukraine",
-   "d": "A Russian missile and drone attack overnight December 10 completely destroyed a corrugated cardboard factory owned by Lithuanian paper and packaging group Grigeo Group in northern Ukraine, the company said Thursday.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3140125/russian-attack-destroys-lithuanian-owned-cardboard-factory-in-ukraine",
-   "src": "LRT English",
-   "at": 1796892840000,
    "urgent": false,
    "conf": 1,
    "by": []
