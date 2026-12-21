@@ -30,6 +30,9 @@ FEEDS = [
     ("Meduza", "Meduza", "https://meduza.io/rss/en/all"),
     ("Yle News", "Yle", "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS"),
     ("Igaunijas Aizsardzības spēki", "EDF", "https://mil.ee/en/feed/"),
+    # Reuters has no public RSS; its headlines come through a Google News search limited to reuters.com.
+    ("Reuters", "Reuters", "https://news.google.com/rss/search?q=site:reuters.com+(Latvia+OR+Baltic+OR+Estonia+OR+Lithuania"
+     "+OR+Kaliningrad+OR+Belarus+OR+NATO+OR+Finland)+when:2d&hl=en-US&gl=US&ceid=US:en"),
 ]
 
 # Public Telegram channels read through their web preview (t.me/s/<name>). Unverified sources.
@@ -266,6 +269,8 @@ def main():
             continue
         for it in re.findall(r"<item>(.*?)</item>", xml, re.S):
             title, desc, link = tag(it, "title"), tag(it, "description"), tag(it, "link")
+            if pub == "Reuters":  # Google News: "Headline - Reuters", description repeats the headline
+                title, desc = re.sub(r"\s+-\s+Reuters\s*$", "", title), ""
             guid = src + ":" + (tag(it, "guid") or link)
             t = when(tag(it, "pubDate"))
             text = title + " " + desc
