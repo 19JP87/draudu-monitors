@@ -1,6 +1,46 @@
 {
- "updated": 1797848150057,
+ "updated": 1797850878693,
  "items": [
+  {
+   "t": "В Польше задержали четырёх подозреваемых в работе на российское ГРУ По данным польских спецслужб, двое из них готовили поджог склада в Гданьске, где хранилис…",
+   "d": "",
+   "u": "https://t.me/nexta_live/128488",
+   "src": "Telegram: NEXTA Live (nepārbaudīts)",
+   "at": 1797850223000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "NATO aircrews plan Christmas week flights in Estonia, risking sonic booms",
+   "d": "NATO air defense aircraft stationed in the Baltic states will conduct low-level and supersonic training flights in Estonian airspace starting today, December 21.",
+   "u": "https://news.err.ee/1610230747/nato-aircrews-plan-christmas-week-flights-in-estonia-risking-sonic-booms",
+   "src": "ERR News",
+   "at": 1797850140000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Uzbrukums Krimas tiltam: Krasnodaras novadā otro diennakti stāv vilcieni",
+   "d": "Krievijas Krasnodaras novadā jau otro diennakti stāv vilcieni, kas devās uz okupēto Krimas pussalu, taču dzelzceļa satiksme pār Krimas tiltu ir apturēta pēc nesenajiem Ukrainas uzbrukumiem, pirmdien televīzijas kanāla \"Kyiv 24\" ēterā paz…",
+   "u": "https://www.delfi.lv/46713439/arzemes/120147325/uzbrukums-krimas-tiltam-krasnodaras-novada-otro-diennakti-stav-vilcieni",
+   "src": "Delfi",
+   "at": 1797849850000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Pie Sanktpēterburgas uzbūvēts moderns radars",
+   "d": "Krievija Ļeņingradas apgabalā netālu no Sanktpēterburgas uzbūvējusi modernu radaru \"Holm\", lai pastiprinātu reģiona pretgaisa aizsardzību, vēsta Ukrainas militāro ziņu un analītikas vietne \"Militarnyi\".",
+   "u": "https://www.tvnet.lv/8605383/pie-sanktpeterburgas-uzbuvets-moderns-radars",
+   "src": "TVNET",
+   "at": 1797849646000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Pilots of two generations weigh what Estonia needs from light fighter jets",
    "d": "Estonia plans to buy six light fighter jets, primarily to counter drones, raising questions over training, basing and weapons systems for its developing air force.",
@@ -93,16 +133,6 @@
    "u": "https://t.me/nexta_live/128475",
    "src": "Telegram: NEXTA Live (nepārbaudīts)",
    "at": 1797834618000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Medijs: Bažās par ASV sadarbību ar Maskavu Eiropas izlūkdienesti ierobežo informācijas apmaiņu",
-   "d": "Dažu Eiropas valstu izlūkdienesti sākuši ierobežot informācijas apmaiņu ar ASV par Ukrainas plānotajiem triecieniem Krievijas teritorijā. Šāds lēmums pieņemts, bažījoties, ka Vašingtona varētu mēģināt šos uzbrukumus novērst vai informēt …",
-   "u": "https://www.lsm.lv/raksts/zinas/arzemes/21.12.2026-medijs-bazas-par-asv-sadarbibu-ar-maskavu-eiropas-izlukdienesti-ierobezo-informacijas-apmainu.a677009/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM",
-   "at": 1797829500000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -373,36 +403,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3144204/lithuania-rejects-kyiv-s-claim-of-planned-russian-troop-buildup-in-kaliningrad",
    "src": "LRT English",
    "at": 1797243840000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuanian PM questions rush to buy Palantir military AI system",
-   "d": "Lithuanian Prime Minister Mindaugas Sinkevičius has questioned the need to rush into acquiring an artificial intelligence system developed by US company Palantir for the military, arguing that increased competition could eventually bring…",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3144144/lithuanian-pm-questions-rush-to-buy-palantir-military-ai-system",
-   "src": "LRT English",
-   "at": 1797238320000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuania to seek additional measures for safer skies during EU presidency",
-   "d": "Lithuania will seek additional measures to strengthen regional airspace security and defence during its presidency of the Council of the European Union, Prime Minister Mindaugas Sinkevičius said on Friday.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3141310/lithuania-to-seek-additional-measures-for-safer-skies-during-eu-presidency",
-   "src": "LRT English",
-   "at": 1796994780000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuania sees no change in border crossings after Estonia closes Russian border, PM says",
-   "d": "Lithuania has seen no significant changes in border crossings following Estonia's closure of its border with Russia, Prime Minister Mindaugas Sinkevičius said on Friday.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3141256/lithuania-sees-no-change-in-border-crossings-after-estonia-closes-russian-border-pm-says",
-   "src": "LRT English",
-   "at": 1796988060000,
    "urgent": false,
    "conf": 1,
    "by": []
