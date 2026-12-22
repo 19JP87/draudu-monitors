@@ -1,5 +1,5 @@
 {
- "updated": 1797976868453,
+ "updated": 1797977745184,
  "items": [
   {
    "t": "Министр сообщения обратился в Генпрокуратуру по поводу обязательств взятыми государством в проекте Rail Baltica",
@@ -112,16 +112,6 @@
    "by": []
   },
   {
-   "t": "Латвия планирует открыть счет в Федеральном резервном банке Нью-Йорка. Что это даст?",
-   "d": "Латвия планирует открыть счет в Федеральном резервном банке Нью-Йорка (FRBNY) для эффективного управления государственными средствами, предназначенными для военных закупок, в ожидании поставок заказанных в США вооружений и техники, выясн…",
-   "u": "https://rus.tvnet.lv/8606322/latviya-planiruet-otkryt-schet-v-federalnom-rezervnom-banke-nyu-yorka-chto-eto-dast",
-   "src": "TVNET RUS",
-   "at": 1797953400000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "NATO sends drone-interception equipment to Romania as Black Sea attacks mount",
    "d": "NATO allies have sent Romania drone-interception and jamming equipment over the past two weeks, a source told Reuters. The shipment follows a series of drone attacks on commercial ships in or near Romania’s territorial waters in the Blac…",
    "u": "https://meduza.io/en/news/2026/12/22/nato-sends-drone-interception-equipment-to-romania-as-black-sea-attacks-mount",
@@ -187,6 +177,16 @@
    "u": "https://news.err.ee/1610231587/estonia-s-defense-ministry-mulling-lowering-age-of-conscription-to-16",
    "src": "ERR News",
    "at": 1797937260000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Igaunijā apsver militārā dienesta vecuma slieksni pazemināt līdz 16 gadiem",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbmp5V0l6Z1BRRlVla2U2NEc3cVNwYUlzV0tpbEFaRXBNMjZ3aUF4cVB6WUFpS3U4UDBwWDhIdUtqTXBmZWN5V0lmbk8zaWxmTUxhVUYtcUI5SnZTcGtGOU45R042NExlTXdiNXVyRGFqR0JQNkhoWmNubEF3N3dqYXRCcFhhVHBOV1dObC1iUG1yLXBrVnQyTXA0a3dIenY4WXByM3NTVVVlZw?oc=5",
+   "src": "TV3",
+   "at": 1797936905000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -272,6 +272,26 @@
    "by": []
   },
   {
+   "t": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG5UUUg3cHhsTi1OQW1URi1yODNZLTFrRUxNbGpDaEJlQmd1dVZkN0ZGOVF1T0Q0anVmRUw1ZzA0YVhpQnNKMVZVOTVZeFNjbVhjUW9iOUNuU0xmbDEycW8wTlNTNnI3Ymc4WVpYaE8wV2IyaTE5bTlHcVN3QW1WZUxUbjFHendJNmhaSzBwWVl3UW1aVHFLcDJiUlp2NTliaVdwQUNNSURfMnZHTHZj?oc=5",
+   "src": "Reuters",
+   "at": 1797917356000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Krievijas specdienestu savervēti noziedznieki. Jaunas detaļas par uzbrukumu biedrībai \"Tavi draugi\"",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUjRUWmpINlpNN0pfeFRUYUMxZXNQcDBNOHBFVXByUHhXZ3Z3QlhkZWZQWlc4TDc5N1FsNVVhcFo5eW05dlJ2R09QUmlsakNnWGRYZ1Zoc0dCMGo5SDlwOWVOaFdpajYxM1J5TFlsLXhwMEhXVjRweVgteHJQUHFUc1QwbzBodmF6OFZTRUlsX0VTRGxsMDJVMjdqT3hCU2lFa0NMNmpwS3Y3WHVpbl96MlhrTXRGdzA2YjJJQ1h6QWpIWDJH?oc=5",
+   "src": "TV3",
+   "at": 1797878457000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "Moscow calls U.S. intelligence claims of Russian involvement in Serbian explosives plant blasts an ‘information attack on Russia-Serbia relations’",
    "d": "Russian Economic Development Minister Maxim Reshetnikov said Russia hopes for an objective investigation into the explosions at the Prva Iskra explosives plant near Belgrade, Serbia.",
    "u": "https://meduza.io/en/news/2026/12/21/moscow-calls-u-s-intelligence-claims-of-russian-involvement-in-serbian-explosives-plant-blasts-an-information-attack-on-russia-serbia-relations",
@@ -307,6 +327,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3151336/polish-envoy-urges-lithuania-to-buy-more-of-polish-defence-products",
    "src": "LRT English",
    "at": 1797860760000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Poland works to secure NATO's border with Russian exclave",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWDB3cVdQSG9NcWIxMjJnSG1uU1FVWWxNVEV3Vm5jOHktRlBVX2JOMHJVcEY1QkUtWktHTUFXaXZPMzFXS1FJdFl2X2w4RFdEbWNHZzhBMWVVcWxQVEk3WGF0aE1JNUZKR0hWS1F5MV9fRDBrcFFxVjd4NW8tMGR4N1Exc0VqVmRVeFR0UDJrcG9KSEpGYmxaNE55YTFBem14dGc4cENHaVpYeVNlZDZnNUhyZmdxYmM?oc=5",
+   "src": "Reuters",
+   "at": 1797855566000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -367,36 +397,6 @@
    "u": "https://eng.lsm.lv/article/society/crime/21.12.2026-suspected-ukrainian-aid-warehouse-arsonists-detained-in-latvia-poland.a677049/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM English",
    "at": 1797841560000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Defense minister: No immediate threat at border, but long-term risk grows",
-   "d": "There is no pressing military threat on the eastern border, though Russia is growing more aggressive in the longer term, Defense Minister Martin Herem said.",
-   "u": "https://news.err.ee/1610230474/defense-minister-no-immediate-threat-at-border-but-long-term-risk-grows",
-   "src": "ERR News",
-   "at": 1797837360000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "'Safe place' signs available for public buildings in Latvia",
-   "d": "To ensure that, in the event of an air raid, everyone can quickly recognise and find a place of refuge, the State Fire and Rescue Service (VUGD) has developed newly designed safe-place signs and standardised directions to them, as well a…",
-   "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-safe-place-signs-available-for-public-buildings-in-latvia.a676805/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM English",
-   "at": 1797588018000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Seven of Orlen’s 30 petrol stations in Lithuania resume operations after cyberattack",
-   "d": "Seven of Orlen’s 30 petrol stations in Lithuania resumed operations on Friday morning after a cyberattack on the Polish energy group disrupted fuel distribution, with supplies restarting late on Thursday.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
-   "src": "LRT English",
-   "at": 1797581820000,
    "urgent": false,
    "conf": 1,
    "by": []
