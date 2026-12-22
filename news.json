@@ -1,6 +1,16 @@
 {
- "updated": 1797977745184,
+ "updated": 1797978662951,
  "items": [
+  {
+   "t": "Vai Putins karā pret Ukrainu aizsūtījis jau 2,2 miljonus cilvēku?",
+   "d": "Kopējais Krievijas iedzīvotāju skaits, kuri savervēti dienestam Krievijas armijā vai piespiedu kārtā mobilizēti un iesaistīti agresīvajā karā pret Ukrainu, 2026. gada beigās varētu būt sasniedzis 2,2 miljonus cilvēku. Tā var spriest pēc …",
+   "u": "https://www.tvnet.lv/8603644/vai-putins-kara-pret-ukrainu-aizsutijis-jau-2-2-miljonus-cilveku",
+   "src": "TVNET",
+   "at": 1797976920000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Министр сообщения обратился в Генпрокуратуру по поводу обязательств взятыми государством в проекте Rail Baltica",
    "d": "Министр сообщения Кришс Липшанс обратился в Генеральную прокуратуру в связи с обязательствами, взятыми государством в рамках проекта Rail Baltica, сообщает передача Panorāma Латвийского телевидения (LTV).",
@@ -272,21 +282,21 @@
    "by": []
   },
   {
-   "t": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG5UUUg3cHhsTi1OQW1URi1yODNZLTFrRUxNbGpDaEJlQmd1dVZkN0ZGOVF1T0Q0anVmRUw1ZzA0YVhpQnNKMVZVOTVZeFNjbVhjUW9iOUNuU0xmbDEycW8wTlNTNnI3Ymc4WVpYaE8wV2IyaTE5bTlHcVN3QW1WZUxUbjFHendJNmhaSzBwWVl3UW1aVHFLcDJiUlp2NTliaVdwQUNNSURfMnZHTHZj?oc=5",
-   "src": "Reuters",
-   "at": 1797917356000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Krievijas specdienestu savervēti noziedznieki. Jaunas detaļas par uzbrukumu biedrībai \"Tavi draugi\"",
    "d": "",
    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUjRUWmpINlpNN0pfeFRUYUMxZXNQcDBNOHBFVXByUHhXZ3Z3QlhkZWZQWlc4TDc5N1FsNVVhcFo5eW05dlJ2R09QUmlsakNnWGRYZ1Zoc0dCMGo5SDlwOWVOaFdpajYxM1J5TFlsLXhwMEhXVjRweVgteHJQUHFUc1QwbzBodmF6OFZTRUlsX0VTRGxsMDJVMjdqT3hCU2lFa0NMNmpwS3Y3WHVpbl96MlhrTXRGdzA2YjJJQ1h6QWpIWDJH?oc=5",
    "src": "TV3",
    "at": 1797878457000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG5UUUg3cHhsTi1OQW1URi1yODNZLTFrRUxNbGpDaEJlQmd1dVZkN0ZGOVF1T0Q0anVmRUw1ZzA0YVhpQnNKMVZVOTVZeFNjbVhjUW9iOUNuU0xmbDEycW8wTlNTNnI3Ymc4WVpYaE8wV2IyaTE5bTlHcVN3QW1WZUxUbjFHendJNmhaSzBwWVl3UW1aVHFLcDJiUlp2NTliaVdwQUNNSURfMnZHTHZj?oc=5",
+   "src": "Reuters",
+   "at": 1797875700000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -387,16 +397,6 @@
    "u": "https://news.err.ee/1610230570/pilots-of-two-generations-weigh-what-estonia-needs-from-light-fighter-jets",
    "src": "ERR News",
    "at": 1797847080000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Suspected Ukrainian aid warehouse arsonists detained in Latvia, Poland",
-   "d": "Three people were arrested in November in connection with a criminal case investigated by the State Security Service (VDD) concerning the arson attack on the building of the Ukrainian aid&nbsp;association “Tavi draugi”, the VDD reported.",
-   "u": "https://eng.lsm.lv/article/society/crime/21.12.2026-suspected-ukrainian-aid-warehouse-arsonists-detained-in-latvia-poland.a677049/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM English",
-   "at": 1797841560000,
    "urgent": false,
    "conf": 1,
    "by": []
