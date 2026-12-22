@@ -218,6 +218,33 @@ def ntfy(title, message, click=None, priority=4, tags=None):
         print("ntfy failed:", e, file=sys.stderr)
 
 
+def risk_index(status):
+    """0-100, the same formula the apps show: weighted indicator statuses against the maximum."""
+    num = den = 0.0
+    for x in status.get("indicators") or []:
+        try:
+            v, w = int(x.get("status")), float(x.get("weight") or 1)
+        except (TypeError, ValueError):
+            continue
+        if v >= 0:
+            num, den = num + v * w, den + 3 * w
+    return round(num / den * 100) if den else None
+
+
+def update_trend(status):
+    """Keeps one point per assessment in state/trend.json; returns the list."""
+    path = os.path.join(STATE, "trend.json")
+    trend = load(path, [])
+    if not isinstance(trend, list):
+        trend = []
+    at, level = status.get("updated"), status.get("level")
+    if isinstance(at, str) and isinstance(level, int) and 1 <= level <= 5 and all(x.get("at") != at for x in trend):
+        trend.append({"at": at, "level": level, "index": risk_index(status)})
+        trend = sorted(trend, key=lambda x: x.get("at", ""))[-60:]
+        save(path, trend)
+    return trend
+
+
 def main():
     now = int(time.time() * 1000)
     seen_path = os.path.join(STATE, "seen.json")
@@ -231,6 +258,11 @@ def main():
 
     # 1. Assessment level change (status.json is written by the scheduled Claude task)
     status = load(os.path.join(ROOT, "status.json"), {})
+    try:
+        trend = update_trend(status)[-28:]  # about 7 days of assessments, 4 a day
+    except Exception as ex:  # the trend chart must never stop the news check
+        trend = None
+        print("error: trend:", ex, file=sys.stderr)
     level = status.get("level")
     if isinstance(level, int) and 1 <= level <= 5:
         prev = last.get("level")
@@ -380,8 +412,12 @@ def main():
     items = [{k: v for k, v in x.items() if k not in ("sig", "pub")} for x in relevant[:40]]
     news_path = os.path.join(ROOT, "news.json")
     old = load(news_path, {})
-    if items and items != old.get("items"):
-        save(news_path, {"updated": now, "items": items})
+    new_items = bool(items) and items != old.get("items")
+    if trend is None:
+        trend = old.get("trend") or []
+    if new_items or trend != old.get("trend", []):
+        save(news_path, {"updated": now if new_items else old.get("updated", now),
+                         "items": items if new_items else old.get("items", items), "trend": trend})
     save(seen_path, seen[-600:])
     save(last_path, last)
     for e in errors:
