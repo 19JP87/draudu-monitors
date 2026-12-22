@@ -1,6 +1,18 @@
 {
- "updated": 1797923742750,
+ "updated": 1797924582780,
  "items": [
+  {
+   "t": "‘It’s making us laugh’: Russians raise Soviet flag on Lithuania’s border with Kaliningrad",
+   "d": "A Soviet flag appeared on the border with Lithuania in Vyštytis, with the head of the local administration saying local residents raised Ukrainian flags in response.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3148389/it-s-making-us-laugh-russians-raise-soviet-flag-on-lithuania-s-border-with-kaliningrad",
+   "src": "LRT English",
+   "at": 1797923160000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "LSM"
+   ]
+  },
   {
    "t": "Survey: Presidential election, border closure topped Estonians' 2026 concerns",
    "d": "The 2026 presidential election mattered most to Estonians this year, while non-ethnic Estonian residents cited the closure of the Estonian-Russian border, a recent survey found.",
@@ -38,8 +50,9 @@
    "src": "LSM",
    "at": 1797918660000,
    "urgent": false,
-   "conf": 2,
+   "conf": 3,
    "by": [
+    "LRT",
     "Telegram: NEXTA Live"
    ]
   },
@@ -133,16 +146,6 @@
    "by": []
   },
   {
-   "t": "Possessor не будет оспаривать решение Регистра предприятий об увольнении Пукиса из правления LMT",
-   "d": "Оспаривание решения Регистра предприятий не регистрировать освобождение Ингмара Пукиса от должности члена правления ООО Latvijas mobilais telefons (LMT) сейчас неактуально, поскольку LMT и бывшие члены правления компании достигли взаимно…",
-   "u": "https://rus.tvnet.lv/8605651/possessor-ne-budet-osparivat-reshenie-registra-predpriyatiy-ob-uvolnenii-pukisa-iz-pravleniya-lmt",
-   "src": "TVNET RUS",
-   "at": 1797867900000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Baidens un Masks apturēja Ukrainas pretuzbrukumu pie Hersonas, apgalvo Sikorskis",
    "d": "Sabiedrotie nav ļāvuši Ukrainai pilnībā izmantot iespējas uzvarēt Krieviju, intervijā laikrakstam “Gazeta Wyborcza” paziņojis Polijas ārlietu ministrs Radoslavs Sikorskis.",
    "u": "https://www.delfi.lv/46713439/arzemes/120147384/baidens-un-masks-aptureja-ukrainas-pretuzbrukumu-pie-hersonas-apgalvo-sikorskis",
@@ -168,6 +171,16 @@
    "u": "https://meduza.io/en/feature/2026/12/21/ukrainian-strikes-bring-traffic-across-the-crimean-bridge-to-a-complete-halt-with-both-road-and-rail-links-now-out-of-service",
    "src": "Meduza",
    "at": 1797863003000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Polish envoy urges Lithuania to buy more of Polish defence products",
+   "d": "Poland is ready to strengthen defence cooperation with Lithuania, consider various forms of Polish military involvement in bolstering Lithuania’s defences and encourage the Lithuanian military to make greater use of Polish defence indust…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3151336/polish-envoy-urges-lithuania-to-buy-more-of-polish-defence-products",
+   "src": "LRT English",
+   "at": 1797860760000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -371,6 +384,16 @@
    "by": []
   },
   {
+   "t": "Seven of Orlen’s 30 petrol stations in Lithuania resume operations after cyberattack",
+   "d": "Seven of Orlen’s 30 petrol stations in Lithuania resumed operations on Friday morning after a cyberattack on the Polish energy group disrupted fuel distribution, with supplies restarting late on Thursday.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
+   "src": "LRT English",
+   "at": 1797581820000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "Latvia to continue growing military capabilities next year",
    "d": "The National Armed Forces (NBS) are expecting deliveries of several weapon systems next year in accordance with previously concluded contracts.&nbsp; There is no shortage of plans for the State Border Guard (VRS) either – infrastructure …",
    "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-latvia-to-continue-growing-military-capabilities-next-year.a676763/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -391,31 +414,11 @@
    "by": []
   },
   {
-   "t": "ERKKI KOORT ⟩ A destroyed bridge, a sunken warship, and a lost city: why even Moscow's military bloggers no longer believe in victory",
-   "d": "Frustration is deepening in Moscow because the Kremlin has essentially forged the Ukrainian state, trained the Ukrainian army into a formidable force, and seems to be inadvertently doing everything to ensure that Kyiv emerges as a force …",
-   "u": "https://news.postimees.ee/8597341/erkki-koort-a-destroyed-bridge-a-sunken-warship-and-a-lost-city-why-even-moscow-s-military-bloggers-no-longer-believe-in-victory",
-   "src": "Postimees",
-   "at": 1796705795000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "MART KULDKEPP ⟩ The Ghost of the Submarine Orzeł in Estonian Airspace",
-   "d": "On 23 November, the Russian Foreign Ministry summoned Estonia's chargé d'affaires and presented a series of accusations: the Estonian government is allegedly allowing Ukrainian drones to use Estonian territory to attack Russia, Russian s…",
-   "u": "https://news.postimees.ee/8595073/mart-kuldkepp-the-ghost-of-the-submarine-orzel-in-estonian-airspace",
-   "src": "Postimees",
-   "at": 1796306052000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "EDITORIAL ⟩ Estonia's Extraordinary Opportunity in Narva",
-   "d": "The closure of the Estonian-Russian border crossing points in Narva turned into quite a spectacle in foreign media, amplifying primarily the views of those who took the border closure hard. On Tuesday morning, when the cameras and microp…",
-   "u": "https://news.postimees.ee/8594745/editorial-estonia-s-extraordinary-opportunity-in-narva",
-   "src": "Postimees",
-   "at": 1796292000000,
+   "t": "Orlen shuts down its petrol stations in Lithuania following cyberattack in Poland",
+   "d": "Polish energy company Orlen temporarily suspended operations at all 30 of its petrol stations in Lithuania on Thursday following a major cyberattack targeting one of the group’s key companies in Poland.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3147343/orlen-shuts-down-its-petrol-stations-in-lithuania-following-cyberattack-in-poland",
+   "src": "LRT English",
+   "at": 1797514320000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -464,6 +467,11 @@
   },
   {
    "at": "2026-12-22T01:27:00Z",
+   "level": 2,
+   "index": 33
+  },
+  {
+   "at": "2026-12-22T07:27:00Z",
    "level": 2,
    "index": 33
   }
