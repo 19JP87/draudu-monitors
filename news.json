@@ -1,5 +1,5 @@
 {
- "updated": 1797903071929,
+ "updated": 1797903942628,
  "items": [
   {
    "t": "Rumānija sākusi notriekt tās gaisa telpā ielidojošos Krievijas dronus",
@@ -160,6 +160,16 @@
    "by": []
   },
   {
+   "t": "Polish envoy urges Lithuania to buy more of Polish defence products",
+   "d": "Poland is ready to strengthen defence cooperation with Lithuania, consider various forms of Polish military involvement in bolstering Lithuania’s defences and encourage the Lithuanian military to make greater use of Polish defence indust…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3151336/polish-envoy-urges-lithuania-to-buy-more-of-polish-defence-products",
+   "src": "LRT English",
+   "at": 1797860760000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "Pastiprinot pretgaisa aizsardzību, pie Sanktpēterburgas uzbūvēts moderns radars",
    "d": "Krievija Ļeņingradas apgabalā netālu no Sanktpēterburgas uzbūvējusi modernu radaru \"Holm\", lai pastiprinātu reģiona pretgaisa aizsardzību, vēsta Ukrainas militāro ziņu un analītikas vietne \"Militarnyi\".",
    "u": "https://www.delfi.lv/46713439/arzemes/120147349/pastiprinot-pretgaisa-aizsardzibu-pie-sanktpeterburgas-uzbuvets-moderns-radars",
@@ -192,16 +202,6 @@
    ]
   },
   {
-   "t": "Expert: Europe must react to Russian hybrid attacks lest they continue",
-   "d": "Security expert Rainer Saks told ERR that Europe must act quickly to respond to Russia's hybrid attacks against NATO countries, otherwise the attacks will continue.",
-   "u": "https://news.err.ee/1610230615/expert-europe-must-react-to-russian-hybrid-attacks-lest-they-continue",
-   "src": "ERR News",
-   "at": 1797853920000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "«Svētki būtībā ir emocijas.» Kā šajā laikā iztikt bez stresa un vai tas vispār ir iespējams?",
    "d": "Stress ir neatņemama dzīves daļa, bet varam iemācīties to vadīt. Neliela stresa deva, piemēram, gatavojoties svētku kņadai, var mūs mobilizēt, taču pārlieku liels iespringums vairs neļaus atpūsties. Tāpēc svarīgi atrast sev piemērotāko s…",
    "u": "https://www.lsm.lv/raksts/dzive-stils/ikdienai/21.12.2026-svetki-butiba-ir-emocijas-ka-saja-laika-iztikt-bez-stresa-un-vai-tas-vispar-ir-iespejams.a676808/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -232,31 +232,11 @@
    "by": []
   },
   {
-   "t": "NATO aircrews plan Christmas week flights in Estonia, risking sonic booms",
-   "d": "NATO air defense aircraft stationed in the Baltic states will conduct low-level and supersonic training flights in Estonian airspace starting today, December 21.",
-   "u": "https://news.err.ee/1610230747/nato-aircrews-plan-christmas-week-flights-in-estonia-risking-sonic-booms",
-   "src": "ERR News",
-   "at": 1797850140000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Uzbrukums Krimas tiltam: Krasnodaras novadā otro diennakti stāv vilcieni",
    "d": "Krievijas Krasnodaras novadā jau otro diennakti stāv vilcieni, kas devās uz okupēto Krimas pussalu, taču dzelzceļa satiksme pār Krimas tiltu ir apturēta pēc nesenajiem Ukrainas uzbrukumiem, pirmdien televīzijas kanāla \"Kyiv 24\" ēterā paz…",
    "u": "https://www.delfi.lv/46713439/arzemes/120147325/uzbrukums-krimas-tiltam-krasnodaras-novada-otro-diennakti-stav-vilcieni",
    "src": "Delfi",
    "at": 1797849850000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Pilots of two generations weigh what Estonia needs from light fighter jets",
-   "d": "Estonia plans to buy six light fighter jets, primarily to counter drones, raising questions over training, basing and weapons systems for its developing air force.",
-   "u": "https://news.err.ee/1610230570/pilots-of-two-generations-weigh-what-estonia-needs-from-light-fighter-jets",
-   "src": "ERR News",
-   "at": 1797847080000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -311,26 +291,6 @@
    ]
   },
   {
-   "t": "Defense minister: No immediate threat at border, but long-term risk grows",
-   "d": "There is no pressing military threat on the eastern border, though Russia is growing more aggressive in the longer term, Defense Minister Martin Herem said.",
-   "u": "https://news.err.ee/1610230474/defense-minister-no-immediate-threat-at-border-but-long-term-risk-grows",
-   "src": "ERR News",
-   "at": 1797837360000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Narva businesses skeptical government aid measures will offset border closure",
-   "d": "Narva's tourism businesses are highly skeptical of the government's measures to mitigate the impact of the border closure. It remains unclear when and how the support will reach the city and why tourism marketing is preferable to direct …",
-   "u": "https://news.err.ee/1610230022/narva-businesses-skeptical-government-aid-measures-will-offset-border-closure",
-   "src": "ERR News",
-   "at": 1797752700000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad",
    "d": "NATO could deploy up to 300,000 troops near Russia’s western borders within a month, Valery Gerasimov, the chief of Russia’s General Staff, said at a briefing for foreign military attachés.",
    "u": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad",
@@ -341,41 +301,21 @@
    "by": []
   },
   {
-   "t": "EDF intel chief: Russia waging an information war in the Baltic",
-   "d": "Russia continues to launch large-scale attacks on Ukraine's energy infrastructure and wage an active information war in the Baltic Sea region, Col. Ants Kiviselg, head of the EDF Intelligence Center, said.",
-   "u": "https://news.err.ee/1610228815/edf-intel-chief-russia-waging-an-information-war-in-the-baltic",
-   "src": "ERR News",
-   "at": 1797605880000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Gallery: Estonia finishes eastern border construction",
-   "d": "Estonia's eastern border construction project, which lasted more than a decade, has been completed, with all planned work along the land border and Narva River finished. The reconstruction of the Luhamaa border guard station also include…",
-   "u": "https://news.err.ee/1610229013/gallery-estonia-finishes-eastern-border-construction",
-   "src": "ERR News",
-   "at": 1797604920000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Estonia to build €1.7 million electronic warfare center at Kiltsi airfield",
-   "d": "The Ministry of Defense is setting up a controlled electronic warfare and drone testing center at Kiltsi airfield near Haapsalu, due to open in 2029.",
-   "u": "https://news.err.ee/1610228773/estonia-to-build-1-7-million-electronic-warfare-center-at-kiltsi-airfield",
-   "src": "ERR News",
-   "at": 1797603120000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "'Safe place' signs available for public buildings in Latvia",
    "d": "To ensure that, in the event of an air raid, everyone can quickly recognise and find a place of refuge, the State Fire and Rescue Service (VUGD) has developed newly designed safe-place signs and standardised directions to them, as well a…",
    "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-safe-place-signs-available-for-public-buildings-in-latvia.a676805/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM English",
    "at": 1797588018000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Seven of Orlen’s 30 petrol stations in Lithuania resume operations after cyberattack",
+   "d": "Seven of Orlen’s 30 petrol stations in Lithuania resumed operations on Friday morning after a cyberattack on the Polish energy group disrupted fuel distribution, with supplies restarting late on Thursday.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
+   "src": "LRT English",
+   "at": 1797581820000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -401,21 +341,81 @@
    "by": []
   },
   {
-   "t": "ERKKI KOORT ⟩ A destroyed bridge, a sunken warship, and a lost city: why even Moscow's military bloggers no longer believe in victory",
-   "d": "Frustration is deepening in Moscow because the Kremlin has essentially forged the Ukrainian state, trained the Ukrainian army into a formidable force, and seems to be inadvertently doing everything to ensure that Kyiv emerges as a force …",
-   "u": "https://news.postimees.ee/8597341/erkki-koort-a-destroyed-bridge-a-sunken-warship-and-a-lost-city-why-even-moscow-s-military-bloggers-no-longer-believe-in-victory",
-   "src": "Postimees",
-   "at": 1796705795000,
+   "t": "Orlen shuts down its petrol stations in Lithuania following cyberattack in Poland",
+   "d": "Polish energy company Orlen temporarily suspended operations at all 30 of its petrol stations in Lithuania on Thursday following a major cyberattack targeting one of the group’s key companies in Poland.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3147343/orlen-shuts-down-its-petrol-stations-in-lithuania-following-cyberattack-in-poland",
+   "src": "LRT English",
+   "at": 1797514320000,
    "urgent": false,
    "conf": 1,
    "by": []
   },
   {
-   "t": "MART KULDKEPP ⟩ The Ghost of the Submarine Orzeł in Estonian Airspace",
-   "d": "On 23 November, the Russian Foreign Ministry summoned Estonia's chargé d'affaires and presented a series of accusations: the Estonian government is allegedly allowing Ukrainian drones to use Estonian territory to attack Russia, Russian s…",
-   "u": "https://news.postimees.ee/8595073/mart-kuldkepp-the-ghost-of-the-submarine-orzel-in-estonian-airspace",
-   "src": "Postimees",
-   "at": 1796306052000,
+   "t": "Lithuania’s PM says Russia may move some forces from Africa to Kaliningrad",
+   "d": "Lithuanian Prime Minister Mindaugas Sinkevičius says Russia may transfer some military capabilities from Africa to its Kaliningrad exclave, but he does not expect the move to involve significant numbers of troops or equipment.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3147264/lithuania-s-pm-says-russia-may-move-some-forces-from-africa-to-kaliningrad",
+   "src": "LRT English",
+   "at": 1797508440000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuania’s security chief warns of growing recruitment for sabotage through Telegram",
+   "d": "People in Lithuania are increasingly being recruited through social networks, particularly the Telegram messaging platform, to carry out activities on behalf of hostile intelligence services, State Security Department Director Remigijus …",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3146367/lithuania-s-security-chief-warns-of-growing-recruitment-for-sabotage-through-telegram",
+   "src": "LRT English",
+   "at": 1797434640000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuanian military says Russian troop buildup in Kaliningrad unlikely soon",
+   "d": "There are no 40,000 Russian troops stationed in the Kaliningrad region, and such a deployment is unlikely in the near future because of Russia’s war against Ukraine, the Lithuanian military said Monday.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3145217/lithuanian-military-says-russian-troop-buildup-in-kaliningrad-unlikely-soon",
+   "src": "LRT English",
+   "at": 1797332820000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "EU Commissioner Kubilius: No evidence Putin plans to attack neighbours",
+   "d": "Russia has the military capability to launch aggression against neighbouring countries, but there is no evidence that President Vladimir Putin has made a political decision to do so, European Commissioner for Defence and Space Andrius Ku…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3145083/eu-commissioner-kubilius-no-evidence-putin-plans-to-attack-neighbours",
+   "src": "LRT English",
+   "at": 1797319860000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Police detain suspect in racist attack on 11-year-old girl aboard Vilnius trolleybus",
+   "d": "Lithuanian police have detained one man suspected of racially abusing an 11-year-old girl aboard a trolleybus in Vilnius last week, while the search for a second suspect is continuing, police said.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3144213/police-detain-suspect-in-racist-attack-on-11-year-old-girl-aboard-vilnius-trolleybus",
+   "src": "LRT English",
+   "at": 1797245700000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuania rejects Kyiv’s claim of planned Russian troop buildup in Kaliningrad",
+   "d": "Lithuania has no intelligence indicating that Russia plans to deploy more than 40,000 additional troops to its Kaliningrad exclave in the near future, President Gitanas Nausėda’s chief national security adviser Deividas Matulionis said M…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3144204/lithuania-rejects-kyiv-s-claim-of-planned-russian-troop-buildup-in-kaliningrad",
+   "src": "LRT English",
+   "at": 1797243840000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuanian PM questions rush to buy Palantir military AI system",
+   "d": "Lithuanian Prime Minister Mindaugas Sinkevičius has questioned the need to rush into acquiring an artificial intelligence system developed by US company Palantir for the military, arguing that increased competition could eventually bring…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3144144/lithuanian-pm-questions-rush-to-buy-palantir-military-ai-system",
+   "src": "LRT English",
+   "at": 1797238320000,
    "urgent": false,
    "conf": 1,
    "by": []
