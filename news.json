@@ -1,6 +1,26 @@
 {
- "updated": 1797941742827,
+ "updated": 1797942658595,
  "items": [
+  {
+   "t": "Is Russia losing soldiers faster than it can replace them? Meduza investigates the toll of serious injuries on the Russian army.",
+   "d": "A recent investigation by Meduza and Mediazona found that by September 2026, Russia’s military had lost at least 720,000 people killed. Over the past two and a half years, those killed have typically first been listed as “missing.” Many …",
+   "u": "https://meduza.io/en/feature/2026/12/22/is-russia-losing-soldiers-faster-than-it-can-replace-them-meduza-investigates-the-toll-of-serious-injuries-on-the-russian-army",
+   "src": "Meduza",
+   "at": 1797942516000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Estonian police warn of troubling trends in youth violence",
+   "d": "Police in Estonia are warning of a disturbing fascination with violence among kids and teens, including cases of planned attacks fueled by extremist online communities.",
+   "u": "https://news.err.ee/1610231353/estonian-police-warn-of-troubling-trends-in-youth-violence",
+   "src": "ERR News",
+   "at": 1797941760000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Valdība pagarina pastiprinātās robežapsardzības režīmu Baltkrievijas pierobežā",
    "d": "Valdība otrdien pagarināja pastiprinātās robežapsardzības režīmu Ludzas, Krāslavas, Augšdaugavas, Rēzeknes novados un Daugavpilī. Režīms pagarināts līdz 2027. gada 30. jūnijam.",
@@ -15,7 +35,7 @@
   },
   {
    "t": "Baltkrievijas pierobežā pagarinās pastiprinātu robežapsardzības režīmu",
-   "d": "Ludzas, Krāslavas, Augšdaugavas, Rēzeknes novados un Daugavpilī līdz nākamā gada 30. jūnijam pagarinās&nbsp;pastiprinātās robežapsardzības režīmu, otrdien lēma valdība.",
+   "d": "Ludzas, Krāslavas, Augšdaugavas, Rēzeknes novadā un Daugavpilī līdz nākamā gada 30. jūnijam pagarinās&nbsp;pastiprinātās robežapsardzības režīmu, otrdien lēma valdība.&nbsp;",
    "u": "https://www.lsm.lv/raksts/zinas/latvija/22.12.2026-baltkrievijas-pierobeza-pagarinas-pastiprinatu-robezapsardzibas-rezimu.a677243/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM",
    "at": 1797939300000,
@@ -389,26 +409,6 @@
    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQkZFdGxkblpSMTdhbnd2QVk4bWF1Z2p6TGRFbzgzOHhCSmltbWFLb2luQlcxUmJPWGFtcU9HRG1rYTZaUmlITUhwY091UUJxUFJSWFk0bGQxVWpaWFBZNmlEZzJBU2FEYWxKekVRSDFyXzVPME85YTV3cXpOMFhWN2R5T0U2UlNMNlMwdkRSNXlKdWM2X3c4VzZsOV9iRkZ6eWlVMVI3VDAyVS1CRl95Y29JNkFISW9XM2JfSVFn?oc=5",
    "src": "TV3",
    "at": 1797840732000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Defense minister: No immediate threat at border, but long-term risk grows",
-   "d": "There is no pressing military threat on the eastern border, though Russia is growing more aggressive in the longer term, Defense Minister Martin Herem said.",
-   "u": "https://news.err.ee/1610230474/defense-minister-no-immediate-threat-at-border-but-long-term-risk-grows",
-   "src": "ERR News",
-   "at": 1797837360000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Narva businesses skeptical government aid measures will offset border closure",
-   "d": "Narva's tourism businesses are highly skeptical of the government's measures to mitigate the impact of the border closure. It remains unclear when and how the support will reach the city and why tourism marketing is preferable to direct …",
-   "u": "https://news.err.ee/1610230022/narva-businesses-skeptical-government-aid-measures-will-offset-border-closure",
-   "src": "ERR News",
-   "at": 1797752700000,
    "urgent": false,
    "conf": 1,
    "by": []
