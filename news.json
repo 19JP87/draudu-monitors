@@ -1,5 +1,5 @@
 {
- "updated": 1797934554943,
+ "updated": 1797935459558,
  "items": [
   {
    "t": "Estonian MEP: Russia boiling the European frog",
@@ -57,16 +57,6 @@
    "u": "https://rus.tvnet.lv/8605862/molodezhnaya-sbornaya-latvii-po-hokkeyu-ustupila-ssha-v-tovarishcheskom-matche",
    "src": "TVNET RUS",
    "at": 1797926291000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "“Zemnieku saeima”: atgriešanās pie 21% PVN augļiem, ogām un dārzeņiem draud iedzīt nozari atpakaļ ēnu ekonomikā",
-   "d": "Iespējamā 21% pievienotās vērtības nodokļa (PVN) likmes atjaunošana Latvijai raksturīgajiem augļiem, ogām un dārzeņiem ir kategoriski nepieņemama, uzsver biedrība “Zemnieku saeima”. Šāds solis nozīmētu ne tikai pārtikas sadārdzināšanos L…",
-   "u": "https://www.tvnet.lv/8605858/zemnieku-saeima-atgriesanas-pie-21-pvn-augliem-ogam-un-darzeniem-draud-iedzit-nozari-atpakal-enu-ekonomika",
-   "src": "TVNET",
-   "at": 1797924768000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -407,6 +397,16 @@
    "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-latvia-to-continue-growing-military-capabilities-next-year.a676763/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM English",
    "at": 1797575733000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "No plans to extend Operation Werewolf in Latvia",
+   "d": "It has been a tense year for border guards on the Latvian-Belarusian border, but a relative calm has now set in. In recent weeks, incidents of people crossing the border illegally have been rare. The Chief of the State Border Guard, Gene…",
+   "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-no-plans-to-extend-operation-werewolf-in-latvia.a676754/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM English",
+   "at": 1797573840000,
    "urgent": false,
    "conf": 1,
    "by": []
