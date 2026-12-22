@@ -1,6 +1,16 @@
 {
- "updated": 1797936344302,
+ "updated": 1797936602029,
  "items": [
+  {
+   "t": "19,000 people left without power and heating in Russian Arctic city amid −25°C temperatures. Authorities declare state of emergency.",
+   "d": "Authorities declared a local-level state of emergency in the Arctic city of Dudinka, Krasnoyarsk Krai, after a utility failure, the region’s prosecutor’s office said.",
+   "u": "https://meduza.io/en/news/2026/12/22/19-000-people-left-without-power-and-heating-in-russian-arctic-city-amid-25-c-temperatures-authorities-declare-state-of-emergency",
+   "src": "Meduza",
+   "at": 1797936311000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "LSM skaidro: Kas zināms par Trampa plāniem attiecībā uz Kubu un kāpēc šī sala ir svarīga ASV?",
    "d": "ASV, iespējams, plāno militāru operāciju Kubā, ziņo vairāki ārvalstu mediji. Tās plānošanā jau iesaistījušās vairākas augstas amerikāņu amatpersonas un šī operācija lielā mērā balstītos uz speciālo operāciju spēku izmantošanu. LSM.lv ska…",
@@ -92,18 +102,6 @@
    "by": []
   },
   {
-   "t": "‘It’s making us laugh’: Russians raise Soviet flag on Lithuania’s border with Kaliningrad",
-   "d": "A Soviet flag appeared on the border with Lithuania in Vyštytis, with the head of the local administration saying local residents raised Ukrainian flags in response.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3148389/it-s-making-us-laugh-russians-raise-soviet-flag-on-lithuania-s-border-with-kaliningrad",
-   "src": "LRT English",
-   "at": 1797923160000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "LSM"
-   ]
-  },
-  {
    "t": "Survey: Presidential election, border closure topped Estonians' 2026 concerns",
    "d": "The 2026 presidential election mattered most to Estonians this year, while non-ethnic Estonian residents cited the closure of the Estonian-Russian border, a recent survey found.",
    "u": "https://news.err.ee/1610231329/survey-presidential-election-border-closure-topped-estonians-2026-concerns",
@@ -140,10 +138,8 @@
    "src": "LSM",
    "at": 1797918660000,
    "urgent": false,
-   "conf": 2,
-   "by": [
-    "LRT"
-   ]
+   "conf": 1,
+   "by": []
   },
   {
    "t": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
@@ -213,16 +209,6 @@
    "u": "https://meduza.io/en/feature/2026/12/21/ukrainian-strikes-bring-traffic-across-the-crimean-bridge-to-a-complete-halt-with-both-road-and-rail-links-now-out-of-service",
    "src": "Meduza",
    "at": 1797863003000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Polish envoy urges Lithuania to buy more of Polish defence products",
-   "d": "Poland is ready to strengthen defence cooperation with Lithuania, consider various forms of Polish military involvement in bolstering Lithuania’s defences and encourage the Lithuanian military to make greater use of Polish defence indust…",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3151336/polish-envoy-urges-lithuania-to-buy-more-of-polish-defence-products",
-   "src": "LRT English",
-   "at": 1797860760000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -402,11 +388,21 @@
    "by": []
   },
   {
-   "t": "Seven of Orlen’s 30 petrol stations in Lithuania resume operations after cyberattack",
-   "d": "Seven of Orlen’s 30 petrol stations in Lithuania resumed operations on Friday morning after a cyberattack on the Polish energy group disrupted fuel distribution, with supplies restarting late on Thursday.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
-   "src": "LRT English",
-   "at": 1797581820000,
+   "t": "Latvia to continue growing military capabilities next year",
+   "d": "The National Armed Forces (NBS) are expecting deliveries of several weapon systems next year in accordance with previously concluded contracts.&nbsp; There is no shortage of plans for the State Border Guard (VRS) either – infrastructure …",
+   "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-latvia-to-continue-growing-military-capabilities-next-year.a676763/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM English",
+   "at": 1797575733000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "No plans to extend Operation Werewolf in Latvia",
+   "d": "It has been a tense year for border guards on the Latvian-Belarusian border, but a relative calm has now set in. In recent weeks, incidents of people crossing the border illegally have been rare. The Chief of the State Border Guard, Gene…",
+   "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-no-plans-to-extend-operation-werewolf-in-latvia.a676754/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM English",
+   "at": 1797573840000,
    "urgent": false,
    "conf": 1,
    "by": []
