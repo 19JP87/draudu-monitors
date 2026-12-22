@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "apk": "https://raw.githubusercontent.com/19JP87/draudu-monitors/main/android/Draudu-monitors.apk",
-  "sha256": "e0a0f5e24bc6e940235efa50a31c1b06229afa86d13d235c92ca6d6d2c50701e",
-  "notes": "Zemāko līmeņu pasākumi atveramā blokā."
+  "sha256": "150fc388b4fb2f6379a2cd810d68a711e215b01242b3df05cae3b44ef59d10e6",
+  "notes": "Izcelts virsraksts 'Zemessargiem'."
 }
