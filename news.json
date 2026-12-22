@@ -1,26 +1,6 @@
 {
- "updated": 1797916543951,
+ "updated": 1797917471574,
  "items": [
-  {
-   "t": "Rumānija sākusi notriekt tās gaisa telpā ielidojošos Krievijas dronus",
-   "d": "Rumānija šogad sākusi notriekt Krievijas bezpilota lidaparātus, kas ielido tās gaisa telpā, un jau ir notriekusi vismaz septiņus dronus, atklāja ziņu aģentūras \"Reuters\" avots Rumānijas valdībā.",
-   "u": "https://www.tvnet.lv/8605757/rumanija-sakusi-notriekt-tas-gaisa-telpa-ielidojosos-krievijas-dronus",
-   "src": "TVNET",
-   "at": 1797885362000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Krievija decembrī būtiski palielinājusi militāros lidojumus uz Kēnigsbergu",
-   "d": "Decembrī strauji pieauga militārā gaisa satiksme starp Krieviju un tās Kēnigsbergas (Karaļauču) eksklāvu, liecina lidojumu dati, kurus analizējusi ziņu aģentūra AFP.",
-   "u": "https://www.tvnet.lv/8605734/krievija-decembri-butiski-palielinajusi-militaros-lidojumus-uz-kenigsbergu",
-   "src": "TVNET",
-   "at": 1797881790000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
   {
    "t": "Задержанный по делу о поджоге здания Tavi draugi итальянец также связан с планами диверсии в Гданьске",
    "d": "Гражданин Италии, арестованный в Латвии по делу о поджоге здания общества Tavi draugi, возможно, также косвенно координировал подготовку потенциальной диверсии против объекта в Гданьске.",
@@ -33,16 +13,6 @@
     "LSM",
     "Delfi"
    ]
-  },
-  {
-   "t": "Krievijas specdienestu savervēti noziedznieki. Jaunas detaļas par uzbrukumu biedrībai \"Tavi draugi\"",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUjRUWmpINlpNN0pfeFRUYUMxZXNQcDBNOHBFVXByUHhXZ3Z3QlhkZWZQWlc4TDc5N1FsNVVhcFo5eW05dlJ2R09QUmlsakNnWGRYZ1Zoc0dCMGo5SDlwOWVOaFdpajYxM1J5TFlsLXhwMEhXVjRweVgteHJQUHFUc1QwbzBodmF6OFZTRUlsX0VTRGxsMDJVMjdqT3hCU2lFa0NMNmpwS3Y3WHVpbl96MlhrTXRGdzA2YjJJQ1h6QWpIWDJH?oc=5",
-   "src": "TV3",
-   "at": 1797878457000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
   },
   {
    "t": "⚡️ Польша готовится заминировать границу с Калининградской областью И это — далеко не единственная преграда, с которой столкнётся российская бронетехника в с…",
@@ -135,16 +105,6 @@
    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUmxLbHdJQzkxMERzbmFZbDd6THdwc09JREo1V3hvM0ZoN3BvbWxFYkdydkpmeGxiT2JoMUZhTkpyTmE1bERjVWFZa1NhZkRWN3E3WjNjUkR1YnZNajdveU5URVNFdEljLXlraVlaVlhzcXlhYVYwZmRCM1k5RnpLY2UtdXFUUERtUGYxcVFScXZ6S2hGNGxsblc0MDZIa0dKVDdQNTZ5NENidVp1U0R5UGFRRy05UWNNbGhR?oc=5",
    "src": "Reuters",
    "at": 1797864396000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "⚡️ Польша готова отправить своих военных в Литву Военное присутствие в соседней стране может быть разным — от участия польских военнослужащих в учениях до по…",
-   "d": "",
-   "u": "https://t.me/nexta_live/128500",
-   "src": "Telegram: NEXTA Live (nepārbaudīts)",
-   "at": 1797863221000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -298,16 +258,6 @@
    ]
   },
   {
-   "t": "Krievija apgalvo, ka Ukraina esot pirmo reizi uzbrukusi Maskavai ar ballistiskajām raķetēm",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQkZFdGxkblpSMTdhbnd2QVk4bWF1Z2p6TGRFbzgzOHhCSmltbWFLb2luQlcxUmJPWGFtcU9HRG1rYTZaUmlITUhwY091UUJxUFJSWFk0bGQxVWpaWFBZNmlEZzJBU2FEYWxKekVRSDFyXzVPME85YTV3cXpOMFhWN2R5T0U2UlNMNlMwdkRSNXlKdWM2X3c4VzZsOV9iRkZ6eWlVMVI3VDAyVS1CRl95Y29JNkFISW9XM2JfSVFn?oc=5",
-   "src": "TV3",
-   "at": 1797840732000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Defense minister: No immediate threat at border, but long-term risk grows",
    "d": "There is no pressing military threat on the eastern border, though Russia is growing more aggressive in the longer term, Defense Minister Martin Herem said.",
    "u": "https://news.err.ee/1610230474/defense-minister-no-immediate-threat-at-border-but-long-term-risk-grows",
@@ -413,6 +363,56 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3147343/orlen-shuts-down-its-petrol-stations-in-lithuania-following-cyberattack-in-poland",
    "src": "LRT English",
    "at": 1797514320000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuania’s PM says Russia may move some forces from Africa to Kaliningrad",
+   "d": "Lithuanian Prime Minister Mindaugas Sinkevičius says Russia may transfer some military capabilities from Africa to its Kaliningrad exclave, but he does not expect the move to involve significant numbers of troops or equipment.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3147264/lithuania-s-pm-says-russia-may-move-some-forces-from-africa-to-kaliningrad",
+   "src": "LRT English",
+   "at": 1797508440000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuania’s security chief warns of growing recruitment for sabotage through Telegram",
+   "d": "People in Lithuania are increasingly being recruited through social networks, particularly the Telegram messaging platform, to carry out activities on behalf of hostile intelligence services, State Security Department Director Remigijus …",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3146367/lithuania-s-security-chief-warns-of-growing-recruitment-for-sabotage-through-telegram",
+   "src": "LRT English",
+   "at": 1797434640000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuanian military says Russian troop buildup in Kaliningrad unlikely soon",
+   "d": "There are no 40,000 Russian troops stationed in the Kaliningrad region, and such a deployment is unlikely in the near future because of Russia’s war against Ukraine, the Lithuanian military said Monday.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3145217/lithuanian-military-says-russian-troop-buildup-in-kaliningrad-unlikely-soon",
+   "src": "LRT English",
+   "at": 1797332820000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "EU Commissioner Kubilius: No evidence Putin plans to attack neighbours",
+   "d": "Russia has the military capability to launch aggression against neighbouring countries, but there is no evidence that President Vladimir Putin has made a political decision to do so, European Commissioner for Defence and Space Andrius Ku…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3145083/eu-commissioner-kubilius-no-evidence-putin-plans-to-attack-neighbours",
+   "src": "LRT English",
+   "at": 1797319860000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Police detain suspect in racist attack on 11-year-old girl aboard Vilnius trolleybus",
+   "d": "Lithuanian police have detained one man suspected of racially abusing an 11-year-old girl aboard a trolleybus in Vilnius last week, while the search for a second suspect is continuing, police said.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3144213/police-detain-suspect-in-racist-attack-on-11-year-old-girl-aboard-vilnius-trolleybus",
+   "src": "LRT English",
+   "at": 1797245700000,
    "urgent": false,
    "conf": 1,
    "by": []
