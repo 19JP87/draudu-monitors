@@ -1,12 +1,22 @@
 {
- "updated": 1797925544723,
+ "updated": 1797926472573,
  "items": [
+  {
+   "t": "“Zemnieku saeima”: atgriešanās pie 21% PVN augļiem, ogām un dārzeņiem draud iedzīt nozari atpakaļ ēnu ekonomikā",
+   "d": "Iespējamā 21% pievienotās vērtības nodokļa (PVN) likmes atjaunošana Latvijai raksturīgajiem augļiem, ogām un dārzeņiem ir kategoriski nepieņemama, uzsver biedrība “Zemnieku saeima”. Šāds solis nozīmētu ne tikai pārtikas sadārdzināšanos L…",
+   "u": "https://www.tvnet.lv/8605858/zemnieku-saeima-atgriesanas-pie-21-pvn-augliem-ogam-un-darzeniem-draud-iedzit-nozari-atpakal-enu-ekonomika",
+   "src": "TVNET",
+   "at": 1797924768000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Karš Ukrainā fotogrāfu acīm. 2026. gada 21. decembris",
    "d": "Krievijas iebrukumu Ukrainā iemūžina starptautisko ziņu aģentūru fotogrāfi. 2026. gada 21. decembra fotogrāfijas.&nbsp;",
    "u": "https://www.lsm.lv/raksts/zinas/arzemes/22.12.2026-kars-ukraina-fotografu-acim-2026-gada-21-decembris.a677213/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM",
-   "at": 1797924772000,
+   "at": 1797924720000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -45,7 +55,7 @@
   },
   {
    "t": "Из-за аварии на Лиепайском шоссе между Блидене и Какениеки ограничено движение",
-   "d": "Из-за дорожно-транспортного происшествия во вторник утром ограничено движение на Лиепайском шоссе между Блидене и Какениеки, сообщает Latvijas valsts ceļi со ссылкой на Государственную полицию.",
+   "d": "Из-за дорожно-транспортного происшествия во вторник утром ограничено движение на Лиепайском шоссе между Блидене и Какениеки, сообщает предприятие Latvijas Valsts ceļi со ссылкой на Государственную полицию.",
    "u": "https://rus.tvnet.lv/8605834/iz-za-avarii-na-liepayskom-shosse-mezhdu-blidene-i-kakenieki-ogranicheno-dvizhenie",
    "src": "TVNET RUS",
    "at": 1797921972000,
@@ -409,16 +419,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
    "src": "LRT English",
    "at": 1797581820000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Latvia to continue growing military capabilities next year",
-   "d": "The National Armed Forces (NBS) are expecting deliveries of several weapon systems next year in accordance with previously concluded contracts.&nbsp; There is no shortage of plans for the State Border Guard (VRS) either – infrastructure …",
-   "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-latvia-to-continue-growing-military-capabilities-next-year.a676763/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM English",
-   "at": 1797575733000,
    "urgent": false,
    "conf": 1,
    "by": []
