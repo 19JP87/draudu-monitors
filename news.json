@@ -1,6 +1,16 @@
 {
- "updated": 1797967818341,
+ "updated": 1797968744177,
  "items": [
+  {
+   "t": "Министр сообщения обратился в Генпрокуратуру по поводу обязательств взятыми государством в проекте Rail Baltica",
+   "d": "Министр сообщения Кришс Липшанс обратился в Генеральную прокуратуру в связи с обязательствами, взятыми государством в рамках проекта Rail Baltica, сообщает передача Panorāma Латвийского телевидения (LTV).",
+   "u": "https://rus.tvnet.lv/8606405/ministr-soobshcheniya-obratilsya-v-genprokuraturu-po-povodu-obyazatelstv-vzyatymi-gosudarstvom-v-proekte-rail-baltica",
+   "src": "TVNET RUS",
+   "at": 1797967306000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Ludzas novada pierobeža klientu trūkuma dēļ paliek bez degvielas uzpildes stacijas; uz tuvāko jāmēro 30 kilometri",
    "d": "Mazāk klientu, augstākas cenas un vēl mazāk klientu – šis apburtais loks licis slēgt vienīgo degvielas uzpildes staciju (DUS) Ludzas novada pierobežā. Zilupes, Pasienes, Zaļesjes un citu apkārtējo ciematu iedzīvotāji turpmāk pēc benzīna …",
@@ -389,16 +399,6 @@
    "u": "https://meduza.io/en/news/2026/12/21/thousands-left-without-heating-in-russia-s-far-east-amid-freezing-temperatures-in-one-city-a-detention-center-has-gone-three-days-without-heat-in-30-c-weather",
    "src": "Meduza",
    "at": 1797851148000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "NATO aircrews plan Christmas week flights in Estonia, risking sonic booms",
-   "d": "NATO air defense aircraft stationed in the Baltic states will conduct low-level and supersonic training flights in Estonian airspace starting today, December 21.",
-   "u": "https://news.err.ee/1610230747/nato-aircrews-plan-christmas-week-flights-in-estonia-risking-sonic-booms",
-   "src": "ERR News",
-   "at": 1797850140000,
    "urgent": false,
    "conf": 1,
    "by": []
