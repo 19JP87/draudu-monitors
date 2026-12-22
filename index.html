@@ -224,6 +224,7 @@ details.low[open] summary::after{transform:rotate(-135deg);margin-top:4px}
 <div class="th"><h1>Ziņas</h1><span class="lvchip"></span></div>
 <section id="news" class="band">
  <p class="sm mute" style="margin:0 0 12px">Drošības ziņas no Baltijas, Ziemeļvalstu un starptautiskiem medijiem (arī Reuters) un Telegram, atlasītas pēc atslēgvārdiem. Par sarkanajām paziņo uzreiz, norādot, cik avotu to apstiprina.</p>
+ <details class="low" id="sent" style="display:none;margin:0 0 14px"><summary><span>Nosūtītie brīdinājumi<small id="sentcnt"></small></span></summary><div id="sentlist" style="padding:12px 12px 4px"></div></details>
  <div id="newslist"><p class="mute">Ielādē ziņas…</p></div>
  <button class="btn2" id="newsmore" style="display:none">Rādīt vairāk</button>
 </section>
@@ -334,14 +335,14 @@ const CHECK=[
 ];
 const SN=[{n:'Mierīgs',c:'var(--l1)'},{n:'Vērojams',c:'var(--l2)'},{n:'Paaugstināts',c:'var(--l3)'},{n:'Kritisks',c:'var(--l4)'}];
 const LS={get:k=>{try{return localStorage.getItem('dm-'+k)||''}catch(e){return ''}},set:(k,v)=>{try{localStorage.setItem('dm-'+k,v)}catch(e){}}};
-const store={status:LS.get('status'),news:LS.get('news')||'[]',trend:LS.get('trend')||'[]',info:{},alerts:(()=>{try{return JSON.parse(LS.get('alerts')||'[]')}catch(e){return []}})()};
-const A={getStatus:()=>store.status||'{}',getNews:()=>store.news,getTrend:()=>store.trend,getInfo:()=>JSON.stringify(store.info),getPref:LS.get,setPref:LS.set,
+const store={status:LS.get('status'),news:LS.get('news')||'[]',trend:LS.get('trend')||'[]',sent:LS.get('sent')||'[]',info:{},alerts:(()=>{try{return JSON.parse(LS.get('alerts')||'[]')}catch(e){return []}})()};
+const A={getStatus:()=>store.status||'{}',getNews:()=>store.news,getTrend:()=>store.trend,getAlerts:()=>store.sent,getInfo:()=>JSON.stringify(store.info),getPref:LS.get,setPref:LS.set,
  refresh:()=>load(),openUrl:u=>{window.open(u,'_blank','noopener')},dial112:()=>{location.href='tel:112'}};
 async function load(){
  const errs=[];
  try{const r=await fetch('alerts.json?t='+Date.now(),{cache:'no-store'});if(r.ok){const j=await r.json();store.alerts=Array.isArray(j)?j:[];LS.set('alerts',JSON.stringify(store.alerts))}}catch(e){}
  try{const r=await fetch('status.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);const t=await r.text();JSON.parse(t);store.status=t;LS.set('status',t);store.info.statusFetched=Date.now()}catch(e){errs.push('novērtējums nav ielādēts')}
- try{const r=await fetch('news.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);const j=await r.json();store.news=JSON.stringify(Array.isArray(j.items)?j.items:[]);LS.set('news',store.news);if(Array.isArray(j.trend)){store.trend=JSON.stringify(j.trend);LS.set('trend',store.trend)}store.info.lastRun=j.updated||0}catch(e){errs.push('ziņas nav ielādētas')}
+ try{const r=await fetch('news.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);const j=await r.json();store.news=JSON.stringify(Array.isArray(j.items)?j.items:[]);LS.set('news',store.news);if(Array.isArray(j.trend)){store.trend=JSON.stringify(j.trend);LS.set('trend',store.trend)}if(Array.isArray(j.alerts)){store.sent=JSON.stringify(j.alerts);LS.set('sent',store.sent)}store.info.lastRun=j.updated||0}catch(e){errs.push('ziņas nav ielādētas')}
  store.info.errors=errs.length?errs.join(', ')+(navigator.onLine===false?' (nav interneta)':''):'';
  store.info.remote=!!store.status;
  window.onData();
@@ -475,9 +476,19 @@ function renderStatus(s,info){
 
 let newsAll=[],newsShown=8;
 const meta=n=>`${esc(n.src)}${n.at?' · '+esc(ago(n.at)):''}${(n.conf|0)>1?' · <b style="display:inline;font-size:13px;color:var(--ink)">apstiprina '+(n.conf|0)+' avoti</b>':''}`;
+/* 7 dienu brīdinājumu vēsture: redzama arī tad, ja telefons bija izslēgts un paziņojums nepienāca */
+let sentAll=[];const seenAtStart=Number(A?A.getPref('newsSeen'):0)||0;
+function renderSent(list){
+ sentAll=(Array.isArray(list)?list:[]).filter(x=>x&&x.at&&x.title&&Date.now()-x.at<7*864e5).sort((a,b)=>b.at-a.at);
+ const box=$('sent');box.style.display=sentAll.length?'':'none';
+ $('sentcnt').textContent=`${sentAll.length} pēdējās 7 dienās`;
+ $('sentlist').innerHTML=sentAll.map(x=>`<a class="ni urg" href="${okUrl(x.u)?esc(x.u):'#'}"><b>${esc(x.title)}</b><small style="color:var(--ink);font-size:14px;white-space:pre-line">${esc(x.message)}</small><small>${esc(when(x.at))}</small></a>`).join('');
+ if(sentAll.some(x=>x.at>seenAtStart))box.open=true;
+ badge();
+}
 function badge(){
  const seen=Number(A?A.getPref('newsSeen'):0)||0;
- const k=newsAll.filter(n=>n.urgent&&n.at&&n.at>seen&&Date.now()-n.at<864e5).length;
+ const k=Math.max(sentAll.filter(x=>x.at>seen).length,newsAll.filter(n=>n.urgent&&n.at&&n.at>seen&&Date.now()-n.at<864e5).length);
  const b=$('nbdg');b.textContent=k>9?'9+':k;b.style.display=k&&cur!=='news'?'':'none';
 }
 function renderNews(info){
@@ -508,6 +519,7 @@ window.onData=function(){
  newsAll=parse(A.getNews(),[]);if(!Array.isArray(newsAll))newsAll=[];
  renderNews(info);renderInfo(info);
  renderTrend(parse(A.getTrend?A.getTrend():'[]',[]));
+ renderSent(parse(A.getAlerts?A.getAlerts():'[]',[]));
 };
 setInterval(renderTimes,60000);
 

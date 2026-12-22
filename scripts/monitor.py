@@ -45,8 +45,8 @@ TELEGRAM = [
 
 I = re.IGNORECASE
 PLACE = re.compile(
-    r"(latvij|latgal|baltij|igaunij|lietuv|rīg|narv|daugavpil|rēzekn|ludz|krāslav|balv|alūksn|kaļiņingrad|"
-    r"latvia|estonia|lithuania|baltic|riga|narva|kaliningrad|tallinn|vilnius|ida-viru)", I)
+    r"(latvij|latgal|baltij|igaunij|lietuv|\brīg|narv|daugavpil|rēzekn|ludz|krāslav|(?-i:\bBalv)|alūksn|kaļiņingrad|"
+    r"latvia|estonia|lithuania|baltic|\briga\b|narva|kaliningrad|tallinn|vilnius|ida-viru)", I)
 THREAT = re.compile(
     r"(dron|gaisa telp|apdraudēj|uzbruk|iebruk|trauksm|sirēn|šūnu apraid|izņēmuma stāvok|mobilizāc|sabotāž|"
     r"diversij|evakuāc|militār|karaspēk|robežsardz|pierobež|robežincident|kiberuzbr|gps|"
@@ -61,17 +61,40 @@ URGENT = re.compile(
 ACTOR = re.compile(r"(krievij|baltkrievij|nato|kreml|putin|russia|belarus|kremlin)", I)
 
 PLACE_RU = re.compile(
-    r"(латви|латві|прибалт|балти[йк]|балті|эстони|естоні|литв|литов|рига|риге|ригу|ризьк|нарв|даугавпилс|"
+    r"(латви|латві|прибалт|балти[йк]|балті|эстони|естоні|\bлитв|\bлитов|\bриг[аеуи]\b|\bризьк|\bнарв|даугавпилс|"
     r"резекне|латгал|калининград|калінінград|балтийск|балтійськ)", I)
 THREAT_RU = re.compile(
-    r"(дрон|беспилотник|бпла|безпілотник|атак|удар|вторж|вторгл|вторгн|вторгненн|воздушн|повітрян|тревог|тривог|"
+    r"(дрон|беспилотник|бпла|безпілотник|\b(контр)?атак|\bудар|вторж|вторгл|вторгн|вторгненн|воздушн|повітрян|тревог|тривог|"
     r"мобилизац|мобілізац|чрезвычайн|надзвичайн|эвакуац|евакуац|взрыв|вибух|сирен|сабот|диверс|войск|військ|"
-    r"граница|кордон|учени|навчанн|нато|провокац)", I)
+    r"границ|кордон|\bучени|\bнавчанн|\bнато\b|провокац|соображени\w* безопасност)", I)
 URGENT_RU = re.compile(
     r"(дрон\w* (упал|сбит|залетел|влетел|атак)|(упал|сбит|залетел|залетевш|влетел)\w* (дрон|беспилотник|бпла)|залетевш\w* (из|с) (росси|беларус|белорусс)|беспилотник\w* (упал|сбит|залетел|влетел)|"
     r"безпілотник\w* (впав|збит|залетів)|вторж|вторгл|вторгн|нарушил\w* воздушн|порушив\w* повітрян|"
     r"воздушн\w* тревог|повітрян\w* тривог|мобилизац|мобілізац|чрезвычайн\w* положени|надзвичайн\w* стан|"
     r"эвакуац|евакуац|взрыв|вибух|сирен|атак\w* на (латви|эстони|литв|прибалт|балти))", I)
+
+# Civil topics that only touch a security word ("pierobeža ... degvielas uzpildes stacijas"). Never applied to urgent items.
+CIVIL = re.compile(
+    r"(degviel\w* uzpild|zobārst|krāpnie|futbol|hokej|basketbol|olimpi|"
+    r"dental|scammer|fraudulent call|racist|trolleybus|football|hockey|basketball|olympic|"
+    r"стоматолог|мошенни|футбол|хокке|баскетбол|олимпи)", I)
+STRONG = re.compile(r"(dron|gaisa telp|sabotāž|diversij|kiberuzbr|raķet|sprādz|drone|airspace|sabotage|cyberattack|missile|explosion|"
+                    r"дрон|беспилот|бпла|диверс|взрыв|ракет|кибератак)", I)
+CONTEXT = re.compile(r"(ukrain|украин|україн|росси|росі|беларус|білорус|путин|кремл)", I)
+
+
+def is_relevant(title, desc):
+    """A security word plus a Baltic place or a Russian/Belarusian/NATO actor, and not a civil topic."""
+    text = title + " " + desc
+    if not (is_threat(text) and (is_place(text) or ACTOR.search(text))):
+        return False
+    if is_place(title) and is_urgent(title):
+        return True
+    if CIVIL.search(title) and not STRONG.search(title):
+        return False
+    # the security word is only in the description: the headline itself must be about the region or the actors
+    return is_threat(title) or is_place(title) or bool(ACTOR.search(title) or CONTEXT.search(title))
+
 
 # Event signature: (place, event) keys recognised in Latvian, English, Russian and Ukrainian,
 # used to tell when different publishers report the same event.
@@ -81,14 +104,14 @@ SIG_PLACES = {
     "daugavpils": r"daugavpil|даугавпилс",
     "kraslava": r"krāslav|kraslava|краслав",
     "ludza": r"ludz|лудз",
-    "balvi": r"balv|балв",
+    "balvi": r"(?-i:\bBalv)|\bбалв",
     "aluksne": r"alūksn|aluksne|алуксн",
-    "riga": r"rīg|\briga|рига|риге|ригу|ризьк",
+    "riga": r"\brīg|\briga\b|\bриг[аеуи]\b|\bризьк",
     "latvia": r"latvij|latvia|латви|латві",
     "estonia": r"igaunij|estonia|эстони|естоні",
     "finland": r"somij|finland|финлянд|фінлянд",
     "narva": r"narv|нарв",
-    "lithuania": r"lietuv|lithuania|литв|литов",
+    "lithuania": r"lietuv|lithuania|\bлитв|\bлитов",
     "kaliningrad": r"kaļiņingrad|kaliningrad|калининград|калінінград|exclave|eksklāv|эксклав|ексклав",
     "poland": r"polij|poland|polish|польш|польск|польщ",
     "belarus": r"baltkrievij|belarus|беларус|белорус|білорус",
@@ -107,7 +130,24 @@ SIG_EVENTS = {
     "gps": r"gps|jamming|глушени|глушіння",
     "border": r"robež|border|frontier|границ|кордон|мин(ир|н)|заминир|landmine|minefield",
     "missile": r"raķet|missile|ракет",
+    "cyber": r"kiberuzbr|cyber-?attack|кибератак|кібератак",
+    "detained": r"aiztur|detain|arrest|задерж|затрим|арест",
 }
+# "In <country>": an event abroad must not count as one in Latvia only because Latvian citizens are mentioned.
+FOREIGN = {
+    "germany": r"\bvācijā\b|\bin germany\b|\bв германии\b|\bв німеччині\b",
+    "romania": r"\brumānijā\b|\b(in|to) romania\b|\bв румынии\b|\bв румунії\b",
+    "czechia": r"\bčehijā\b|\bin (czechia|the czech republic)\b|\bв чехии\b",
+    "serbia": r"\bserbijā\b|\bin serbia\b|\bв сербии\b",
+    "france": r"\bfrancijā\b|\bin france\b|\bво франции\b",
+    "uk": r"\blielbritānijā\b|\bin (britain|the uk)\b|\bв великобритании\b",
+    "sweden": r"\bzviedrijā\b|\bin sweden\b|\bв швеции\b",
+    "norway": r"\bnorvēģijā\b|\bin norway\b|\bв норвегии\b",
+    "denmark": r"\bdānijā\b|\bin denmark\b|\bв дании\b",
+}
+FOREIGN = {k: re.compile(v, re.I) for k, v in FOREIGN.items()}
+HOME = re.compile(r"\b(latvijā|igaunijā|lietuvā|baltijā|virs (latvijas|igaunijas|lietuvas)|(in|over|into|to) (latvia|estonia|lithuania)|"
+                  r"(в|над) (латви|эстони|литв)\w*)", re.I)
 SIG_PLACES = {k: re.compile(v, re.I) for k, v in SIG_PLACES.items()}
 SIG_EVENTS = {k: re.compile(v, re.I) for k, v in SIG_EVENTS.items()}
 # Telegram round-up posts ("the main news of the day") repeat earlier posts and are skipped.
@@ -119,8 +159,28 @@ GENERIC = {"latvia", "baltic", "estonia", "lithuania", "poland", "belarus"}
 def signatures(text):
     places = {k for k, r in SIG_PLACES.items() if r.search(text)}
     events = {k for k, r in SIG_EVENTS.items() if r.search(text)}
+    abroad = {k for k, r in FOREIGN.items() if r.search(text)}
     specific = places - GENERIC
-    return {f"{p}/{e}" for p in (specific or places) for e in events}
+    if abroad and not specific and not HOME.search(text):
+        return {f"{p}/{e}" for p in abroad for e in events}
+    # "detained" alone is too common in local news to identify one event
+    return {f"{p}/{e}" for p in (specific or places) for e in events - {"detained"}}
+
+
+COMMON = {"latvi", "kriev", "ukrai", "russi", "putin", "lietu", "igaun", "lithu", "eston", "балти", "росси", "украи", "латви",
+          "about", "after", "says", "with", "from", "that", "over", "into", "could", "would", "will", "have", "been", "their", "more",
+          "than", "vairā", "tikai", "varēt", "notik", "saist", "pirmo", "reizi", "после", "перво", "также", "котор"}
+
+
+def stems(title):
+    return {w[:5] for w in re.findall(r"[^\W\d_]{4,}", title.lower())} - COMMON
+
+
+def same_story(a, b):
+    """Headlines in one language that share most of their meaningful words."""
+    x, y = stems(a), stems(b)
+    both = len(x & y)
+    return both >= 4 and both / min(len(x), len(y)) >= 0.5
 
 
 def is_place(text):
@@ -149,8 +209,7 @@ def tag(item, name):
     if not m:
         return ""
     s = m.group(1).strip()
-    if s.startswith("<![CDATA["):
-        s = s[9:-3] if s.endswith("]]>") else s[9:]
+    s = re.sub(r"<!\[CDATA\[(.*?)(\]\]>|\Z)", lambda c: c.group(1), s, flags=re.S)
     s = re.sub(r"<[^>]+>", " ", s)
     return re.sub(r"\s+", " ", html.unescape(s)).strip()
 
@@ -199,7 +258,13 @@ def save(path, data):
         f.write("\n")
 
 
-def ntfy(title, message, click=None, priority=4, tags=None):
+SENT_LOG = []  # what was sent in this run; the apps show the last 7 days, for phones that were off
+
+
+def ntfy(title, message, click=None, priority=4, tags=None, log=True):
+    if log:
+        SENT_LOG.append({"at": int(time.time() * 1000), "title": title[:200], "message": (message or "")[:600],
+                         "u": click if click and click.startswith("https://") and click != PAGE else ""})
     topic = os.environ.get("NTFY_TOPIC", "").strip()
     if not topic:
         print("ntfy: no topic, skipped:", title)
@@ -211,11 +276,14 @@ def ntfy(title, message, click=None, priority=4, tags=None):
         body["tags"] = tags
     req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(body).encode("utf-8"),
                                  headers={"Content-Type": "application/json"}, method="POST")
-    try:
-        urllib.request.urlopen(req, timeout=15).read()
-        print("ntfy sent:", title)
-    except Exception as e:
-        print("ntfy failed:", e, file=sys.stderr)
+    for attempt in range(3):
+        try:
+            urllib.request.urlopen(req, timeout=15).read()
+            print("ntfy sent:", title)
+            return
+        except Exception as e:
+            print("ntfy failed:", e, file=sys.stderr)
+            time.sleep(5 * (attempt + 1))
 
 
 def risk_index(status):
@@ -245,13 +313,49 @@ def update_trend(status):
     return trend
 
 
+HOUR = 3600 * 1000
+
+
+def merge_cache(cache, src, fresh, now, keep_ms):
+    """Adds recent items the feed no longer shows (or could not show this time), so one refused request loses nothing."""
+    have = {x["guid"] for x in fresh}
+    old = [x for x in cache.get(src, {}).get("items", []) if x["guid"] not in have and x["at"] and now - x["at"] < keep_ms]
+    items = fresh + old
+    cache.setdefault(src, {})["items"] = [x for x in items if x["at"] and now - x["at"] < keep_ms]
+    return items
+
+
+def guard(status, cache, last, now):
+    """Problems for the maintainer only: the workflow run fails once, and GitHub tells the repository owner."""
+    found = {}
+    try:
+        import datetime
+        age = now / 1000 - datetime.datetime.fromisoformat(str(status.get("updated")).replace("Z", "+00:00")).timestamp()
+        if age > 8 * 3600:
+            found["status"] = f"Novērtējums nav atjaunots {age / 3600:.0f} h (jābūt ik 6 h). Pārbaudi plānoto uzdevumu claude.ai."
+    except Exception:
+        found["status"] = "Novērtējuma fails status.json nav nolasāms."
+    for src, c in cache.items():
+        if c.get("fail_since") and now - c["fail_since"] > 24 * HOUR:
+            found["feed:" + src] = f"Avots {src} nav nolasāms jau {(now - c['fail_since']) / HOUR:.0f} h."
+    told = {k: t for k, t in last.get("guard", {}).items() if k in found}
+    new = [k for k in found if k not in told or now - told[k] > (24 if k == "status" else 168) * HOUR]
+    for k in new:
+        told[k] = now
+    last["guard"] = told
+    if new and os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+            f.write("problem=" + " ".join(found[k] for k in new).replace("\n", " ") + "\n")
+    return [found[k] for k in new]
+
+
 def main():
     now = int(time.time() * 1000)
     seen_path = os.path.join(STATE, "seen.json")
     last_path = os.path.join(STATE, "last.json")
     first_run = not os.path.exists(seen_path)
     if os.environ.get("TEST_NTFY") == "1":
-        ntfy("Draudu monitors: pārbaude", "Paziņojumi strādā. Šis ir tikai tests.", PAGE, 3, ["white_check_mark"])
+        ntfy("Draudu monitors: pārbaude", "Paziņojumi strādā. Šis ir tikai tests.", PAGE, 3, ["white_check_mark"], log=False)
     seen = load(seen_path, [])
     seen_set = set(seen)
     last = load(last_path, {})
@@ -302,38 +406,56 @@ def main():
 
     # 2. News: collect every relevant item first, then corroborate across publishers
     relevant, errors, cands = [], [], []
+    cache_path = os.path.join(STATE, "feed_cache.json")
+    cache = load(cache_path, {})
+    if not isinstance(cache, dict):
+        cache = {}
     for src, pub, url in FEEDS:
         try:
             xml = get(url)
         except Exception as e:
             errors.append(f"{src}: {e}")
+            cache.setdefault(src, {}).setdefault("fail_since", now)
+            relevant.extend(merge_cache(cache, src, [], now, 36 * HOUR))
             continue
+        cache.setdefault(src, {}).pop("fail_since", None)
+        fresh, dates, known_dates = [], {}, cache[src].get("dates")
         for it in re.findall(r"<item>(.*?)</item>", xml, re.S):
             title, desc, link = tag(it, "title"), tag(it, "description"), tag(it, "link")
             if "news.google.com" in url:  # Google News: "Headline - Source", description repeats the headline
                 title, desc = re.sub(r"\s+-\s+[^-]{2,40}$", "", title), ""
+            if pub == "Baltic Times":
+                title, link = re.sub(r"\s+-\s+The Baltic Times$", "", title), link.replace("http://", "https://", 1)
             guid = src + ":" + (tag(it, "guid") or link)
             t = when(tag(it, "pubDate"))
-            text = title + " " + desc
-            if not (is_threat(text) and (is_place(text) or ACTOR.search(text))):
+            if not t:  # a feed without dates: the time we first saw the item (0 for what was there before we started)
+                t = dates[guid] = (known_dates.get(guid, now) if known_dates is not None else 0)
+            if not is_relevant(title, desc):
                 continue
             urgent = bool(is_place(title) and is_urgent(title))
             item = {"t": title, "d": desc[:237] + "…" if len(desc) > 240 else desc,
                     "u": link if link.startswith("https://") else "", "src": src, "pub": pub, "at": t,
-                    "urgent": urgent, "sig": sorted(signatures(title + " " + desc[:300]))}
-            relevant.append(item)
+                    "urgent": urgent, "sig": sorted(signatures(title + " " + desc[:300])), "guid": guid}
+            fresh.append(item)
             if urgent and guid not in seen_set and t and now - t < 6 * 3600 * 1000:
                 cands.append((item, guid, False))
             if guid not in seen_set:
                 seen.append(guid)
                 seen_set.add(guid)
+        if dates:
+            cache[src]["dates"] = dates
+        relevant.extend(merge_cache(cache, src, fresh, now, 36 * HOUR))
 
     for src, name in TELEGRAM:
         try:
             posts = telegram_posts(name)
         except Exception as e:
             errors.append(f"Telegram {src}: {e}")
+            cache.setdefault("Telegram: " + src, {}).setdefault("fail_since", now)
+            relevant.extend(merge_cache(cache, "Telegram: " + src, [], now, 24 * HOUR))
             continue
+        cache.setdefault("Telegram: " + src, {}).pop("fail_since", None)
+        fresh = []
         for pid, text, link, t in posts:
             guid = "tg:" + pid
             if not (is_place(text) and is_threat(text)):
@@ -343,21 +465,25 @@ def main():
             urgent = is_urgent(text)
             title = text if len(text) <= 160 else text[:157] + "…"
             item = {"t": title, "d": "", "u": link, "src": "Telegram: " + src + " (nepārbaudīts)",
-                    "pub": "Telegram: " + src, "at": t, "urgent": urgent, "sig": sorted(signatures(text[:400]))}
-            relevant.append(item)
+                    "pub": "Telegram: " + src, "at": t, "urgent": urgent, "sig": sorted(signatures(text[:400])), "guid": guid}
+            fresh.append(item)
             if urgent and guid not in seen_set and t and now - t < 3 * 3600 * 1000:
                 cands.append((item, guid, True))
             if guid not in seen_set:
                 seen.append(guid)
                 seen_set.add(guid)
+        relevant.extend(merge_cache(cache, "Telegram: " + src, fresh, now, 24 * HOUR))
+    relevant = [dict(x) for x in relevant]  # the labels added below must not get into the cache
+    by_guid = {x["guid"]: x for x in relevant}
+    cands = [(by_guid[g], g, u) for _, g, u in cands]
 
     # Corroboration: other publishers with the same event signature within 12 hours
     def backers(item):
         pubs = []
         for o in relevant:
-            if o is item or not o["sig"] or not item["sig"]:
+            if o is item or not o["at"] or not item["at"] or abs(o["at"] - item["at"]) >= 12 * HOUR:
                 continue
-            if set(o["sig"]) & set(item["sig"]) and abs((o["at"] or now) - (item["at"] or now)) < 12 * 3600 * 1000:
+            if set(o["sig"]) & set(item["sig"]) or same_story(o["t"], item["t"]):
                 if o["pub"] != item["pub"] and o["pub"] not in pubs:
                     pubs.append(o["pub"])
         return pubs
@@ -409,15 +535,22 @@ def main():
     tg_sent = sum(1 for c in cands if c[2])
 
     relevant.sort(key=lambda x: x["at"], reverse=True)
-    items = [{k: v for k, v in x.items() if k not in ("sig", "pub")} for x in relevant[:40]]
+    items = [{k: v for k, v in x.items() if k not in ("sig", "pub", "guid")} for x in relevant[:40]]
     news_path = os.path.join(ROOT, "news.json")
     old = load(news_path, {})
     new_items = bool(items) and items != old.get("items")
     if trend is None:
         trend = old.get("trend") or []
-    if new_items or trend != old.get("trend", []):
+    alerts = [x for x in old.get("alerts", []) + SENT_LOG if now - x.get("at", 0) < 7 * 24 * HOUR][-30:]
+    if new_items or trend != old.get("trend", []) or alerts != old.get("alerts", []):
         save(news_path, {"updated": now if new_items else old.get("updated", now),
-                         "items": items if new_items else old.get("items", items), "trend": trend})
+                         "items": items if new_items else old.get("items", items), "trend": trend, "alerts": alerts})
+    save(cache_path, cache)
+    try:
+        for x in guard(status, cache, last, now):
+            print("guard:", x)
+    except Exception as ex:  # the guard must never stop the news check
+        print("error: guard:", ex, file=sys.stderr)
     save(seen_path, seen[-600:])
     save(last_path, last)
     for e in errors:

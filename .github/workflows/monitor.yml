@@ -30,6 +30,7 @@ jobs:
           ref: main
 
       - name: Pārbaudīt ziņas un līmeni
+        id: check
         run: python3 scripts/monitor.py
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
@@ -50,4 +51,13 @@ jobs:
             fi
             sleep 5
           done
+          exit 1
+
+      # Fails once per problem, so GitHub notifies only the repository owner (never the family topic).
+      - name: "Sargs: novērtējums un avoti"
+        if: steps.check.outputs.problem != ''
+        env:
+          PROBLEM: ${{ steps.check.outputs.problem }}
+        run: |
+          echo "::error title=Draudu monitors::$PROBLEM"
           exit 1

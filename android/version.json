@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
+  "versionCode": 14,
+  "versionName": "2.3",
   "apk": "https://raw.githubusercontent.com/19JP87/draudu-monitors/main/android/Draudu-monitors.apk",
-  "sha256": "ef6dd561895b5fe00bff4cda5bc95335c727af443f903ae08d3bb29d0bf1d950",
-  "notes": "Atjaunots iepriekšējais virsrakstu izmērs."
+  "sha256": "538ec9f5d248fb02e8994180167f28baab1f7ce59d80652e9f7cee177ae8d120",
+  "notes": "Nosūtīto brīdinājumu vēsture (7 dienas) cilnē Ziņas."
 }

@@ -72,7 +72,7 @@ def workflow():
                 f"Pēdējā veiksmīgā ziņu pārbaude: pirms {last} (jābūt ik 15 min).",
                 "Pārbaudīt cron-job.org (vai darbs ieslēgts un atgriež 204) un GitHub Actions.")
     failed = [r for r in recent if r["conclusion"] == "failure"]
-    if len(failed) >= 2 or (done and done[0]["conclusion"] == "failure"):
+    if len(failed) >= 2:  # a single failure is the workflow's own guard speaking, or a passing GitHub error
         problem("Ziņu pārbaudes kļūdas",
                 f"{len(failed)} neveiksmīgas pārbaudes pēdējās 6 h; pēdējā: {done[0]['html_url']}",
                 "Palūgt Claude apskatīt GitHub Actions žurnālu.")
@@ -106,6 +106,12 @@ def news():
         warnings.append("Ziņu sarakstā nav nevienas ziņas.")
     if not n.get("trend"):
         warnings.append("Tendences grafikam nav datu.")
+    cache = json.loads(get(RAW + "state/feed_cache.json"))
+    dead = [f"{k} ({hours_ago(v['fail_since'] / 1000):.0f} h)" for k, v in cache.items()
+            if v.get("fail_since") and hours_ago(v["fail_since"] / 1000) > 24]
+    if dead:
+        problem("Ziņu avoti nav nolasāmi", "Ilgāk par 24 h: " + ", ".join(dead) + ".",
+                "Palūgt Claude pārbaudīt avota adresi vai atrast citu ceļu.")
 
 
 def notifications():
