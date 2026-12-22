@@ -1,5 +1,5 @@
 {
- "updated": 1797956143561,
+ "updated": 1797957073345,
  "items": [
   {
    "t": "В Латвии меняют условия господдержки при покупке автомобилей",
@@ -95,12 +95,11 @@
    "t": "🤡️️️️️️ На границе Литвы с Калининградской областью россияне подняли советский флаг Флагшток установили около двух лет назад и с тех пор время от времени выв…",
    "d": "",
    "u": "https://t.me/nexta_live/128542",
-   "src": "Telegram: NEXTA Live (apstiprina LSM, LRT)",
+   "src": "Telegram: NEXTA Live (apstiprina LRT)",
    "at": 1797946666000,
    "urgent": false,
-   "conf": 3,
+   "conf": 2,
    "by": [
-    "LSM",
     "LRT"
    ]
   },
@@ -231,9 +230,8 @@
    "src": "LRT English",
    "at": 1797923160000,
    "urgent": false,
-   "conf": 3,
+   "conf": 2,
    "by": [
-    "LSM",
     "Telegram: NEXTA Live"
    ]
   },
@@ -256,19 +254,6 @@
    "urgent": false,
    "conf": 1,
    "by": []
-  },
-  {
-   "t": "Polija gatava militāra apdraudējuma gadījumā īsā laikā mīnēt robežu ar Kaļiņingradu",
-   "d": "Polija ir sagatavojusi infrastruktūru, kas Krievijas radīta militāra apdraudējuma gadījumā ļautu īsā laikā mīnēt robežu ar Kaļiņingradas&nbsp; [Kēnigsbergas] apgabalu, vēsta ziņu aģentūra \"Reuters\".&nbsp;",
-   "u": "https://www.lsm.lv/raksts/zinas/arzemes/22.12.2026-polija-gatava-militara-apdraudejuma-gadijuma-isa-laika-minet-robezu-ar-kaliningradu.a677199/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM",
-   "at": 1797918660000,
-   "urgent": false,
-   "conf": 3,
-   "by": [
-    "LRT",
-    "Telegram: NEXTA Live"
-   ]
   },
   {
    "t": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
@@ -411,6 +396,18 @@
    "urgent": false,
    "conf": 1,
    "by": []
+  },
+  {
+   "t": "Suspected Ukrainian aid warehouse arsonists detained in Latvia, Poland",
+   "d": "Three people were arrested in November in connection with a criminal case investigated by the State Security Service (VDD) concerning the arson attack on the building of the Ukrainian aid&nbsp;association “Tavi draugi”, the VDD reported.",
+   "u": "https://eng.lsm.lv/article/society/crime/21.12.2026-suspected-ukrainian-aid-warehouse-arsonists-detained-in-latvia-poland.a677049/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM English",
+   "at": 1797841560000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "Delfi"
+   ]
   }
  ],
  "trend": [
