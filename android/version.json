@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "apk": "https://raw.githubusercontent.com/19JP87/draudu-monitors/main/android/Draudu-monitors.apk",
-  "sha256": "70664497a7e64f232931d9150e6ce39a430e13c034beb6ccbbcd7cf88de7d038",
-  "notes": "Cilnes apakšā (novērtējums vidū) un nākamā novērtējuma laiks."
+  "sha256": "e0a0f5e24bc6e940235efa50a31c1b06229afa86d13d235c92ca6d6d2c50701e",
+  "notes": "Zemāko līmeņu pasākumi atveramā blokā."
 }

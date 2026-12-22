@@ -110,8 +110,15 @@ button{font:inherit;min-height:44px;border-radius:22px;border:0;padding:0 18px;f
 .zs h3{font-size:22px;margin-bottom:6px}
 .zs ul{margin:0;padding-left:20px}
 .zs li{margin-bottom:7px}
-details.low{margin-top:12px}
-details.low summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.low{margin-top:16px;border:1.5px solid var(--line);border-radius:12px;background:var(--card)}
+details.low summary{list-style:none;cursor:pointer;font-weight:600;min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 16px}
+details.low summary::-webkit-details-marker{display:none}
+details.low summary small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+details.low summary::after{content:"";flex:none;width:9px;height:9px;border-right:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:rotate(45deg);margin:-4px 4px 0 0;transition:transform .15s}
+details.low[open] summary{border-bottom:1px solid var(--line)}
+details.low[open] .hint{display:none}
+details.low[open] summary::after{transform:rotate(-135deg);margin-top:4px}
+#act details.low ol{margin:0;padding:12px 16px 6px 38px}
 
 /* indicators */
 #ind{background:var(--alt)}
@@ -195,7 +202,7 @@ details.low summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;
 <section id="act" class="band">
  <h2 id="acth">Ko darīt tagad</h2>
  <ol id="actlist"></ol>
- <details class="low" id="lowbox"><summary>Arī zemāko līmeņu pasākumi</summary><ol id="actlow"></ol></details>
+ <details class="low" id="lowbox"><summary><span>Arī zemāko līmeņu pasākumi<small id="lowcnt"></small></span></summary><ol id="actlow"></ol></details>
  <div class="zs"><h3>Zemessargiem</h3><ul id="zslist"></ul><p class="sm mute" style="margin:8px 0 0">Noteicošie ir vienības komandiera rīkojumi un apziņošanas kārtība.</p></div>
 </section>
 </div>
@@ -375,6 +382,7 @@ function renderLevel(L){
  const low=ACT.slice(0,k).flat();
  $('actlow').innerHTML=low.map(a=>`<li>${esc(a)}</li>`).join('');
  $('lowbox').style.display=low.length?'':'none';
+ $('lowcnt').innerHTML=`${low.length} pasākumi no ${k===1?'1. līmeņa':'1.–'+k+'. līmeņa'}<span class="hint"> · pieskaries, lai atvērtu</span>`;
  $('zslist').innerHTML=ZS.slice(0,k+1).reverse().flat().map(a=>`<li>${esc(a)}</li>`).join('');
  document.querySelectorAll('#scale div').forEach(d=>{const i=+d.dataset.i;d.classList.toggle('on',i===k+1);d.classList.toggle('past',i<k+1)});
  document.querySelectorAll('#steps .st').forEach(d=>d.classList.toggle('cur',+d.dataset.i===k+1));
