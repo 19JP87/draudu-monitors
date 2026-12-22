@@ -1,6 +1,16 @@
 {
- "updated": 1797963360997,
+ "updated": 1797965143273,
  "items": [
+  {
+   "t": "Krievijas triecienu dēļ situācija Zaporižjā kļūst arvien smagāka",
+   "d": "Ukrainas dienvidu pilsētā Zaporižjā pēdējo nedēļu laikā daudzkārt pieaudzis Krievijas uzbrukumu skaits. Situācija kļūst sliktāka un bīstamāka. Triecieni arvien biežāk skar tiltus, un Ukrainas amatpersonas uzskata, ka Krievijas mērķis ir …",
+   "u": "https://www.lsm.lv/raksts/zinas/arzemes/22.12.2026-krievijas-triecienu-del-situacija-zaporizja-klust-arvien-smagaka.a677342/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM",
+   "at": 1797964140000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Vācijā aizturēti divi Latvijas pilsoņi aizdomās par uzbrukuma gatavošanu Ukrainas dronu detaļu ražotājam",
    "d": "Vācijā aizturēti divi Latvijas pilsoņi, kurus tur aizdomās par dedzināšanas uzbrukuma plānošanu uzņēmumam, kas ražo detaļas Ukrainā izmantotiem droniem, vēsta \"Euronews\".",
@@ -72,6 +82,16 @@
    "by": []
   },
   {
+   "t": "Lithuania bans Russian, Belarusian citizens from buying property near strategic sites",
+   "d": "Lithuania’s parliament on Tuesday approved amendments banning Russian and Belarusian citizens from acquiring property near strategically important sites and military facilities, while also introducing restrictions on public events involv…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3152459/lithuania-bans-russian-belarusian-citizens-from-buying-property-near-strategic-sites",
+   "src": "LRT English",
+   "at": 1797953460000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "Латвия планирует открыть счет в Федеральном резервном банке Нью-Йорка. Что это даст?",
    "d": "Латвия планирует открыть счет в Федеральном резервном банке Нью-Йорка (FRBNY) для эффективного управления государственными средствами, предназначенными для военных закупок, в ожидании поставок заказанных в США вооружений и техники, выясн…",
    "u": "https://rus.tvnet.lv/8606322/latviya-planiruet-otkryt-schet-v-federalnom-rezervnom-banke-nyu-yorka-chto-eto-dast",
@@ -125,11 +145,13 @@
    "t": "🤡️️️️️️ На границе Литвы с Калининградской областью россияне подняли советский флаг Флагшток установили около двух лет назад и с тех пор время от времени выв…",
    "d": "",
    "u": "https://t.me/nexta_live/128542",
-   "src": "Telegram: NEXTA Live (nepārbaudīts)",
+   "src": "Telegram: NEXTA Live (apstiprina LRT)",
    "at": 1797946666000,
    "urgent": false,
-   "conf": 1,
-   "by": []
+   "conf": 2,
+   "by": [
+    "LRT"
+   ]
   },
   {
    "t": "Is Russia losing soldiers faster than it can replace them? Meduza investigates the toll of serious injuries on the Russian army.",
@@ -242,6 +264,18 @@
    "by": []
   },
   {
+   "t": "‘It’s making us laugh’: Russians raise Soviet flag on Lithuania’s border with Kaliningrad",
+   "d": "A Soviet flag appeared on the border with Lithuania in Vyštytis, with the head of the local administration saying local residents raised Ukrainian flags in response.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3148389/it-s-making-us-laugh-russians-raise-soviet-flag-on-lithuania-s-border-with-kaliningrad",
+   "src": "LRT English",
+   "at": 1797923160000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "Telegram: NEXTA Live"
+   ]
+  },
+  {
    "t": "Survey: Presidential election, border closure topped Estonians' 2026 concerns",
    "d": "The 2026 presidential election mattered most to Estonians this year, while non-ethnic Estonian residents cited the closure of the Estonian-Russian border, a recent survey found.",
    "u": "https://news.err.ee/1610231329/survey-presidential-election-border-closure-topped-estonians-2026-concerns",
@@ -257,6 +291,16 @@
    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUjRUWmpINlpNN0pfeFRUYUMxZXNQcDBNOHBFVXByUHhXZ3Z3QlhkZWZQWlc4TDc5N1FsNVVhcFo5eW05dlJ2R09QUmlsakNnWGRYZ1Zoc0dCMGo5SDlwOWVOaFdpajYxM1J5TFlsLXhwMEhXVjRweVgteHJQUHFUc1QwbzBodmF6OFZTRUlsX0VTRGxsMDJVMjdqT3hCU2lFa0NMNmpwS3Y3WHVpbl96MlhrTXRGdzA2YjJJQ1h6QWpIWDJH?oc=5",
    "src": "TV3",
    "at": 1797878457000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG5UUUg3cHhsTi1OQW1URi1yODNZLTFrRUxNbGpDaEJlQmd1dVZkN0ZGOVF1T0Q0anVmRUw1ZzA0YVhpQnNKMVZVOTVZeFNjbVhjUW9iOUNuU0xmbDEycW8wTlNTNnI3Ymc4WVpYaE8wV2IyaTE5bTlHcVN3QW1WZUxUbjFHendJNmhaSzBwWVl3UW1aVHFLcDJiUlp2NTliaVdwQUNNSURfMnZHTHZj?oc=5",
+   "src": "Reuters",
+   "at": 1797875700000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -294,21 +338,31 @@
    "by": []
   },
   {
-   "t": "Baidens un Masks apturēja Ukrainas pretuzbrukumu pie Hersonas, apgalvo Sikorskis",
-   "d": "Sabiedrotie nav ļāvuši Ukrainai pilnībā izmantot iespējas uzvarēt Krieviju, intervijā laikrakstam “Gazeta Wyborcza” paziņojis Polijas ārlietu ministrs Radoslavs Sikorskis.",
-   "u": "https://www.delfi.lv/46713439/arzemes/120147384/baidens-un-masks-aptureja-ukrainas-pretuzbrukumu-pie-hersonas-apgalvo-sikorskis",
-   "src": "Delfi",
-   "at": 1797866142000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Ukrainian strikes bring traffic across the Crimean Bridge to a complete halt, with both road and rail links now out of service",
    "d": "Ukraine’s armed forces struck the Crimean Bridge with missiles and drones overnight on December 20, launching more than 200 drones and missiles at the span, Sergey Aksyonov, the Russian-installed head of occupied Crimea, said. It was the…",
    "u": "https://meduza.io/en/feature/2026/12/21/ukrainian-strikes-bring-traffic-across-the-crimean-bridge-to-a-complete-halt-with-both-road-and-rail-links-now-out-of-service",
    "src": "Meduza",
    "at": 1797863003000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Polish envoy urges Lithuania to buy more of Polish defence products",
+   "d": "Poland is ready to strengthen defence cooperation with Lithuania, consider various forms of Polish military involvement in bolstering Lithuania’s defences and encourage the Lithuanian military to make greater use of Polish defence indust…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3151336/polish-envoy-urges-lithuania-to-buy-more-of-polish-defence-products",
+   "src": "LRT English",
+   "at": 1797860760000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Poland works to secure NATO's border with Russian exclave",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWDB3cVdQSG9NcWIxMjJnSG1uU1FVWWxNVEV3Vm5jOHktRlBVX2JOMHJVcEY1QkUtWktHTUFXaXZPMzFXS1FJdFl2X2w4RFdEbWNHZzhBMWVVcWxQVEk3WGF0aE1JNUZKR0hWS1F5MV9fRDBrcFFxVjd4NW8tMGR4N1Exc0VqVmRVeFR0UDJrcG9KSEpGYmxaNE55YTFBem14dGc4cENHaVpYeVNlZDZnNUhyZmdxYmM?oc=5",
+   "src": "Reuters",
+   "at": 1797855566000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -349,58 +403,6 @@
    "u": "https://news.err.ee/1610230747/nato-aircrews-plan-christmas-week-flights-in-estonia-risking-sonic-booms",
    "src": "ERR News",
    "at": 1797850140000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Pilots of two generations weigh what Estonia needs from light fighter jets",
-   "d": "Estonia plans to buy six light fighter jets, primarily to counter drones, raising questions over training, basing and weapons systems for its developing air force.",
-   "u": "https://news.err.ee/1610230570/pilots-of-two-generations-weigh-what-estonia-needs-from-light-fighter-jets",
-   "src": "ERR News",
-   "at": 1797847080000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Suspected Ukrainian aid warehouse arsonists detained in Latvia, Poland",
-   "d": "Three people were arrested in November in connection with a criminal case investigated by the State Security Service (VDD) concerning the arson attack on the building of the Ukrainian aid&nbsp;association “Tavi draugi”, the VDD reported.",
-   "u": "https://eng.lsm.lv/article/society/crime/21.12.2026-suspected-ukrainian-aid-warehouse-arsonists-detained-in-latvia-poland.a677049/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM English",
-   "at": 1797841560000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "Delfi"
-   ]
-  },
-  {
-   "t": "Krievija apgalvo, ka Ukraina esot pirmo reizi uzbrukusi Maskavai ar ballistiskajām raķetēm",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQkZFdGxkblpSMTdhbnd2QVk4bWF1Z2p6TGRFbzgzOHhCSmltbWFLb2luQlcxUmJPWGFtcU9HRG1rYTZaUmlITUhwY091UUJxUFJSWFk0bGQxVWpaWFBZNmlEZzJBU2FEYWxKekVRSDFyXzVPME85YTV3cXpOMFhWN2R5T0U2UlNMNlMwdkRSNXlKdWM2X3c4VzZsOV9iRkZ6eWlVMVI3VDAyVS1CRl95Y29JNkFISW9XM2JfSVFn?oc=5",
-   "src": "TV3",
-   "at": 1797840732000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Defense minister: No immediate threat at border, but long-term risk grows",
-   "d": "There is no pressing military threat on the eastern border, though Russia is growing more aggressive in the longer term, Defense Minister Martin Herem said.",
-   "u": "https://news.err.ee/1610230474/defense-minister-no-immediate-threat-at-border-but-long-term-risk-grows",
-   "src": "ERR News",
-   "at": 1797837360000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "'Safe place' signs available for public buildings in Latvia",
-   "d": "To ensure that, in the event of an air raid, everyone can quickly recognise and find a place of refuge, the State Fire and Rescue Service (VUGD) has developed newly designed safe-place signs and standardised directions to them, as well a…",
-   "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-safe-place-signs-available-for-public-buildings-in-latvia.a676805/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM English",
-   "at": 1797588018000,
    "urgent": false,
    "conf": 1,
    "by": []
