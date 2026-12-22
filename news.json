@@ -1,5 +1,5 @@
 {
- "updated": 1797933677530,
+ "updated": 1797934554943,
  "items": [
   {
    "t": "Estonian MEP: Russia boiling the European frog",
@@ -140,10 +140,9 @@
    "src": "LSM",
    "at": 1797918660000,
    "urgent": false,
-   "conf": 3,
+   "conf": 2,
    "by": [
-    "LRT",
-    "Telegram: NEXTA Live"
+    "LRT"
    ]
   },
   {
@@ -155,19 +154,6 @@
    "urgent": false,
    "conf": 1,
    "by": []
-  },
-  {
-   "t": "⚡️ Польша готовится заминировать границу с Калининградской областью И это — далеко не единственная преграда, с которой столкнётся российская бронетехника в с…",
-   "d": "",
-   "u": "https://t.me/nexta_live/128513",
-   "src": "Telegram: NEXTA Live (apstiprina LSM, Reuters)",
-   "at": 1797878016000,
-   "urgent": true,
-   "conf": 3,
-   "by": [
-    "LSM",
-    "Reuters"
-   ]
   },
   {
    "t": "Moscow calls U.S. intelligence claims of Russian involvement in Serbian explosives plant blasts an ‘information attack on Russia-Serbia relations’",
@@ -258,10 +244,8 @@
    "src": "Reuters",
    "at": 1797855566000,
    "urgent": false,
-   "conf": 2,
-   "by": [
-    "Telegram: NEXTA Live"
-   ]
+   "conf": 1,
+   "by": []
   },
   {
    "t": "Expert: Europe must react to Russian hybrid attacks lest they continue",
@@ -413,6 +397,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
    "src": "LRT English",
    "at": 1797581820000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Latvia to continue growing military capabilities next year",
+   "d": "The National Armed Forces (NBS) are expecting deliveries of several weapon systems next year in accordance with previously concluded contracts.&nbsp; There is no shortage of plans for the State Border Guard (VRS) either – infrastructure …",
+   "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-latvia-to-continue-growing-military-capabilities-next-year.a676763/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM English",
+   "at": 1797575733000,
    "urgent": false,
    "conf": 1,
    "by": []
