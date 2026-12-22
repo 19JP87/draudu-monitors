@@ -1,5 +1,5 @@
 {
- "updated": 1797948946224,
+ "updated": 1797951686067,
  "items": [
   {
    "t": "As Russia intensifies attacks on Zaporizhzhia, knocking out bridges across the Dnipro, the city prepares to function as two separate halves",
@@ -55,28 +55,14 @@
    "by": []
   },
   {
-   "t": "Valdība pagarina pastiprinātās robežapsardzības režīmu Baltkrievijas pierobežā",
-   "d": "Valdība otrdien pagarināja pastiprinātās robežapsardzības režīmu Ludzas, Krāslavas, Augšdaugavas, Rēzeknes novados un Daugavpilī. Režīms pagarināts līdz 2027. gada 30. jūnijam.",
-   "u": "https://www.tvnet.lv/8606152/valdiba-pagarina-pastiprinatas-robezapsardzibas-rezimu-baltkrievijas-pierobeza",
-   "src": "TVNET",
-   "at": 1797940179000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "LSM"
-   ]
-  },
-  {
    "t": "Baltkrievijas pierobežā pagarinās pastiprinātu robežapsardzības režīmu",
    "d": "Ludzas, Krāslavas, Augšdaugavas, Rēzeknes novadā un Daugavpilī līdz nākamā gada 30. jūnijam pagarinās&nbsp;pastiprinātās robežapsardzības režīmu, otrdien lēma valdība.&nbsp;",
    "u": "https://www.lsm.lv/raksts/zinas/latvija/22.12.2026-baltkrievijas-pierobeza-pagarinas-pastiprinatu-robezapsardzibas-rezimu.a677243/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM",
    "at": 1797939300000,
    "urgent": false,
-   "conf": 2,
-   "by": [
-    "TVNET"
-   ]
+   "conf": 1,
+   "by": []
   },
   {
    "t": "Estonia's defense ministry mulling lowering age of conscription to 16",
@@ -367,16 +353,6 @@
    "by": []
   },
   {
-   "t": "Uzbrukums Krimas tiltam: Krasnodaras novadā otro diennakti stāv vilcieni",
-   "d": "Krievijas Krasnodaras novadā jau otro diennakti stāv vilcieni, kas devās uz okupēto Krimas pussalu, taču dzelzceļa satiksme pār Krimas tiltu ir apturēta pēc nesenajiem Ukrainas uzbrukumiem, pirmdien televīzijas kanāla \"Kyiv 24\" ēterā paz…",
-   "u": "https://www.delfi.lv/46713439/arzemes/120147325/uzbrukums-krimas-tiltam-krasnodaras-novada-otro-diennakti-stav-vilcieni",
-   "src": "Delfi",
-   "at": 1797849850000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Pilots of two generations weigh what Estonia needs from light fighter jets",
    "d": "Estonia plans to buy six light fighter jets, primarily to counter drones, raising questions over training, basing and weapons systems for its developing air force.",
    "u": "https://news.err.ee/1610230570/pilots-of-two-generations-weigh-what-estonia-needs-from-light-fighter-jets",
@@ -414,6 +390,26 @@
    "u": "https://news.err.ee/1610230474/defense-minister-no-immediate-threat-at-border-but-long-term-risk-grows",
    "src": "ERR News",
    "at": 1797837360000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "'Safe place' signs available for public buildings in Latvia",
+   "d": "To ensure that, in the event of an air raid, everyone can quickly recognise and find a place of refuge, the State Fire and Rescue Service (VUGD) has developed newly designed safe-place signs and standardised directions to them, as well a…",
+   "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-safe-place-signs-available-for-public-buildings-in-latvia.a676805/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM English",
+   "at": 1797588018000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Seven of Orlen’s 30 petrol stations in Lithuania resume operations after cyberattack",
+   "d": "Seven of Orlen’s 30 petrol stations in Lithuania resumed operations on Friday morning after a cyberattack on the Polish energy group disrupted fuel distribution, with supplies restarting late on Thursday.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
+   "src": "LRT English",
+   "at": 1797581820000,
    "urgent": false,
    "conf": 1,
    "by": []
