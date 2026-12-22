@@ -1,17 +1,1 @@
-{
- "poland/border": {
-  "at": 1797886875739,
-  "unverified": true,
-  "confirmed": false
- },
- "poland/drone": {
-  "at": 1797886875739,
-  "unverified": true,
-  "confirmed": false
- },
- "poland/missile": {
-  "at": 1797886875739,
-  "unverified": true,
-  "confirmed": false
- }
-}
+{}
