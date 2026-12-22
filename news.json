@@ -1,6 +1,18 @@
 {
- "updated": 1797939944668,
+ "updated": 1797940875592,
  "items": [
+  {
+   "t": "Valdība pagarina pastiprinātās robežapsardzības režīmu Baltkrievijas pierobežā",
+   "d": "Valdība otrdien pagarināja pastiprinātās robežapsardzības režīmu Ludzas, Krāslavas, Augšdaugavas, Rēzeknes novados un Daugavpilī. Režīms pagarināts līdz 2027. gada 30. jūnijam.",
+   "u": "https://www.tvnet.lv/8606152/valdiba-pagarina-pastiprinatas-robezapsardzibas-rezimu-baltkrievijas-pierobeza",
+   "src": "TVNET",
+   "at": 1797940179000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "LSM"
+   ]
+  },
   {
    "t": "Baltkrievijas pierobežā pagarinās pastiprinātu robežapsardzības režīmu",
    "d": "Ludzas, Krāslavas, Augšdaugavas, Rēzeknes novados un Daugavpilī līdz nākamā gada 30. jūnijam pagarinās&nbsp;pastiprinātās robežapsardzības režīmu, otrdien lēma valdība.",
@@ -8,8 +20,10 @@
    "src": "LSM",
    "at": 1797939300000,
    "urgent": false,
-   "conf": 1,
-   "by": []
+   "conf": 2,
+   "by": [
+    "TVNET"
+   ]
   },
   {
    "t": "Estonia's defense ministry mulling lowering age of conscription to 16",
@@ -186,16 +200,6 @@
    ]
   },
   {
-   "t": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG5UUUg3cHhsTi1OQW1URi1yODNZLTFrRUxNbGpDaEJlQmd1dVZkN0ZGOVF1T0Q0anVmRUw1ZzA0YVhpQnNKMVZVOTVZeFNjbVhjUW9iOUNuU0xmbDEycW8wTlNTNnI3Ymc4WVpYaE8wV2IyaTE5bTlHcVN3QW1WZUxUbjFHendJNmhaSzBwWVl3UW1aVHFLcDJiUlp2NTliaVdwQUNNSURfMnZHTHZj?oc=5",
-   "src": "Reuters",
-   "at": 1797917356000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Krievijas specdienestu savervēti noziedznieki. Jaunas detaļas par uzbrukumu biedrībai \"Tavi draugi\"",
    "d": "",
    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUjRUWmpINlpNN0pfeFRUYUMxZXNQcDBNOHBFVXByUHhXZ3Z3QlhkZWZQWlc4TDc5N1FsNVVhcFo5eW05dlJ2R09QUmlsakNnWGRYZ1Zoc0dCMGo5SDlwOWVOaFdpajYxM1J5TFlsLXhwMEhXVjRweVgteHJQUHFUc1QwbzBodmF6OFZTRUlsX0VTRGxsMDJVMjdqT3hCU2lFa0NMNmpwS3Y3WHVpbl96MlhrTXRGdzA2YjJJQ1h6QWpIWDJH?oc=5",
@@ -283,16 +287,6 @@
    "u": "https://www.delfi.lv/46713439/arzemes/120147343/video-ukrainu-sauszemes-robots-notriec-krievu-optiskas-skiedras-dronu",
    "src": "Delfi",
    "at": 1797856273000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Poland works to secure NATO's border with Russian exclave",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWDB3cVdQSG9NcWIxMjJnSG1uU1FVWWxNVEV3Vm5jOHktRlBVX2JOMHJVcEY1QkUtWktHTUFXaXZPMzFXS1FJdFl2X2w4RFdEbWNHZzhBMWVVcWxQVEk3WGF0aE1JNUZKR0hWS1F5MV9fRDBrcFFxVjd4NW8tMGR4N1Exc0VqVmRVeFR0UDJrcG9KSEpGYmxaNE55YTFBem14dGc4cENHaVpYeVNlZDZnNUhyZmdxYmM?oc=5",
-   "src": "Reuters",
-   "at": 1797855566000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -407,6 +401,16 @@
    "u": "https://news.err.ee/1610230022/narva-businesses-skeptical-government-aid-measures-will-offset-border-closure",
    "src": "ERR News",
    "at": 1797752700000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad",
+   "d": "NATO could deploy up to 300,000 troops near Russia’s western borders within a month, Valery Gerasimov, the chief of Russia’s General Staff, said at a briefing for foreign military attachés.",
+   "u": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad",
+   "src": "Meduza",
+   "at": 1797617143000,
    "urgent": false,
    "conf": 1,
    "by": []
