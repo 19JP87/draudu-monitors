@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
+  "versionCode": 12,
+  "versionName": "2.1",
   "apk": "https://raw.githubusercontent.com/19JP87/draudu-monitors/main/android/Draudu-monitors.apk",
-  "sha256": "eb5979ae2c6acf54bb8d8aed3d6092f3709c91408164e602797a3ebab39e08e1",
-  "notes": "Indeksa tendences grafiks galvenajā ekrānā."
+  "sha256": "fa993084563c095a88d5d9312f7dd204cd0073ca7a0618aeacc2315b63048f34",
+  "notes": "Rīcības sadaļas virsraksti vienā izmērā."
 }
