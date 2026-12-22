@@ -1,6 +1,26 @@
 {
- "updated": 1797920145099,
+ "updated": 1797922879574,
  "items": [
+  {
+   "t": "Survey: Presidential election, border closure topped Estonians' 2026 concerns",
+   "d": "The 2026 presidential election mattered most to Estonians this year, while non-ethnic Estonian residents cited the closure of the Estonian-Russian border, a recent survey found.",
+   "u": "https://news.err.ee/1610231329/survey-presidential-election-border-closure-topped-estonians-2026-concerns",
+   "src": "ERR News",
+   "at": 1797922260000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Из-за аварии на Лиепайском шоссе между Блидене и Какениеки ограничено движение",
+   "d": "Из-за дорожно-транспортного происшествия во вторник утром ограничено движение на Лиепайском шоссе между Блидене и Какениеки, сообщает Latvijas valsts ceļi со ссылкой на Государственную полицию.",
+   "u": "https://rus.tvnet.lv/8605834/iz-za-avarii-na-liepayskom-shosse-mezhdu-blidene-i-kakenieki-ogranicheno-dvizhenie",
+   "src": "TVNET RUS",
+   "at": 1797921972000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Ukrainas militārpersona: Putins 2027. gadā grib armijā iesaukt aptuveni miljonu cilvēku",
    "d": "Ukrainas bezpilota sistēmu spēku komandieris Roberts Brovdi paziņojis, ka Kremlis 2027. gadā iecerējis būtiski palielināt jaunu karavīru vervēšanu, ņemot vērā Krievijas karaspēka ofensīvas faktisko apsīkumu Ukrainā. Pēc Krievijas aizsard…",
@@ -396,26 +416,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3147343/orlen-shuts-down-its-petrol-stations-in-lithuania-following-cyberattack-in-poland",
    "src": "LRT English",
    "at": 1797514320000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuania’s PM says Russia may move some forces from Africa to Kaliningrad",
-   "d": "Lithuanian Prime Minister Mindaugas Sinkevičius says Russia may transfer some military capabilities from Africa to its Kaliningrad exclave, but he does not expect the move to involve significant numbers of troops or equipment.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3147264/lithuania-s-pm-says-russia-may-move-some-forces-from-africa-to-kaliningrad",
-   "src": "LRT English",
-   "at": 1797508440000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuania’s security chief warns of growing recruitment for sabotage through Telegram",
-   "d": "People in Lithuania are increasingly being recruited through social networks, particularly the Telegram messaging platform, to carry out activities on behalf of hostile intelligence services, State Security Department Director Remigijus …",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3146367/lithuania-s-security-chief-warns-of-growing-recruitment-for-sabotage-through-telegram",
-   "src": "LRT English",
-   "at": 1797434640000,
    "urgent": false,
    "conf": 1,
    "by": []
