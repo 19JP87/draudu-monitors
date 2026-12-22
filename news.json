@@ -1,5 +1,5 @@
 {
- "updated": 1797906657905,
+ "updated": 1797907541250,
  "items": [
   {
    "t": "Rumānija sākusi notriekt tās gaisa telpā ielidojošos Krievijas dronus",
@@ -48,9 +48,21 @@
    "t": "⚡️ Польша готовится заминировать границу с Калининградской областью И это — далеко не единственная преграда, с которой столкнётся российская бронетехника в с…",
    "d": "",
    "u": "https://t.me/nexta_live/128513",
-   "src": "Telegram: NEXTA Live (nepārbaudīts)",
+   "src": "Telegram: NEXTA Live (apstiprina Reuters)",
    "at": 1797878016000,
    "urgent": true,
+   "conf": 2,
+   "by": [
+    "Reuters"
+   ]
+  },
+  {
+   "t": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG5UUUg3cHhsTi1OQW1URi1yODNZLTFrRUxNbGpDaEJlQmd1dVZkN0ZGOVF1T0Q0anVmRUw1ZzA0YVhpQnNKMVZVOTVZeFNjbVhjUW9iOUNuU0xmbDEycW8wTlNTNnI3Ymc4WVpYaE8wV2IyaTE5bTlHcVN3QW1WZUxUbjFHendJNmhaSzBwWVl3UW1aVHFLcDJiUlp2NTliaVdwQUNNSURfMnZHTHZj?oc=5",
+   "src": "Reuters",
+   "at": 1797876052000,
+   "urgent": false,
    "conf": 1,
    "by": []
   },
@@ -118,6 +130,16 @@
    "by": []
   },
   {
+   "t": "In Kharkiv's streets, residents feel hunted by Russian drones",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUmxLbHdJQzkxMERzbmFZbDd6THdwc09JREo1V3hvM0ZoN3BvbWxFYkdydkpmeGxiT2JoMUZhTkpyTmE1bERjVWFZa1NhZkRWN3E3WjNjUkR1YnZNajdveU5URVNFdEljLXlraVlaVlhzcXlhYVYwZmRCM1k5RnpLY2UtdXFUUERtUGYxcVFScXZ6S2hGNGxsblc0MDZIa0dKVDdQNTZ5NENidVp1U0R5UGFRRy05UWNNbGhR?oc=5",
+   "src": "Reuters",
+   "at": 1797864396000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "⚡️ Польша готова отправить своих военных в Литву Военное присутствие в соседней стране может быть разным — от участия польских военнослужащих в учениях до по…",
    "d": "",
    "u": "https://t.me/nexta_live/128500",
@@ -166,6 +188,18 @@
    "urgent": false,
    "conf": 1,
    "by": []
+  },
+  {
+   "t": "Poland works to secure NATO's border with Russian exclave",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWDB3cVdQSG9NcWIxMjJnSG1uU1FVWWxNVEV3Vm5jOHktRlBVX2JOMHJVcEY1QkUtWktHTUFXaXZPMzFXS1FJdFl2X2w4RFdEbWNHZzhBMWVVcWxQVEk3WGF0aE1JNUZKR0hWS1F5MV9fRDBrcFFxVjd4NW8tMGR4N1Exc0VqVmRVeFR0UDJrcG9KSEpGYmxaNE55YTFBem14dGc4cENHaVpYeVNlZDZnNUhyZmdxYmM?oc=5",
+   "src": "Reuters",
+   "at": 1797855566000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "Telegram: NEXTA Live"
+   ]
   },
   {
    "t": "Expert: Europe must react to Russian hybrid attacks lest they continue",
@@ -385,36 +419,53 @@
    "urgent": false,
    "conf": 1,
    "by": []
+  }
+ ],
+ "trend": [
+  {
+   "at": "2026-12-19T21:35:00Z",
+   "level": 2,
+   "index": 33
   },
   {
-   "t": "Orlen shuts down its petrol stations in Lithuania following cyberattack in Poland",
-   "d": "Polish energy company Orlen temporarily suspended operations at all 30 of its petrol stations in Lithuania on Thursday following a major cyberattack targeting one of the group’s key companies in Poland.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3147343/orlen-shuts-down-its-petrol-stations-in-lithuania-following-cyberattack-in-poland",
-   "src": "LRT English",
-   "at": 1797514320000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
+   "at": "2026-12-20T07:30:00Z",
+   "level": 2,
+   "index": 33
   },
   {
-   "t": "Lithuania’s PM says Russia may move some forces from Africa to Kaliningrad",
-   "d": "Lithuanian Prime Minister Mindaugas Sinkevičius says Russia may transfer some military capabilities from Africa to its Kaliningrad exclave, but he does not expect the move to involve significant numbers of troops or equipment.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3147264/lithuania-s-pm-says-russia-may-move-some-forces-from-africa-to-kaliningrad",
-   "src": "LRT English",
-   "at": 1797508440000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
+   "at": "2026-12-20T13:35:00Z",
+   "level": 2,
+   "index": 33
   },
   {
-   "t": "Lithuania’s security chief warns of growing recruitment for sabotage through Telegram",
-   "d": "People in Lithuania are increasingly being recruited through social networks, particularly the Telegram messaging platform, to carry out activities on behalf of hostile intelligence services, State Security Department Director Remigijus …",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3146367/lithuania-s-security-chief-warns-of-growing-recruitment-for-sabotage-through-telegram",
-   "src": "LRT English",
-   "at": 1797434640000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
+   "at": "2026-12-20T19:22:00Z",
+   "level": 2,
+   "index": 33
+  },
+  {
+   "at": "2026-12-21T01:29:00Z",
+   "level": 2,
+   "index": 33
+  },
+  {
+   "at": "2026-12-21T07:27:00Z",
+   "level": 2,
+   "index": 33
+  },
+  {
+   "at": "2026-12-21T13:28:00Z",
+   "level": 2,
+   "index": 33
+  },
+  {
+   "at": "2026-12-21T19:29:00Z",
+   "level": 2,
+   "index": 33
+  },
+  {
+   "at": "2026-12-22T01:27:00Z",
+   "level": 2,
+   "index": 33
   }
  ]
 }
