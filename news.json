@@ -1,6 +1,16 @@
 {
- "updated": 1797951686067,
+ "updated": 1797952545816,
  "items": [
+  {
+   "t": "Latvija plāno atvērt kontu ASV Federālo rezervju bankā Ņujorkā – kāds būs ieguvums?",
+   "d": "Latvija plāno atvērt kontu ASV Federālo Rezervju bankā Ņujorkā (FRBNY), lai efektīvi pārvaldītu militārajiem iepirkumiem paredzētos valsts līdzekļus, kamēr tiek gaidīta pasūtīto spēju un tehnikas piegāde no ASV, aģentūra LETA noskaidroja…",
+   "u": "https://www.tvnet.lv/8606311/latvija-plano-atvert-kontu-asv-federalo-rezervju-banka-nujorka-kads-bus-ieguvums",
+   "src": "TVNET",
+   "at": 1797951467000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "As Russia intensifies attacks on Zaporizhzhia, knocking out bridges across the Dnipro, the city prepares to function as two separate halves",
    "d": "Russian strikes on critical infrastructure and bridges across the Dnipro River have pushed Zaporizhzhia authorities to consider a scenario in which the city operates as two separate banks with no full connection between them, Zaporizhzhi…",
@@ -400,16 +410,6 @@
    "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-safe-place-signs-available-for-public-buildings-in-latvia.a676805/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM English",
    "at": 1797588018000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Seven of Orlen’s 30 petrol stations in Lithuania resume operations after cyberattack",
-   "d": "Seven of Orlen’s 30 petrol stations in Lithuania resumed operations on Friday morning after a cyberattack on the Polish energy group disrupted fuel distribution, with supplies restarting late on Thursday.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
-   "src": "LRT English",
-   "at": 1797581820000,
    "urgent": false,
    "conf": 1,
    "by": []
