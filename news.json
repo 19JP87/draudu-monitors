@@ -1,6 +1,16 @@
 {
- "updated": 1797930073528,
+ "updated": 1797930955092,
  "items": [
+  {
+   "t": "European defense companies step up security amid threats from Russia",
+   "d": "European defense companies that supply equipment to Ukraine are tightening security after local intelligence services warned of a growing threat of sabotage from Russia, Reuters reported, citing interviews with representatives from more …",
+   "u": "https://meduza.io/en/news/2026/12/22/european-defense-companies-step-up-security-amid-threats-from-russia",
+   "src": "Meduza",
+   "at": 1797930268000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Государство может отказаться от переноса рабочих дней",
    "d": "Утро 25 июня - на крупнейших магистралях в Ригу стоят пробки, а вечером после работы вновь нужно ехать за город, ведь впереди еще два выходных дня. Такая реальность ждет многих жителей Латвии в следующем году, когда не будет перенесен ни…",
@@ -150,6 +160,16 @@
    ]
   },
   {
+   "t": "Krievijas specdienestu savervēti noziedznieki. Jaunas detaļas par uzbrukumu biedrībai \"Tavi draugi\"",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUjRUWmpINlpNN0pfeFRUYUMxZXNQcDBNOHBFVXByUHhXZ3Z3QlhkZWZQWlc4TDc5N1FsNVVhcFo5eW05dlJ2R09QUmlsakNnWGRYZ1Zoc0dCMGo5SDlwOWVOaFdpajYxM1J5TFlsLXhwMEhXVjRweVgteHJQUHFUc1QwbzBodmF6OFZTRUlsX0VTRGxsMDJVMjdqT3hCU2lFa0NMNmpwS3Y3WHVpbl96MlhrTXRGdzA2YjJJQ1h6QWpIWDJH?oc=5",
+   "src": "TV3",
+   "at": 1797878457000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "⚡️ Польша готовится заминировать границу с Калининградской областью И это — далеко не единственная преграда, с которой столкнётся российская бронетехника в с…",
    "d": "",
    "u": "https://t.me/nexta_live/128513",
@@ -201,16 +221,6 @@
    "u": "https://www.delfi.lv/46713439/arzemes/120147384/baidens-un-masks-aptureja-ukrainas-pretuzbrukumu-pie-hersonas-apgalvo-sikorskis",
    "src": "Delfi",
    "at": 1797866142000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "In Kharkiv's streets, residents feel hunted by Russian drones",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUmxLbHdJQzkxMERzbmFZbDd6THdwc09JREo1V3hvM0ZoN3BvbWxFYkdydkpmeGxiT2JoMUZhTkpyTmE1bERjVWFZa1NhZkRWN3E3WjNjUkR1YnZNajdveU5URVNFdEljLXlraVlaVlhzcXlhYVYwZmRCM1k5RnpLY2UtdXFUUERtUGYxcVFScXZ6S2hGNGxsblc0MDZIa0dKVDdQNTZ5NENidVp1U0R5UGFRRy05UWNNbGhR?oc=5",
-   "src": "Reuters",
-   "at": 1797864396000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -354,6 +364,16 @@
    ]
   },
   {
+   "t": "Krievija apgalvo, ka Ukraina esot pirmo reizi uzbrukusi Maskavai ar ballistiskajām raķetēm",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQkZFdGxkblpSMTdhbnd2QVk4bWF1Z2p6TGRFbzgzOHhCSmltbWFLb2luQlcxUmJPWGFtcU9HRG1rYTZaUmlITUhwY091UUJxUFJSWFk0bGQxVWpaWFBZNmlEZzJBU2FEYWxKekVRSDFyXzVPME85YTV3cXpOMFhWN2R5T0U2UlNMNlMwdkRSNXlKdWM2X3c4VzZsOV9iRkZ6eWlVMVI3VDAyVS1CRl95Y29JNkFISW9XM2JfSVFn?oc=5",
+   "src": "TV3",
+   "at": 1797840732000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "Defense minister: No immediate threat at border, but long-term risk grows",
    "d": "There is no pressing military threat on the eastern border, though Russia is growing more aggressive in the longer term, Defense Minister Martin Herem said.",
    "u": "https://news.err.ee/1610230474/defense-minister-no-immediate-threat-at-border-but-long-term-risk-grows",
@@ -399,26 +419,6 @@
    "u": "https://news.err.ee/1610229013/gallery-estonia-finishes-eastern-border-construction",
    "src": "ERR News",
    "at": 1797604920000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Estonia to build €1.7 million electronic warfare center at Kiltsi airfield",
-   "d": "The Ministry of Defense is setting up a controlled electronic warfare and drone testing center at Kiltsi airfield near Haapsalu, due to open in 2029.",
-   "u": "https://news.err.ee/1610228773/estonia-to-build-1-7-million-electronic-warfare-center-at-kiltsi-airfield",
-   "src": "ERR News",
-   "at": 1797603120000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "'Safe place' signs available for public buildings in Latvia",
-   "d": "To ensure that, in the event of an air raid, everyone can quickly recognise and find a place of refuge, the State Fire and Rescue Service (VUGD) has developed newly designed safe-place signs and standardised directions to them, as well a…",
-   "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-safe-place-signs-available-for-public-buildings-in-latvia.a676805/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM English",
-   "at": 1797588018000,
    "urgent": false,
    "conf": 1,
    "by": []
