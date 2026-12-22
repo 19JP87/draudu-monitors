@@ -1,5 +1,5 @@
 {
- "updated": 1797975057007,
+ "updated": 1797975943221,
  "items": [
   {
    "t": "Министр сообщения обратился в Генпрокуратуру по поводу обязательств взятыми государством в проекте Rail Baltica",
@@ -132,16 +132,6 @@
    "by": []
   },
   {
-   "t": "Latvija plāno atvērt kontu ASV Federālo rezervju bankā Ņujorkā – kāds būs ieguvums?",
-   "d": "Latvija plāno atvērt kontu ASV Federālo Rezervju bankā Ņujorkā (FRBNY), lai efektīvi pārvaldītu militārajiem iepirkumiem paredzētos valsts līdzekļus, kamēr tiek gaidīta pasūtīto spēju un tehnikas piegāde no ASV, aģentūra LETA noskaidroja…",
-   "u": "https://www.tvnet.lv/8606311/latvija-plano-atvert-kontu-asv-federalo-rezervju-banka-nujorka-kads-bus-ieguvums",
-   "src": "TVNET",
-   "at": 1797951467000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "As Russia intensifies attacks on Zaporizhzhia, knocking out bridges across the Dnipro, the city prepares to function as two separate halves",
    "d": "Russian strikes on critical infrastructure and bridges across the Dnipro River have pushed Zaporizhzhia authorities to consider a scenario in which the city operates as two separate banks with no full connection between them, Zaporizhzhi…",
    "u": "https://meduza.io/en/feature/2026/12/22/as-russia-intensifies-attacks-on-zaporizhzhia-knocking-out-bridges-across-the-dnipro-the-city-prepares-to-function-as-two-separate-halves",
@@ -197,6 +187,16 @@
    "u": "https://news.err.ee/1610231587/estonia-s-defense-ministry-mulling-lowering-age-of-conscription-to-16",
    "src": "ERR News",
    "at": 1797937260000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Igaunijā apsver militārā dienesta vecuma slieksni pazemināt līdz 16 gadiem",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbmp5V0l6Z1BRRlVla2U2NEc3cVNwYUlzV0tpbEFaRXBNMjZ3aUF4cVB6WUFpS3U4UDBwWDhIdUtqTXBmZWN5V0lmbk8zaWxmTUxhVUYtcUI5SnZTcGtGOU45R042NExlTXdiNXVyRGFqR0JQNkhoWmNubEF3N3dqYXRCcFhhVHBOV1dObC1iUG1yLXBrVnQyTXA0a3dIenY4WXByM3NTVVVlZw?oc=5",
+   "src": "TV3",
+   "at": 1797936905000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -287,6 +287,16 @@
    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG5UUUg3cHhsTi1OQW1URi1yODNZLTFrRUxNbGpDaEJlQmd1dVZkN0ZGOVF1T0Q0anVmRUw1ZzA0YVhpQnNKMVZVOTVZeFNjbVhjUW9iOUNuU0xmbDEycW8wTlNTNnI3Ymc4WVpYaE8wV2IyaTE5bTlHcVN3QW1WZUxUbjFHendJNmhaSzBwWVl3UW1aVHFLcDJiUlp2NTliaVdwQUNNSURfMnZHTHZj?oc=5",
    "src": "Reuters",
    "at": 1797917356000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Krievijas specdienestu savervēti noziedznieki. Jaunas detaļas par uzbrukumu biedrībai \"Tavi draugi\"",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUjRUWmpINlpNN0pfeFRUYUMxZXNQcDBNOHBFVXByUHhXZ3Z3QlhkZWZQWlc4TDc5N1FsNVVhcFo5eW05dlJ2R09QUmlsakNnWGRYZ1Zoc0dCMGo5SDlwOWVOaFdpajYxM1J5TFlsLXhwMEhXVjRweVgteHJQUHFUc1QwbzBodmF6OFZTRUlsX0VTRGxsMDJVMjdqT3hCU2lFa0NMNmpwS3Y3WHVpbl96MlhrTXRGdzA2YjJJQ1h6QWpIWDJH?oc=5",
+   "src": "TV3",
+   "at": 1797878457000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -387,16 +397,6 @@
    "u": "https://news.err.ee/1610230570/pilots-of-two-generations-weigh-what-estonia-needs-from-light-fighter-jets",
    "src": "ERR News",
    "at": 1797847080000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Suspected Ukrainian aid warehouse arsonists detained in Latvia, Poland",
-   "d": "Three people were arrested in November in connection with a criminal case investigated by the State Security Service (VDD) concerning the arson attack on the building of the Ukrainian aid&nbsp;association “Tavi draugi”, the VDD reported.",
-   "u": "https://eng.lsm.lv/article/society/crime/21.12.2026-suspected-ukrainian-aid-warehouse-arsonists-detained-in-latvia-poland.a677049/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM English",
-   "at": 1797841560000,
    "urgent": false,
    "conf": 1,
    "by": []
