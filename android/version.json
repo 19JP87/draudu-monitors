@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "2.0",
   "apk": "https://raw.githubusercontent.com/19JP87/draudu-monitors/main/android/Draudu-monitors.apk",
-  "sha256": "150fc388b4fb2f6379a2cd810d68a711e215b01242b3df05cae3b44ef59d10e6",
-  "notes": "Izcelts virsraksts 'Zemessargiem'."
+  "sha256": "eb5979ae2c6acf54bb8d8aed3d6092f3709c91408164e602797a3ebab39e08e1",
+  "notes": "Indeksa tendences grafiks galvenajā ekrānā."
 }

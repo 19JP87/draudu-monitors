@@ -63,6 +63,13 @@ button{font:inherit;min-height:44px;border-radius:22px;border:0;padding:0 18px;f
 #scale div.on{opacity:1;height:20px;outline:2px solid #fff;outline-offset:2px}
 #scale div.past{opacity:.85}
 #scalelab{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;font-size:12px;opacity:.85;margin-top:6px}
+#tchart{margin-top:16px;background:rgba(255,255,255,.08);border-radius:12px;padding:10px 12px 8px}
+#tchart .tcap{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px}
+#tchart .tcap span{opacity:.85}
+#tchart .tcap b{font-size:14px}
+#tsvg{display:block;width:100%;height:88px;margin-top:4px;overflow:visible}
+#tchart .tax{display:flex;justify-content:space-between;font-size:12px;opacity:.75;padding-left:26px}
+#tchart .tempty{font-size:13px;opacity:.8;margin:6px 0 2px}
 #head{font-weight:600;font-size:20px;line-height:1.25;margin:18px 0 8px}
 #sum{margin:0;opacity:.95}
 #gauge{margin-top:14px;display:flex;align-items:center;gap:10px;font-size:14px}
@@ -168,6 +175,11 @@ details.low[open] summary::after{transform:rotate(-135deg);margin-top:4px}
  <div id="lvl"><div id="num">–</div><div><div id="lname">Ielādē</div><div id="trend"></div></div></div>
  <div id="scale"></div>
  <div id="scalelab"><span>Normāls</span><span>Modrība</span><span>Saspīl.</span><span>Augsts</span><span>Akūts</span></div>
+ <div id="tchart" role="img" aria-label="Draudu indeksa tendence pēdējās 7 dienās">
+  <div class="tcap"><span>Indeksa tendence · 7 dienas</span><b id="tnow"></b></div>
+  <svg id="tsvg" aria-hidden="true"></svg>
+  <div class="tax"><span id="tfrom"></span><span>tagad</span></div>
+ </div>
  <p id="head"></p>
  <p id="sum"></p>
  <div id="gauge" style="display:none"><span>Indekss</span><div class="bar"><i id="gbar"></i></div><b id="gval"></b></div>
@@ -322,14 +334,14 @@ const CHECK=[
 ];
 const SN=[{n:'Mierīgs',c:'var(--l1)'},{n:'Vērojams',c:'var(--l2)'},{n:'Paaugstināts',c:'var(--l3)'},{n:'Kritisks',c:'var(--l4)'}];
 const LS={get:k=>{try{return localStorage.getItem('dm-'+k)||''}catch(e){return ''}},set:(k,v)=>{try{localStorage.setItem('dm-'+k,v)}catch(e){}}};
-const store={status:LS.get('status'),news:LS.get('news')||'[]',info:{},alerts:(()=>{try{return JSON.parse(LS.get('alerts')||'[]')}catch(e){return []}})()};
-const A={getStatus:()=>store.status||'{}',getNews:()=>store.news,getInfo:()=>JSON.stringify(store.info),getPref:LS.get,setPref:LS.set,
+const store={status:LS.get('status'),news:LS.get('news')||'[]',trend:LS.get('trend')||'[]',info:{},alerts:(()=>{try{return JSON.parse(LS.get('alerts')||'[]')}catch(e){return []}})()};
+const A={getStatus:()=>store.status||'{}',getNews:()=>store.news,getTrend:()=>store.trend,getInfo:()=>JSON.stringify(store.info),getPref:LS.get,setPref:LS.set,
  refresh:()=>load(),openUrl:u=>{window.open(u,'_blank','noopener')},dial112:()=>{location.href='tel:112'}};
 async function load(){
  const errs=[];
  try{const r=await fetch('alerts.json?t='+Date.now(),{cache:'no-store'});if(r.ok){const j=await r.json();store.alerts=Array.isArray(j)?j:[];LS.set('alerts',JSON.stringify(store.alerts))}}catch(e){}
  try{const r=await fetch('status.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);const t=await r.text();JSON.parse(t);store.status=t;LS.set('status',t);store.info.statusFetched=Date.now()}catch(e){errs.push('novērtējums nav ielādēts')}
- try{const r=await fetch('news.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);const j=await r.json();store.news=JSON.stringify(Array.isArray(j.items)?j.items:[]);LS.set('news',store.news);store.info.lastRun=j.updated||0}catch(e){errs.push('ziņas nav ielādētas')}
+ try{const r=await fetch('news.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);const j=await r.json();store.news=JSON.stringify(Array.isArray(j.items)?j.items:[]);LS.set('news',store.news);if(Array.isArray(j.trend)){store.trend=JSON.stringify(j.trend);LS.set('trend',store.trend)}store.info.lastRun=j.updated||0}catch(e){errs.push('ziņas nav ielādētas')}
  store.info.errors=errs.length?errs.join(', ')+(navigator.onLine===false?' (nav interneta)':''):'';
  store.info.remote=!!store.status;
  window.onData();
@@ -365,6 +377,7 @@ function go(t,push){
  $('t-'+cur).classList.remove('on');$('t-'+t).classList.add('on');
  document.querySelectorAll('#tabs button').forEach(b=>{const on=b.dataset.tab===t;b.classList.toggle('on',on);b.setAttribute('aria-current',on?'page':'false')});
  cur=t;window.scrollTo(0,scroll[t]||0);
+ if(t==='main')renderTrend();
  if(t==='news'&&A)A.setPref('newsSeen',String(Date.now())),badge();
 }
 document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{if(b.dataset.tab===cur)window.scrollTo({top:0,behavior:'smooth'});else go(b.dataset.tab)});
@@ -389,6 +402,33 @@ function renderLevel(L){
  const tabs=$('tabs');tabs.style.setProperty('--lc',COL[k]);$('tabnum').textContent=k+1;
  document.querySelectorAll('.lvchip').forEach(c=>c.innerHTML=`<b style="background:${COL[k]}">${k+1}</b>${esc(LV[k].s)}`);
 }
+
+/* tendences grafiks: indekss pa novērtējumiem, punkta krāsa ir tā brīža līmenis */
+let trendData=[];
+function renderTrend(list){
+ if(Array.isArray(list))trendData=list;
+ const box=$('tchart'),svg=$('tsvg');
+ const pts=trendData.filter(x=>x&&typeof x.index==='number'&&!isNaN(new Date(x.at))).map(x=>({t:+new Date(x.at),v:x.index,l:Math.min(5,Math.max(1,x.level|0))})).sort((a,b)=>a.t-b.t).slice(-28);
+ if(pts.length<2){svg.style.display='none';$('tfrom').parentNode.style.display='none';$('tnow').textContent='';
+  if(!box.querySelector('.tempty'))box.insertAdjacentHTML('beforeend','<p class="tempty">Tendence parādīsies pēc nākamajiem novērtējumiem.</p>');return}
+ const e=box.querySelector('.tempty');if(e)e.remove();svg.style.display='';$('tfrom').parentNode.style.display='';
+ const W=svg.clientWidth||320,H=88,L=26,R=8,T=8,B=8;
+ let lo=Math.min(...pts.map(p=>p.v)),hi=Math.max(...pts.map(p=>p.v));
+ if(hi-lo<20){const m=(hi+lo)/2;lo=m-10;hi=m+10}
+ lo=Math.max(0,Math.floor(lo/5)*5);hi=Math.min(100,Math.ceil(hi/5)*5);if(hi<=lo)hi=lo+5;
+ const t0=pts[0].t,t1=pts[pts.length-1].t||t0+1;
+ const X=t=>L+(W-L-R)*(t1===t0?1:(t-t0)/(t1-t0)),Y=v=>T+(H-T-B)*(1-(v-lo)/(hi-lo));
+ const line=pts.map(p=>`${X(p.t).toFixed(1)},${Y(p.v).toFixed(1)}`).join(' ');
+ const grid=[hi,(hi+lo)/2,lo].map(v=>`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#fff" stroke-opacity=".18" stroke-dasharray="3 4"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end" font-size="11" fill="#fff" fill-opacity=".7">${Math.round(v)}</text>`).join('');
+ const area=`<polygon points="${X(t0)},${H-B} ${line} ${X(t1)},${H-B}" fill="#fff" fill-opacity=".10"/>`;
+ const dots=pts.map((p,i)=>{const last=i===pts.length-1;return `<circle cx="${X(p.t)}" cy="${Y(p.v)}" r="${last?5.5:3.5}" fill="${['#3b7ca3','#d9a300','#e2661a','#c8102e','#5a0c1d'][p.l-1]}" stroke="#fff" stroke-width="${last?2:1.5}"/>`}).join('');
+ svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ svg.innerHTML=grid+area+`<polyline points="${line}" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>`+dots;
+ const a=pts[pts.length-1],b=pts[pts.length-2];
+ $('tnow').textContent=`${a.v}/100 ${a.v>b.v?'↑':a.v<b.v?'↓':'→'}`;
+ $('tfrom').textContent=new Date(t0).toLocaleDateString('lv-LV',{day:'numeric',month:'short'});
+}
+window.addEventListener('resize',()=>renderTrend());
 
 let lastStatus={};
 function renderTimes(){
@@ -467,6 +507,7 @@ window.onData=function(){
  renderStatus(parse(A.getStatus(),{}),info);
  newsAll=parse(A.getNews(),[]);if(!Array.isArray(newsAll))newsAll=[];
  renderNews(info);renderInfo(info);
+ renderTrend(parse(A.getTrend?A.getTrend():'[]',[]));
 };
 setInterval(renderTimes,60000);
 
