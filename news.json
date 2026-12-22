@@ -1,6 +1,16 @@
 {
- "updated": 1797931878848,
+ "updated": 1797933677530,
  "items": [
+  {
+   "t": "Estonian MEP: Russia boiling the European frog",
+   "d": "Europe's response to attacks on infrastructure has been lukewarm. However, military measures depend on member states, as Brussels has no ships or aircraft to deploy.",
+   "u": "https://news.err.ee/1610231419/estonian-mep-russia-boiling-the-european-frog",
+   "src": "ERR News",
+   "at": 1797933060000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "European defense companies step up security amid threats from Russia",
    "d": "European defense companies that supply equipment to Ukraine are tightening security after local intelligence services warned of a growing threat of sabotage from Russia, Reuters reported, citing interviews with representatives from more …",
@@ -137,15 +147,26 @@
    ]
   },
   {
+   "t": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG5UUUg3cHhsTi1OQW1URi1yODNZLTFrRUxNbGpDaEJlQmd1dVZkN0ZGOVF1T0Q0anVmRUw1ZzA0YVhpQnNKMVZVOTVZeFNjbVhjUW9iOUNuU0xmbDEycW8wTlNTNnI3Ymc4WVpYaE8wV2IyaTE5bTlHcVN3QW1WZUxUbjFHendJNmhaSzBwWVl3UW1aVHFLcDJiUlp2NTliaVdwQUNNSURfMnZHTHZj?oc=5",
+   "src": "Reuters",
+   "at": 1797917356000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "⚡️ Польша готовится заминировать границу с Калининградской областью И это — далеко не единственная преграда, с которой столкнётся российская бронетехника в с…",
    "d": "",
    "u": "https://t.me/nexta_live/128513",
-   "src": "Telegram: NEXTA Live (apstiprina LSM)",
+   "src": "Telegram: NEXTA Live (apstiprina LSM, Reuters)",
    "at": 1797878016000,
    "urgent": true,
-   "conf": 2,
+   "conf": 3,
    "by": [
-    "LSM"
+    "LSM",
+    "Reuters"
    ]
   },
   {
@@ -229,6 +250,18 @@
    "urgent": false,
    "conf": 1,
    "by": []
+  },
+  {
+   "t": "Poland works to secure NATO's border with Russian exclave",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWDB3cVdQSG9NcWIxMjJnSG1uU1FVWWxNVEV3Vm5jOHktRlBVX2JOMHJVcEY1QkUtWktHTUFXaXZPMzFXS1FJdFl2X2w4RFdEbWNHZzhBMWVVcWxQVEk3WGF0aE1JNUZKR0hWS1F5MV9fRDBrcFFxVjd4NW8tMGR4N1Exc0VqVmRVeFR0UDJrcG9KSEpGYmxaNE55YTFBem14dGc4cENHaVpYeVNlZDZnNUhyZmdxYmM?oc=5",
+   "src": "Reuters",
+   "at": 1797855566000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "Telegram: NEXTA Live"
+   ]
   },
   {
    "t": "Expert: Europe must react to Russian hybrid attacks lest they continue",
@@ -365,16 +398,6 @@
    "by": []
   },
   {
-   "t": "Estonia to build €1.7 million electronic warfare center at Kiltsi airfield",
-   "d": "The Ministry of Defense is setting up a controlled electronic warfare and drone testing center at Kiltsi airfield near Haapsalu, due to open in 2029.",
-   "u": "https://news.err.ee/1610228773/estonia-to-build-1-7-million-electronic-warfare-center-at-kiltsi-airfield",
-   "src": "ERR News",
-   "at": 1797603120000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "'Safe place' signs available for public buildings in Latvia",
    "d": "To ensure that, in the event of an air raid, everyone can quickly recognise and find a place of refuge, the State Fire and Rescue Service (VUGD) has developed newly designed safe-place signs and standardised directions to them, as well a…",
    "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-safe-place-signs-available-for-public-buildings-in-latvia.a676805/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -390,26 +413,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
    "src": "LRT English",
    "at": 1797581820000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Latvia to continue growing military capabilities next year",
-   "d": "The National Armed Forces (NBS) are expecting deliveries of several weapon systems next year in accordance with previously concluded contracts.&nbsp; There is no shortage of plans for the State Border Guard (VRS) either – infrastructure …",
-   "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-latvia-to-continue-growing-military-capabilities-next-year.a676763/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM English",
-   "at": 1797575733000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "No plans to extend Operation Werewolf in Latvia",
-   "d": "It has been a tense year for border guards on the Latvian-Belarusian border, but a relative calm has now set in. In recent weeks, incidents of people crossing the border illegally have been rare. The Chief of the State Border Guard, Gene…",
-   "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-no-plans-to-extend-operation-werewolf-in-latvia.a676754/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM English",
-   "at": 1797573840000,
    "urgent": false,
    "conf": 1,
    "by": []
