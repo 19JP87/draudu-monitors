@@ -1,6 +1,16 @@
 {
- "updated": 1798023675006,
+ "updated": 1798024545450,
  "items": [
+  {
+   "t": "Латвия отказала во въезде шести иностранцам из соображений безопасности",
+   "d": "Во вторник, 22 декабря, из соображений безопасности шести иностранцам было отказано во въезде в Латвию, сообщили агентству LETA в Государственной пограничной охране.",
+   "u": "https://rus.tvnet.lv/8606629/latviya-otkazala-vo-vezde-shesti-inostrancam-iz-soobrazheniy-bezopasnosti",
+   "src": "TVNET RUS",
+   "at": 1798023600000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
    "d": "",
@@ -51,6 +61,16 @@
    "u": "https://www.tvnet.lv/8606533/drosibas-apsverumu-del-iecelosana-latvija-liegta-sesiem-arzemniekiem",
    "src": "TVNET",
    "at": 1798012834000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5",
+   "src": "Reuters",
+   "at": 1798012143000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -340,7 +360,7 @@
   },
   {
    "t": "‘It’s making us laugh’: Russians raise Soviet flag on Lithuania’s border with Kaliningrad",
-   "d": "A Soviet flag appeared on the border with Lithuania in Vištytis, with the head of the local administration saying local residents raised Ukrainian flags in response.",
+   "d": "A Soviet flag appeared on the border with Lithuania in Vyštytis, with the head of the local administration saying local residents raised Ukrainian flags in response.",
    "u": "https://www.lrt.lt/en/news-in-english/19/3148389/it-s-making-us-laugh-russians-raise-soviet-flag-on-lithuania-s-border-with-kaliningrad",
    "src": "LRT English",
    "at": 1797923160000,
@@ -354,6 +374,26 @@
    "u": "https://news.err.ee/1610231329/survey-presidential-election-border-closure-topped-estonians-2026-concerns",
    "src": "ERR News",
    "at": 1797922260000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Krievijas specdienestu savervēti noziedznieki. Jaunas detaļas par uzbrukumu biedrībai \"Tavi draugi\"",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUjRUWmpINlpNN0pfeFRUYUMxZXNQcDBNOHBFVXByUHhXZ3Z3QlhkZWZQWlc4TDc5N1FsNVVhcFo5eW05dlJ2R09QUmlsakNnWGRYZ1Zoc0dCMGo5SDlwOWVOaFdpajYxM1J5TFlsLXhwMEhXVjRweVgteHJQUHFUc1QwbzBodmF6OFZTRUlsX0VTRGxsMDJVMjdqT3hCU2lFa0NMNmpwS3Y3WHVpbl96MlhrTXRGdzA2YjJJQ1h6QWpIWDJH?oc=5",
+   "src": "TV3",
+   "at": 1797878457000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG5UUUg3cHhsTi1OQW1URi1yODNZLTFrRUxNbGpDaEJlQmd1dVZkN0ZGOVF1T0Q0anVmRUw1ZzA0YVhpQnNKMVZVOTVZeFNjbVhjUW9iOUNuU0xmbDEycW8wTlNTNnI3Ymc4WVpYaE8wV2IyaTE5bTlHcVN3QW1WZUxUbjFHendJNmhaSzBwWVl3UW1aVHFLcDJiUlp2NTliaVdwQUNNSURfMnZHTHZj?oc=5",
+   "src": "Reuters",
+   "at": 1797875700000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -374,46 +414,6 @@
    "u": "https://meduza.io/en/feature/2026/12/21/european-officials-fear-russia-could-attack-nato-within-weeks-putin-calls-the-warnings-nonsense-while-nato-says-it-sees-no-signs-of-an-impending-attack",
    "src": "Meduza",
    "at": 1797870468000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Polish envoy urges Lithuania to buy more of Polish defence products",
-   "d": "Poland is ready to strengthen defence cooperation with Lithuania, consider various forms of Polish military involvement in bolstering Lithuania’s defences and encourage the Lithuanian military to make greater use of Polish defence indust…",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3151336/polish-envoy-urges-lithuania-to-buy-more-of-polish-defence-products",
-   "src": "LRT English",
-   "at": 1797860760000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Expert: Europe must react to Russian hybrid attacks lest they continue",
-   "d": "Security expert Rainer Saks told ERR that Europe must act quickly to respond to Russia's hybrid attacks against NATO countries, otherwise the attacks will continue.",
-   "u": "https://news.err.ee/1610230615/expert-europe-must-react-to-russian-hybrid-attacks-lest-they-continue",
-   "src": "ERR News",
-   "at": 1797853920000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Suspected Ukrainian aid warehouse arsonists detained in Latvia, Poland",
-   "d": "Three people were arrested in November in connection with a criminal case investigated by the State Security Service (VDD) concerning the arson attack on the building of the Ukrainian aid&nbsp;association “Tavi draugi”, the VDD reported.",
-   "u": "https://eng.lsm.lv/article/society/crime/21.12.2026-suspected-ukrainian-aid-warehouse-arsonists-detained-in-latvia-poland.a677049/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM English",
-   "at": 1797841560000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "'Safe place' signs available for public buildings in Latvia",
-   "d": "To ensure that, in the event of an air raid, everyone can quickly recognise and find a place of refuge, the State Fire and Rescue Service (VUGD) has developed newly designed safe-place signs and standardised directions to them, as well a…",
-   "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-safe-place-signs-available-for-public-buildings-in-latvia.a676805/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM English",
-   "at": 1797588018000,
    "urgent": false,
    "conf": 1,
    "by": []

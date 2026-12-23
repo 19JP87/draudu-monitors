@@ -178,6 +178,17 @@
  "TVNET RUS": {
   "items": [
    {
+    "t": "Латвия отказала во въезде шести иностранцам из соображений безопасности",
+    "d": "Во вторник, 22 декабря, из соображений безопасности шести иностранцам было отказано во въезде в Латвию, сообщили агентству LETA в Государственной пограничной охране.",
+    "u": "https://rus.tvnet.lv/8606629/latviya-otkazala-vo-vezde-shesti-inostrancam-iz-soobrazheniy-bezopasnosti",
+    "src": "TVNET RUS",
+    "pub": "TVNET",
+    "at": 1798023600000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET RUS:pm#8606629"
+   },
+   {
     "t": "По соображениям безопасности в Латвию не впустили двух граждан России и гражданина Украины",
     "d": "Из соображений безопасности в понедельник во въезде в Латвию было отказано трем иностранцам, сообщили агентству LETA в Государственной пограничной охране.",
     "u": "https://rus.tvnet.lv/8606359/po-soobrazheniyam-bezopasnosti-v-latviyu-ne-vpustili-dvuh-grazhdan-rossii-i-grazhdanina-ukrainy",
@@ -246,17 +257,6 @@
  "LRT English": {
   "items": [
    {
-    "t": "Microsoft vulnerability affected Lithuanian Defence Ministry and military servers",
-    "d": "Lithuania’s Defence Ministry and military servers, including those handling employees’ email accounts, were affected by cyber incidents linked to a global Microsoft vulnerability last week, Defence Minister Robertas Kaunas confirmed Tues…",
-    "u": "https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers",
-    "src": "LRT English",
-    "pub": "LRT",
-    "at": 1798010700000,
-    "urgent": false,
-    "sig": [],
-    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers"
-   },
-   {
     "t": "Lithuania bans Russian, Belarusian citizens from buying property near strategic sites",
     "d": "Lithuania’s parliament on Tuesday approved amendments banning Russian and Belarusian citizens from acquiring property near strategically important sites and military facilities, while also introducing restrictions on public events involv…",
     "u": "https://www.lrt.lt/en/news-in-english/19/3152459/lithuania-bans-russian-belarusian-citizens-from-buying-property-near-strategic-sites",
@@ -269,7 +269,7 @@
    },
    {
     "t": "‘It’s making us laugh’: Russians raise Soviet flag on Lithuania’s border with Kaliningrad",
-    "d": "A Soviet flag appeared on the border with Lithuania in Vištytis, with the head of the local administration saying local residents raised Ukrainian flags in response.",
+    "d": "A Soviet flag appeared on the border with Lithuania in Vyštytis, with the head of the local administration saying local residents raised Ukrainian flags in response.",
     "u": "https://www.lrt.lt/en/news-in-english/19/3148389/it-s-making-us-laugh-russians-raise-soviet-flag-on-lithuania-s-border-with-kaliningrad",
     "src": "LRT English",
     "pub": "LRT",
@@ -279,6 +279,17 @@
      "kaliningrad/border"
     ],
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3148389/it-s-making-us-laugh-russians-raise-soviet-flag-on-lithuania-s-border-with-kaliningrad"
+   },
+   {
+    "t": "Microsoft vulnerability affected Lithuanian Defence Ministry and military servers",
+    "d": "Lithuania’s Defence Ministry and military servers, including those handling employees’ email accounts, were affected by cyber incidents linked to a global Microsoft vulnerability last week, Defence Minister Robertas Kaunas confirmed Tues…",
+    "u": "https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers",
+    "src": "LRT English",
+    "pub": "LRT",
+    "at": 1798010700000,
+    "urgent": false,
+    "sig": [],
+    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers"
    }
   ]
  },
@@ -463,6 +474,17 @@
  "Reuters": {
   "items": [
    {
+    "t": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire",
+    "d": "",
+    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5",
+    "src": "Reuters",
+    "pub": "Reuters",
+    "at": 1798012143000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Reuters:CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ"
+   },
+   {
     "t": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
     "d": "",
     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
@@ -473,8 +495,7 @@
     "sig": [],
     "guid": "Reuters:CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6"
    }
-  ],
-  "fail_since": 1798023675006
+  ]
  },
  "TV3": {
   "items": [
@@ -503,8 +524,7 @@
     "sig": [],
     "guid": "TV3:CBMiqgFBVV95cUxPbmp5V0l6Z1BRRlVla2U2NEc3cVNwYUlzV0tpbEFaRXBNMjZ3aUF4cVB6WUFpS3U4UDBwWDhIdUtqTXBmZWN5V0lmbk8zaWxmTUxhVUYtcUI5SnZTcGtGOU45R042NExlTXdiNXVyRGFqR0JQNkhoWmNubEF3N3dqYXRCcFhhVHBOV1dObC1iUG1yLXBrVnQyTXA0a3dIenY4WXByM3NTVVVlZw"
    }
-  ],
-  "fail_since": 1798023675006
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": []
