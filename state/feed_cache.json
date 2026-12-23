@@ -329,6 +329,17 @@
  "Meduza": {
   "items": [
    {
+    "t": "Russian missile strike kills two in Kyiv a day before Christmas ceasefire, leaving parts of the city without power, heating, and water",
+    "d": "A Russian missile attack on Kyiv killed two people and injured another 18 overnight on December 23, the State Emergency Service of Ukraine said.",
+    "u": "https://meduza.io/en/news/2026/12/23/russian-missile-strike-kills-two-in-kyiv-a-day-before-christmas-ceasefire-leaving-parts-of-the-city-without-power-heating-and-water",
+    "src": "Meduza",
+    "pub": "Meduza",
+    "at": 1798013725000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Meduza:https://meduza.io/en/news/2026/12/23/russian-missile-strike-kills-two-in-kyiv-a-day-before-christmas-ceasefire-leaving-parts-of-the-city-without-power-heating-and-water"
+   },
+   {
     "t": "More than 1,000 pharmacies across Russia affected by suspected cyberattack as major chains remain shut for second day",
     "d": "Four Russian pharmacy chains — Ozerki, Doktor Stoletov, Samson-Pharma, and Superapteka — have been out of operation for a second consecutive day, medical industry outlet Vademecum reported.",
     "u": "https://meduza.io/en/news/2026/12/22/more-than-1-000-pharmacies-across-russia-affected-by-suspected-cyberattack-as-major-chains-remain-shut-for-second-day",

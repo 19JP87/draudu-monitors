@@ -1,6 +1,16 @@
 {
- "updated": 1798013743597,
+ "updated": 1798014659815,
  "items": [
+  {
+   "t": "Russian missile strike kills two in Kyiv a day before Christmas ceasefire, leaving parts of the city without power, heating, and water",
+   "d": "A Russian missile attack on Kyiv killed two people and injured another 18 overnight on December 23, the State Emergency Service of Ukraine said.",
+   "u": "https://meduza.io/en/news/2026/12/23/russian-missile-strike-kills-two-in-kyiv-a-day-before-christmas-ceasefire-leaving-parts-of-the-city-without-power-heating-and-water",
+   "src": "Meduza",
+   "at": 1798013725000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Drošības apsvērumu dēļ ieceļošana Latvijā liegta sešiem ārzemniekiem",
    "d": "Otrdien drošības apsvērumu dēļ ieceļošana Latvijā liegta sešiem ārzemniekiem, aģentūru LETA informēja Valsts robežsardzē.",
@@ -390,16 +400,6 @@
    "u": "https://meduza.io/en/feature/2026/12/21/u-s-intelligence-suspects-russia-s-gru-was-behind-blasts-at-a-serbian-explosives-plant-bloomberg-reports-the-facility-was-on-a-russian-intelligence-target-list",
    "src": "Meduza",
    "at": 1797852546000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Thousands left without heating in Russia’s Far East amid freezing temperatures. In one city, a detention center has gone three days without heat in −30°C weather.",
-   "d": "Blagoveshchensk, where nighttime temperatures have dropped to minus 30 degrees Celsius (-22 degrees Fahrenheit), declared a state of emergency after utility failures struck for three straight days starting December 18. More than 130 apar…",
-   "u": "https://meduza.io/en/news/2026/12/21/thousands-left-without-heating-in-russia-s-far-east-amid-freezing-temperatures-in-one-city-a-detention-center-has-gone-three-days-without-heat-in-30-c-weather",
-   "src": "Meduza",
-   "at": 1797851148000,
    "urgent": false,
    "conf": 1,
    "by": []
