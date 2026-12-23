@@ -1,19 +1,6 @@
 {
- "updated": 1797990348575,
+ "updated": 1797991269671,
  "items": [
-  {
-   "t": "Vācijā par uzbrukuma plānošanu dronu uzņēmumam aizturēti divi Latvijas valstspiederīgie",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRUZ4dldlU0N0WEJpV001ZmJVbzBaRXljM1V6VG1XVWhYNkUyMVN6ZGcyM05LSWZZb1hxam84a3hQS3Y1QlFRWnZhdVJRcE5yUi1sLVpfRmVvaDZLOGl5bGVVTWVhY2lkTlBvUGktSEpWQ3ByZTFqZXFDbFJSeVNEaWYwU2NCbWUxcnpicjR0OU9CZjhYdV9icmRWOXVFRWR3YmdoV0c3WW9fY2Y3TjJSYzVQLWFKOUVzRWJV?oc=5",
-   "src": "TV3",
-   "at": 1797980312000,
-   "urgent": false,
-   "conf": 3,
-   "by": [
-    "LSM",
-    "Delfi"
-   ]
-  },
   {
    "t": "Vai Putins karā pret Ukrainu aizsūtījis jau 2,2 miljonus cilvēku?",
    "d": "Kopējais Krievijas iedzīvotāju skaits, kuri savervēti dienestam Krievijas armijā vai piespiedu kārtā mobilizēti un iesaistīti agresīvajā karā pret Ukrainu, 2026. gada beigās varētu būt sasniedzis 2,2 miljonus cilvēku. Tā var spriest pēc …",
@@ -23,6 +10,19 @@
    "urgent": false,
    "conf": 1,
    "by": []
+  },
+  {
+   "t": "Vācijā par uzbrukuma plānošanu dronu uzņēmumam aizturēti divi Latvijas valstspiederīgie",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRUZ4dldlU0N0WEJpV001ZmJVbzBaRXljM1V6VG1XVWhYNkUyMVN6ZGcyM05LSWZZb1hxam84a3hQS3Y1QlFRWnZhdVJRcE5yUi1sLVpfRmVvaDZLOGl5bGVVTWVhY2lkTlBvUGktSEpWQ3ByZTFqZXFDbFJSeVNEaWYwU2NCbWUxcnpicjR0OU9CZjhYdV9icmRWOXVFRWR3YmdoV0c3WW9fY2Y3TjJSYzVQLWFKOUVzRWJV?oc=5",
+   "src": "TV3",
+   "at": 1797964431000,
+   "urgent": false,
+   "conf": 3,
+   "by": [
+    "LSM",
+    "Delfi"
+   ]
   },
   {
    "t": "Krievijas triecienu dēļ situācija Zaporižjā kļūst arvien smagāka",
