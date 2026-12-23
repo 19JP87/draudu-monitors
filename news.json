@@ -1,6 +1,36 @@
 {
- "updated": 1798049744308,
+ "updated": 1798050662544,
  "items": [
+  {
+   "t": "Russia pounds Ukraine with missiles and drones all day long — right before Christmas ceasefire begins. Seven killed in Kyiv alone.",
+   "d": "Russian forces struck Kyiv with drones and missiles throughout December 23, Kyiv Mayor Vitali Klitschko and the Kyiv prosecutor’s office said. The attacks hit the Desnianskyi, Dniprovskyi, Podilskyi, and Shevchenkivskyi districts.",
+   "u": "https://meduza.io/en/feature/2026/12/23/russia-pounds-ukraine-with-missiles-and-drones-all-day-long-right-before-christmas-ceasefire-begins-seven-killed-in-kyiv-alone",
+   "src": "Meduza",
+   "at": 1798049668000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Krievija pirms Ziemassvētku pamiera turpina uzbrukumus Ukrainas pilsētām",
+   "d": "Krievija trešdien visu dienu turpināja raķešu un dronu triecienus Kijivai, lai gan pusnaktī paredzēts sākt uguns pārtraukšanas režīmu, pavēstīja pilsētas mērs Vitālijs Kličko.",
+   "u": "https://www.tvnet.lv/8606889/krievija-pirms-ziemassvetku-pamiera-turpina-uzbrukumus-ukrainas-pilsetam",
+   "src": "TVNET",
+   "at": 1798049604000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "No noliktavu dedzināšanas līdz sprādzieniem rūpnīcās: Krievijas diversiju draudi Eiropā pieaug",
+   "d": "Krievijas organizētās diversijas Eiropā kļūst par arvien nopietnāku drošības apdraudējumu, un eksperti neprognozē, ka nākamgad šādu uzbrukumu skaits samazināsies. To galvenais mērķis ir kavēt rietumvalstu atbalstu Ukrainai. Aizdomās par …",
+   "u": "https://www.lsm.lv/raksts/zinas/latvija/23.12.2026-no-noliktavu-dedzinasanas-lidz-spradzieniem-rupnicas-krievijas-diversiju-draudi-eiropa-pieaug.a677314/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM",
+   "at": 1798049520000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Krievija pirms pamiera turpina triecienus Ukrainai",
    "d": "Krievija trešdien visas dienas laikā pirms uguns pārtraukšanas režīma, kam būtu jāsākas pusnaktī, turpināja triecienus Kijivai ar raķetēm un droniem, pavēstīja pilsētas mērs Vitālijs Kličko.",
@@ -382,36 +412,6 @@
    "u": "https://meduza.io/en/feature/2026/12/22/is-russia-losing-soldiers-faster-than-it-can-replace-them-meduza-investigates-the-toll-of-serious-injuries-on-the-russian-army",
    "src": "Meduza",
    "at": 1797942516000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Estonian police warn of troubling trends in youth violence",
-   "d": "Police in Estonia are warning of a disturbing fascination with violence among kids and teens, including cases of planned attacks fueled by extremist online communities.",
-   "u": "https://news.err.ee/1610231353/estonian-police-warn-of-troubling-trends-in-youth-violence",
-   "src": "ERR News",
-   "at": 1797941760000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Baltkrievijas pierobežā pagarinās pastiprinātu robežapsardzības režīmu",
-   "d": "Ludzas, Krāslavas, Augšdaugavas, Rēzeknes novadā un Daugavpilī līdz nākamā gada 30. jūnijam pagarinās&nbsp;pastiprinātās robežapsardzības režīmu, otrdien lēma valdība.&nbsp;",
-   "u": "https://www.lsm.lv/raksts/zinas/latvija/22.12.2026-baltkrievijas-pierobeza-pagarinas-pastiprinatu-robezapsardzibas-rezimu.a677243/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM",
-   "at": 1797939300000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Estonia's defense ministry mulling lowering age of conscription to 16",
-   "d": "The Ministry of Defense has proposed considering lowering the minimum conscription age to 16 and extending military service obligations to women.",
-   "u": "https://news.err.ee/1610231587/estonia-s-defense-ministry-mulling-lowering-age-of-conscription-to-16",
-   "src": "ERR News",
-   "at": 1797937260000,
    "urgent": false,
    "conf": 1,
    "by": []
