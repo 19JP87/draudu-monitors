@@ -271,25 +271,13 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610231329"
    }
-  ],
-  "fail_since": 1798036264478
+  ]
  },
  "Postimees": {
   "items": []
  },
  "LRT English": {
   "items": [
-   {
-    "t": "Russia is baring its teeth over Kaliningrad. Don’t mistake that for a bite – opinion",
-    "d": "The flights, warnings and nuclear talk are real, but an army ready to attack Europe is not there, writes Daria Žukauskaitė (Zhukauskaite, a research associate at the Baltic International Security Centre (BISC).",
-    "u": "https://www.lrt.lt/en/news-in-english/19/3153177/russia-is-baring-its-teeth-over-kaliningrad-don-t-mistake-that-for-a-bite-opinion",
-    "src": "LRT English",
-    "pub": "LRT",
-    "at": 1798038000000,
-    "urgent": false,
-    "sig": [],
-    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3153177/russia-is-baring-its-teeth-over-kaliningrad-don-t-mistake-that-for-a-bite-opinion"
-   },
    {
     "t": "Microsoft vulnerability affected Lithuanian Defence Ministry and military servers",
     "d": "Lithuania’s Defence Ministry and military servers, including those handling employees’ email accounts, were affected by cyber incidents linked to a global Microsoft vulnerability last week, Defence Minister Robertas Kaunas confirmed Tues…",
@@ -324,6 +312,17 @@
      "kaliningrad/border"
     ],
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3148389/it-s-making-us-laugh-russians-raise-soviet-flag-on-lithuania-s-border-with-kaliningrad"
+   },
+   {
+    "t": "Russia is baring its teeth over Kaliningrad. Don’t mistake that for a bite – opinion",
+    "d": "The flights, warnings and nuclear talk are real, but an army ready to attack Europe is not there, writes Daria Žukauskaitė (Zhukauskaite, a research associate at the Baltic International Security Centre (BISC).",
+    "u": "https://www.lrt.lt/en/news-in-english/19/3153177/russia-is-baring-its-teeth-over-kaliningrad-don-t-mistake-that-for-a-bite-opinion",
+    "src": "LRT English",
+    "pub": "LRT",
+    "at": 1798038000000,
+    "urgent": false,
+    "sig": [],
+    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3153177/russia-is-baring-its-teeth-over-kaliningrad-don-t-mistake-that-for-a-bite-opinion"
    }
   ]
  },
@@ -519,17 +518,6 @@
  "Reuters": {
   "items": [
    {
-    "t": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-    "src": "Reuters",
-    "pub": "Reuters",
-    "at": 1798027482000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Reuters:CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6"
-   },
-   {
     "t": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire",
     "d": "",
     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5",
@@ -539,6 +527,17 @@
     "urgent": false,
     "sig": [],
     "guid": "Reuters:CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ"
+   },
+   {
+    "t": "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire",
+    "d": "",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+    "src": "Reuters",
+    "pub": "Reuters",
+    "at": 1798031867000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Reuters:CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6"
    }
   ]
  },

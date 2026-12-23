@@ -1,5 +1,5 @@
 {
- "updated": 1798038077511,
+ "updated": 1798038945876,
  "items": [
   {
    "t": "Russia is baring its teeth over Kaliningrad. Don’t mistake that for a bite – opinion",
@@ -32,6 +32,16 @@
    "by": []
   },
   {
+   "t": "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+   "src": "Reuters",
+   "at": 1798031867000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "Гибридная война выходит на новый уровень: ГРУ меняет стратегию диверсий в Европе По данным The Washington Post, Россия собирается привлекать более опытных ис…",
    "d": "",
    "u": "https://t.me/nexta_live/128590",
@@ -50,18 +60,6 @@
    "urgent": false,
    "conf": 1,
    "by": []
-  },
-  {
-   "t": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-   "src": "Reuters",
-   "at": 1798027482000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "Meduza"
-   ]
   },
   {
    "t": "Латвия отказала во въезде шести иностранцам из соображений безопасности",
@@ -100,10 +98,8 @@
    "src": "Meduza",
    "at": 1798013725000,
    "urgent": false,
-   "conf": 2,
-   "by": [
-    "Reuters"
-   ]
+   "conf": 1,
+   "by": []
   },
   {
    "t": "Drošības apsvērumu dēļ ieceļošana Latvijā liegta sešiem ārzemniekiem",
