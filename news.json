@@ -1,6 +1,26 @@
 {
- "updated": 1798010146059,
+ "updated": 1798011015428,
  "items": [
+  {
+   "t": "Microsoft vulnerability affected Lithuanian Defence Ministry and military servers",
+   "d": "Lithuania’s Defence Ministry and military servers, including those handling employees’ email accounts, were affected by cyber incidents linked to a global Microsoft vulnerability last week, Defence Minister Robertas Kaunas confirmed Tues…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers",
+   "src": "LRT English",
+   "at": 1798010700000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Latvian Defence Minister's priority for 2027 is more drones",
+   "d": "Defence Minister Raivis Melnis, in an interview with LSM.lv, asked to name a priority task for 2027, said that he would develop the Joint Anti-Drone Centre and increase the number of autonomous systems within the National Armed Forces (N…",
+   "u": "https://eng.lsm.lv/article/society/defence/23.12.2026-latvian-defence-ministers-priority-for-2027-is-more-drones.a677383/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM English",
+   "at": 1798010428000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "«Mērķis 2027»: aizsardzības ministrs Melnis gādās par lielāku dronu skaitu vienībās",
    "d": "Attīstīt Vienoto pretdronu centru&nbsp;un palielināt autonomo sistēmu skaitu Nacionālo bruņoto spēku (NBS) vienībās, lai tās varētu ne vien trenēties, bet arī pildīt uzdevumus. Dronus iecerēts iegādāties gan Latvijā, gan no sadarbības pa…",
@@ -393,26 +413,6 @@
    "urgent": false,
    "conf": 1,
    "by": []
-  },
-  {
-   "t": "Suspected Ukrainian aid warehouse arsonists detained in Latvia, Poland",
-   "d": "Three people were arrested in November in connection with a criminal case investigated by the State Security Service (VDD) concerning the arson attack on the building of the Ukrainian aid&nbsp;association “Tavi draugi”, the VDD reported.",
-   "u": "https://eng.lsm.lv/article/society/crime/21.12.2026-suspected-ukrainian-aid-warehouse-arsonists-detained-in-latvia-poland.a677049/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM English",
-   "at": 1797841560000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Krievija apgalvo, ka Ukraina esot pirmo reizi uzbrukusi Maskavai ar ballistiskajām raķetēm",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQkZFdGxkblpSMTdhbnd2QVk4bWF1Z2p6TGRFbzgzOHhCSmltbWFLb2luQlcxUmJPWGFtcU9HRG1rYTZaUmlITUhwY091UUJxUFJSWFk0bGQxVWpaWFBZNmlEZzJBU2FEYWxKekVRSDFyXzVPME85YTV3cXpOMFhWN2R5T0U2UlNMNlMwdkRSNXlKdWM2X3c4VzZsOV9iRkZ6eWlVMVI3VDAyVS1CRl95Y29JNkFISW9XM2JfSVFn?oc=5",
-   "src": "TV3",
-   "at": 1797840732000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
   }
  ],
  "trend": [
@@ -478,6 +478,11 @@
   },
   {
    "at": "2026-12-23T01:30:00Z",
+   "level": 2,
+   "index": 37
+  },
+  {
+   "at": "2026-12-23T07:28:00Z",
    "level": 2,
    "index": 37
   }
