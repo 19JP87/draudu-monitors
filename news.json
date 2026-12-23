@@ -1,5 +1,5 @@
 {
- "updated": 1798006543423,
+ "updated": 1798007461064,
  "items": [
   {
    "t": "Zaporižja piedzīvo kārtējo smago Krievijas uzbrukumu; seši nogalinātie",
@@ -335,16 +335,6 @@
    "by": []
   },
   {
-   "t": "Expert: Europe must react to Russian hybrid attacks lest they continue",
-   "d": "Security expert Rainer Saks told ERR that Europe must act quickly to respond to Russia's hybrid attacks against NATO countries, otherwise the attacks will continue.",
-   "u": "https://news.err.ee/1610230615/expert-europe-must-react-to-russian-hybrid-attacks-lest-they-continue",
-   "src": "ERR News",
-   "at": 1797853920000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "U.S. intelligence suspects Russia’s GRU was behind blasts at a Serbian explosives plant. Bloomberg reports the facility was on a Russian intelligence target list.",
    "d": "U.S. intelligence agencies have concluded that Russia’s military intelligence service, the GRU (the General Staff’s Main Directorate), was behind the explosions at the Prva Iskra explosives plant near Belgrade, Serbia. The New York Times…",
    "u": "https://meduza.io/en/feature/2026/12/21/u-s-intelligence-suspects-russia-s-gru-was-behind-blasts-at-a-serbian-explosives-plant-bloomberg-reports-the-facility-was-on-a-russian-intelligence-target-list",
@@ -360,26 +350,6 @@
    "u": "https://meduza.io/en/news/2026/12/21/thousands-left-without-heating-in-russia-s-far-east-amid-freezing-temperatures-in-one-city-a-detention-center-has-gone-three-days-without-heat-in-30-c-weather",
    "src": "Meduza",
    "at": 1797851148000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "NATO aircrews plan Christmas week flights in Estonia, risking sonic booms",
-   "d": "NATO air defense aircraft stationed in the Baltic states will conduct low-level and supersonic training flights in Estonian airspace starting today, December 21.",
-   "u": "https://news.err.ee/1610230747/nato-aircrews-plan-christmas-week-flights-in-estonia-risking-sonic-booms",
-   "src": "ERR News",
-   "at": 1797850140000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Pilots of two generations weigh what Estonia needs from light fighter jets",
-   "d": "Estonia plans to buy six light fighter jets, primarily to counter drones, raising questions over training, basing and weapons systems for its developing air force.",
-   "u": "https://news.err.ee/1610230570/pilots-of-two-generations-weigh-what-estonia-needs-from-light-fighter-jets",
-   "src": "ERR News",
-   "at": 1797847080000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -405,11 +375,41 @@
    "by": []
   },
   {
-   "t": "Defense minister: No immediate threat at border, but long-term risk grows",
-   "d": "There is no pressing military threat on the eastern border, though Russia is growing more aggressive in the longer term, Defense Minister Martin Herem said.",
-   "u": "https://news.err.ee/1610230474/defense-minister-no-immediate-threat-at-border-but-long-term-risk-grows",
-   "src": "ERR News",
-   "at": 1797837360000,
+   "t": "'Safe place' signs available for public buildings in Latvia",
+   "d": "To ensure that, in the event of an air raid, everyone can quickly recognise and find a place of refuge, the State Fire and Rescue Service (VUGD) has developed newly designed safe-place signs and standardised directions to them, as well a…",
+   "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-safe-place-signs-available-for-public-buildings-in-latvia.a676805/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM English",
+   "at": 1797588018000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Seven of Orlen’s 30 petrol stations in Lithuania resume operations after cyberattack",
+   "d": "Seven of Orlen’s 30 petrol stations in Lithuania resumed operations on Friday morning after a cyberattack on the Polish energy group disrupted fuel distribution, with supplies restarting late on Thursday.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
+   "src": "LRT English",
+   "at": 1797581820000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Latvia to continue growing military capabilities next year",
+   "d": "The National Armed Forces (NBS) are expecting deliveries of several weapon systems next year in accordance with previously concluded contracts.&nbsp; There is no shortage of plans for the State Border Guard (VRS) either – infrastructure …",
+   "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-latvia-to-continue-growing-military-capabilities-next-year.a676763/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM English",
+   "at": 1797575733000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Orlen shuts down its petrol stations in Lithuania following cyberattack in Poland",
+   "d": "Polish energy company Orlen temporarily suspended operations at all 30 of its petrol stations in Lithuania on Thursday following a major cyberattack targeting one of the group’s key companies in Poland.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3147343/orlen-shuts-down-its-petrol-stations-in-lithuania-following-cyberattack-in-poland",
+   "src": "LRT English",
+   "at": 1797514320000,
    "urgent": false,
    "conf": 1,
    "by": []
