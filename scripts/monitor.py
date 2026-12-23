@@ -51,7 +51,10 @@ THREAT = re.compile(
     r"(dron|gaisa telp|apdraudēj|uzbruk|iebruk|trauksm|sirēn|šūnu apraid|izņēmuma stāvok|mobilizāc|sabotāž|"
     r"diversij|evakuāc|militār|karaspēk|robežsardz|pierobež|robežincident|kiberuzbr|gps|"
     r"drone|airspace|attack|incursion|invasion|air raid|siren|mobiliz|sabotage|evacuat|state of emergency|"
-    r"troops|military|border|cyberattack|jamming)", I)
+    r"troops|military|border|cyberattack|jamming|"
+    # espionage and false-flag operations: listed, never urgent by themselves ("Spiegel" is the magazine)
+    r"\bspieg(?!el)|izlūkošan|viltus karog|sveša karog|"
+    r"\bsp(y|ies|ying)\b|espionage|false[- ]flag|(gather|collect)\w* intelligence|intelligence[- ]gathering)", I)
 URGENT = re.compile(
     r"(šūnu apraid|gaisa telpas (apdraud|pārkāp)|trauksmes sirēn|izņēmuma stāvok|mobilizāc|iebruk|ielidoj|"
     r"dron[su]? (ielid|nokrit|notriek|iekrit|eksplod|uzbruk)|(nokrit|notriek|ielid|iekrit|eksplod)\w* dron|"
@@ -66,7 +69,7 @@ PLACE_RU = re.compile(
 THREAT_RU = re.compile(
     r"(дрон|беспилотник|бпла|безпілотник|\b(контр)?атак|\bудар|вторж|вторгл|вторгн|вторгненн|воздушн|повітрян|тревог|тривог|"
     r"мобилизац|мобілізац|чрезвычайн|надзвичайн|эвакуац|евакуац|взрыв|вибух|сирен|сабот|диверс|войск|військ|"
-    r"границ|кордон|\bучени|\bнавчанн|\bнато\b|провокац|соображени\w* безопасност)", I)
+    r"границ|кордон|\bучени|\bнавчанн|\bнато\b|провокац|соображени\w* безопасност|шпион|шпигун|(чуж|ложн)\w* флаг|чужим прапор)", I)
 URGENT_RU = re.compile(
     r"(дрон\w* (упал|сбит|залетел|влетел|атак)|(упал|сбит|залетел|залетевш|влетел)\w* (дрон|беспилотник|бпла)|залетевш\w* (из|с) (росси|беларус|белорусс)|беспилотник\w* (упал|сбит|залетел|влетел)|"
     r"безпілотник\w* (впав|збит|залетів)|вторж|вторгл|вторгн|нарушил\w* воздушн|порушив\w* повітрян|"
