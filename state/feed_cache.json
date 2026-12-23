@@ -2,6 +2,17 @@
  "LSM": {
   "items": [
    {
+    "t": "Vācijas ārlietu ministrs drīzumā necer uz nopietnām miera sarunām starp Ukrainu un Krieviju",
+    "d": "Vismaz divi cilvēki ir nogalināti, bet vēl 21 ievainots naktī un šodien notikušajos Krievijas ballistisko raķešu un dronu uzbrukumos Ukrainas galvaspilsētai Kijivai. Uzbrukumu dēļ pilsētā bez elektrības ir palikuši 330 tūkstoši mājsaimni…",
+    "u": "https://www.lsm.lv/raksts/zinas/arzemes/23.12.2026-vacijas-arlietu-ministrs-drizuma-necer-uz-nopietnam-miera-sarunam-starp-ukrainu-un-krieviju.a677480/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+    "src": "LSM",
+    "pub": "LSM",
+    "at": 1798035429000,
+    "urgent": false,
+    "sig": [],
+    "guid": "LSM:677480"
+   },
+   {
     "t": "«Mērķis 2027»: aizsardzības ministrs Melnis gādās par lielāku dronu skaitu vienībās",
     "d": "Attīstīt Vienoto pretdronu centru&nbsp;un palielināt autonomo sistēmu skaitu Nacionālo bruņoto spēku (NBS) vienībās, lai tās varētu ne vien trenēties, bet arī pildīt uzdevumus. Dronus iecerēts iegādāties gan Latvijā, gan no sadarbības pa…",
     "u": "https://www.lsm.lv/raksts/zinas/latvija/23.12.2026-merkis-2027-aizsardzibas-ministrs-melnis-gadas-par-lielaku-dronu-skaitu-vienibas.a677020/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -128,6 +139,17 @@
  "TVNET": {
   "items": [
    {
+    "t": "Ukraina devusi triecienus diviem krievu iebrucēju izmantotiem tiltiem",
+    "d": "Naktī uz trešdienu Ukrainas armija devusi triecienus diviem tiltiem okupētajā Zaporižjas apgabala teritorijā un Krievijas Belgorodas apgabalā, ko krievi izmanto militārajām piegādēm, paziņojis Ukrainas ģenerālštābs.",
+    "u": "https://www.tvnet.lv/8606814/ukraina-devusi-triecienus-diviem-krievu-iebruceju-izmantotiem-tiltiem",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798035029000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8606814"
+   },
+   {
     "t": "Drošības apsvērumu dēļ ieceļošana Latvijā liegta sešiem ārzemniekiem",
     "d": "Otrdien drošības apsvērumu dēļ ieceļošana Latvijā liegta sešiem ārzemniekiem, aģentūru LETA informēja Valsts robežsardzē.",
     "u": "https://www.tvnet.lv/8606533/drosibas-apsverumu-del-iecelosana-latvija-liegta-sesiem-arzemniekiem",
@@ -249,7 +271,8 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610231329"
    }
-  ]
+  ],
+  "fail_since": 1798036264478
  },
  "Postimees": {
   "items": []
@@ -485,17 +508,6 @@
  "Reuters": {
   "items": [
    {
-    "t": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5",
-    "src": "Reuters",
-    "pub": "Reuters",
-    "at": 1798012143000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Reuters:CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ"
-   },
-   {
     "t": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
     "d": "",
     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
@@ -505,6 +517,17 @@
     "urgent": false,
     "sig": [],
     "guid": "Reuters:CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6"
+   },
+   {
+    "t": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire",
+    "d": "",
+    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5",
+    "src": "Reuters",
+    "pub": "Reuters",
+    "at": 1798012143000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Reuters:CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ"
    }
   ]
  },
@@ -535,7 +558,8 @@
     "sig": [],
     "guid": "TV3:CBMiqgFBVV95cUxPbmp5V0l6Z1BRRlVla2U2NEc3cVNwYUlzV0tpbEFaRXBNMjZ3aUF4cVB6WUFpS3U4UDBwWDhIdUtqTXBmZWN5V0lmbk8zaWxmTUxhVUYtcUI5SnZTcGtGOU45R042NExlTXdiNXVyRGFqR0JQNkhoWmNubEF3N3dqYXRCcFhhVHBOV1dObC1iUG1yLXBrVnQyTXA0a3dIenY4WXByM3NTVVVlZw"
    }
-  ]
+  ],
+  "fail_since": 1798036264478
  },
  "Telegram: Ateo Breaking": {
   "items": []
