@@ -2,6 +2,19 @@
  "LSM": {
   "items": [
    {
+    "t": "«Mērķis 2027»: aizsardzības ministrs Melnis gādās par lielāku dronu skaitu vienībās",
+    "d": "Attīstīt Vienoto pretdronu centru&nbsp;un palielināt autonomo sistēmu skaitu Nacionālo bruņoto spēku (NBS) vienībās, lai tās varētu ne vien trenēties, bet arī pildīt uzdevumus. Dronus iecerēts iegādāties gan Latvijā, gan no sadarbības pa…",
+    "u": "https://www.lsm.lv/raksts/zinas/latvija/23.12.2026-merkis-2027-aizsardzibas-ministrs-melnis-gadas-par-lielaku-dronu-skaitu-vienibas.a677020/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+    "src": "LSM",
+    "pub": "LSM",
+    "at": 1798008060000,
+    "urgent": false,
+    "sig": [
+     "latvia/drone"
+    ],
+    "guid": "LSM:677020"
+   },
+   {
     "t": "Krievijas triecienu dēļ situācija Zaporižjā kļūst arvien smagāka",
     "d": "Ukrainas dienvidu pilsētā Zaporižjā pēdējo nedēļu laikā daudzkārt pieaudzis Krievijas uzbrukumu skaits. Situācija kļūst sliktāka un bīstamāka. Triecieni arvien biežāk skar tiltus, un Ukrainas amatpersonas uzskata, ka Krievijas mērķis ir …",
     "u": "https://www.lsm.lv/raksts/zinas/arzemes/22.12.2026-krievijas-triecienu-del-situacija-zaporizja-klust-arvien-smagaka.a677342/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -366,7 +379,8 @@
   "items": []
  },
  "Reuters": {
-  "items": []
+  "items": [],
+  "fail_since": 1798009276409
  },
  "TV3": {
   "items": [
