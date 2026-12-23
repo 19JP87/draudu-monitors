@@ -294,6 +294,22 @@
  "TVNET RUS": {
   "items": [
    {
+    "t": "Что для Латвии стратегия",
+    "d": "Кому должны принадлежать ключевые телекоммуникационные компании? Можно ли ослабить усиленный режим на белорусской границе, если миграционное давление снизилось? И что изменится, когда Латвия начнет получать HIMARS, противокорабельные рак…",
+    "u": "https://rus.tvnet.lv/8606178/chto-dlya-latvii-strategiya",
+    "src": "TVNET RUS",
+    "pub": "TVNET",
+    "at": 1798063200000,
+    "urgent": false,
+    "sig": [
+     "belarus/border",
+     "belarus/missile",
+     "latvia/border",
+     "latvia/missile"
+    ],
+    "guid": "TVNET RUS:pm#8606178"
+   },
+   {
     "t": "VDD сотрудничает с Германией по делу о причастности граждан Латвии к планированию поджога оружейного завода",
     "d": "Служба государственной безопасности (VDD) сотрудничает с партнерскими службами Германии в связи с подозрениями о причастности латвийских граждан к планированию умышленного поджога предприятия в Германии, производящего компоненты беспилот…",
     "u": "https://rus.tvnet.lv/8606830/vdd-sotrudnichaet-s-germaniey-po-delu-o-prichastnosti-grazhdan-latvii-k-planirovaniyu-podzhoga-oruzheynogo-zavoda",
@@ -395,7 +411,8 @@
     "sig": [],
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3152459/lithuania-bans-russian-belarusian-citizens-from-buying-property-near-strategic-sites"
    }
-  ]
+  ],
+  "fail_since": 1798064157533
  },
  "Baltic Times": {
   "dates": {
@@ -610,8 +627,7 @@
     "sig": [],
     "guid": "Reuters:CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ"
    }
-  ],
-  "fail_since": 1798063266081
+  ]
  },
  "TV3": {
   "items": [
@@ -654,7 +670,8 @@
     "sig": [],
     "guid": "TV3:CBMiqgFBVV95cUxPbmp5V0l6Z1BRRlVla2U2NEc3cVNwYUlzV0tpbEFaRXBNMjZ3aUF4cVB6WUFpS3U4UDBwWDhIdUtqTXBmZWN5V0lmbk8zaWxmTUxhVUYtcUI5SnZTcGtGOU45R042NExlTXdiNXVyRGFqR0JQNkhoWmNubEF3N3dqYXRCcFhhVHBOV1dObC1iUG1yLXBrVnQyTXA0a3dIenY4WXByM3NTVVVlZw"
    }
-  ]
+  ],
+  "fail_since": 1798064157533
  },
  "Telegram: Ateo Breaking": {
   "items": []
