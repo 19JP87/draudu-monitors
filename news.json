@@ -1,6 +1,16 @@
 {
- "updated": 1798012870240,
+ "updated": 1798013743597,
  "items": [
+  {
+   "t": "Drošības apsvērumu dēļ ieceļošana Latvijā liegta sešiem ārzemniekiem",
+   "d": "Otrdien drošības apsvērumu dēļ ieceļošana Latvijā liegta sešiem ārzemniekiem, aģentūru LETA informēja Valsts robežsardzē.",
+   "u": "https://www.tvnet.lv/8606533/drosibas-apsverumu-del-iecelosana-latvija-liegta-sesiem-arzemniekiem",
+   "src": "TVNET",
+   "at": 1798012834000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Microsoft vulnerability affected Lithuanian Defence Ministry and military servers",
    "d": "Lithuania’s Defence Ministry and military servers, including those handling employees’ email accounts, were affected by cyber incidents linked to a global Microsoft vulnerability last week, Defence Minister Robertas Kaunas confirmed Tues…",
@@ -400,16 +410,6 @@
    "u": "https://news.err.ee/1610230747/nato-aircrews-plan-christmas-week-flights-in-estonia-risking-sonic-booms",
    "src": "ERR News",
    "at": 1797850140000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Pilots of two generations weigh what Estonia needs from light fighter jets",
-   "d": "Estonia plans to buy six light fighter jets, primarily to counter drones, raising questions over training, basing and weapons systems for its developing air force.",
-   "u": "https://news.err.ee/1610230570/pilots-of-two-generations-weigh-what-estonia-needs-from-light-fighter-jets",
-   "src": "ERR News",
-   "at": 1797847080000,
    "urgent": false,
    "conf": 1,
    "by": []
