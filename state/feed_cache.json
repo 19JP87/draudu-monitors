@@ -194,17 +194,6 @@
      "germany/sabotage"
     ],
     "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120147564/vacija-aiztureti-divi-latvijas-pilsoni-aizdomas-par-uzbrukuma-gatavosanu-ukrainas-dronu-detalu-razotajam"
-   },
-   {
-    "t": "Ukraina pirmo reizi pret okupantiem veiksmīgi izmanto pašu ražotu ballistisko raķeti",
-    "d": "Ukraina pirmo reizi veiksmīgi izmantojusi pašmāju ražotu ballistisko raķeti pret Krievijas militāro objektu, otrdien paziņoja prezidents Volodimirs Zelenskis, vēsta medijs \"Kyiv Independent\".",
-    "u": "https://www.delfi.lv/46713439/arzemes/120147486/ukraina-pirmo-reizi-pret-krieviju-veiksmigi-izmanto-pasu-razotu-ballistisko-raketi",
-    "src": "Delfi",
-    "pub": "Delfi",
-    "at": 1797936160000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120147486/ukraina-pirmo-reizi-pret-krieviju-veiksmigi-izmanto-pasu-razotu-ballistisko-raketi"
    }
   ]
  },
@@ -582,17 +571,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Meduza:https://meduza.io/en/feature/2026/12/22/is-russia-losing-soldiers-faster-than-it-can-replace-them-meduza-investigates-the-toll-of-serious-injuries-on-the-russian-army"
-   },
-   {
-    "t": "19,000 people left without power and heating in Russian Arctic city amid −25°C temperatures. Authorities declare state of emergency.",
-    "d": "Authorities declared a local-level state of emergency in the Arctic city of Dudinka, Krasnoyarsk Krai, after a utility failure, the region’s prosecutor’s office said.",
-    "u": "https://meduza.io/en/news/2026/12/22/19-000-people-left-without-power-and-heating-in-russian-arctic-city-amid-25-c-temperatures-authorities-declare-state-of-emergency",
-    "src": "Meduza",
-    "pub": "Meduza",
-    "at": 1797936311000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Meduza:https://meduza.io/en/news/2026/12/22/19-000-people-left-without-power-and-heating-in-russian-arctic-city-amid-25-c-temperatures-authorities-declare-state-of-emergency"
    }
   ]
  },
@@ -626,8 +604,7 @@
     "sig": [],
     "guid": "Reuters:CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ"
    }
-  ],
-  "fail_since": 1798065076060
+  ]
  },
  "TV3": {
   "items": [
