@@ -365,19 +365,6 @@
     "urgent": false,
     "sig": [],
     "guid": "ERR News:https://news.err.ee/1610231419"
-   },
-   {
-    "t": "Survey: Presidential election, border closure topped Estonians' 2026 concerns",
-    "d": "The 2026 presidential election mattered most to Estonians this year, while non-ethnic Estonian residents cited the closure of the Estonian-Russian border, a recent survey found.",
-    "u": "https://news.err.ee/1610231329/survey-presidential-election-border-closure-topped-estonians-2026-concerns",
-    "src": "ERR News",
-    "pub": "ERR",
-    "at": 1797922260000,
-    "urgent": false,
-    "sig": [
-     "estonia/border"
-    ],
-    "guid": "ERR News:https://news.err.ee/1610231329"
    }
   ]
  },
@@ -669,7 +656,8 @@
     "sig": [],
     "guid": "Reuters:CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ"
    }
-  ]
+  ],
+  "fail_since": 1798052475915
  },
  "TV3": {
   "items": [
