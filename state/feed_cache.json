@@ -295,6 +295,7 @@
  },
  "Baltic Times": {
   "dates": {
+   "Baltic Times:http://www.baltictimes.com/signet_bank_provides_eur_8_1_million_in_financing_to_support_the_growth_of_latvian__agricultural_companies_l__pl__a_piens_and_agrofirma_lobe/": 1798029947155,
    "Baltic Times:http://www.baltictimes.com/ukrainian_geneva_human_rights_award_winner_danylo_shcherbakov_runs_an_ngo_without_a_donation_account___do_not_send_money__just_do_good_deeds_/": 1798029061323,
    "Baltic Times:http://www.baltictimes.com/temu_and_lithuania_post_sign_mou_to_strengthen_logistics_cooperation_across_baltics/": 0,
    "Baltic Times:http://www.baltictimes.com/latvia_s_financial_market_supervisory_priorities_have_been_approved/": 0,
@@ -343,8 +344,7 @@
    "Baltic Times:http://www.baltictimes.com/chamber_of_commerce__exception_for_hiring_foreign_labor_provides_breathing_room/": 0,
    "Baltic Times:http://www.baltictimes.com/european_commissioner__eu_unity_and_enlargement_key_to_preventing_future_wars/": 0,
    "Baltic Times:http://www.baltictimes.com/romanian_citizen_suspected_of_evading_eur_4_8_mln_in_lithuanian_taxes/": 0,
-   "Baltic Times:http://www.baltictimes.com/warning__scammers_making_fraudulent_calls_posing_as_mobile_operators/": 0,
-   "Baltic Times:http://www.baltictimes.com/eu_to_raise_minimum_tobacco_tax_and_tax_e-cigarettes/": 0
+   "Baltic Times:http://www.baltictimes.com/warning__scammers_making_fraudulent_calls_posing_as_mobile_operators/": 0
   },
   "items": []
  },
@@ -485,17 +485,6 @@
  "Reuters": {
   "items": [
    {
-    "t": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-    "src": "Reuters",
-    "pub": "Reuters",
-    "at": 1798027482000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Reuters:CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6"
-   },
-   {
     "t": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire",
     "d": "",
     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5",
@@ -505,9 +494,19 @@
     "urgent": false,
     "sig": [],
     "guid": "Reuters:CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ"
+   },
+   {
+    "t": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
+    "d": "",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+    "src": "Reuters",
+    "pub": "Reuters",
+    "at": 1798017649000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Reuters:CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6"
    }
-  ],
-  "fail_since": 1798029061323
+  ]
  },
  "TV3": {
   "items": [
