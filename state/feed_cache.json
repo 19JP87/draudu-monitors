@@ -295,6 +295,7 @@
  },
  "Baltic Times": {
   "dates": {
+   "Baltic Times:http://www.baltictimes.com/ukrainian_geneva_human_rights_award_winner_danylo_shcherbakov_runs_an_ngo_without_a_donation_account___do_not_send_money__just_do_good_deeds_/": 1798029061323,
    "Baltic Times:http://www.baltictimes.com/temu_and_lithuania_post_sign_mou_to_strengthen_logistics_cooperation_across_baltics/": 0,
    "Baltic Times:http://www.baltictimes.com/latvia_s_financial_market_supervisory_priorities_have_been_approved/": 0,
    "Baltic Times:http://www.baltictimes.com/luminor_grants_483_000_euro_in_financing_to_t_jsmui_a_farm_to_modernise_its_infrastructure/": 0,
@@ -343,8 +344,7 @@
    "Baltic Times:http://www.baltictimes.com/european_commissioner__eu_unity_and_enlargement_key_to_preventing_future_wars/": 0,
    "Baltic Times:http://www.baltictimes.com/romanian_citizen_suspected_of_evading_eur_4_8_mln_in_lithuanian_taxes/": 0,
    "Baltic Times:http://www.baltictimes.com/warning__scammers_making_fraudulent_calls_posing_as_mobile_operators/": 0,
-   "Baltic Times:http://www.baltictimes.com/eu_to_raise_minimum_tobacco_tax_and_tax_e-cigarettes/": 0,
-   "Baltic Times:http://www.baltictimes.com/rinkevics_will_judge_the_ministers_appointed_by_kulbergs_based_on_their_performance/": 0
+   "Baltic Times:http://www.baltictimes.com/eu_to_raise_minimum_tobacco_tax_and_tax_e-cigarettes/": 0
   },
   "items": []
  },
@@ -506,7 +506,8 @@
     "sig": [],
     "guid": "Reuters:CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ"
    }
-  ]
+  ],
+  "fail_since": 1798029061323
  },
  "TV3": {
   "items": [
@@ -541,6 +542,21 @@
   "items": []
  },
  "Telegram: NEXTA Live": {
-  "items": []
+  "items": [
+   {
+    "t": "Гибридная война выходит на новый уровень: ГРУ меняет стратегию диверсий в Европе По данным The Washington Post, Россия собирается привлекать более опытных ис…",
+    "d": "",
+    "u": "https://t.me/nexta_live/128590",
+    "src": "Telegram: NEXTA Live (nepārbaudīts)",
+    "pub": "Telegram: NEXTA Live",
+    "at": 1798028723000,
+    "urgent": false,
+    "sig": [
+     "lithuania/sabotage",
+     "poland/sabotage"
+    ],
+    "guid": "tg:nexta_live/128590"
+   }
+  ]
  }
 }
