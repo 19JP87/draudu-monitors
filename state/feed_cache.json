@@ -411,8 +411,7 @@
     "sig": [],
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3152459/lithuania-bans-russian-belarusian-citizens-from-buying-property-near-strategic-sites"
    }
-  ],
-  "fail_since": 1798064157533
+  ]
  },
  "Baltic Times": {
   "dates": {
@@ -627,7 +626,8 @@
     "sig": [],
     "guid": "Reuters:CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ"
    }
-  ]
+  ],
+  "fail_since": 1798065076060
  },
  "TV3": {
   "items": [
@@ -670,8 +670,7 @@
     "sig": [],
     "guid": "TV3:CBMiqgFBVV95cUxPbmp5V0l6Z1BRRlVla2U2NEc3cVNwYUlzV0tpbEFaRXBNMjZ3aUF4cVB6WUFpS3U4UDBwWDhIdUtqTXBmZWN5V0lmbk8zaWxmTUxhVUYtcUI5SnZTcGtGOU45R042NExlTXdiNXVyRGFqR0JQNkhoWmNubEF3N3dqYXRCcFhhVHBOV1dObC1iUG1yLXBrVnQyTXA0a3dIenY4WXByM3NTVVVlZw"
    }
-  ],
-  "fail_since": 1798064157533
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": []
