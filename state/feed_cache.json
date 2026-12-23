@@ -295,6 +295,8 @@
  },
  "Baltic Times": {
   "dates": {
+   "Baltic Times:http://www.baltictimes.com/two_new_members_elected_to_the_supervisory_board_of_as__augstsprieguma_t_kls_/": 1798031747189,
+   "Baltic Times:http://www.baltictimes.com/latvijas_banka_revises_its_macroeconomic_projections/": 1798031747189,
    "Baltic Times:http://www.baltictimes.com/how_vilnius__historic_prison_helped_shape_netflix_s_new_series_the_riot/": 1798030874128,
    "Baltic Times:http://www.baltictimes.com/estonia_s_deeptech_startups_record_44__revenue_growth/": 1798030874128,
    "Baltic Times:http://www.baltictimes.com/signet_bank_provides_eur_8_1_million_in_financing_to_support_the_growth_of_latvian__agricultural_companies_l__pl__a_piens_and_agrofirma_lobe/": 1798029947155,
@@ -342,9 +344,7 @@
    "Baltic Times:http://www.baltictimes.com/estonia_s_defence_tech_sector_expected_to_reach__700_million_in_annual_revenue/": 0,
    "Baltic Times:http://www.baltictimes.com/latvian_edition_of_gabija_gru_ait__s_novel_grybo_sapnas_launched_in_riga/": 0,
    "Baltic Times:http://www.baltictimes.com/children_from_estonian_children_s_homes_sold_their_handmade_christmas_gifts_at__lemiste_centre/": 0,
-   "Baltic Times:http://www.baltictimes.com/essential_features_in_family_health_insurance_for_parents/": 0,
-   "Baltic Times:http://www.baltictimes.com/chamber_of_commerce__exception_for_hiring_foreign_labor_provides_breathing_room/": 0,
-   "Baltic Times:http://www.baltictimes.com/european_commissioner__eu_unity_and_enlargement_key_to_preventing_future_wars/": 0
+   "Baltic Times:http://www.baltictimes.com/essential_features_in_family_health_insurance_for_parents/": 0
   },
   "items": []
  },
@@ -485,17 +485,6 @@
  "Reuters": {
   "items": [
    {
-    "t": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-    "src": "Reuters",
-    "pub": "Reuters",
-    "at": 1798027482000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Reuters:CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6"
-   },
-   {
     "t": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire",
     "d": "",
     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5",
@@ -505,6 +494,17 @@
     "urgent": false,
     "sig": [],
     "guid": "Reuters:CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ"
+   },
+   {
+    "t": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
+    "d": "",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+    "src": "Reuters",
+    "pub": "Reuters",
+    "at": 1798017649000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Reuters:CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6"
    }
   ]
  },
@@ -535,8 +535,7 @@
     "sig": [],
     "guid": "TV3:CBMiqgFBVV95cUxPbmp5V0l6Z1BRRlVla2U2NEc3cVNwYUlzV0tpbEFaRXBNMjZ3aUF4cVB6WUFpS3U4UDBwWDhIdUtqTXBmZWN5V0lmbk8zaWxmTUxhVUYtcUI5SnZTcGtGOU45R042NExlTXdiNXVyRGFqR0JQNkhoWmNubEF3N3dqYXRCcFhhVHBOV1dObC1iUG1yLXBrVnQyTXA0a3dIenY4WXByM3NTVVVlZw"
    }
-  ],
-  "fail_since": 1798030874128
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": []
