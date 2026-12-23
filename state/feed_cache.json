@@ -7,7 +7,7 @@
     "u": "https://www.lsm.lv/raksts/zinas/arzemes/23.12.2026-polija-aicina-gatavoties-iespejamiem-kiberuzbrukumiem-svetkos.a677503/?utm_source=rss&utm_campaign=rss&utm_medium=links",
     "src": "LSM",
     "pub": "LSM",
-    "at": 1798043137000,
+    "at": 1798043100000,
     "urgent": false,
     "sig": [
      "baltic/cyber",
@@ -123,6 +123,17 @@
  "Delfi": {
   "items": [
    {
+    "t": "Lietuva izsauc Krievijas diplomātu saistībā ar uzbrukumiem Ukrainai un postījumiem vēstniecībai Kijivā",
+    "d": "Uz Lietuvas Ārlietu ministriju trešdien tika izsaukts Krievijas pilnvarotais lietvedis, kuram tika izteikts protests par to, ka Krievija turpina uzbrukumus Ukrainas civilajai infrastruktūrai, kuru laikā tika nodarīti postījumi Lietuvas v…",
+    "u": "https://www.delfi.lv/46713439/arzemes/120147711/lietuva-izsauc-krievijas-diplomatu-saistiba-ar-uzbrukumiem-ukrainai-un-postijumiem-vestniecibai-kijiva",
+    "src": "Delfi",
+    "pub": "Delfi",
+    "at": 1798043643000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120147711/lietuva-izsauc-krievijas-diplomatu-saistiba-ar-uzbrukumiem-ukrainai-un-postijumiem-vestniecibai-kijiva"
+   },
+   {
     "t": "Vācijā aizturēti divi Latvijas pilsoņi aizdomās par uzbrukuma gatavošanu Ukrainas dronu detaļu ražotājam",
     "d": "Vācijā aizturēti divi Latvijas pilsoņi, kurus tur aizdomās par dedzināšanas uzbrukuma plānošanu uzņēmumam, kas ražo detaļas Ukrainā izmantotiem droniem, vēsta \"Euronews\".",
     "u": "https://www.delfi.lv/46713439/arzemes/120147564/vacija-aiztureti-divi-latvijas-pilsoni-aizdomas-par-uzbrukuma-gatavosanu-ukrainas-dronu-detalu-razotajam",
@@ -214,6 +225,20 @@
  "TVNET RUS": {
   "items": [
    {
+    "t": "VDD сотрудничает с Германией по делу о причастности граждан Латвии к планированию поджога оружейного завода",
+    "d": "Служба государственной безопасности (VDD) сотрудничает с партнерскими службами Германии в связи с подозрениями о причастности латвийских граждан к планированию умышленного поджога предприятия в Германии, производящего компоненты беспилот…",
+    "u": "https://rus.tvnet.lv/8606830/vdd-sotrudnichaet-s-germaniey-po-delu-o-prichastnosti-grazhdan-latvii-k-planirovaniyu-podzhoga-oruzheynogo-zavoda",
+    "src": "TVNET RUS",
+    "pub": "TVNET",
+    "at": 1798043700000,
+    "urgent": false,
+    "sig": [
+     "germany/drone",
+     "germany/sabotage"
+    ],
+    "guid": "TVNET RUS:pm#8606830"
+   },
+   {
     "t": "Латвия отказала во въезде шести иностранцам из соображений безопасности",
     "d": "Во вторник, 22 декабря, из соображений безопасности шести иностранцам было отказано во въезде в Латвию, сообщили агентству LETA в Государственной пограничной охране.",
     "u": "https://rus.tvnet.lv/8606629/latviya-otkazala-vo-vezde-shesti-inostrancam-iz-soobrazheniy-bezopasnosti",
@@ -285,7 +310,8 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610231329"
    }
-  ]
+  ],
+  "fail_since": 1798044344924
  },
  "Postimees": {
   "items": []
