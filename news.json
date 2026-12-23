@@ -1,6 +1,38 @@
 {
- "updated": 1798050662544,
+ "updated": 1798051545261,
  "items": [
+  {
+   "t": "⚡️ Польские истребители перехватили над Балтикой российский самолёт-разведчик Об этом сообщил министр обороны Польши Владислав Косиняк-Камыш. Российский само…",
+   "d": "",
+   "u": "https://t.me/nexta_live/128620",
+   "src": "Telegram: NEXTA Live (nepārbaudīts)",
+   "at": 1798051400000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Ikdiena frontē vairs nav iedomājama bez droniem. LTV reportāža no Ukrainas",
+   "d": "Ikviena cilvēka&nbsp;kustība desmitiem kilometru platajā joslā abpus frontes līnijai Ukrainā var maksāt dzīvību. Šo dalījuma līniju starp Ukrainas spēkiem un Krievijas armiju frontē nepārtraukti pārrauga izlūkošanas un trieciendroni. Tād…",
+   "u": "https://www.lsm.lv/raksts/zinas/arzemes/23.12.2026-ikdiena-fronte-vairs-nav-iedomajama-bez-droniem-ltv-reportaza-no-ukrainas.a677420/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM",
+   "at": 1798050720000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Polijā gatavojas iespējamiem kiberuzbrukumiem. Vai Latvijā jāgatavojas līdzīgam scenārijam?",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdG1YdnREWjQ5NDNQUmRLSFh0VTZmS2o3RFVOWHZaODNKNGR4ZG93X3BxRkpCNVQ2UldWY1QzLVI2S2JBdjN4S3VPQ0xpdEMzVUY4bEFsdHR6czViU2dreE03cFJHeW1NMEMtV1NCUmh3N2tyT01FZjVtSmUyTXU1RVNVVmREbnFYSWM3bVJENmQxb1hfZEg4Q0RkM2tYSi1hRFo4XzRjdXJ0eWN0WDFVX3Y2QmRFbXdFSnhn?oc=5",
+   "src": "TV3",
+   "at": 1798050605000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "LSM"
+   ]
+  },
   {
    "t": "Russia pounds Ukraine with missiles and drones all day long — right before Christmas ceasefire begins. Seven killed in Kyiv alone.",
    "d": "Russian forces struck Kyiv with drones and missiles throughout December 23, Kyiv Mayor Vitali Klitschko and the Kyiv prosecutor’s office said. The attacks hit the Desnianskyi, Dniprovskyi, Podilskyi, and Shevchenkivskyi districts.",
@@ -102,8 +134,10 @@
    "src": "LSM",
    "at": 1798043100000,
    "urgent": false,
-   "conf": 1,
-   "by": []
+   "conf": 2,
+   "by": [
+    "TV3"
+   ]
   },
   {
    "t": "Russia is baring its teeth over Kaliningrad. Don’t mistake that for a bite – opinion",
@@ -382,36 +416,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3152459/lithuania-bans-russian-belarusian-citizens-from-buying-property-near-strategic-sites",
    "src": "LRT English",
    "at": 1797953460000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "NATO sends drone-interception equipment to Romania as Black Sea attacks mount",
-   "d": "NATO allies have sent Romania drone-interception and jamming equipment over the past two weeks, a source told Reuters. The shipment follows a series of drone attacks on commercial ships in or near Romania’s territorial waters in the Blac…",
-   "u": "https://meduza.io/en/news/2026/12/22/nato-sends-drone-interception-equipment-to-romania-as-black-sea-attacks-mount",
-   "src": "Meduza",
-   "at": 1797952844000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "As Russia intensifies attacks on Zaporizhzhia, knocking out bridges across the Dnipro, the city prepares to function as two separate halves",
-   "d": "Russian strikes on critical infrastructure and bridges across the Dnipro River have pushed Zaporizhzhia authorities to consider a scenario in which the city operates as two separate banks with no full connection between them, Zaporizhzhi…",
-   "u": "https://meduza.io/en/feature/2026/12/22/as-russia-intensifies-attacks-on-zaporizhzhia-knocking-out-bridges-across-the-dnipro-the-city-prepares-to-function-as-two-separate-halves",
-   "src": "Meduza",
-   "at": 1797946932000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Is Russia losing soldiers faster than it can replace them? Meduza investigates the toll of serious injuries on the Russian army.",
-   "d": "A recent investigation by Meduza and Mediazona found that by September 2026, Russia’s military had lost at least 720,000 people killed. Over the past two and a half years, those killed have typically first been listed as “missing.” Many …",
-   "u": "https://meduza.io/en/feature/2026/12/22/is-russia-losing-soldiers-faster-than-it-can-replace-them-meduza-investigates-the-toll-of-serious-injuries-on-the-russian-army",
-   "src": "Meduza",
-   "at": 1797942516000,
    "urgent": false,
    "conf": 1,
    "by": []
