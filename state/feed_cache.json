@@ -295,6 +295,7 @@
  },
  "Baltic Times": {
   "dates": {
+   "Baltic Times:http://www.baltictimes.com/when_business_growth_slows_down/": 1798033546478,
    "Baltic Times:http://www.baltictimes.com/this_is_how_targeted_advertising_is_driving_modern_retail_marketing/": 1798032567017,
    "Baltic Times:http://www.baltictimes.com/two_new_members_elected_to_the_supervisory_board_of_as__augstsprieguma_t_kls_/": 1798031747189,
    "Baltic Times:http://www.baltictimes.com/latvijas_banka_revises_its_macroeconomic_projections/": 1798031747189,
@@ -343,8 +344,7 @@
    "Baltic Times:http://www.baltictimes.com/without_zero-based_budget__it_will_not_be_possible_to_achieve_planned_spending_cuts_-_purgailis/": 0,
    "Baltic Times:http://www.baltictimes.com/kulbergs_denies_political_interference_in_lmt_s_operations/": 0,
    "Baltic Times:http://www.baltictimes.com/estonia_s_defence_tech_sector_expected_to_reach__700_million_in_annual_revenue/": 0,
-   "Baltic Times:http://www.baltictimes.com/latvian_edition_of_gabija_gru_ait__s_novel_grybo_sapnas_launched_in_riga/": 0,
-   "Baltic Times:http://www.baltictimes.com/children_from_estonian_children_s_homes_sold_their_handmade_christmas_gifts_at__lemiste_centre/": 0
+   "Baltic Times:http://www.baltictimes.com/latvian_edition_of_gabija_gru_ait__s_novel_grybo_sapnas_launched_in_riga/": 0
   },
   "items": []
  },
@@ -485,6 +485,17 @@
  "Reuters": {
   "items": [
    {
+    "t": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
+    "d": "",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+    "src": "Reuters",
+    "pub": "Reuters",
+    "at": 1798027482000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Reuters:CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6"
+   },
+   {
     "t": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire",
     "d": "",
     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5",
@@ -494,17 +505,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Reuters:CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ"
-   },
-   {
-    "t": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-    "src": "Reuters",
-    "pub": "Reuters",
-    "at": 1798017649000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Reuters:CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6"
    }
   ]
  },
