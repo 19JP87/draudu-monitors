@@ -1,6 +1,16 @@
 {
- "updated": 1798015561942,
+ "updated": 1798016475024,
  "items": [
+  {
+   "t": "Drone attack linked to Russian military intelligence may have caused explosions at Serbian defense plant, NYT reports",
+   "d": "Western intelligence services believe a drone attack caused the explosion at the Serbian defense plant “Prva Iskra,” Western officials familiar with the investigation told The New York Times.",
+   "u": "https://meduza.io/en/news/2026/12/23/drone-attack-linked-to-russian-military-intelligence-may-have-caused-explosions-at-serbian-defense-plant-nyt-reports",
+   "src": "Meduza",
+   "at": 1798015687000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Russia’s main reinsurer reports losses exceeding 4,500% on terrorism and sabotage coverage",
    "d": "Losses at the Russian National Reinsurance Company (RNPK) on risks tied to terrorist attacks and sabotage exceeded 4,500% during the first 11 months of 2026, the company’s head, Natalya Karpova, told the Russian business daily Vedomosti.",
@@ -325,6 +335,26 @@
    "by": []
   },
   {
+   "t": "Krievijas specdienestu savervēti noziedznieki. Jaunas detaļas par uzbrukumu biedrībai \"Tavi draugi\"",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUjRUWmpINlpNN0pfeFRUYUMxZXNQcDBNOHBFVXByUHhXZ3Z3QlhkZWZQWlc4TDc5N1FsNVVhcFo5eW05dlJ2R09QUmlsakNnWGRYZ1Zoc0dCMGo5SDlwOWVOaFdpajYxM1J5TFlsLXhwMEhXVjRweVgteHJQUHFUc1QwbzBodmF6OFZTRUlsX0VTRGxsMDJVMjdqT3hCU2lFa0NMNmpwS3Y3WHVpbl96MlhrTXRGdzA2YjJJQ1h6QWpIWDJH?oc=5",
+   "src": "TV3",
+   "at": 1797878457000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG5UUUg3cHhsTi1OQW1URi1yODNZLTFrRUxNbGpDaEJlQmd1dVZkN0ZGOVF1T0Q0anVmRUw1ZzA0YVhpQnNKMVZVOTVZeFNjbVhjUW9iOUNuU0xmbDEycW8wTlNTNnI3Ymc4WVpYaE8wV2IyaTE5bTlHcVN3QW1WZUxUbjFHendJNmhaSzBwWVl3UW1aVHFLcDJiUlp2NTliaVdwQUNNSURfMnZHTHZj?oc=5",
+   "src": "Reuters",
+   "at": 1797875700000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "Moscow calls U.S. intelligence claims of Russian involvement in Serbian explosives plant blasts an ‘information attack on Russia-Serbia relations’",
    "d": "Russian Economic Development Minister Maxim Reshetnikov said Russia hopes for an objective investigation into the explosions at the Prva Iskra explosives plant near Belgrade, Serbia.",
    "u": "https://meduza.io/en/news/2026/12/21/moscow-calls-u-s-intelligence-claims-of-russian-involvement-in-serbian-explosives-plant-blasts-an-information-attack-on-russia-serbia-relations",
@@ -365,51 +395,21 @@
    "by": []
   },
   {
+   "t": "Poland works to secure NATO's border with Russian exclave",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWDB3cVdQSG9NcWIxMjJnSG1uU1FVWWxNVEV3Vm5jOHktRlBVX2JOMHJVcEY1QkUtWktHTUFXaXZPMzFXS1FJdFl2X2w4RFdEbWNHZzhBMWVVcWxQVEk3WGF0aE1JNUZKR0hWS1F5MV9fRDBrcFFxVjd4NW8tMGR4N1Exc0VqVmRVeFR0UDJrcG9KSEpGYmxaNE55YTFBem14dGc4cENHaVpYeVNlZDZnNUhyZmdxYmM?oc=5",
+   "src": "Reuters",
+   "at": 1797855566000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "Expert: Europe must react to Russian hybrid attacks lest they continue",
    "d": "Security expert Rainer Saks told ERR that Europe must act quickly to respond to Russia's hybrid attacks against NATO countries, otherwise the attacks will continue.",
    "u": "https://news.err.ee/1610230615/expert-europe-must-react-to-russian-hybrid-attacks-lest-they-continue",
    "src": "ERR News",
    "at": 1797853920000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "NATO aircrews plan Christmas week flights in Estonia, risking sonic booms",
-   "d": "NATO air defense aircraft stationed in the Baltic states will conduct low-level and supersonic training flights in Estonian airspace starting today, December 21.",
-   "u": "https://news.err.ee/1610230747/nato-aircrews-plan-christmas-week-flights-in-estonia-risking-sonic-booms",
-   "src": "ERR News",
-   "at": 1797850140000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Pilots of two generations weigh what Estonia needs from light fighter jets",
-   "d": "Estonia plans to buy six light fighter jets, primarily to counter drones, raising questions over training, basing and weapons systems for its developing air force.",
-   "u": "https://news.err.ee/1610230570/pilots-of-two-generations-weigh-what-estonia-needs-from-light-fighter-jets",
-   "src": "ERR News",
-   "at": 1797847080000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Suspected Ukrainian aid warehouse arsonists detained in Latvia, Poland",
-   "d": "Three people were arrested in November in connection with a criminal case investigated by the State Security Service (VDD) concerning the arson attack on the building of the Ukrainian aid&nbsp;association “Tavi draugi”, the VDD reported.",
-   "u": "https://eng.lsm.lv/article/society/crime/21.12.2026-suspected-ukrainian-aid-warehouse-arsonists-detained-in-latvia-poland.a677049/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM English",
-   "at": 1797841560000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "'Safe place' signs available for public buildings in Latvia",
-   "d": "To ensure that, in the event of an air raid, everyone can quickly recognise and find a place of refuge, the State Fire and Rescue Service (VUGD) has developed newly designed safe-place signs and standardised directions to them, as well a…",
-   "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-safe-place-signs-available-for-public-buildings-in-latvia.a676805/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM English",
-   "at": 1797588018000,
    "urgent": false,
    "conf": 1,
    "by": []
