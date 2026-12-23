@@ -1,5 +1,5 @@
 {
- "updated": 1797984941308,
+ "updated": 1797989462902,
  "items": [
   {
    "t": "Vācijā par uzbrukuma plānošanu dronu uzņēmumam aizturēti divi Latvijas valstspiederīgie",
@@ -309,16 +309,6 @@
    "by": []
   },
   {
-   "t": "Poland works to secure NATO's border with Russian exclave",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWDB3cVdQSG9NcWIxMjJnSG1uU1FVWWxNVEV3Vm5jOHktRlBVX2JOMHJVcEY1QkUtWktHTUFXaXZPMzFXS1FJdFl2X2w4RFdEbWNHZzhBMWVVcWxQVEk3WGF0aE1JNUZKR0hWS1F5MV9fRDBrcFFxVjd4NW8tMGR4N1Exc0VqVmRVeFR0UDJrcG9KSEpGYmxaNE55YTFBem14dGc4cENHaVpYeVNlZDZnNUhyZmdxYmM?oc=5",
-   "src": "Reuters",
-   "at": 1797855566000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Expert: Europe must react to Russian hybrid attacks lest they continue",
    "d": "Security expert Rainer Saks told ERR that Europe must act quickly to respond to Russia's hybrid attacks against NATO countries, otherwise the attacks will continue.",
    "u": "https://news.err.ee/1610230615/expert-europe-must-react-to-russian-hybrid-attacks-lest-they-continue",
@@ -414,6 +404,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
    "src": "LRT English",
    "at": 1797581820000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Latvia to continue growing military capabilities next year",
+   "d": "The National Armed Forces (NBS) are expecting deliveries of several weapon systems next year in accordance with previously concluded contracts.&nbsp; There is no shortage of plans for the State Border Guard (VRS) either – infrastructure …",
+   "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-latvia-to-continue-growing-military-capabilities-next-year.a676763/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM English",
+   "at": 1797575733000,
    "urgent": false,
    "conf": 1,
    "by": []
