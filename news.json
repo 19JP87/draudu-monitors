@@ -1,6 +1,16 @@
 {
- "updated": 1798047964692,
+ "updated": 1798048870477,
  "items": [
+  {
+   "t": "Eksperti: Serbijas rūpnīcā notikušais sprādziens varētu būt Krievijas sabotāža",
+   "d": "Serbijā aizvien turpinās izmeklēšana par šomēnes sprāgstvielu rūpnīcā notikušajiem sprādzieniem, kā rezultātā gājuši bojā vismaz 20 cilvēki, bet vairāk nekā 1700 ievainoti. Medijos izskan versijas, ka tā bijusi sabotāža, par kuru atbildī…",
+   "u": "https://www.lsm.lv/raksts/zinas/arzemes/23.12.2026-eksperti-serbijas-rupnica-notikusais-spradziens-varetu-but-krievijas-sabotaza.a677504/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM",
+   "at": 1798047900000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Ukraine says Russian forces tried to damage dam at Kyiv hydroelectric plant",
    "d": "Ukrainian Foreign Minister Andrii Sybiha said Russian Armed Forces tried to damage the dam at the Kyiv Hydroelectric Power Plant during a massive attack.",
@@ -402,16 +412,6 @@
    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbmp5V0l6Z1BRRlVla2U2NEc3cVNwYUlzV0tpbEFaRXBNMjZ3aUF4cVB6WUFpS3U4UDBwWDhIdUtqTXBmZWN5V0lmbk8zaWxmTUxhVUYtcUI5SnZTcGtGOU45R042NExlTXdiNXVyRGFqR0JQNkhoWmNubEF3N3dqYXRCcFhhVHBOV1dObC1iUG1yLXBrVnQyTXA0a3dIenY4WXByM3NTVVVlZw?oc=5",
    "src": "TV3",
    "at": 1797936905000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "19,000 people left without power and heating in Russian Arctic city amid −25°C temperatures. Authorities declare state of emergency.",
-   "d": "Authorities declared a local-level state of emergency in the Arctic city of Dudinka, Krasnoyarsk Krai, after a utility failure, the region’s prosecutor’s office said.",
-   "u": "https://meduza.io/en/news/2026/12/22/19-000-people-left-without-power-and-heating-in-russian-arctic-city-amid-25-c-temperatures-authorities-declare-state-of-emergency",
-   "src": "Meduza",
-   "at": 1797936311000,
    "urgent": false,
    "conf": 1,
    "by": []
