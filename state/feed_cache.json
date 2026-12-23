@@ -164,20 +164,8 @@
      "estonia/border"
     ],
     "guid": "ERR News:https://news.err.ee/1610231329"
-   },
-   {
-    "t": "Expert: Europe must react to Russian hybrid attacks lest they continue",
-    "d": "Security expert Rainer Saks told ERR that Europe must act quickly to respond to Russia's hybrid attacks against NATO countries, otherwise the attacks will continue.",
-    "u": "https://news.err.ee/1610230615/expert-europe-must-react-to-russian-hybrid-attacks-lest-they-continue",
-    "src": "ERR News",
-    "pub": "ERR",
-    "at": 1797853920000,
-    "urgent": false,
-    "sig": [],
-    "guid": "ERR News:https://news.err.ee/1610230615"
    }
-  ],
-  "fail_since": 1797983141513
+  ]
  },
  "Postimees": {
   "items": []
@@ -427,7 +415,8 @@
     ],
     "guid": "Reuters:CBMitwFBVV95cUxQWDB3cVdQSG9NcWIxMjJnSG1uU1FVWWxNVEV3Vm5jOHktRlBVX2JOMHJVcEY1QkUtWktHTUFXaXZPMzFXS1FJdFl2X2w4RFdEbWNHZzhBMWVVcWxQVEk3WGF0aE1JNUZKR0hWS1F5MV9fRDBrcFFxVjd4NW8tMGR4N1Exc0VqVmRVeFR0UDJrcG9KSEpGYmxaNE55YTFBem14dGc4cENHaVpYeVNlZDZnNUhyZmdxYmM"
    }
-  ]
+  ],
+  "fail_since": 1797984097356
  },
  "TV3": {
   "items": [
