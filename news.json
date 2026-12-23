@@ -1,6 +1,16 @@
 {
- "updated": 1798045832400,
+ "updated": 1798047964692,
  "items": [
+  {
+   "t": "Ukraine says Russian forces tried to damage dam at Kyiv hydroelectric plant",
+   "d": "Ukrainian Foreign Minister Andrii Sybiha said Russian Armed Forces tried to damage the dam at the Kyiv Hydroelectric Power Plant during a massive attack.",
+   "u": "https://meduza.io/en/news/2026/12/23/ukraine-says-russian-forces-tried-to-damage-dam-at-kyiv-hydroelectric-plant",
+   "src": "Meduza",
+   "at": 1798047120000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Lietuva izsauc Krievijas diplomātu pēc postījumiem tās vēstniecībai Kijivā",
    "d": "Uz Lietuvas Ārlietu ministriju trešdien tika izsaukts Krievijas pilnvarotais lietvedis, kuram tika izteikts protests par to, ka Krievija turpina uzbrukumus Ukrainas civilajai infrastruktūrai, kuru laikā tika nodarīti postījumi Lietuvas v…",
@@ -405,18 +415,6 @@
    "urgent": false,
    "conf": 1,
    "by": []
-  },
-  {
-   "t": "Ukraina pirmo reizi pret okupantiem veiksmīgi izmanto pašu ražotu ballistisko raķeti",
-   "d": "Ukraina pirmo reizi veiksmīgi izmantojusi pašmāju ražotu ballistisko raķeti pret Krievijas militāro objektu, otrdien paziņoja prezidents Volodimirs Zelenskis, vēsta medijs \"Kyiv Independent\".",
-   "u": "https://www.delfi.lv/46713439/arzemes/120147486/ukraina-pirmo-reizi-pret-krieviju-veiksmigi-izmanto-pasu-razotu-ballistisko-raketi",
-   "src": "Delfi",
-   "at": 1797936160000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "LSM"
-   ]
   }
  ],
  "trend": [
