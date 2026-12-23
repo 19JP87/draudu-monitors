@@ -351,6 +351,17 @@
  "Meduza": {
   "items": [
    {
+    "t": "A week before New Year’s, the ski slopes in Russia’s Sochi are nearly empty. Tour operators report a 30% drop in demand, and visitors post videos of deserted ski runs.",
+    "d": "The ski season at the Rosa Khutor resort in Sochi opened on December 18 this year. However, a week before New Year’s, the slopes and runs are practically empty. According to tour operators, demand this year is down 25–30% from last year.…",
+    "u": "https://meduza.io/en/feature/2026/12/23/a-week-before-new-year-s-the-ski-slopes-in-russia-s-sochi-are-nearly-empty-tour-operators-report-a-30-drop-in-demand-and-visitors-post-videos-of-deserted-ski-runs",
+    "src": "Meduza",
+    "pub": "Meduza",
+    "at": 1798028029000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Meduza:https://meduza.io/en/feature/2026/12/23/a-week-before-new-year-s-the-ski-slopes-in-russia-s-sochi-are-nearly-empty-tour-operators-report-a-30-drop-in-demand-and-visitors-post-videos-of-deserted-ski-runs"
+   },
+   {
     "t": "Drone attack linked to Russian military intelligence may have caused explosions at Serbian defense plant, NYT reports",
     "d": "Western intelligence services believe a drone attack caused the explosion at the Serbian defense plant “Prva Iskra,” Western officials familiar with the investigation told The New York Times.",
     "u": "https://meduza.io/en/news/2026/12/23/drone-attack-linked-to-russian-military-intelligence-may-have-caused-explosions-at-serbian-defense-plant-nyt-reports",
@@ -474,6 +485,17 @@
  "Reuters": {
   "items": [
    {
+    "t": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
+    "d": "",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+    "src": "Reuters",
+    "pub": "Reuters",
+    "at": 1798027482000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Reuters:CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6"
+   },
+   {
     "t": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire",
     "d": "",
     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5",
@@ -483,20 +505,8 @@
     "urgent": false,
     "sig": [],
     "guid": "Reuters:CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ"
-   },
-   {
-    "t": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-    "src": "Reuters",
-    "pub": "Reuters",
-    "at": 1798017649000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Reuters:CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6"
    }
-  ],
-  "fail_since": 1798027275954
+  ]
  },
  "TV3": {
   "items": [

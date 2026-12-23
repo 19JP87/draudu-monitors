@@ -1,12 +1,12 @@
 {
- "updated": 1798027275954,
+ "updated": 1798028142989,
  "items": [
   {
-   "t": "Латвия отказала во въезде шести иностранцам из соображений безопасности",
-   "d": "Во вторник, 22 декабря, из соображений безопасности шести иностранцам было отказано во въезде в Латвию, сообщили агентству LETA в Государственной пограничной охране.",
-   "u": "https://rus.tvnet.lv/8606629/latviya-otkazala-vo-vezde-shesti-inostrancam-iz-soobrazheniy-bezopasnosti",
-   "src": "TVNET RUS",
-   "at": 1798023600000,
+   "t": "A week before New Year’s, the ski slopes in Russia’s Sochi are nearly empty. Tour operators report a 30% drop in demand, and visitors post videos of deserted ski runs.",
+   "d": "The ski season at the Rosa Khutor resort in Sochi opened on December 18 this year. However, a week before New Year’s, the slopes and runs are practically empty. According to tour operators, demand this year is down 25–30% from last year.…",
+   "u": "https://meduza.io/en/feature/2026/12/23/a-week-before-new-year-s-the-ski-slopes-in-russia-s-sochi-are-nearly-empty-tour-operators-report-a-30-drop-in-demand-and-visitors-post-videos-of-deserted-ski-runs",
+   "src": "Meduza",
+   "at": 1798028029000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -16,12 +16,22 @@
    "d": "",
    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
    "src": "Reuters",
-   "at": 1798017649000,
+   "at": 1798027482000,
    "urgent": false,
    "conf": 2,
    "by": [
     "Meduza"
    ]
+  },
+  {
+   "t": "Латвия отказала во въезде шести иностранцам из соображений безопасности",
+   "d": "Во вторник, 22 декабря, из соображений безопасности шести иностранцам было отказано во въезде в Латвию, сообщили агентству LETA в Государственной пограничной охране.",
+   "u": "https://rus.tvnet.lv/8606629/latviya-otkazala-vo-vezde-shesti-inostrancam-iz-soobrazheniy-bezopasnosti",
+   "src": "TVNET RUS",
+   "at": 1798023600000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
   },
   {
    "t": "Drone attack linked to Russian military intelligence may have caused explosions at Serbian defense plant, NYT reports",
@@ -389,31 +399,21 @@
    "by": []
   },
   {
+   "t": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG5UUUg3cHhsTi1OQW1URi1yODNZLTFrRUxNbGpDaEJlQmd1dVZkN0ZGOVF1T0Q0anVmRUw1ZzA0YVhpQnNKMVZVOTVZeFNjbVhjUW9iOUNuU0xmbDEycW8wTlNTNnI3Ymc4WVpYaE8wV2IyaTE5bTlHcVN3QW1WZUxUbjFHendJNmhaSzBwWVl3UW1aVHFLcDJiUlp2NTliaVdwQUNNSURfMnZHTHZj?oc=5",
+   "src": "Reuters",
+   "at": 1797875700000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "Polish envoy urges Lithuania to buy more of Polish defence products",
    "d": "Poland is ready to strengthen defence cooperation with Lithuania, consider various forms of Polish military involvement in bolstering Lithuania’s defences and encourage the Lithuanian military to make greater use of Polish defence indust…",
    "u": "https://www.lrt.lt/en/news-in-english/19/3151336/polish-envoy-urges-lithuania-to-buy-more-of-polish-defence-products",
    "src": "LRT English",
    "at": 1797860760000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Suspected Ukrainian aid warehouse arsonists detained in Latvia, Poland",
-   "d": "Three people were arrested in November in connection with a criminal case investigated by the State Security Service (VDD) concerning the arson attack on the building of the Ukrainian aid&nbsp;association “Tavi draugi”, the VDD reported.",
-   "u": "https://eng.lsm.lv/article/society/crime/21.12.2026-suspected-ukrainian-aid-warehouse-arsonists-detained-in-latvia-poland.a677049/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM English",
-   "at": 1797841560000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "'Safe place' signs available for public buildings in Latvia",
-   "d": "To ensure that, in the event of an air raid, everyone can quickly recognise and find a place of refuge, the State Fire and Rescue Service (VUGD) has developed newly designed safe-place signs and standardised directions to them, as well a…",
-   "u": "https://eng.lsm.lv/article/society/defence/18.12.2026-safe-place-signs-available-for-public-buildings-in-latvia.a676805/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM English",
-   "at": 1797588018000,
    "urgent": false,
    "conf": 1,
    "by": []
