@@ -405,19 +405,6 @@
     "urgent": false,
     "sig": [],
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3152459/lithuania-bans-russian-belarusian-citizens-from-buying-property-near-strategic-sites"
-   },
-   {
-    "t": "‘It’s making us laugh’: Russians raise Soviet flag on Lithuania’s border with Kaliningrad",
-    "d": "A Soviet flag appeared on the border with Lithuania in Vištytis, with the head of the local administration saying local residents raised Ukrainian flags in response.",
-    "u": "https://www.lrt.lt/en/news-in-english/19/3148389/it-s-making-us-laugh-russians-raise-soviet-flag-on-lithuania-s-border-with-kaliningrad",
-    "src": "LRT English",
-    "pub": "LRT",
-    "at": 1797923160000,
-    "urgent": false,
-    "sig": [
-     "kaliningrad/border"
-    ],
-    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3148389/it-s-making-us-laugh-russians-raise-soviet-flag-on-lithuania-s-border-with-kaliningrad"
    }
   ]
  },
@@ -656,8 +643,7 @@
     "sig": [],
     "guid": "Reuters:CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ"
    }
-  ],
-  "fail_since": 1798052475915
+  ]
  },
  "TV3": {
   "items": [
@@ -700,7 +686,8 @@
     "sig": [],
     "guid": "TV3:CBMiqgFBVV95cUxPbmp5V0l6Z1BRRlVla2U2NEc3cVNwYUlzV0tpbEFaRXBNMjZ3aUF4cVB6WUFpS3U4UDBwWDhIdUtqTXBmZWN5V0lmbk8zaWxmTUxhVUYtcUI5SnZTcGtGOU45R042NExlTXdiNXVyRGFqR0JQNkhoWmNubEF3N3dqYXRCcFhhVHBOV1dObC1iUG1yLXBrVnQyTXA0a3dIenY4WXByM3NTVVVlZw"
    }
-  ]
+  ],
+  "fail_since": 1798053349335
  },
  "Telegram: Ateo Breaking": {
   "items": []
