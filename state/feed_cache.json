@@ -187,8 +187,7 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610231329"
    }
-  ],
-  "fail_since": 1798007461064
+  ]
  },
  "Postimees": {
   "items": []
@@ -371,17 +370,6 @@
  },
  "TV3": {
   "items": [
-   {
-    "t": "Krievijas specdienestu savervēti noziedznieki. Jaunas detaļas par uzbrukumu biedrībai \"Tavi draugi\"",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUjRUWmpINlpNN0pfeFRUYUMxZXNQcDBNOHBFVXByUHhXZ3Z3QlhkZWZQWlc4TDc5N1FsNVVhcFo5eW05dlJ2R09QUmlsakNnWGRYZ1Zoc0dCMGo5SDlwOWVOaFdpajYxM1J5TFlsLXhwMEhXVjRweVgteHJQUHFUc1QwbzBodmF6OFZTRUlsX0VTRGxsMDJVMjdqT3hCU2lFa0NMNmpwS3Y3WHVpbl96MlhrTXRGdzA2YjJJQ1h6QWpIWDJH?oc=5",
-    "src": "TV3",
-    "pub": "TV3",
-    "at": 1797878457000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TV3:CBMixAFBVV95cUxNUjRUWmpINlpNN0pfeFRUYUMxZXNQcDBNOHBFVXByUHhXZ3Z3QlhkZWZQWlc4TDc5N1FsNVVhcFo5eW05dlJ2R09QUmlsakNnWGRYZ1Zoc0dCMGo5SDlwOWVOaFdpajYxM1J5TFlsLXhwMEhXVjRweVgteHJQUHFUc1QwbzBodmF6OFZTRUlsX0VTRGxsMDJVMjdqT3hCU2lFa0NMNmpwS3Y3WHVpbl96MlhrTXRGdzA2YjJJQ1h6QWpIWDJH"
-   },
    {
     "t": "Vācijā par uzbrukuma plānošanu dronu uzņēmumam aizturēti divi Latvijas valstspiederīgie",
     "d": "",
