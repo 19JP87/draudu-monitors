@@ -588,17 +588,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Meduza:https://meduza.io/en/news/2026/12/22/19-000-people-left-without-power-and-heating-in-russian-arctic-city-amid-25-c-temperatures-authorities-declare-state-of-emergency"
-   },
-   {
-    "t": "European defense companies step up security amid threats from Russia",
-    "d": "European defense companies that supply equipment to Ukraine are tightening security after local intelligence services warned of a growing threat of sabotage from Russia, Reuters reported, citing interviews with representatives from more …",
-    "u": "https://meduza.io/en/news/2026/12/22/european-defense-companies-step-up-security-amid-threats-from-russia",
-    "src": "Meduza",
-    "pub": "Meduza",
-    "at": 1797930268000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Meduza:https://meduza.io/en/news/2026/12/22/european-defense-companies-step-up-security-amid-threats-from-russia"
    }
   ]
  },
@@ -632,8 +621,7 @@
     "sig": [],
     "guid": "Reuters:CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ"
    }
-  ],
-  "fail_since": 1798059670161
+  ]
  },
  "TV3": {
   "items": [
