@@ -1,5 +1,5 @@
 {
- "updated": 1798020070595,
+ "updated": 1798020943897,
  "items": [
   {
    "t": "Drone attack linked to Russian military intelligence may have caused explosions at Serbian defense plant, NYT reports",
@@ -34,7 +34,7 @@
   {
    "t": "Drošības apsvērumu dēļ ieceļošana Latvijā liegta sešiem ārzemniekiem",
    "d": "Otrdien drošības apsvērumu dēļ ieceļošana Latvijā liegta sešiem ārzemniekiem, aģentūru LETA informēja Valsts robežsardzē.",
-   "u": "https://www.tvnet.lv/8606533/drosibas-apsverumu-del-iecelosana-latvija-liegta-sesiem-arzemniekiem",
+   "u": "https://pmo.ee/8606533",
    "src": "TVNET",
    "at": 1798012834000,
    "urgent": false,
@@ -74,7 +74,7 @@
   {
    "t": "Zaporižja piedzīvo kārtējo smago Krievijas uzbrukumu; seši nogalinātie",
    "d": "Krievijas bruņoto spēku triecienos Zaporižjai otrdienas vakarā ir nogalināti seši cilvēki, bet ievainoti vēl deviņi, ziņoja Ukrainas Valsts ārkārtējo situāciju dienests.",
-   "u": "https://www.tvnet.lv/8606463/zaporizja-piedzivo-kartejo-smago-krievijas-uzbrukumu-sesi-nogalinatie",
+   "u": "https://pmo.ee/8606463",
    "src": "TVNET",
    "at": 1798003799000,
    "urgent": false,
@@ -355,6 +355,16 @@
    "by": []
   },
   {
+   "t": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG5UUUg3cHhsTi1OQW1URi1yODNZLTFrRUxNbGpDaEJlQmd1dVZkN0ZGOVF1T0Q0anVmRUw1ZzA0YVhpQnNKMVZVOTVZeFNjbVhjUW9iOUNuU0xmbDEycW8wTlNTNnI3Ymc4WVpYaE8wV2IyaTE5bTlHcVN3QW1WZUxUbjFHendJNmhaSzBwWVl3UW1aVHFLcDJiUlp2NTliaVdwQUNNSURfMnZHTHZj?oc=5",
+   "src": "Reuters",
+   "at": 1797875700000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "Moscow calls U.S. intelligence claims of Russian involvement in Serbian explosives plant blasts an ‘information attack on Russia-Serbia relations’",
    "d": "Russian Economic Development Minister Maxim Reshetnikov said Russia hopes for an objective investigation into the explosions at the Prva Iskra explosives plant near Belgrade, Serbia.",
    "u": "https://meduza.io/en/news/2026/12/21/moscow-calls-u-s-intelligence-claims-of-russian-involvement-in-serbian-explosives-plant-blasts-an-information-attack-on-russia-serbia-relations",
@@ -395,21 +405,11 @@
    "by": []
   },
   {
-   "t": "Expert: Europe must react to Russian hybrid attacks lest they continue",
-   "d": "Security expert Rainer Saks told ERR that Europe must act quickly to respond to Russia's hybrid attacks against NATO countries, otherwise the attacks will continue.",
-   "u": "https://news.err.ee/1610230615/expert-europe-must-react-to-russian-hybrid-attacks-lest-they-continue",
-   "src": "ERR News",
-   "at": 1797853920000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Suspected Ukrainian aid warehouse arsonists detained in Latvia, Poland",
-   "d": "Three people were arrested in November in connection with a criminal case investigated by the State Security Service (VDD) concerning the arson attack on the building of the Ukrainian aid&nbsp;association “Tavi draugi”, the VDD reported.",
-   "u": "https://eng.lsm.lv/article/society/crime/21.12.2026-suspected-ukrainian-aid-warehouse-arsonists-detained-in-latvia-poland.a677049/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM English",
-   "at": 1797841560000,
+   "t": "Poland works to secure NATO's border with Russian exclave",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWDB3cVdQSG9NcWIxMjJnSG1uU1FVWWxNVEV3Vm5jOHktRlBVX2JOMHJVcEY1QkUtWktHTUFXaXZPMzFXS1FJdFl2X2w4RFdEbWNHZzhBMWVVcWxQVEk3WGF0aE1JNUZKR0hWS1F5MV9fRDBrcFFxVjd4NW8tMGR4N1Exc0VqVmRVeFR0UDJrcG9KSEpGYmxaNE55YTFBem14dGc4cENHaVpYeVNlZDZnNUhyZmdxYmM?oc=5",
+   "src": "Reuters",
+   "at": 1797855566000,
    "urgent": false,
    "conf": 1,
    "by": []
