@@ -1,12 +1,17 @@
 {
-  "headline": "Paaugstināta modrība: 23.12. pēcpusdienā jaunu militāru draudu pazīmju Latvijai nav, hibrīddraudi Eiropā saglabājas augsti.",
+  "level": 2,
+  "trend": "flat",
+  "updated": "2026-12-23T19:27:00Z",
+  "headline": "Paaugstināta modrība: 23.12. vakarā jaunu militāru draudu pazīmju Latvijai nav, hibrīddraudi un kiberdraudi reģionā saglabājas augsti.",
+  "summary": "Kopš 23.12. pēcpusdienas jaunu notikumu, kas tieši skartu Latvijas drošību, nav: Krievijas spēku koncentrācija pie Baltijas robežām nav novērota, un Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu. 23.12. Krievija visu dienu ar raķetēm un droniem uzbruka Ukrainai (vismaz 19 bojāgājušie), un svētku pamiers sākas 24.12. Somijas iznīcinātājs 23.12. Pihtipudas apkaimē notrieca, iespējams, dronu, kas šķērsojis austrumu robežu; tā izcelsme vēl nav noskaidrota (Yle). Kiberdraudi saglabājas augsti – 23.12. ziņots par uzbrukumu \"Rimi\" īpašniecei \"Salling Group\"; valsts mēroga trauksmju vai ārvalstu brīdinājumu pilsoņiem nav.",
+  "next": "2026-12-24T01:22:00Z",
   "indicators": [
     {
       "group": "Militārie",
       "id": "forces",
       "met": "2026-12-23",
       "name": "Spēki pie Baltijas un Somijas robežām",
-      "note": "Krievija paplašina garnizonus pie Somijas un Igaunijas, bet lielākā daļa tiem paredzēto spēku karo Ukrainā (Somijas armijas komandieris 13.12.); Igaunijas aizsardzības ministrs 21.12. tūlītējus draudus pie robežas neredz. Apstiprinātu papildu vienību pārvietošanu vai lielas mācības pie Baltijas robežām līdz 23.12. pēcpusdienai neatradām.",
+      "note": "Krievija paplašina garnizonus pie Somijas un Igaunijas, bet lielākā daļa tiem paredzēto spēku karo Ukrainā (Somijas armijas komandieris 13.12.); Igaunijas aizsardzības ministrs 21.12. tūlītējus draudus pie robežas neredz. Apstiprinātu papildu vienību pārvietošanu vai lielas mācības pie Baltijas robežām līdz 23.12. vakaram neatradām.",
       "sources": [
         {
           "t": "ERR 21.12.",
@@ -29,7 +34,7 @@
       "id": "mob",
       "met": "2026-12-23",
       "name": "Mobilizācija un armijas palielināšana",
-      "note": "Putins 18.12. ar dekrētu piekto reizi šogad palielināja bruņoto spēku štatu (Meduza 18.12.). Ukrainas puse (LSM 22.12.) apgalvo, ka Krievija 2027. gadā plāno iesaukt ap miljonu cilvēku – neatkarīgi nepārbaudīts. Jaunas daļējas mobilizācijas vai masveida rezervistu iesaukšanas paziņojuma līdz 23.12. pēcpusdienai nav.",
+      "note": "Putins 18.12. ar dekrētu piekto reizi šogad palielināja bruņoto spēku štatu (Meduza 18.12.). Ukrainas puse (LSM 22.12.) apgalvo, ka Krievija 2027. gadā plāno iesaukt ap miljonu cilvēku – neatkarīgi nepārbaudīts. Jaunas daļējas mobilizācijas vai masveida rezervistu iesaukšanas paziņojuma līdz 23.12. vakaram nav.",
       "sources": [
         {
           "t": "Meduza 18.12.",
@@ -52,23 +57,19 @@
       "id": "ukr",
       "met": "2026-12-23",
       "name": "Karš Ukrainā un spēku atbrīvošanās",
-      "note": "Notiek miera sarunas, un Krievija apstiprinājusi īsus svētku pamierus (24.–26.12., 31.12.–1.1., 6.–8.1.); ilgstoša pamiera vai parakstīta līguma nav. Karadarbība turpinās: naktī uz 23.12. Krievijas raķešu uzbrukumā Kijivai nogalināti divi cilvēki un 18 ievainoti, daļa pilsētas palika bez elektrības, apkures un ūdens (Meduza, Reuters 23.12.); Krievijas blogeri 23.12. dienā ziņo par jauniem triecieniem Kijivas tiltiem (neapstiprināti).",
+      "note": "Notiek miera sarunas, un Krievija apstiprinājusi īsus svētku pamierus (24.–26.12., 31.12.–1.1., 6.–8.1.), brīdinot, ka atbildēs, ja Ukraina turpinās cīņas; ilgstoša pamiera vai parakstīta līguma nav. Karadarbība turpinās: 23.12. visas dienas Krievijas raķešu un dronu uzbrukumos Ukrainā nogalināti vismaz 19 cilvēki, no tiem septiņi Kijivā (Reuters, Meduza 23.12.).",
       "sources": [
         {
-          "t": "Meduza 23.12. (Kijiva)",
-          "u": "https://meduza.io/en/news/2026/12/23/russian-missile-strike-kills-two-in-kyiv-a-day-before-christmas-ceasefire-leaving-parts-of-the-city-without-power-heating-and-water"
+          "t": "Meduza 23.12. vakarā (Kijiva)",
+          "u": "https://meduza.io/en/feature/2026/12/23/russia-pounds-ukraine-with-missiles-and-drones-all-day-long-right-before-christmas-ceasefire-begins-seven-killed-in-kyiv-alone"
         },
         {
-          "t": "LSM 23.12. (Kijiva)",
-          "u": "https://www.lsm.lv/raksts/zinas/arzemes/23.12.2026-krievijas-rakesu-uzbrukuma-kijivai-viens-cilveks-nogalinats-un-14-ievainoti.a677364/"
+          "t": "SCMP (pamieri)",
+          "u": "https://scmp.com/news/world/russia-central-asia/article/3378061/russia-announces-3-holiday-ceasefires-ukraine-warns-it-will-respond-if-kyiv-fights"
         },
         {
           "t": "Kyiv Independent (pamiers)",
           "u": "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/"
-        },
-        {
-          "t": "Dva majora 23.12. (neapstiprināts)",
-          "u": "https://t.me/dva_majors/103840"
         }
       ],
       "status": 1,
@@ -79,7 +80,7 @@
       "id": "blr",
       "met": "2026-12-23",
       "name": "Baltkrievija",
-      "note": "Valdība 22.12. pagarināja pastiprinātas robežapsardzības režīmu Baltkrievijas pierobežas novados līdz 2027. gada 30. jūnijam (LSM). Papildu Krievijas spēku, lielu kopīgu mācību vai nopietna robežincidenta līdz 23.12. pēcpusdienai neatradām.",
+      "note": "Valdība 22.12. pagarināja pastiprinātas robežapsardzības režīmu Baltkrievijas pierobežas novados līdz 2027. gada 30. jūnijam (LSM). Papildu Krievijas spēku, lielu kopīgu mācību vai nopietna robežincidenta līdz 23.12. vakaram neatradām.",
       "sources": [
         {
           "t": "LSM 22.12.",
@@ -98,7 +99,7 @@
       "id": "lvintel",
       "met": "2026-12-23",
       "name": "Latvijas drošības dienestu vērtējums",
-      "note": "SAB 16.12.: hibrīduzbrukumu skaits un mērogs 2027. gadā pieaugs, bet konvencionāla uzbrukuma iespēja Baltijai zema; VDD 22.12. iesaka svētkos nebraukt uz Krieviju un Baltkrieviju. Robežsardze 22.12. drošības apsvērumu dēļ liedza ieceļot sešiem ārzemniekiem (TVNET 23.12.). Konkrēta vai tuvāka militāra apdraudējuma brīdinājuma līdz 23.12. pēcpusdienai nav.",
+      "note": "SAB 16.12.: hibrīduzbrukumu skaits un mērogs 2027. gadā pieaugs, bet konvencionāla uzbrukuma iespēja Baltijai zema; VDD 22.12. iesaka svētkos nebraukt uz Krieviju un Baltkrieviju. Robežsardze 22.12. drošības apsvērumu dēļ liedza ieceļot sešiem ārzemniekiem (TVNET 23.12.). Konkrēta vai tuvāka militāra apdraudējuma brīdinājuma līdz 23.12. vakaram nav.",
       "sources": [
         {
           "t": "LSM 16.12.",
@@ -159,7 +160,7 @@
       "id": "blog",
       "met": "2026-12-22",
       "name": "Militāro blogeru eskalācijas aicinājumi",
-      "note": "Rybar 19.12. aicināja uz \"kontrolētu eskalāciju\" pret Eiropu (triecieni kuģiem, demonstratīvs kodolizmēģinājums), un \"Dva majora\" 22.12. attaisnoja triecienus tirdzniecības kuģiem. 23.12. pārbaudītajos kanālos galvenās tēmas ir triecieni Kijivas tiltiem un enerģētikai, jaunu aicinājumu pret Eiropu vai Baltiju nav; statuss saglabāts, jo kopš 22.12. vēl nav pagājušas 7 dienas.",
+      "note": "Rybar 19.12. aicināja uz \"kontrolētu eskalāciju\" pret Eiropu (triecieni kuģiem, demonstratīvs kodolizmēģinājums), un \"Dva majora\" 22.12. attaisnoja triecienus tirdzniecības kuģiem. 23.12. vakarā pārbaudītajos kanālos galvenās tēmas ir triecieni Kijivai un pamiers, jaunu aicinājumu pret Eiropu vai Baltiju nav; statuss saglabāts, jo kopš 22.12. vēl nav pagājušas 7 dienas.",
       "sources": [
         {
           "t": "Dva majora 22.12.",
@@ -171,7 +172,7 @@
         },
         {
           "t": "Rybar 23.12.",
-          "u": "https://t.me/rybar/85534"
+          "u": "https://t.me/rybar/85540"
         }
       ],
       "status": 2,
@@ -182,7 +183,7 @@
       "id": "nuke",
       "met": "2026-12-17",
       "name": "Kodolsignāli",
-      "note": "Lukašenko 17.12. atgādināja par Baltkrievijā izvietotajiem Krievijas kodolieročiem un \"Orešņik\"; militārie blogeri aicina uz kodolizmēģinājumu (Telegram). Ārkārtas kodolspēku mācību, jaunas izvietošanas vai izmēģinājuma gatavošanas pazīmju līdz 23.12. pēcpusdienai neatradām; statuss saglabāts, jo kopš 17.12. vēl nav pagājušas 7 dienas.",
+      "note": "Lukašenko 17.12. atgādināja par Baltkrievijā izvietotajiem Krievijas kodolieročiem un \"Orešņik\"; militārie blogeri aicina uz kodolizmēģinājumu (Telegram). Ārkārtas kodolspēku mācību, jaunas izvietošanas vai izmēģinājuma gatavošanas pazīmju līdz 23.12. vakaram neatradām; statuss saglabāts, jo kopš 17.12. vēl nav pagājušas 7 dienas.",
       "sources": [
         {
           "t": "Yahoo/Fox News 18.12.",
@@ -201,7 +202,7 @@
       "id": "hybrid",
       "met": "2026-12-23",
       "name": "Hibrīdincidenti Latvijā",
-      "note": "Pēdējās 30 dienās: 27.11. Latvijas gaisa telpā ielidoja nezināms drons (NBS), un VDD 21.12. paziņoja, ka 19.07. dedzināšanu Rīgā veica GRU uzdevumā; lietā novembrī aizturēti trīs cilvēki. Vācijā 20.12. aizturēti divi Latvijas pilsoņi par plānotu dedzināšanu dronu detaļu ražotājam (LSM 22.12.); NYT 23.12. ziņo, ka sprādzienu Serbijas militārajā rūpnīcā, visticamāk, izraisījis ar GRU saistīts dronu uzbrukums. Kanālā \"Антифашисты Прибалтики\" līdz 23.12. pēcpusdienai tikai propaganda, draudoša satura nav.",
+      "note": "Pēdējās 30 dienās: 27.11. Latvijas gaisa telpā ielidoja nezināms drons (NBS), un VDD 21.12. paziņoja, ka 19.07. dedzināšanu Rīgā veica GRU uzdevumā; lietā novembrī aizturēti trīs cilvēki. Vācijā 20.12. aizturēti divi Latvijas pilsoņi par plānotu dedzināšanu dronu detaļu ražotājam; VDD 23.12. apstiprināja sadarbību ar Vācijas dienestiem šajā lietā (TVNET 23.12.). Kanālā \"Антифашисты Прибалтики\" līdz 23.12. vakaram tikai propaganda, draudoša satura nav.",
       "sources": [
         {
           "t": "LSM 21.12. (VDD)",
@@ -216,8 +217,8 @@
           "u": "https://www.lsm.lv/raksts/zinas/arzemes/22.12.2026-vacija-aiztur-divus-latvijas-pilsonus-par-iespejamo-terorakta-planosanu.a677322/"
         },
         {
-          "t": "Meduza/NYT 23.12. (Serbija)",
-          "u": "https://meduza.io/en/news/2026/12/23/drone-attack-linked-to-russian-military-intelligence-may-have-caused-explosions-at-serbian-defense-plant-nyt-reports"
+          "t": "TVNET 23.12. (VDD un Vācija)",
+          "u": "https://rus.tvnet.lv/8606830/vdd-sotrudnichaet-s-germaniey-po-delu-o-prichastnosti-grazhdan-latvii-k-planirovaniyu-podzhoga-oruzheynogo-zavoda"
         }
       ],
       "status": 2,
@@ -228,7 +229,7 @@
       "id": "sea",
       "met": "2026-12-18",
       "name": "Jūras drošība un Kaļiņingrada",
-      "note": "Pēc Putina 10.12. solījuma stiprināt Kaļiņingradu decembrī ievērojami pieauguši militārās transporta aviācijas lidojumi uz anklāvu (TWZ 18.12.); masveida karavīru pārvietošana nav novērota (Lietuvas armija 15.12.). Jaunu kabeļu bojājumu vai incidentu Baltijas jūrā līdz 23.12. pēcpusdienai neatradām; statuss saglabāts, jo kopš 18.12. vēl nav pagājušas 7 dienas.",
+      "note": "Pēc Putina 10.12. solījuma stiprināt Kaļiņingradu decembrī ievērojami pieauguši militārās transporta aviācijas lidojumi uz anklāvu (TWZ 18.12.); masveida karavīru pārvietošana nav novērota (Lietuvas armija 15.12.). NEXTA 23.12. vakarā ziņo, ka Polijas iznīcinātāji virs Baltijas jūras pārtvēruši Krievijas izlūklidmašīnu (neapstiprināts); jaunu kabeļu bojājumu nav. Statuss saglabāts, jo kopš 18.12. vēl nav pagājušas 7 dienas.",
       "sources": [
         {
           "t": "TWZ 18.12.",
@@ -251,8 +252,12 @@
       "id": "cyber",
       "met": "2026-12-23",
       "name": "Kiberdraudi",
-      "note": "SAB vērtē kiberapdraudējumu Latvijā kā augstu; 18.12. kiberuzbrukums \"Orlen\" traucēja degvielas piegādi Lietuvas uzpildes stacijās (LRT). Lietuvas aizsardzības ministrs 22.12. apstiprināja, ka iepriekšējā nedēļā ar globālu Microsoft ievainojamību saistītos incidentos skarti ministrijas un armijas serveri, arī e-pasta; klasificēta informācija tajos neesot bijusi (LRT 23.12.). Būtisku jaunu incidentu Latvijā līdz 23.12. pēcpusdienai neatradām.",
+      "note": "SAB vērtē kiberapdraudējumu Latvijā kā augstu; 18.12. kiberuzbrukums \"Orlen\" traucēja degvielas piegādi Lietuvā, un 22.12. Lietuvas AM apstiprināja, ka Microsoft ievainojamības incidentos skarti ministrijas un armijas serveri (LRT). 23.12. ziņots par vērienīgu kiberuzbrukumu \"Rimi\" īpašniecei \"Salling Group\" ar iespējamu darbinieku datu noplūdi, un Polija aicina gatavoties kiberuzbrukumiem svētkos (LSM 23.12.). Būtisku jaunu incidentu Latvijas iestādēs neatradām.",
       "sources": [
+        {
+          "t": "LSM 23.12. (Salling, Polija)",
+          "u": "https://www.lsm.lv/raksts/zinas/arzemes/23.12.2026-polija-aicina-gatavoties-iespejamiem-kiberuzbrukumiem-svetkos.a677503/"
+        },
         {
           "t": "LRT 23.12. (Lietuvas AM)",
           "u": "https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers"
@@ -260,10 +265,6 @@
         {
           "t": "LRT 18.12. par Orlen",
           "u": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack"
-        },
-        {
-          "t": "CERT.LV 07.12.",
-          "u": "https://cert.lv/lv/2026/12/kiberlaikapstakli-2026-novembris"
         }
       ],
       "status": 2,
@@ -274,7 +275,7 @@
       "id": "dipl",
       "met": "2026-12-23",
       "name": "Vēstniecību evakuācija un brīdinājumi pilsoņiem",
-      "note": "Ziņu par ārvalstu ceļošanas ieteikumu pastiprināšanu Baltijas valstīm, vēstniecību personāla samazināšanu vai aicinājumiem pilsoņiem izbraukt līdz 23.12. pēcpusdienai neatradām. Igaunija kopš 01.12. slēgusi robežpunktus ar Krieviju; Latvija kopš 08.12. skenē visus iebraucošos transportlīdzekļus.",
+      "note": "Ziņu par ārvalstu ceļošanas ieteikumu pastiprināšanu Baltijas valstīm, vēstniecību personāla samazināšanu vai aicinājumiem pilsoņiem izbraukt līdz 23.12. vakaram neatradām. Igaunija kopš 01.12. slēgusi robežpunktus ar Krieviju; Latvija kopš 08.12. skenē visus iebraucošos transportlīdzekļus.",
       "sources": [
         {
           "t": "ASV ceļošanas ieteikumi: Latvija",
@@ -316,17 +317,12 @@
       "weight": 3
     }
   ],
-  "level": 2,
-  "next": "2026-12-23T19:22:00Z",
-  "summary": "Kopš 23.12. rīta būtisku jaunu notikumu, kas skartu Latvijas drošību, nav: Krievijas spēku koncentrācija pie Baltijas robežām nav novērota, un Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu. Naktī uz 23.12. Krievija ar raķetēm uzbruka Kijivai (divi bojāgājušie, 18 ievainoti), un svētku pamiers Ukrainā sāksies 24.12. Hibrīddraudi Eiropā saglabājas augsti – NYT 23.12. ziņo, ka sprādzienu Serbijas militārajā rūpnīcā, visticamāk, izraisījis ar GRU saistīts dronu uzbrukums, un Lietuvas Aizsardzības ministrijas serveri skarti Microsoft ievainojamības incidentos. Valsts mēroga trauksmju vai ārvalstu brīdinājumu pilsoņiem nav.",
-  "trend": "flat",
-  "updated": "2026-12-23T13:28:00Z",
   "watch": [
-    "Vai svētku pamiers Ukrainā no 24.12. tiek ievērots.",
+    "Vai svētku pamiers Ukrainā no 24.12. tiek ievērots un vai Krievija izpilda draudus atbildēt uz pārkāpumiem.",
+    "Somijas notriektā objekta izcelsme un vai līdzīgi incidenti skar Baltijas valstis.",
     "Kaļiņingrada: vai pēc transporta lidojumiem seko karavīru un tehnikas pārvietošana.",
-    "Izmeklēšanas par GRU sabotāžu Eiropā (Vācija, Serbija) un iespējami VDD paziņojumi par Latvijas saikni.",
-    "ASV un Krievijas sarunas par Eiropas drošības kārtību un prasības par NATO austrumu flangu.",
-    "Krievijas pretpasākumi pret Latviju un lēmumi par robežu ar Krieviju un Baltkrieviju.",
+    "Izmeklēšanas par GRU sabotāžu Eiropā un VDD paziņojumi par Latvijas pilsoņu lomu.",
+    "Kiberuzbrukumi svētku laikā, arī pret Baltijas tirdzniecības un enerģētikas uzņēmumiem.",
     "Jauni SAB vai NBS paziņojumi un dronu brīdinājumi pierobežā."
   ]
 }
