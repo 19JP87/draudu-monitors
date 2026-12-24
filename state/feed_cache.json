@@ -2,6 +2,17 @@
  "LSM": {
   "items": [
    {
+    "t": "Cik maksā dzīvība? Brīvprātīgajiem šoferiem trūkst naudas ievainoto evakuēšanai Ukrainā",
+    "d": "Lai gan daudzi apgalvo, ka dzīvības cena ir nenosakāma, \"Ganta fonds\" zina konkrētu cenu, cik maksā izglābtas dzīvības. Tie ir četri tūkstoši eiro mēnesī. Tik izmaksā viena evakuācijas auto degviela, lai no stabilizācijas punktiem uz sli…",
+    "u": "https://www.lsm.lv/raksts/zinas/latvija/24.12.2026-cik-maksa-dziviba-brivpratigajiem-soferiem-trukst-naudas-ievainoto-evakuesanai-ukraina.a677558/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+    "src": "LSM",
+    "pub": "LSM",
+    "at": 1798135620000,
+    "urgent": false,
+    "sig": [],
+    "guid": "LSM:677558"
+   },
+   {
     "t": "Starp Ukrainu un Krieviju sācies svētku pamiers",
     "d": "Naktī uz ceturtdienu, 24. decembri, starp Krieviju un Ukrainu stājās spēkā 48 stundu ilgs Ziemassvētku pamiers. Šis ir pirmais no trim īslaicīgajiem Ziemassvētku un Jaunā gada pamieriem, par kuriem Ukraina un Krievija vienojušās ar ASV s…",
     "u": "https://www.lsm.lv/raksts/zinas/arzemes/24.12.2026-starp-ukrainu-un-krieviju-sacies-svetku-pamiers.a677538/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -350,8 +361,7 @@
     "sig": [],
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers"
    }
-  ],
-  "fail_since": 1798135285203
+  ]
  },
  "Baltic Times": {
   "dates": {
