@@ -1,6 +1,18 @@
 {
- "updated": 1798116346197,
+ "updated": 1798117271402,
  "items": [
+  {
+   "t": "Воздушное пространство Латвии готово к Санта-Клаусу! Следите за его путешествием онлайн",
+   "d": "Агентство гражданской авиации (CAA) получило и согласовало план полета Санта-Клауса, разрешив ему сегодня вечером, 24 декабря, пролететь через воздушное пространство Латвии, чтобы доставить подарки детям по всей стране. Об этом говорится…",
+   "u": "https://rus.tvnet.lv/8607110/vozdushnoe-prostranstvo-latvii-gotovo-k-santa-klausu-sledite-za-ego-puteshestviem-onlayn",
+   "src": "TVNET RUS",
+   "at": 1798115814000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "Delfi"
+   ]
+  },
   {
    "t": "Latvijas gaisa telpa gatava Ziemassvētku vecītim! Seko līdzi viņa ceļojumam tiešsaistē",
    "d": "Civilās aviācijas aģentūra (CAA) saņēmusi un saskaņojusi Ziemassvētku vecīša lidojuma plānu, ļaujot viņam šovakar, 24. decembrī, veikt lidojumu Latvijas gaisa telpā, lai nogādātu dāvanas bērniem visā Latvijā, liecina aģentūras svētku paz…",
@@ -403,16 +415,6 @@
    "u": "https://www.tvnet.lv/8606463/zaporizja-piedzivo-kartejo-smago-krievijas-uzbrukumu-sesi-nogalinatie",
    "src": "TVNET",
    "at": 1798003799000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Krievijas raķešu uzbrukumā Kijivai viens cilvēks nogalināts un 14 ievainoti",
-   "d": "Vismaz viens cilvēks gājis bojā Krievijas ballistisko raķešu triecienā pa Ukrainas galvaspilsētu Kijivu.",
-   "u": "https://www.lsm.lv/raksts/zinas/arzemes/23.12.2026-krievijas-rakesu-uzbrukuma-kijivai-viens-cilveks-nogalinats-un-14-ievainoti.a677364/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM",
-   "at": 1798002600000,
    "urgent": false,
    "conf": 1,
    "by": []
