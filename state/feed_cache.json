@@ -300,8 +300,7 @@
     "sig": [],
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers"
    }
-  ],
-  "fail_since": 1798095691553
+  ]
  },
  "Baltic Times": {
   "dates": {
@@ -437,17 +436,6 @@
  "Reuters": {
   "items": [
    {
-    "t": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-    "src": "Reuters",
-    "pub": "Reuters",
-    "at": 1798081714000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Reuters:CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6"
-   },
-   {
     "t": "Two dead in Ukrainian drone strikes on Russia, governors say",
     "d": "",
     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdnpVVWJ2ZFVMa1dLUDVPTnl0ZFItSDVJY3YxdnVfZTh3Vzk3ODBFQ0xEYTlQd2FGR2JQZjBTNTlWSzhPbzk3SXdXS056TlVVMENDS0hTVUktMThsNGgwblg5cGl3UDlReTFydVhNU0FZd1hRbVZQQ2lzNnVHZFdCZzRvaWttMVY0eVk4UHAxVmEyd1lIRHJKRGF3Y2F4QVE1YkFsNA?oc=5",
@@ -457,6 +445,17 @@
     "urgent": false,
     "sig": [],
     "guid": "Reuters:CBMipAFBVV95cUxQdnpVVWJ2ZFVMa1dLUDVPTnl0ZFItSDVJY3YxdnVfZTh3Vzk3ODBFQ0xEYTlQd2FGR2JQZjBTNTlWSzhPbzk3SXdXS056TlVVMENDS0hTVUktMThsNGgwblg5cGl3UDlReTFydVhNU0FZd1hRbVZQQ2lzNnVHZFdCZzRvaWttMVY0eVk4UHAxVmEyd1lIRHJKRGF3Y2F4QVE1YkFsNA"
+   },
+   {
+    "t": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+    "d": "",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+    "src": "Reuters",
+    "pub": "Reuters",
+    "at": 1798081714000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Reuters:CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6"
    },
    {
     "t": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire",
@@ -469,8 +468,7 @@
     "sig": [],
     "guid": "Reuters:CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ"
    }
-  ],
-  "fail_since": 1798095691553
+  ]
  },
  "TV3": {
   "items": [
