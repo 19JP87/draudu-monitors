@@ -2,6 +2,17 @@
  "LSM": {
   "items": [
    {
+    "t": "«SpaceX» apstiprina, ka bija noteicis ierobežojumus «Starlink» un «Starshield» Ukrainā",
+    "d": "Īlona Maska uzņēmums \"SpaceX\" trešdien apstiprināja, ka bija noteicis ātruma ierobežojumus \"Starlink\" un \"Starshield\" termināļiem Ukrainā, lai bloķētu neatļautu dronu izmantošanu, bet daļēji atcēlis šos ierobežojumus, lai palīdzētu aizsa…",
+    "u": "https://www.lsm.lv/raksts/zinas/arzemes/24.12.2026-spacex-apstiprina-ka-bija-noteicis-ierobezojumus-starlink-un-starshield-ukraina.a677533/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+    "src": "LSM",
+    "pub": "LSM",
+    "at": 1798097100000,
+    "urgent": false,
+    "sig": [],
+    "guid": "LSM:677533"
+   },
+   {
     "t": "Ikdiena frontē vairs nav iedomājama bez droniem. LTV reportāža no Ukrainas",
     "d": "Ikviena cilvēka&nbsp;kustība desmitiem kilometru platajā joslā abpus frontes līnijai Ukrainā var maksāt dzīvību. Šo dalījuma līniju starp Ukrainas spēkiem un Krievijas armiju frontē nepārtraukti pārrauga izlūkošanas un trieciendroni. Tād…",
     "u": "https://www.lsm.lv/raksts/zinas/arzemes/23.12.2026-ikdiena-fronte-vairs-nav-iedomajama-bez-droniem-ltv-reportaza-no-ukrainas.a677420/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -436,17 +447,6 @@
  "Reuters": {
   "items": [
    {
-    "t": "Two dead in Ukrainian drone strikes on Russia, governors say",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdnpVVWJ2ZFVMa1dLUDVPTnl0ZFItSDVJY3YxdnVfZTh3Vzk3ODBFQ0xEYTlQd2FGR2JQZjBTNTlWSzhPbzk3SXdXS056TlVVMENDS0hTVUktMThsNGgwblg5cGl3UDlReTFydVhNU0FZd1hRbVZQQ2lzNnVHZFdCZzRvaWttMVY0eVk4UHAxVmEyd1lIRHJKRGF3Y2F4QVE1YkFsNA?oc=5",
-    "src": "Reuters",
-    "pub": "Reuters",
-    "at": 1798093085000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Reuters:CBMipAFBVV95cUxQdnpVVWJ2ZFVMa1dLUDVPTnl0ZFItSDVJY3YxdnVfZTh3Vzk3ODBFQ0xEYTlQd2FGR2JQZjBTNTlWSzhPbzk3SXdXS056TlVVMENDS0hTVUktMThsNGgwblg5cGl3UDlReTFydVhNU0FZd1hRbVZQQ2lzNnVHZFdCZzRvaWttMVY0eVk4UHAxVmEyd1lIRHJKRGF3Y2F4QVE1YkFsNA"
-   },
-   {
     "t": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
     "d": "",
     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
@@ -456,6 +456,17 @@
     "urgent": false,
     "sig": [],
     "guid": "Reuters:CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6"
+   },
+   {
+    "t": "Two dead in Ukrainian drone strikes on Russia, governors say",
+    "d": "",
+    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdnpVVWJ2ZFVMa1dLUDVPTnl0ZFItSDVJY3YxdnVfZTh3Vzk3ODBFQ0xEYTlQd2FGR2JQZjBTNTlWSzhPbzk3SXdXS056TlVVMENDS0hTVUktMThsNGgwblg5cGl3UDlReTFydVhNU0FZd1hRbVZQQ2lzNnVHZFdCZzRvaWttMVY0eVk4UHAxVmEyd1lIRHJKRGF3Y2F4QVE1YkFsNA?oc=5",
+    "src": "Reuters",
+    "pub": "Reuters",
+    "at": 1798093085000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Reuters:CBMipAFBVV95cUxQdnpVVWJ2ZFVMa1dLUDVPTnl0ZFItSDVJY3YxdnVfZTh3Vzk3ODBFQ0xEYTlQd2FGR2JQZjBTNTlWSzhPbzk3SXdXS056TlVVMENDS0hTVUktMThsNGgwblg5cGl3UDlReTFydVhNU0FZd1hRbVZQQ2lzNnVHZFdCZzRvaWttMVY0eVk4UHAxVmEyd1lIRHJKRGF3Y2F4QVE1YkFsNA"
    },
    {
     "t": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire",
