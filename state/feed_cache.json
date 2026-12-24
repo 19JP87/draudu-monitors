@@ -350,7 +350,8 @@
     "sig": [],
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers"
    }
-  ]
+  ],
+  "fail_since": 1798135285203
  },
  "Baltic Times": {
   "dates": {
