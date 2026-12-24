@@ -1,5 +1,5 @@
 {
- "updated": 1798114548652,
+ "updated": 1798115462277,
  "items": [
   {
    "t": "Ziemassvētku vecītim ļauts ielidot Latvijas gaisa telpā",
@@ -34,9 +34,9 @@
    ]
   },
   {
-   "t": "Starp Ukrainu un Krieviju sācies svētku pamiers; Kijivā apšauba Krievijas gatavību to ievērot",
+   "t": "Starp Ukrainu un Krieviju sācies svētku pamiers; izskan ziņas par tā pārkāpšanu",
    "d": "Naktī uz ceturtdienu, 24. decembri, starp Krieviju un Ukrainu stājās spēkā 48 stundu ilgs Ziemassvētku pamiers. Šis ir pirmais no trim īslaicīgajiem Ziemassvētku un Jaunā gada pamieriem, par kuriem Ukraina un Krievija vienojušās ar ASV s…",
-   "u": "https://www.lsm.lv/raksts/zinas/arzemes/24.12.2026-starp-ukrainu-un-krieviju-sacies-svetku-pamiers-kijiva-apsauba-krievijas-gatavibu-to-ieverot.a677538/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "u": "https://www.lsm.lv/raksts/zinas/arzemes/24.12.2026-starp-ukrainu-un-krieviju-sacies-svetku-pamiers-izskan-zinas-par-ta-parkapsanu.a677538/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM",
    "at": 1798105620000,
    "urgent": false,
@@ -284,16 +284,6 @@
    "by": []
   },
   {
-   "t": "Гибридная война выходит на новый уровень: ГРУ меняет стратегию диверсий в Европе По данным The Washington Post, Россия собирается привлекать более опытных ис…",
-   "d": "",
-   "u": "https://t.me/nexta_live/128590",
-   "src": "Telegram: NEXTA Live (nepārbaudīts)",
-   "at": 1798028723000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "A week before New Year’s, the ski slopes in Russia’s Sochi are nearly empty. Tour operators report a 30% drop in demand, and visitors post videos of deserted ski runs.",
    "d": "The ski season at the Rosa Khutor resort in Sochi opened on December 18 this year. However, a week before New Year’s, the slopes and runs are practically empty. According to tour operators, demand this year is down 25–30% from last year.…",
    "u": "https://meduza.io/en/feature/2026/12/23/a-week-before-new-year-s-the-ski-slopes-in-russia-s-sochi-are-nearly-empty-tour-operators-report-a-30-drop-in-demand-and-visitors-post-videos-of-deserted-ski-runs",
@@ -409,6 +399,16 @@
    "u": "https://www.lsm.lv/raksts/zinas/arzemes/23.12.2026-krievijas-rakesu-uzbrukuma-kijivai-viens-cilveks-nogalinats-un-14-ievainoti.a677364/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM",
    "at": 1798002600000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Krievija naktī apšauda Kijivu ar ballistiskajām raķetēm; postījumi piecos rajonos",
+   "d": "Krievijas bruņotie spēki naktī uz trešdienu apšaudīja Kijivu ar ballistiskajām raķetēm, nogalinot divus cilvēkus un ievainojot 18, un kombinētais dronu un raķešu uzbrukums Kijivai un citām Ukrainas pilsētām turpinās, ziņo Ukrainas amatpe…",
+   "u": "https://www.tvnet.lv/8606452/krievija-nakti-apsauda-kijivu-ar-ballistiskajam-raketem-postijumi-piecos-rajonos",
+   "src": "TVNET",
+   "at": 1798002404000,
    "urgent": false,
    "conf": 1,
    "by": []
