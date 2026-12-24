@@ -169,6 +169,17 @@
  "TVNET": {
   "items": [
    {
+    "t": "Zelenskis: Frontē situācija visumā mierīga, taču tiek reģistrēti pārkāpumi no Krievijas puses",
+    "d": "Ukrainas prezidents Volodimirs Zelenskis ceturtdien paziņojis, ka kopš uguns pārtraukšanas sākuma nav reģistrēti raķešu uzbrukumi, aviācijas bumbu izmantošana un masveida dronu uzbrukumi, tomēr pēdējās stundās bijuši režīma pārkāpumi.",
+    "u": "https://www.tvnet.lv/8607145/zelenskis-fronte-situacija-visuma-mieriga-tacu-tiek-registreti-parkapumi-no-krievijas-puses",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798121895000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8607145"
+   },
+   {
     "t": "Latvijas gaisa telpa gatava Ziemassvētku vecītim! Seko līdzi viņa ceļojumam tiešsaistē",
     "d": "Civilās aviācijas aģentūra (CAA) saņēmusi un saskaņojusi Ziemassvētku vecīša lidojuma plānu, ļaujot viņam šovakar, 24. decembrī, veikt lidojumu Latvijas gaisa telpā, lai nogādātu dāvanas bērniem visā Latvijā, liecina aģentūras svētku paz…",
     "u": "https://www.tvnet.lv/8607105/latvijas-gaisa-telpa-gatava-ziemassvetku-vecitim-seko-lidzi-vina-celojumam-tiessaiste",
@@ -540,7 +551,8 @@
     "sig": [],
     "guid": "Reuters:CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ"
    }
-  ]
+  ],
+  "fail_since": 1798122675480
  },
  "TV3": {
   "items": [

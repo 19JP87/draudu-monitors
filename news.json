@@ -1,6 +1,16 @@
 {
- "updated": 1798117271402,
+ "updated": 1798122675480,
  "items": [
+  {
+   "t": "Zelenskis: Frontē situācija visumā mierīga, taču tiek reģistrēti pārkāpumi no Krievijas puses",
+   "d": "Ukrainas prezidents Volodimirs Zelenskis ceturtdien paziņojis, ka kopš uguns pārtraukšanas sākuma nav reģistrēti raķešu uzbrukumi, aviācijas bumbu izmantošana un masveida dronu uzbrukumi, tomēr pēdējās stundās bijuši režīma pārkāpumi.",
+   "u": "https://www.tvnet.lv/8607145/zelenskis-fronte-situacija-visuma-mieriga-tacu-tiek-registreti-parkapumi-no-krievijas-puses",
+   "src": "TVNET",
+   "at": 1798121895000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Воздушное пространство Латвии готово к Санта-Клаусу! Следите за его путешествием онлайн",
    "d": "Агентство гражданской авиации (CAA) получило и согласовало план полета Санта-Клауса, разрешив ему сегодня вечером, 24 декабря, пролететь через воздушное пространство Латвии, чтобы доставить подарки детям по всей стране. Об этом говорится…",
@@ -405,16 +415,6 @@
    "u": "https://www.lsm.lv/raksts/zinas/latvija/23.12.2026-merkis-2027-aizsardzibas-ministrs-melnis-gadas-par-lielaku-dronu-skaitu-vienibas.a677020/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM",
    "at": 1798008060000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Zaporižja piedzīvo kārtējo smago Krievijas uzbrukumu; seši nogalinātie",
-   "d": "Krievijas bruņoto spēku triecienos Zaporižjai otrdienas vakarā ir nogalināti seši cilvēki, bet ievainoti vēl deviņi, ziņoja Ukrainas Valsts ārkārtējo situāciju dienests.",
-   "u": "https://www.tvnet.lv/8606463/zaporizja-piedzivo-kartejo-smago-krievijas-uzbrukumu-sesi-nogalinatie",
-   "src": "TVNET",
-   "at": 1798003799000,
    "urgent": false,
    "conf": 1,
    "by": []
