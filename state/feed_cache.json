@@ -305,7 +305,8 @@
   ]
  },
  "ERR News": {
-  "items": []
+  "items": [],
+  "fail_since": 1798140656069
  },
  "Postimees": {
   "items": []
@@ -322,17 +323,6 @@
     "urgent": false,
     "sig": [],
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3153177/russia-is-baring-its-teeth-over-kaliningrad-don-t-mistake-that-for-a-bite-opinion"
-   },
-   {
-    "t": "Microsoft vulnerability affected Lithuanian Defence Ministry and military servers",
-    "d": "Lithuania’s Defence Ministry and military servers, including those handling employees’ email accounts, were affected by cyber incidents linked to a global Microsoft vulnerability last week, Defence Minister Robertas Kaunas confirmed Tues…",
-    "u": "https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers",
-    "src": "LRT English",
-    "pub": "LRT",
-    "at": 1798010700000,
-    "urgent": false,
-    "sig": [],
-    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers"
    }
   ]
  },
@@ -553,7 +543,8 @@
     "sig": [],
     "guid": "TV3:CBMipgFBVV95cUxPRnQwRHo4OG03ekIwcGctQ3NxRnh3SzFLdEdnQVU0Q0dPNGlxM2tQX056Tzg5SkJ1bVM5NExNbXhSalVhVURDR0VoNEhGbE9HMndXaTJ0QkdyQ1U5NzE3VjZ4YV9PMnJSX1REODJCbDM0Q1gwdFNlaE00RlFrbTRDX1lxVGFrUVdnTWRHT3pPOW1NZkV5QkZRQ1ZiRkJsX2ZQbHhHb2xR"
    }
-  ]
+  ],
+  "fail_since": 1798140656069
  },
  "Telegram: Ateo Breaking": {
   "items": []
