@@ -1,5 +1,5 @@
 {
- "updated": 1798136144521,
+ "updated": 1798137944318,
  "items": [
   {
    "t": "Cik maksā dzīvība? Brīvprātīgajiem šoferiem trūkst naudas ievainoto evakuēšanai Ukrainā",
@@ -157,16 +157,6 @@
    "u": "https://rus.tvnet.lv/8606178/chto-dlya-latvii-strategiya",
    "src": "TVNET RUS",
    "at": 1798063200000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "⚡️ Польские истребители перехватили над Балтикой российский самолёт-разведчик Об этом сообщил министр обороны Польши Владислав Косиняк-Камыш. Российский само…",
-   "d": "",
-   "u": "https://t.me/nexta_live/128620",
-   "src": "Telegram: NEXTA Live (nepārbaudīts)",
-   "at": 1798051400000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -415,6 +405,16 @@
    "u": "https://eng.lsm.lv/article/society/defence/23.12.2026-latvian-defence-ministers-priority-for-2027-is-more-drones.a677383/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM English",
    "at": 1798010400000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "More than 1,000 pharmacies across Russia affected by suspected cyberattack as major chains remain shut for second day",
+   "d": "Four Russian pharmacy chains — Ozerki, Doktor Stoletov, Samson-Pharma, and Superapteka — have been out of operation for a second consecutive day, medical industry outlet Vademecum reported.",
+   "u": "https://meduza.io/en/news/2026/12/22/more-than-1-000-pharmacies-across-russia-affected-by-suspected-cyberattack-as-major-chains-remain-shut-for-second-day",
+   "src": "Meduza",
+   "at": 1797957014000,
    "urgent": false,
    "conf": 1,
    "by": []

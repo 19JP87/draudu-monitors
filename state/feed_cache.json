@@ -94,19 +94,6 @@
     "urgent": false,
     "sig": [],
     "guid": "LSM:677480"
-   },
-   {
-    "t": "«Mērķis 2027»: aizsardzības ministrs Melnis gādās par lielāku dronu skaitu vienībās",
-    "d": "Attīstīt Vienoto pretdronu centru&nbsp;un palielināt autonomo sistēmu skaitu Nacionālo bruņoto spēku (NBS) vienībās, lai tās varētu ne vien trenēties, bet arī pildīt uzdevumus. Dronus iecerēts iegādāties gan Latvijā, gan no sadarbības pa…",
-    "u": "https://www.lsm.lv/raksts/zinas/latvija/23.12.2026-merkis-2027-aizsardzibas-ministrs-melnis-gadas-par-lielaku-dronu-skaitu-vienibas.a677020/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-    "src": "LSM",
-    "pub": "LSM",
-    "at": 1798008060000,
-    "urgent": false,
-    "sig": [
-     "latvia/drone"
-    ],
-    "guid": "LSM:677020"
    }
   ]
  },
@@ -529,8 +516,7 @@
     "sig": [],
     "guid": "Reuters:CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ"
    }
-  ],
-  "fail_since": 1798137060852
+  ]
  },
  "TV3": {
   "items": [
@@ -576,21 +562,6 @@
   "items": []
  },
  "Telegram: NEXTA Live": {
-  "items": [
-   {
-    "t": "⚡️ Польские истребители перехватили над Балтикой российский самолёт-разведчик Об этом сообщил министр обороны Польши Владислав Косиняк-Камыш. Российский само…",
-    "d": "",
-    "u": "https://t.me/nexta_live/128620",
-    "src": "Telegram: NEXTA Live (nepārbaudīts)",
-    "pub": "Telegram: NEXTA Live",
-    "at": 1798051400000,
-    "urgent": false,
-    "sig": [
-     "baltic/airspace",
-     "poland/airspace"
-    ],
-    "guid": "tg:nexta_live/128620"
-   }
-  ]
+  "items": []
  }
 }
