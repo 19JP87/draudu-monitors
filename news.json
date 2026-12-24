@@ -1,5 +1,5 @@
 {
- "updated": 1798084868819,
+ "updated": 1798087542417,
  "items": [
   {
    "t": "Что для Латвии стратегия",
@@ -384,16 +384,6 @@
    "by": []
   },
   {
-   "t": "По соображениям безопасности в Латвию не впустили двух граждан России и гражданина Украины",
-   "d": "Из соображений безопасности в понедельник во въезде в Латвию было отказано трем иностранцам, сообщили агентству LETA в Государственной пограничной охране.",
-   "u": "https://rus.tvnet.lv/8606359/po-soobrazheniyam-bezopasnosti-v-latviyu-ne-vpustili-dvuh-grazhdan-rossii-i-grazhdanina-ukrainy",
-   "src": "TVNET RUS",
-   "at": 1797957600000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "More than 1,000 pharmacies across Russia affected by suspected cyberattack as major chains remain shut for second day",
    "d": "Four Russian pharmacy chains — Ozerki, Doktor Stoletov, Samson-Pharma, and Superapteka — have been out of operation for a second consecutive day, medical industry outlet Vademecum reported.",
    "u": "https://meduza.io/en/news/2026/12/22/more-than-1-000-pharmacies-across-russia-affected-by-suspected-cyberattack-as-major-chains-remain-shut-for-second-day",
@@ -409,6 +399,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3152459/lithuania-bans-russian-belarusian-citizens-from-buying-property-near-strategic-sites",
    "src": "LRT English",
    "at": 1797953460000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "NATO sends drone-interception equipment to Romania as Black Sea attacks mount",
+   "d": "NATO allies have sent Romania drone-interception and jamming equipment over the past two weeks, a source told Reuters. The shipment follows a series of drone attacks on commercial ships in or near Romania’s territorial waters in the Blac…",
+   "u": "https://meduza.io/en/news/2026/12/22/nato-sends-drone-interception-equipment-to-romania-as-black-sea-attacks-mount",
+   "src": "Meduza",
+   "at": 1797952844000,
    "urgent": false,
    "conf": 1,
    "by": []
