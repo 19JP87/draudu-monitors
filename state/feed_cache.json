@@ -259,17 +259,6 @@
      "latvia/border"
     ],
     "guid": "TVNET:pm#8606533"
-   },
-   {
-    "t": "Zaporižja piedzīvo kārtējo smago Krievijas uzbrukumu; seši nogalinātie",
-    "d": "Krievijas bruņoto spēku triecienos Zaporižjai otrdienas vakarā ir nogalināti seši cilvēki, bet ievainoti vēl deviņi, ziņoja Ukrainas Valsts ārkārtējo situāciju dienests.",
-    "u": "https://www.tvnet.lv/8606463/zaporizja-piedzivo-kartejo-smago-krievijas-uzbrukumu-sesi-nogalinatie",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798003799000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET:pm#8606463"
    }
   ]
  },
@@ -569,7 +558,8 @@
     "sig": [],
     "guid": "TV3:CBMipgFBVV95cUxPRnQwRHo4OG03ekIwcGctQ3NxRnh3SzFLdEdnQVU0Q0dPNGlxM2tQX056Tzg5SkJ1bVM5NExNbXhSalVhVURDR0VoNEhGbE9HMndXaTJ0QkdyQ1U5NzE3VjZ4YV9PMnJSX1REODJCbDM0Q1gwdFNlaE00RlFrbTRDX1lxVGFrUVdnTWRHT3pPOW1NZkV5QkZRQ1ZiRkJsX2ZQbHhHb2xR"
    }
-  ]
+  ],
+  "fail_since": 1798133458910
  },
  "Telegram: Ateo Breaking": {
   "items": []
