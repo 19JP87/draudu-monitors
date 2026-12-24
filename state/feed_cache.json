@@ -297,7 +297,8 @@
   ]
  },
  "ERR News": {
-  "items": []
+  "items": [],
+  "fail_since": 1798088475206
  },
  "Postimees": {
   "items": []
@@ -483,7 +484,8 @@
     "sig": [],
     "guid": "Reuters:CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ"
    }
-  ]
+  ],
+  "fail_since": 1798088475206
  },
  "TV3": {
   "items": [
@@ -515,7 +517,8 @@
     ],
     "guid": "TV3:CBMiuwFBVV95cUxNRUZ4dldlU0N0WEJpV001ZmJVbzBaRXljM1V6VG1XVWhYNkUyMVN6ZGcyM05LSWZZb1hxam84a3hQS3Y1QlFRWnZhdVJRcE5yUi1sLVpfRmVvaDZLOGl5bGVVTWVhY2lkTlBvUGktSEpWQ3ByZTFqZXFDbFJSeVNEaWYwU2NCbWUxcnpicjR0OU9CZjhYdV9icmRWOXVFRWR3YmdoV0c3WW9fY2Y3TjJSYzVQLWFKOUVzRWJV"
    }
-  ]
+  ],
+  "fail_since": 1798088475206
  },
  "Telegram: Ateo Breaking": {
   "items": []
