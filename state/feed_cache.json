@@ -337,6 +337,7 @@
  },
  "Baltic Times": {
   "dates": {
+   "Baltic Times:http://www.baltictimes.com/merry_christmas_/": 1798111863571,
    "Baltic Times:http://www.baltictimes.com/finnair_expands_its_baltic_network_to_six_destinations/": 1798110946735,
    "Baltic Times:http://www.baltictimes.com/mayor_of_tallinn_to_declare_christmas_peace_on_christmas_eve/": 1798110946735,
    "Baltic Times:http://www.baltictimes.com/how_to_budget_for_pci_dss_4_0_1_across_different_payment_setups/": 1798110071468,
@@ -385,8 +386,7 @@
    "Baltic Times:http://www.baltictimes.com/how_personal_injury_law_adapts_to_emerging_mobility_trends_and_urban_traffic_challenges/": 0,
    "Baltic Times:http://www.baltictimes.com/sound_art_festival_symposium/": 0,
    "Baltic Times:http://www.baltictimes.com/estonian_architects_win_sirin_park_airport_design_competition_in_latvia/": 0,
-   "Baltic Times:http://www.baltictimes.com/eu_foreign_ministers_approve_sanctions_targeting_russian_athletes/": 0,
-   "Baltic Times:http://www.baltictimes.com/tallinn_hosts_meeting_of_nordic-baltic_interior_ministers/": 0
+   "Baltic Times:http://www.baltictimes.com/eu_foreign_ministers_approve_sanctions_targeting_russian_athletes/": 0
   },
   "items": []
  },
