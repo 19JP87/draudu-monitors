@@ -130,6 +130,19 @@
  "Delfi": {
   "items": [
    {
+    "t": "Ziemassvētku vecītim ļauts ielidot Latvijas gaisa telpā",
+    "d": "Ziemassvētku priekšvakara, 24. decembra, pusdienlaikā ap pulksten 13 Civilās aviācijas aģentūra (CAA) savos sociālo mediju kontos pavēstījusi, ka arī Latvijā varam gaidīt Ziemassvētku vecīti – viesim ir saskaņots īpašs lidojuma plāns.",
+    "u": "https://www.delfi.lv/life/56017202/tiklos/120147742/ziemassvetku-vecitim-lauts-ielidot-latvijas-gaisa-telpa",
+    "src": "Delfi",
+    "pub": "Delfi",
+    "at": 1798113168000,
+    "urgent": false,
+    "sig": [
+     "latvia/airspace"
+    ],
+    "guid": "Delfi:https://www.delfi.lv/life/56017202/tiklos/120147742/ziemassvetku-vecitim-lauts-ielidot-latvijas-gaisa-telpa"
+   },
+   {
     "t": "Krievija pirms pamiera turpina triecienus Ukrainai",
     "d": "Krievija trešdien visas dienas laikā pirms uguns pārtraukšanas režīma, kam būtu jāsākas pusnaktī, turpināja triecienus Kijivai ar raķetēm un droniem, pavēstīja pilsētas mērs Vitālijs Kličko.",
     "u": "https://www.delfi.lv/46713439/arzemes/120147715/krievija-pirms-pamiera-turpina-triecienus-ukrainai",
@@ -304,8 +317,7 @@
   ]
  },
  "ERR News": {
-  "items": [],
-  "fail_since": 1798113675283
+  "items": []
  },
  "Postimees": {
   "items": []
