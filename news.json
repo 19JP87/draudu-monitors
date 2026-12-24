@@ -1,6 +1,18 @@
 {
- "updated": 1798107343307,
+ "updated": 1798108263627,
  "items": [
+  {
+   "t": "Pirms Ziemassvētku pamiera Krievija uz Ukrainu raidījusi desmitiem dronu",
+   "d": "Trešdienas vakarā pirms pamiera, kas stājās spēkā plkst. 23.00, krievi uz Ukrainu raidījuši 50 uzbrukuma lidrobotus un dronus imitatorus.",
+   "u": "https://www.tvnet.lv/8607059/pirms-ziemassvetku-pamiera-krievija-uz-ukrainu-raidijusi-desmitiem-dronu",
+   "src": "TVNET",
+   "at": 1798107005000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "TV3"
+   ]
+  },
   {
    "t": "Starp Ukrainu un Krieviju sācies svētku pamiers; Kijivā apšauba Krievijas gatavību to ievērot",
    "d": "Naktī uz ceturtdienu, 24. decembri, starp Krieviju un Ukrainu stājās spēkā 48 stundu ilgs Ziemassvētku pamiers. Šis ir pirmais no trim īslaicīgajiem Ziemassvētku un Jaunā gada pamieriem, par kuriem Ukraina un Krievija vienojušās ar ASV s…",
@@ -28,8 +40,10 @@
    "src": "TV3",
    "at": 1798097674000,
    "urgent": false,
-   "conf": 1,
-   "by": []
+   "conf": 2,
+   "by": [
+    "TVNET"
+   ]
   },
   {
    "t": "«SpaceX» apstiprina, ka bija noteicis ierobežojumus «Starlink» un «Starshield» Ukrainā",
@@ -399,18 +413,6 @@
    "conf": 2,
    "by": [
     "Delfi"
-   ]
-  },
-  {
-   "t": "Vācijā aizturēti divi Latvijas pilsoņi aizdomās par uzbrukuma gatavošanu Ukrainas dronu detaļu ražotājam",
-   "d": "Vācijā aizturēti divi Latvijas pilsoņi, kurus tur aizdomās par dedzināšanas uzbrukuma plānošanu uzņēmumam, kas ražo detaļas Ukrainā izmantotiem droniem, vēsta \"Euronews\".",
-   "u": "https://www.delfi.lv/46713439/arzemes/120147564/vacija-aiztureti-divi-latvijas-pilsoni-aizdomas-par-uzbrukuma-gatavosanu-ukrainas-dronu-detalu-razotajam",
-   "src": "Delfi",
-   "at": 1797960366000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "TV3"
    ]
   }
  ],
