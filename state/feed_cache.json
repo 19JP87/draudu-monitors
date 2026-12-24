@@ -361,7 +361,8 @@
     "sig": [],
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3152459/lithuania-bans-russian-belarusian-citizens-from-buying-property-near-strategic-sites"
    }
-  ]
+  ],
+  "fail_since": 1798081287203
  },
  "Baltic Times": {
   "dates": {
@@ -575,7 +576,8 @@
     ],
     "guid": "TV3:CBMiuwFBVV95cUxNRUZ4dldlU0N0WEJpV001ZmJVbzBaRXljM1V6VG1XVWhYNkUyMVN6ZGcyM05LSWZZb1hxam84a3hQS3Y1QlFRWnZhdVJRcE5yUi1sLVpfRmVvaDZLOGl5bGVVTWVhY2lkTlBvUGktSEpWQ3ByZTFqZXFDbFJSeVNEaWYwU2NCbWUxcnpicjR0OU9CZjhYdV9icmRWOXVFRWR3YmdoV0c3WW9fY2Y3TjJSYzVQLWFKOUVzRWJV"
    }
-  ]
+  ],
+  "fail_since": 1798081287203
  },
  "Telegram: Ateo Breaking": {
   "items": []
