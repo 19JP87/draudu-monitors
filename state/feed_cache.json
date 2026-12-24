@@ -337,6 +337,8 @@
  },
  "Baltic Times": {
   "dates": {
+   "Baltic Times:http://www.baltictimes.com/finnair_expands_its_baltic_network_to_six_destinations/": 1798110946735,
+   "Baltic Times:http://www.baltictimes.com/mayor_of_tallinn_to_declare_christmas_peace_on_christmas_eve/": 1798110946735,
    "Baltic Times:http://www.baltictimes.com/how_to_budget_for_pci_dss_4_0_1_across_different_payment_setups/": 1798110071468,
    "Baltic Times:http://www.baltictimes.com/what_a_commercial_energy_broker_does_after_you_sign_a_supply_contract/": 1798110071468,
    "Baltic Times:http://www.baltictimes.com/when_business_growth_slows_down/": 1798033546478,
@@ -384,9 +386,7 @@
    "Baltic Times:http://www.baltictimes.com/sound_art_festival_symposium/": 0,
    "Baltic Times:http://www.baltictimes.com/estonian_architects_win_sirin_park_airport_design_competition_in_latvia/": 0,
    "Baltic Times:http://www.baltictimes.com/eu_foreign_ministers_approve_sanctions_targeting_russian_athletes/": 0,
-   "Baltic Times:http://www.baltictimes.com/tallinn_hosts_meeting_of_nordic-baltic_interior_ministers/": 0,
-   "Baltic Times:http://www.baltictimes.com/without_zero-based_budget__it_will_not_be_possible_to_achieve_planned_spending_cuts_-_purgailis/": 0,
-   "Baltic Times:http://www.baltictimes.com/kulbergs_denies_political_interference_in_lmt_s_operations/": 0
+   "Baltic Times:http://www.baltictimes.com/tallinn_hosts_meeting_of_nordic-baltic_interior_ministers/": 0
   },
   "items": []
  },
@@ -501,22 +501,10 @@
     "sig": [],
     "guid": "Reuters:CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ"
    }
-  ],
-  "fail_since": 1798110071468
+  ]
  },
  "TV3": {
   "items": [
-   {
-    "t": "Krievija apgalvo, ka Ukraina pārkāpusi pamieru, uzbrūkot ar simtiem dronu",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRnQwRHo4OG03ekIwcGctQ3NxRnh3SzFLdEdnQVU0Q0dPNGlxM2tQX056Tzg5SkJ1bVM5NExNbXhSalVhVURDR0VoNEhGbE9HMndXaTJ0QkdyQ1U5NzE3VjZ4YV9PMnJSX1REODJCbDM0Q1gwdFNlaE00RlFrbTRDX1lxVGFrUVdnTWRHT3pPOW1NZkV5QkZRQ1ZiRkJsX2ZQbHhHb2xR?oc=5",
-    "src": "TV3",
-    "pub": "TV3",
-    "at": 1798108047000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TV3:CBMipgFBVV95cUxPRnQwRHo4OG03ekIwcGctQ3NxRnh3SzFLdEdnQVU0Q0dPNGlxM2tQX056Tzg5SkJ1bVM5NExNbXhSalVhVURDR0VoNEhGbE9HMndXaTJ0QkdyQ1U5NzE3VjZ4YV9PMnJSX1REODJCbDM0Q1gwdFNlaE00RlFrbTRDX1lxVGFrUVdnTWRHT3pPOW1NZkV5QkZRQ1ZiRkJsX2ZQbHhHb2xR"
-   },
    {
     "t": "Polijā gatavojas iespējamiem kiberuzbrukumiem. Vai Latvijā jāgatavojas līdzīgam scenārijam?",
     "d": "",
@@ -541,9 +529,19 @@
     "urgent": false,
     "sig": [],
     "guid": "TV3:CBMiowFBVV95cUxORUdOU0Z2QzUxcGNhMFBmZVMwSm9WSnpNcno3MldsNnFvOUMweWFESXd5UW1ienNNRERKWlJSUkZTNW81dDkyOExNWUVDS3hWWjFiX3llU1ZJVU5uc2d6S3dmUGlvRTZpRFc2M2xHem1QRlBUQ1FvOG9hSmMwd2Zicmt6VHBELWFTSmJNdkFVYnRHWW1tbmc3dVJNd2ZxRF8zbjNZ"
+   },
+   {
+    "t": "Krievija apgalvo, ka Ukraina pārkāpusi pamieru, uzbrūkot ar simtiem dronu",
+    "d": "",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRnQwRHo4OG03ekIwcGctQ3NxRnh3SzFLdEdnQVU0Q0dPNGlxM2tQX056Tzg5SkJ1bVM5NExNbXhSalVhVURDR0VoNEhGbE9HMndXaTJ0QkdyQ1U5NzE3VjZ4YV9PMnJSX1REODJCbDM0Q1gwdFNlaE00RlFrbTRDX1lxVGFrUVdnTWRHT3pPOW1NZkV5QkZRQ1ZiRkJsX2ZQbHhHb2xR?oc=5",
+    "src": "TV3",
+    "pub": "TV3",
+    "at": 1798108047000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TV3:CBMipgFBVV95cUxPRnQwRHo4OG03ekIwcGctQ3NxRnh3SzFLdEdnQVU0Q0dPNGlxM2tQX056Tzg5SkJ1bVM5NExNbXhSalVhVURDR0VoNEhGbE9HMndXaTJ0QkdyQ1U5NzE3VjZ4YV9PMnJSX1REODJCbDM0Q1gwdFNlaE00RlFrbTRDX1lxVGFrUVdnTWRHT3pPOW1NZkV5QkZRQ1ZiRkJsX2ZQbHhHb2xR"
    }
-  ],
-  "fail_since": 1798110071468
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": []
