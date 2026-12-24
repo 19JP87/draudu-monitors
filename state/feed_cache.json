@@ -230,19 +230,6 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET:pm#8606814"
-   },
-   {
-    "t": "Drošības apsvērumu dēļ ieceļošana Latvijā liegta sešiem ārzemniekiem",
-    "d": "Otrdien drošības apsvērumu dēļ ieceļošana Latvijā liegta sešiem ārzemniekiem, aģentūru LETA informēja Valsts robežsardzē.",
-    "u": "https://www.tvnet.lv/8606533/drosibas-apsverumu-del-iecelosana-latvija-liegta-sesiem-arzemniekiem",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798012834000,
-    "urgent": false,
-    "sig": [
-     "latvia/border"
-    ],
-    "guid": "TVNET:pm#8606533"
    }
   ]
  },
@@ -305,7 +292,8 @@
   ]
  },
  "ERR News": {
-  "items": []
+  "items": [],
+  "fail_since": 1798142465775
  },
  "Postimees": {
   "items": []
@@ -490,17 +478,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Reuters:CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6"
-   },
-   {
-    "t": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5",
-    "src": "Reuters",
-    "pub": "Reuters",
-    "at": 1798012143000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Reuters:CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ"
    }
   ]
  },
