@@ -1,5 +1,5 @@
 {
- "updated": 1798065943742,
+ "updated": 1798084868819,
  "items": [
   {
    "t": "Что для Латвии стратегия",
@@ -346,9 +346,8 @@
    "src": "TV3",
    "at": 1797964431000,
    "urgent": false,
-   "conf": 3,
+   "conf": 2,
    "by": [
-    "LSM",
     "Delfi"
    ]
   },
@@ -369,9 +368,8 @@
    "src": "Delfi",
    "at": 1797960366000,
    "urgent": false,
-   "conf": 3,
+   "conf": 2,
    "by": [
-    "LSM",
     "TV3"
    ]
   },
@@ -406,17 +404,14 @@
    "by": []
   },
   {
-   "t": "Vācijā aiztur divus Latvijas pilsoņus par iespējamo terorakta plānošanu",
-   "d": "Vācijā aizturēti divi Latvijas pilsoņi, kurus tur aizdomās par nodomu aizdedzināt bruņojuma ražotni. Izmeklētāji neizslēdz iespēju, ka uzbrukuma pasūtītāji meklējami Krievijā.&nbsp;",
-   "u": "https://www.lsm.lv/raksts/zinas/arzemes/22.12.2026-vacija-aiztur-divus-latvijas-pilsonus-par-iespejamo-terorakta-planosanu.a677322/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM",
-   "at": 1797954540000,
+   "t": "Lithuania bans Russian, Belarusian citizens from buying property near strategic sites",
+   "d": "Lithuania’s parliament on Tuesday approved amendments banning Russian and Belarusian citizens from acquiring property near strategically important sites and military facilities, while also introducing restrictions on public events involv…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3152459/lithuania-bans-russian-belarusian-citizens-from-buying-property-near-strategic-sites",
+   "src": "LRT English",
+   "at": 1797953460000,
    "urgent": false,
-   "conf": 3,
-   "by": [
-    "Delfi",
-    "TV3"
-   ]
+   "conf": 1,
+   "by": []
   }
  ],
  "trend": [

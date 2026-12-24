@@ -98,19 +98,6 @@
     "guid": "LSM:677336"
    },
    {
-    "t": "Vācijā aiztur divus Latvijas pilsoņus par iespējamo terorakta plānošanu",
-    "d": "Vācijā aizturēti divi Latvijas pilsoņi, kurus tur aizdomās par nodomu aizdedzināt bruņojuma ražotni. Izmeklētāji neizslēdz iespēju, ka uzbrukuma pasūtītāji meklējami Krievijā.&nbsp;",
-    "u": "https://www.lsm.lv/raksts/zinas/arzemes/22.12.2026-vacija-aiztur-divus-latvijas-pilsonus-par-iespejamo-terorakta-planosanu.a677322/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-    "src": "LSM",
-    "pub": "LSM",
-    "at": 1797954540000,
-    "urgent": false,
-    "sig": [
-     "germany/detained"
-    ],
-    "guid": "LSM:677322"
-   },
-   {
     "t": "Krievijas raķešu uzbrukumā Kijivai viens cilvēks nogalināts un 14 ievainoti",
     "d": "Vismaz viens cilvēks gājis bojā Krievijas ballistisko raķešu triecienā pa Ukrainas galvaspilsētu Kijivu.",
     "u": "https://www.lsm.lv/raksts/zinas/arzemes/23.12.2026-krievijas-rakesu-uzbrukuma-kijivai-viens-cilveks-nogalinats-un-14-ievainoti.a677364/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -550,7 +537,8 @@
     ],
     "guid": "TV3:CBMiuwFBVV95cUxNRUZ4dldlU0N0WEJpV001ZmJVbzBaRXljM1V6VG1XVWhYNkUyMVN6ZGcyM05LSWZZb1hxam84a3hQS3Y1QlFRWnZhdVJRcE5yUi1sLVpfRmVvaDZLOGl5bGVVTWVhY2lkTlBvUGktSEpWQ3ByZTFqZXFDbFJSeVNEaWYwU2NCbWUxcnpicjR0OU9CZjhYdV9icmRWOXVFRWR3YmdoV0c3WW9fY2Y3TjJSYzVQLWFKOUVzRWJV"
    }
-  ]
+  ],
+  "fail_since": 1798084868819
  },
  "Telegram: Ateo Breaking": {
   "items": []
