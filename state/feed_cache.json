@@ -169,6 +169,19 @@
  "TVNET": {
   "items": [
    {
+    "t": "Latvijas gaisa telpa gatava Ziemassvētku vecītim! Seko līdzi viņa ceļojumam tiešsaistē",
+    "d": "Civilās aviācijas aģentūra (CAA) saņēmusi un saskaņojusi Ziemassvētku vecīša lidojuma plānu, ļaujot viņam šovakar, 24. decembrī, veikt lidojumu Latvijas gaisa telpā, lai nogādātu dāvanas bērniem visā Latvijā, liecina aģentūras svētku paz…",
+    "u": "https://www.tvnet.lv/8607105/latvijas-gaisa-telpa-gatava-ziemassvetku-vecitim-seko-lidzi-vina-celojumam-tiessaiste",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798115327000,
+    "urgent": false,
+    "sig": [
+     "latvia/airspace"
+    ],
+    "guid": "TVNET:pm#8607105"
+   },
+   {
     "t": "Pirms Ziemassvētku pamiera Krievija uz Ukrainu raidījusi desmitiem dronu",
     "d": "Trešdienas vakarā pirms pamiera, kas stājās spēkā plkst. 23.00, krievi uz Ukrainu raidījuši 50 uzbrukuma lidrobotus un dronus imitatorus.",
     "u": "https://www.tvnet.lv/8607059/pirms-ziemassvetku-pamiera-krievija-uz-ukrainu-raidijusi-desmitiem-dronu",
@@ -514,8 +527,7 @@
     "sig": [],
     "guid": "Reuters:CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ"
    }
-  ],
-  "fail_since": 1798115462277
+  ]
  },
  "TV3": {
   "items": [
