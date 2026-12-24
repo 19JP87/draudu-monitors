@@ -1,5 +1,5 @@
 {
- "updated": 1798099283985,
+ "updated": 1798100147046,
  "items": [
   {
    "t": "Ukrainas armija trešdien nogalinājusi vai ievainojusi 1448 Krievijas karavīrus",
@@ -390,24 +390,28 @@
    "by": []
   },
   {
+   "t": "Vācijā par uzbrukuma plānošanu dronu uzņēmumam aizturēti divi Latvijas valstspiederīgie",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRUZ4dldlU0N0WEJpV001ZmJVbzBaRXljM1V6VG1XVWhYNkUyMVN6ZGcyM05LSWZZb1hxam84a3hQS3Y1QlFRWnZhdVJRcE5yUi1sLVpfRmVvaDZLOGl5bGVVTWVhY2lkTlBvUGktSEpWQ3ByZTFqZXFDbFJSeVNEaWYwU2NCbWUxcnpicjR0OU9CZjhYdV9icmRWOXVFRWR3YmdoV0c3WW9fY2Y3TjJSYzVQLWFKOUVzRWJV?oc=5",
+   "src": "TV3",
+   "at": 1797964431000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "Delfi"
+   ]
+  },
+  {
    "t": "Vācijā aizturēti divi Latvijas pilsoņi aizdomās par uzbrukuma gatavošanu Ukrainas dronu detaļu ražotājam",
    "d": "Vācijā aizturēti divi Latvijas pilsoņi, kurus tur aizdomās par dedzināšanas uzbrukuma plānošanu uzņēmumam, kas ražo detaļas Ukrainā izmantotiem droniem, vēsta \"Euronews\".",
    "u": "https://www.delfi.lv/46713439/arzemes/120147564/vacija-aiztureti-divi-latvijas-pilsoni-aizdomas-par-uzbrukuma-gatavosanu-ukrainas-dronu-detalu-razotajam",
    "src": "Delfi",
    "at": 1797960366000,
    "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "More than 1,000 pharmacies across Russia affected by suspected cyberattack as major chains remain shut for second day",
-   "d": "Four Russian pharmacy chains — Ozerki, Doktor Stoletov, Samson-Pharma, and Superapteka — have been out of operation for a second consecutive day, medical industry outlet Vademecum reported.",
-   "u": "https://meduza.io/en/news/2026/12/22/more-than-1-000-pharmacies-across-russia-affected-by-suspected-cyberattack-as-major-chains-remain-shut-for-second-day",
-   "src": "Meduza",
-   "at": 1797957014000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
+   "conf": 2,
+   "by": [
+    "TV3"
+   ]
   }
  ],
  "trend": [
