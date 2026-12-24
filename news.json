@@ -1,5 +1,5 @@
 {
- "updated": 1798106474104,
+ "updated": 1798107343307,
  "items": [
   {
    "t": "Starp Ukrainu un Krieviju sācies svētku pamiers; Kijivā apšauba Krievijas gatavību to ievērot",
@@ -390,14 +390,16 @@
    "by": []
   },
   {
-   "t": "Vai Putins karā pret Ukrainu aizsūtījis jau 2,2 miljonus cilvēku?",
-   "d": "Kopējais Krievijas iedzīvotāju skaits, kuri savervēti dienestam Krievijas armijā vai piespiedu kārtā mobilizēti un iesaistīti agresīvajā karā pret Ukrainu, 2026. gada beigās varētu būt sasniedzis 2,2 miljonus cilvēku. Tā var spriest pēc …",
-   "u": "https://www.tvnet.lv/8603644/vai-putins-kara-pret-ukrainu-aizsutijis-jau-2-2-miljonus-cilveku",
-   "src": "TVNET",
-   "at": 1797976920000,
+   "t": "Vācijā par uzbrukuma plānošanu dronu uzņēmumam aizturēti divi Latvijas valstspiederīgie",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRUZ4dldlU0N0WEJpV001ZmJVbzBaRXljM1V6VG1XVWhYNkUyMVN6ZGcyM05LSWZZb1hxam84a3hQS3Y1QlFRWnZhdVJRcE5yUi1sLVpfRmVvaDZLOGl5bGVVTWVhY2lkTlBvUGktSEpWQ3ByZTFqZXFDbFJSeVNEaWYwU2NCbWUxcnpicjR0OU9CZjhYdV9icmRWOXVFRWR3YmdoV0c3WW9fY2Y3TjJSYzVQLWFKOUVzRWJV?oc=5",
+   "src": "TV3",
+   "at": 1797964431000,
    "urgent": false,
-   "conf": 1,
-   "by": []
+   "conf": 2,
+   "by": [
+    "Delfi"
+   ]
   },
   {
    "t": "Vācijā aizturēti divi Latvijas pilsoņi aizdomās par uzbrukuma gatavošanu Ukrainas dronu detaļu ražotājam",
@@ -406,8 +408,10 @@
    "src": "Delfi",
    "at": 1797960366000,
    "urgent": false,
-   "conf": 1,
-   "by": []
+   "conf": 2,
+   "by": [
+    "TV3"
+   ]
   }
  ],
  "trend": [
