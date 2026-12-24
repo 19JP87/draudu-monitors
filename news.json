@@ -1,6 +1,16 @@
 {
- "updated": 1798137944318,
+ "updated": 1798139742654,
  "items": [
+  {
+   "t": "Russia struck critical infrastructure in Ukraine’s Kramatorsk on first day of Christmas truce, cutting power to entire city, local leader says",
+   "d": "Russian forces struck Kramatorsk on the first day of the Christmas ceasefire, according to Oleksandr Honcharenko, the head of the city’s military administration.",
+   "u": "https://meduza.io/en/news/2026/12/24/russia-struck-critical-infrastructure-in-ukraine-s-kramatorsk-on-first-day-of-christmas-truce-cutting-power-to-entire-city-local-leader-says",
+   "src": "Meduza",
+   "at": 1798139354000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Cik maksā dzīvība? Brīvprātīgajiem šoferiem trūkst naudas ievainoto evakuēšanai Ukrainā",
    "d": "Lai gan daudzi apgalvo, ka dzīvības cena ir nenosakāma, \"Ganta fonds\" zina konkrētu cenu, cik maksā izglābtas dzīvības. Tie ir četri tūkstoši eiro mēnesī. Tik izmaksā viena evakuācijas auto degviela, lai no stabilizācijas punktiem uz sli…",
@@ -405,16 +415,6 @@
    "u": "https://eng.lsm.lv/article/society/defence/23.12.2026-latvian-defence-ministers-priority-for-2027-is-more-drones.a677383/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM English",
    "at": 1798010400000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "More than 1,000 pharmacies across Russia affected by suspected cyberattack as major chains remain shut for second day",
-   "d": "Four Russian pharmacy chains — Ozerki, Doktor Stoletov, Samson-Pharma, and Superapteka — have been out of operation for a second consecutive day, medical industry outlet Vademecum reported.",
-   "u": "https://meduza.io/en/news/2026/12/22/more-than-1-000-pharmacies-across-russia-affected-by-suspected-cyberattack-as-major-chains-remain-shut-for-second-day",
-   "src": "Meduza",
-   "at": 1797957014000,
    "urgent": false,
    "conf": 1,
    "by": []
