@@ -1,10 +1,10 @@
 {
   "level": 2,
   "trend": "flat",
-  "updated": "2026-12-24T01:27:00Z",
-  "headline": "Paaugstināta modrība: naktī uz 24.12. jaunu militāru draudu pazīmju Latvijai nav, Ukrainā sācies Ziemassvētku pamiers.",
-  "summary": "Kopš 23.12. vakara jaunu notikumu, kas tieši skartu Latvijas drošību, nav: Krievijas spēku koncentrācija pie Baltijas robežām nav novērota, un Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu. Krievijas paziņotais Ziemassvētku pamiers Ukrainā stājās spēkā 24.12. naktī un ilgs līdz 26.12., pēc tam, kad 23.12. Krievija visu dienu uzbruka Ukrainai (vismaz 19 bojāgājušie). 23.12. Polijas iznīcinātāji virs Baltijas jūras pārtvēra Krievijas izlūklidmašīnu Su-24MR, bet gaisa telpa netika pārkāpta. Hibrīddraudi un kiberdraudi reģionā saglabājas augsti; valsts mēroga trauksmju vai ārvalstu brīdinājumu pilsoņiem nav.",
-  "next": "2026-12-24T07:22:00Z",
+  "updated": "2026-12-24T07:23:00Z",
+  "headline": "Paaugstināta modrība: 24.12. rītā jaunu militāru draudu pazīmju Latvijai nav, Ukrainā Ziemassvētku pamiers pagaidām tiek ievērots.",
+  "summary": "Kopš 24.12. nakts jaunu notikumu, kas tieši skartu Latvijas drošību, nav: Krievijas spēku koncentrācija pie Baltijas robežām nav novērota, un Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu. Ziemassvētku pamiers Ukrainā, kas sākās 24.12. naktī un ilgs līdz 26.12., rīta stundās, pēc ziņām, tiek ievērots, lai gan abas puses draud atbildēt uz pārkāpumiem. Hibrīddraudi un kiberdraudi reģionā saglabājas augsti; Krievijas izlūklidojumi virs Baltijas jūras turpinās. Valsts mēroga trauksmju vai ārvalstu brīdinājumu pilsoņiem nav.",
+  "next": "2026-12-24T13:22:00Z",
   "indicators": [
     {
       "group": "Militārie",
@@ -57,8 +57,16 @@
       "id": "ukr",
       "met": "2026-12-24",
       "name": "Karš Ukrainā un spēku atbrīvošanās",
-      "note": "Krievijas AM paziņotais Ziemassvētku pamiers stājās spēkā 24.12. 00:01 pēc Maskavas laika un ilgs līdz 26.12.; sekos pamieri Jaunajā gadā un pareizticīgo Ziemassvētkos, ilgstoša pamiera vai parakstīta līguma nav. Pirms pamiera 23.12. Krievija visu dienu uzbruka Ukrainai ar raķetēm un droniem, nogalinot vismaz 19 cilvēkus (Reuters, Meduza 23.12.).",
+      "note": "Krievijas paziņotais Ziemassvētku pamiers stājās spēkā 24.12. 00:01 pēc Maskavas laika un ilgs līdz 26.12.; 24.12. rītā tas, pēc ziņām, tiek ievērots (LBC 24.12.), sekos pamieri Jaunajā gadā un pareizticīgo Ziemassvētkos. Pirms pamiera 23.12. Krievija visu dienu uzbruka Ukrainai (vismaz 20 bojāgājušie), Ukrainas droni 23.12. vakarā trāpīja Rostovas apgabalam. Telegram kanālā 24.12. rītā izskanējušas ziņas par raķešu triecienu Kijivā nav apstiprinātas.",
       "sources": [
+        {
+          "t": "LBC 24.12. (pamiers tiek ievērots)",
+          "u": "https://www.lbc.co.uk/article/ceasefire-russia-ukraine-christmas-5Hjdprd_2/"
+        },
+        {
+          "t": "CPH Post/Reuters 24.12.",
+          "u": "https://cphpost.dk/2026-12-24/global/russia-reports-attacks-after-christmas-truce-begins/"
+        },
         {
           "t": "Meduza 23.12. (triecieni)",
           "u": "https://meduza.io/en/feature/2026/12/23/russia-pounds-ukraine-with-missiles-and-drones-all-day-long-right-before-christmas-ceasefire-begins-seven-killed-in-kyiv-alone"
@@ -66,10 +74,6 @@
         {
           "t": "Kyiv Independent (pamieri)",
           "u": "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/"
-        },
-        {
-          "t": "Meduza 14.12. (AM paziņojums)",
-          "u": "https://meduza.io/en/news/2026/12/14/russia-s-defense-ministry-announces-three-ceasefires-for-christmas-new-year-and-orthodox-christmas-holidays"
         }
       ],
       "status": 1,
@@ -160,7 +164,7 @@
       "id": "blog",
       "met": "2026-12-22",
       "name": "Militāro blogeru eskalācijas aicinājumi",
-      "note": "Rybar 19.12. aicināja uz \"kontrolētu eskalāciju\" pret Eiropu (triecieni kuģiem, demonstratīvs kodolizmēģinājums), un \"Dva majora\" 22.12. attaisnoja triecienus tirdzniecības kuģiem. 23.–24.12. pārbaudītajos kanālos galvenās tēmas ir triecieni Ukrainai un pamiers; Colonelcassad 24.12. kritiski raksta par NATO mācībām austrumu flangā, bet jaunu aicinājumu uz triecieniem pret Eiropu vai Baltiju nav. Statuss saglabāts, jo kopš 22.12. vēl nav pagājušas 7 dienas.",
+      "note": "Rybar 19.12. aicināja uz \"kontrolētu eskalāciju\" pret Eiropu (triecieni kuģiem, demonstratīvs kodolizmēģinājums), un \"Dva majora\" 22.12. attaisnoja triecienus tirdzniecības kuģiem. 24.12. rītā pārbaudītajos kanālos galvenās tēmas ir pamiers un fronte; jaunu aicinājumu uz triecieniem pret Eiropu vai Baltiju nav. Statuss saglabāts, jo kopš 22.12. vēl nav pagājušas 7 dienas.",
       "sources": [
         {
           "t": "Dva majora 22.12.",
@@ -183,7 +187,7 @@
       "id": "nuke",
       "met": "2026-12-17",
       "name": "Kodolsignāli",
-      "note": "Lukašenko 17.12. atgādināja par Baltkrievijā izvietotajiem Krievijas kodolieročiem un \"Orešņik\"; militārie blogeri aicina uz kodolizmēģinājumu (Telegram). Jaunu kodolpaziņojumu, ārkārtas kodolspēku mācību, izvietošanas vai izmēģinājuma gatavošanas pazīmju līdz 24.12. rītam neatradām; statuss saglabāts, jo kopš 17.12. vēl nav pagājušas pilnas 7 dienas.",
+      "note": "Lukašenko 17.12. atgādināja par Baltkrievijā izvietotajiem Krievijas kodolieročiem un \"Orešņik\"; militārie blogeri aicina uz kodolizmēģinājumu (Telegram). Jaunu kodolpaziņojumu, ārkārtas kodolspēku mācību, izvietošanas vai izmēģinājuma gatavošanas pazīmju līdz 24.12. rītam neatradām; statuss saglabāts, jo 7 dienas bez jauniem signāliem noslēgsies tikai 24.12. beigās.",
       "sources": [
         {
           "t": "Yahoo/Fox News 18.12.",
@@ -202,7 +206,7 @@
       "id": "hybrid",
       "met": "2026-12-24",
       "name": "Hibrīdincidenti Latvijā",
-      "note": "Pēdējās 30 dienās: 27.11. Latvijas gaisa telpā ielidoja nezināms drons (NBS), un VDD 21.12. paziņoja, ka 19.07. dedzināšanu Rīgā veica GRU uzdevumā; lietā novembrī aizturēti trīs cilvēki. Vācijā 20.12. aizturēti divi Latvijas pilsoņi par plānotu dedzināšanu dronu detaļu ražotājam; VDD 23.12. apstiprināja sadarbību ar Vācijas dienestiem. Kanālā \"Антифашисты Прибалтики\" līdz 24.12. rītam tikai propaganda un apvainojumi, draudoša satura nav.",
+      "note": "Pēdējās 30 dienās: 27.11. Latvijas gaisa telpā ielidoja nezināms drons (NBS), un VDD 21.12. paziņoja, ka 19.07. dedzināšanu Rīgā veica GRU uzdevumā; lietā novembrī aizturēti trīs cilvēki. Vācijā 20.12. aizturēti divi Latvijas pilsoņi par plānotu dedzināšanu dronu detaļu ražotājam; VDD 23.12. apstiprināja sadarbību ar Vācijas dienestiem. Kanālā \"Антифашисты Прибалтики\" līdz 24.12. rītam tikai propaganda, draudoša satura nav.",
       "sources": [
         {
           "t": "LSM 21.12. (VDD)",
@@ -229,7 +233,7 @@
       "id": "sea",
       "met": "2026-12-18",
       "name": "Jūras drošība un Kaļiņingrada",
-      "note": "Pēc Putina 10.12. solījuma stiprināt Kaļiņingradu decembrī ievērojami pieauguši militārās transporta aviācijas lidojumi uz anklāvu (TWZ 18.12.); masveida karavīru pārvietošana nav novērota (Lietuvas armija 15.12.). 23.12. pēcpusdienā Polijas iznīcinātāji ap 70 km uz ziemeļiem no Košalinas pārtvēra Krievijas izlūklidmašīnu Su-24MR ar izslēgtu transponderu; gaisa telpa netika pārkāpta (Polijas AM, Defence Blog 23.12.). Jaunu kabeļu bojājumu nav; statuss saglabāts, jo kopš 18.12. vēl nav pagājušas 7 dienas.",
+      "note": "Pēc Putina 10.12. solījuma stiprināt Kaļiņingradu decembrī ievērojami pieauguši militārās transporta aviācijas lidojumi uz anklāvu (TWZ 18.12.); masveida karavīru pārvietošana nav novērota (Lietuvas armija 15.12.). 23.12. pēcpusdienā Polijas iznīcinātāji ap 70 km uz ziemeļiem no Košalinas pārtvēra Krievijas izlūklidmašīnu Su-24MR ar izslēgtu transponderu; gaisa telpa netika pārkāpta (Polijas AM, Defence Blog 23.12.). Jaunu kabeļu bojājumu vai incidentu līdz 24.12. rītam nav; statuss saglabāts, jo kopš 18.12. vēl nav pagājušas 7 dienas.",
       "sources": [
         {
           "t": "TWZ 18.12.",
@@ -322,8 +326,7 @@
     }
   ],
   "watch": [
-    "Vai Ziemassvētku pamiers Ukrainā (24.–26.12.) tiek ievērots un vai Krievija izpilda draudus atbildēt uz pārkāpumiem.",
-    "Somijas 23.12. notriektā objekta izcelsme un vai līdzīgi incidenti skar Baltijas valstis.",
+    "Vai Ziemassvētku pamiers Ukrainā (24.–26.12.) tiek ievērots un vai kāda no pusēm atbild uz pārkāpumiem.",
     "Kaļiņingrada: vai pēc transporta lidojumiem seko karavīru un tehnikas pārvietošana; Krievijas izlūklidojumi virs Baltijas jūras.",
     "Izmeklēšanas par GRU sabotāžu Eiropā un VDD paziņojumi par Latvijas pilsoņu lomu.",
     "Kiberuzbrukumi svētku laikā, arī pret Baltijas tirdzniecības un enerģētikas uzņēmumiem.",
