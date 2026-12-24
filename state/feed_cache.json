@@ -277,17 +277,6 @@
      "germany/sabotage"
     ],
     "guid": "TVNET RUS:pm#8606830"
-   },
-   {
-    "t": "Латвия отказала во въезде шести иностранцам из соображений безопасности",
-    "d": "Во вторник, 22 декабря, из соображений безопасности шести иностранцам было отказано во въезде в Латвию, сообщили агентству LETA в Государственной пограничной охране.",
-    "u": "https://rus.tvnet.lv/8606629/latviya-otkazala-vo-vezde-shesti-inostrancam-iz-soobrazheniy-bezopasnosti",
-    "src": "TVNET RUS",
-    "pub": "TVNET",
-    "at": 1798023600000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET RUS:pm#8606629"
    }
   ]
  },
@@ -485,7 +474,8 @@
     "sig": [],
     "guid": "TV3:CBMipgFBVV95cUxPRnQwRHo4OG03ekIwcGctQ3NxRnh3SzFLdEdnQVU0Q0dPNGlxM2tQX056Tzg5SkJ1bVM5NExNbXhSalVhVURDR0VoNEhGbE9HMndXaTJ0QkdyQ1U5NzE3VjZ4YV9PMnJSX1REODJCbDM0Q1gwdFNlaE00RlFrbTRDX1lxVGFrUVdnTWRHT3pPOW1NZkV5QkZRQ1ZiRkJsX2ZQbHhHb2xR"
    }
-  ]
+  ],
+  "fail_since": 1798153273205
  },
  "Telegram: Ateo Breaking": {
   "items": []

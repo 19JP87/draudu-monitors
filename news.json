@@ -1,5 +1,5 @@
 {
- "updated": 1798142465775,
+ "updated": 1798153273205,
  "items": [
   {
    "t": "Russia struck critical infrastructure in Ukraine’s Kramatorsk on first day of Christmas truce, cutting power to entire city, local leader says",
@@ -340,16 +340,6 @@
    "by": []
   },
   {
-   "t": "Латвия отказала во въезде шести иностранцам из соображений безопасности",
-   "d": "Во вторник, 22 декабря, из соображений безопасности шести иностранцам было отказано во въезде в Латвию, сообщили агентству LETA в Государственной пограничной охране.",
-   "u": "https://rus.tvnet.lv/8606629/latviya-otkazala-vo-vezde-shesti-inostrancam-iz-soobrazheniy-bezopasnosti",
-   "src": "TVNET RUS",
-   "at": 1798023600000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Drone attack linked to Russian military intelligence may have caused explosions at Serbian defense plant, NYT reports",
    "d": "Western intelligence services believe a drone attack caused the explosion at the Serbian defense plant “Prva Iskra,” Western officials familiar with the investigation told The New York Times.",
    "u": "https://meduza.io/en/news/2026/12/23/drone-attack-linked-to-russian-military-intelligence-may-have-caused-explosions-at-serbian-defense-plant-nyt-reports",
@@ -415,6 +405,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3152459/lithuania-bans-russian-belarusian-citizens-from-buying-property-near-strategic-sites",
    "src": "LRT English",
    "at": 1797953460000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Estonian police warn of troubling trends in youth violence",
+   "d": "Police in Estonia are warning of a disturbing fascination with violence among kids and teens, including cases of planned attacks fueled by extremist online communities.",
+   "u": "https://news.err.ee/1610231353/estonian-police-warn-of-troubling-trends-in-youth-violence",
+   "src": "ERR News",
+   "at": 1797941760000,
    "urgent": false,
    "conf": 1,
    "by": []
