@@ -87,17 +87,6 @@
     "guid": "LSM:677342"
    },
    {
-    "t": "Ukraina sekmīgi izmēģinājusi pašu ražoto ballistisko raķeti",
-    "d": "Ukrainas bruņotajiem spēkiem pirmo reizi izdevies ar pašu ražoto ballistisko raķeti trāpīt Krievijas militārajam mērķim, paziņojis Ukrainas prezidents Volodimirs Zelenskis. Ukraina strādā arī pie savas pretraķešu aizsardzības sistēmas iz…",
-    "u": "https://www.lsm.lv/raksts/zinas/arzemes/22.12.2026-ukraina-sekmigi-izmeginajusi-pasu-razoto-ballistisko-raketi.a677336/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-    "src": "LSM",
-    "pub": "LSM",
-    "at": 1797959760000,
-    "urgent": false,
-    "sig": [],
-    "guid": "LSM:677336"
-   },
-   {
     "t": "Krievijas raķešu uzbrukumā Kijivai viens cilvēks nogalināts un 14 ievainoti",
     "d": "Vismaz viens cilvēks gājis bojā Krievijas ballistisko raķešu triecienā pa Ukrainas galvaspilsētu Kijivu.",
     "u": "https://www.lsm.lv/raksts/zinas/arzemes/23.12.2026-krievijas-rakesu-uzbrukuma-kijivai-viens-cilveks-nogalinats-un-14-ievainoti.a677364/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -150,21 +139,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120147711/lietuva-izsauc-krievijas-diplomatu-saistiba-ar-uzbrukumiem-ukrainai-un-postijumiem-vestniecibai-kijiva"
-   },
-   {
-    "t": "Vācijā aizturēti divi Latvijas pilsoņi aizdomās par uzbrukuma gatavošanu Ukrainas dronu detaļu ražotājam",
-    "d": "Vācijā aizturēti divi Latvijas pilsoņi, kurus tur aizdomās par dedzināšanas uzbrukuma plānošanu uzņēmumam, kas ražo detaļas Ukrainā izmantotiem droniem, vēsta \"Euronews\".",
-    "u": "https://www.delfi.lv/46713439/arzemes/120147564/vacija-aiztureti-divi-latvijas-pilsoni-aizdomas-par-uzbrukuma-gatavosanu-ukrainas-dronu-detalu-razotajam",
-    "src": "Delfi",
-    "pub": "Delfi",
-    "at": 1797960366000,
-    "urgent": false,
-    "sig": [
-     "germany/detained",
-     "germany/drone",
-     "germany/sabotage"
-    ],
-    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120147564/vacija-aiztureti-divi-latvijas-pilsoni-aizdomas-par-uzbrukuma-gatavosanu-ukrainas-dronu-detalu-razotajam"
    }
   ]
  },
@@ -483,7 +457,8 @@
     "sig": [],
     "guid": "Reuters:CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ"
    }
-  ]
+  ],
+  "fail_since": 1798090259233
  },
  "TV3": {
   "items": [

@@ -1,5 +1,5 @@
 {
- "updated": 1798089343545,
+ "updated": 1798090259233,
  "items": [
   {
    "t": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
@@ -374,16 +374,6 @@
    ]
   },
   {
-   "t": "Ukraina sekmīgi izmēģinājusi pašu ražoto ballistisko raķeti",
-   "d": "Ukrainas bruņotajiem spēkiem pirmo reizi izdevies ar pašu ražoto ballistisko raķeti trāpīt Krievijas militārajam mērķim, paziņojis Ukrainas prezidents Volodimirs Zelenskis. Ukraina strādā arī pie savas pretraķešu aizsardzības sistēmas iz…",
-   "u": "https://www.lsm.lv/raksts/zinas/arzemes/22.12.2026-ukraina-sekmigi-izmeginajusi-pasu-razoto-ballistisko-raketi.a677336/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM",
-   "at": 1797959760000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "More than 1,000 pharmacies across Russia affected by suspected cyberattack as major chains remain shut for second day",
    "d": "Four Russian pharmacy chains — Ozerki, Doktor Stoletov, Samson-Pharma, and Superapteka — have been out of operation for a second consecutive day, medical industry outlet Vademecum reported.",
    "u": "https://meduza.io/en/news/2026/12/22/more-than-1-000-pharmacies-across-russia-affected-by-suspected-cyberattack-as-major-chains-remain-shut-for-second-day",
@@ -409,6 +399,16 @@
    "u": "https://meduza.io/en/news/2026/12/22/nato-sends-drone-interception-equipment-to-romania-as-black-sea-attacks-mount",
    "src": "Meduza",
    "at": 1797952844000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "As Russia intensifies attacks on Zaporizhzhia, knocking out bridges across the Dnipro, the city prepares to function as two separate halves",
+   "d": "Russian strikes on critical infrastructure and bridges across the Dnipro River have pushed Zaporizhzhia authorities to consider a scenario in which the city operates as two separate banks with no full connection between them, Zaporizhzhi…",
+   "u": "https://meduza.io/en/feature/2026/12/22/as-russia-intensifies-attacks-on-zaporizhzhia-knocking-out-bridges-across-the-dnipro-the-city-prepares-to-function-as-two-separate-halves",
+   "src": "Meduza",
+   "at": 1797946932000,
    "urgent": false,
    "conf": 1,
    "by": []
