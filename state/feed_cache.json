@@ -292,8 +292,7 @@
   ]
  },
  "ERR News": {
-  "items": [],
-  "fail_since": 1798142465775
+  "items": []
  },
  "Postimees": {
   "items": []
@@ -435,17 +434,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Meduza:https://meduza.io/en/news/2026/12/23/russia-s-main-reinsurer-reports-losses-exceeding-4-500-on-terrorism-and-sabotage-coverage"
-   },
-   {
-    "t": "Russian missile strike kills two in Kyiv a day before Christmas ceasefire, leaving parts of the city without power, heating, and water",
-    "d": "A Russian missile attack on Kyiv killed two people and injured another 18 overnight on December 23, the State Emergency Service of Ukraine said.",
-    "u": "https://meduza.io/en/news/2026/12/23/russian-missile-strike-kills-two-in-kyiv-a-day-before-christmas-ceasefire-leaving-parts-of-the-city-without-power-heating-and-water",
-    "src": "Meduza",
-    "pub": "Meduza",
-    "at": 1798013725000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Meduza:https://meduza.io/en/news/2026/12/23/russian-missile-strike-kills-two-in-kyiv-a-day-before-christmas-ceasefire-leaving-parts-of-the-city-without-power-heating-and-water"
    }
   ]
  },
