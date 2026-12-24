@@ -1,6 +1,16 @@
 {
- "updated": 1798093861894,
+ "updated": 1798094756161,
  "items": [
+  {
+   "t": "Two dead in Ukrainian drone strikes on Russia, governors say",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdnpVVWJ2ZFVMa1dLUDVPTnl0ZFItSDVJY3YxdnVfZTh3Vzk3ODBFQ0xEYTlQd2FGR2JQZjBTNTlWSzhPbzk3SXdXS056TlVVMENDS0hTVUktMThsNGgwblg5cGl3UDlReTFydVhNU0FZd1hRbVZQQ2lzNnVHZFdCZzRvaWttMVY0eVk4UHAxVmEyd1lIRHJKRGF3Y2F4QVE1YkFsNA?oc=5",
+   "src": "Reuters",
+   "at": 1798093085000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
    "d": "",
@@ -399,16 +409,6 @@
    "u": "https://meduza.io/en/feature/2026/12/22/as-russia-intensifies-attacks-on-zaporizhzhia-knocking-out-bridges-across-the-dnipro-the-city-prepares-to-function-as-two-separate-halves",
    "src": "Meduza",
    "at": 1797946932000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Is Russia losing soldiers faster than it can replace them? Meduza investigates the toll of serious injuries on the Russian army.",
-   "d": "A recent investigation by Meduza and Mediazona found that by September 2026, Russia’s military had lost at least 720,000 people killed. Over the past two and a half years, those killed have typically first been listed as “missing.” Many …",
-   "u": "https://meduza.io/en/feature/2026/12/22/is-russia-losing-soldiers-faster-than-it-can-replace-them-meduza-investigates-the-toll-of-serious-injuries-on-the-russian-army",
-   "src": "Meduza",
-   "at": 1797942516000,
    "urgent": false,
    "conf": 1,
    "by": []
