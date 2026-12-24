@@ -134,6 +134,17 @@
  "TVNET": {
   "items": [
    {
+    "t": "Maska uzņēmums \"SpaceX\" atzīst, ka ierobežojis satelītsakaru izmantošanu Ukrainā",
+    "d": "Īlona Maska uzņēmums \"SpaceX\" trešdien apstiprināja, ka bija noteicis ātruma ierobežojumus \"Starlink\" un \"Starshield\" termināļiem Ukrainā, lai bloķētu neatļautu dronu izmantošanu, bet daļēji atcēlis šos ierobežojumus, lai palīdzētu aizsa…",
+    "u": "https://www.tvnet.lv/8606992/maska-uznemums-spacex-atzist-ka-ierobezojis-satelitsakaru-izmantosanu-ukraina",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798094158000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8606992"
+   },
+   {
     "t": "Krievija pirms Ziemassvētku pamiera turpina uzbrukumus Ukrainas pilsētām",
     "d": "Krievija trešdien visu dienu turpināja raķešu un dronu triecienus Kijivai, lai gan pusnaktī paredzēts sākt uguns pārtraukšanas režīmu, pavēstīja pilsētas mērs Vitālijs Kličko.",
     "u": "https://www.tvnet.lv/8606889/krievija-pirms-ziemassvetku-pamiera-turpina-uzbrukumus-ukrainas-pilsetam",
@@ -289,7 +300,8 @@
     "sig": [],
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers"
    }
-  ]
+  ],
+  "fail_since": 1798095691553
  },
  "Baltic Times": {
   "dates": {
@@ -457,7 +469,8 @@
     "sig": [],
     "guid": "Reuters:CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ"
    }
-  ]
+  ],
+  "fail_since": 1798095691553
  },
  "TV3": {
   "items": [
