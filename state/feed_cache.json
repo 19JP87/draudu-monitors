@@ -321,19 +321,7 @@
   ]
  },
  "ERR News": {
-  "items": [
-   {
-    "t": "Estonian police warn of troubling trends in youth violence",
-    "d": "Police in Estonia are warning of a disturbing fascination with violence among kids and teens, including cases of planned attacks fueled by extremist online communities.",
-    "u": "https://news.err.ee/1610231353/estonian-police-warn-of-troubling-trends-in-youth-violence",
-    "src": "ERR News",
-    "pub": "ERR",
-    "at": 1797941760000,
-    "urgent": false,
-    "sig": [],
-    "guid": "ERR News:https://news.err.ee/1610231353"
-   }
-  ]
+  "items": []
  },
  "Postimees": {
   "items": []
@@ -533,17 +521,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Meduza:https://meduza.io/en/feature/2026/12/22/as-russia-intensifies-attacks-on-zaporizhzhia-knocking-out-bridges-across-the-dnipro-the-city-prepares-to-function-as-two-separate-halves"
-   },
-   {
-    "t": "Is Russia losing soldiers faster than it can replace them? Meduza investigates the toll of serious injuries on the Russian army.",
-    "d": "A recent investigation by Meduza and Mediazona found that by September 2026, Russia’s military had lost at least 720,000 people killed. Over the past two and a half years, those killed have typically first been listed as “missing.” Many …",
-    "u": "https://meduza.io/en/feature/2026/12/22/is-russia-losing-soldiers-faster-than-it-can-replace-them-meduza-investigates-the-toll-of-serious-injuries-on-the-russian-army",
-    "src": "Meduza",
-    "pub": "Meduza",
-    "at": 1797942516000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Meduza:https://meduza.io/en/feature/2026/12/22/is-russia-losing-soldiers-faster-than-it-can-replace-them-meduza-investigates-the-toll-of-serious-injuries-on-the-russian-army"
    }
   ]
  },
@@ -609,7 +586,8 @@
     ],
     "guid": "TV3:CBMiuwFBVV95cUxNRUZ4dldlU0N0WEJpV001ZmJVbzBaRXljM1V6VG1XVWhYNkUyMVN6ZGcyM05LSWZZb1hxam84a3hQS3Y1QlFRWnZhdVJRcE5yUi1sLVpfRmVvaDZLOGl5bGVVTWVhY2lkTlBvUGktSEpWQ3ByZTFqZXFDbFJSeVNEaWYwU2NCbWUxcnpicjR0OU9CZjhYdV9icmRWOXVFRWR3YmdoV0c3WW9fY2Y3TjJSYzVQLWFKOUVzRWJV"
    }
-  ]
+  ],
+  "fail_since": 1798072263496
  },
  "Telegram: Ateo Breaking": {
   "items": []
