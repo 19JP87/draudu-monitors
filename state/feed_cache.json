@@ -321,8 +321,7 @@
   ]
  },
  "ERR News": {
-  "items": [],
-  "fail_since": 1798075852997
+  "items": []
  },
  "Postimees": {
   "items": []
@@ -511,17 +510,6 @@
      "romania/gps"
     ],
     "guid": "Meduza:https://meduza.io/en/news/2026/12/22/nato-sends-drone-interception-equipment-to-romania-as-black-sea-attacks-mount"
-   },
-   {
-    "t": "As Russia intensifies attacks on Zaporizhzhia, knocking out bridges across the Dnipro, the city prepares to function as two separate halves",
-    "d": "Russian strikes on critical infrastructure and bridges across the Dnipro River have pushed Zaporizhzhia authorities to consider a scenario in which the city operates as two separate banks with no full connection between them, Zaporizhzhi…",
-    "u": "https://meduza.io/en/feature/2026/12/22/as-russia-intensifies-attacks-on-zaporizhzhia-knocking-out-bridges-across-the-dnipro-the-city-prepares-to-function-as-two-separate-halves",
-    "src": "Meduza",
-    "pub": "Meduza",
-    "at": 1797946932000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Meduza:https://meduza.io/en/feature/2026/12/22/as-russia-intensifies-attacks-on-zaporizhzhia-knocking-out-bridges-across-the-dnipro-the-city-prepares-to-function-as-two-separate-halves"
    }
   ]
  },
