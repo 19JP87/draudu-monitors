@@ -1,6 +1,22 @@
 {
- "updated": 1798239667527,
+ "updated": 1798240541617,
  "items": [
+  {
+   "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+   "src": "Reuters",
+   "at": 1798234821000,
+   "urgent": false,
+   "conf": 6,
+   "by": [
+    "LSM",
+    "Delfi",
+    "TVNET",
+    "Meduza",
+    "Yle"
+   ]
+  },
   {
    "t": "Somija tur aizdomās Krievijas militāro lidmašīnu par gaisa telpas pārkāpumu",
    "d": "Somijas Aizsardzības ministrija piektdienas vakarā konstatējusi gaisa telpas pārkāpumu virs Somu līča, par ko tiek turēta aizdomās Krievijas militārā lidmašīna, paziņoja ministrija.",
@@ -8,10 +24,11 @@
    "src": "TVNET",
    "at": 1798233658000,
    "urgent": false,
-   "conf": 3,
+   "conf": 4,
    "by": [
     "LSM",
-    "Delfi"
+    "Delfi",
+    "Reuters"
    ]
   },
   {
@@ -21,10 +38,11 @@
    "src": "LSM",
    "at": 1798233480000,
    "urgent": false,
-   "conf": 3,
+   "conf": 4,
    "by": [
     "Delfi",
-    "TVNET"
+    "TVNET",
+    "Reuters"
    ]
   },
   {
@@ -44,11 +62,12 @@
    "src": "Delfi",
    "at": 1798222785000,
    "urgent": false,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "TVNET",
     "Meduza",
-    "Yle"
+    "Yle",
+    "Reuters"
    ]
   },
   {
@@ -58,12 +77,13 @@
    "src": "Delfi",
    "at": 1798219077000,
    "urgent": false,
-   "conf": 5,
+   "conf": 6,
    "by": [
     "LSM",
     "TVNET",
     "Meduza",
-    "Yle"
+    "Yle",
+    "Reuters"
    ]
   },
   {
@@ -93,11 +113,12 @@
    "src": "Meduza",
    "at": 1798202288000,
    "urgent": false,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "Delfi",
     "TVNET",
-    "Yle"
+    "Yle",
+    "Reuters"
    ]
   },
   {
@@ -107,11 +128,12 @@
    "src": "Yle News",
    "at": 1798198412000,
    "urgent": false,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "Delfi",
     "TVNET",
-    "Meduza"
+    "Meduza",
+    "Reuters"
    ]
   },
   {
@@ -121,12 +143,13 @@
    "src": "TVNET",
    "at": 1798198238000,
    "urgent": true,
-   "conf": 5,
+   "conf": 6,
    "by": [
     "LSM",
     "Delfi",
     "Meduza",
-    "Yle"
+    "Yle",
+    "Reuters"
    ]
   },
   {
@@ -231,6 +254,16 @@
    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORUdOU0Z2QzUxcGNhMFBmZVMwSm9WSnpNcno3MldsNnFvOUMweWFESXd5UW1ienNNRERKWlJSUkZTNW81dDkyOExNWUVDS3hWWjFiX3llU1ZJVU5uc2d6S3dmUGlvRTZpRFc2M2xHem1QRlBUQ1FvOG9hSmMwd2Zicmt6VHBELWFTSmJNdkFVYnRHWW1tbmc3dVJNd2ZxRF8zbjNZ?oc=5",
    "src": "TV3",
    "at": 1798097674000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Two dead in Ukrainian drone strikes on Russia, governors say",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdnpVVWJ2ZFVMa1dLUDVPTnl0ZFItSDVJY3YxdnVfZTh3Vzk3ODBFQ0xEYTlQd2FGR2JQZjBTNTlWSzhPbzk3SXdXS056TlVVMENDS0hTVUktMThsNGgwblg5cGl3UDlReTFydVhNU0FZd1hRbVZQQ2lzNnVHZFdCZzRvaWttMVY0eVk4UHAxVmEyd1lIRHJKRGF3Y2F4QVE1YkFsNA?oc=5",
+   "src": "Reuters",
+   "at": 1798093085000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -411,26 +444,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3146362/lithuanian-fm-says-russia-planned-false-flag-provocations-from-kaliningrad-to-blame-kyiv",
    "src": "LRT English",
    "at": 1797431760000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuanian military says Russian troop buildup in Kaliningrad unlikely soon",
-   "d": "There are no 40,000 Russian troops stationed in the Kaliningrad region, and such a deployment is unlikely in the near future because of Russia’s war against Ukraine, the Lithuanian military said Monday.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3145217/lithuanian-military-says-russian-troop-buildup-in-kaliningrad-unlikely-soon",
-   "src": "LRT English",
-   "at": 1797332820000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "EU Commissioner Kubilius: No evidence Putin plans to attack neighbours",
-   "d": "Russia has the military capability to launch aggression against neighbouring countries, but there is no evidence that President Vladimir Putin has made a political decision to do so, European Commissioner for Defence and Space Andrius Ku…",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3145083/eu-commissioner-kubilius-no-evidence-putin-plans-to-attack-neighbours",
-   "src": "LRT English",
-   "at": 1797319860000,
    "urgent": false,
    "conf": 1,
    "by": []
