@@ -142,28 +142,11 @@
      "latvia/airspace"
     ],
     "guid": "TVNET RUS:pm#8607110"
-   },
-   {
-    "t": "Что для Латвии стратегия",
-    "d": "Кому должны принадлежать ключевые телекоммуникационные компании? Можно ли ослабить усиленный режим на белорусской границе, если миграционное давление снизилось? И что изменится, когда Латвия начнет получать HIMARS, противокорабельные рак…",
-    "u": "https://rus.tvnet.lv/8606178/chto-dlya-latvii-strategiya",
-    "src": "TVNET RUS",
-    "pub": "TVNET",
-    "at": 1798063200000,
-    "urgent": false,
-    "sig": [
-     "belarus/border",
-     "belarus/missile",
-     "latvia/border",
-     "latvia/missile"
-    ],
-    "guid": "TVNET RUS:pm#8606178"
    }
   ]
  },
  "ERR News": {
-  "items": [],
-  "fail_since": 1798191946402
+  "items": []
  },
  "Postimees": {
   "items": []
@@ -311,7 +294,8 @@
     "sig": [],
     "guid": "TV3:CBMipgFBVV95cUxPRnQwRHo4OG03ekIwcGctQ3NxRnh3SzFLdEdnQVU0Q0dPNGlxM2tQX056Tzg5SkJ1bVM5NExNbXhSalVhVURDR0VoNEhGbE9HMndXaTJ0QkdyQ1U5NzE3VjZ4YV9PMnJSX1REODJCbDM0Q1gwdFNlaE00RlFrbTRDX1lxVGFrUVdnTWRHT3pPOW1NZkV5QkZRQ1ZiRkJsX2ZQbHhHb2xR"
    }
-  ]
+  ],
+  "fail_since": 1798192870867
  },
  "Telegram: Ateo Breaking": {
   "items": []
