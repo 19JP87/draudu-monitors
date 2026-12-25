@@ -1,5 +1,5 @@
 {
- "updated": 1798173943111,
+ "updated": 1798175744768,
  "items": [
   {
    "t": "Russia struck critical infrastructure in Ukraine’s Kramatorsk on first day of Christmas truce, cutting power to entire city, local leader says",
@@ -252,28 +252,14 @@
    "by": []
   },
   {
-   "t": "Lietuva izsauc Krievijas diplomātu pēc postījumiem tās vēstniecībai Kijivā",
-   "d": "Uz Lietuvas Ārlietu ministriju trešdien tika izsaukts Krievijas pilnvarotais lietvedis, kuram tika izteikts protests par to, ka Krievija turpina uzbrukumus Ukrainas civilajai infrastruktūrai, kuru laikā tika nodarīti postījumi Lietuvas v…",
-   "u": "https://www.tvnet.lv/8606878/lietuva-izsauc-krievijas-diplomatu-pec-postijumiem-tas-vestniecibai-kijiva",
-   "src": "TVNET",
-   "at": 1798045717000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "Delfi"
-   ]
-  },
-  {
    "t": "Lietuva izsauc Krievijas diplomātu saistībā ar uzbrukumiem Ukrainai un postījumiem vēstniecībai Kijivā",
    "d": "Uz Lietuvas Ārlietu ministriju trešdien tika izsaukts Krievijas pilnvarotais lietvedis, kuram tika izteikts protests par to, ka Krievija turpina uzbrukumus Ukrainas civilajai infrastruktūrai, kuru laikā tika nodarīti postījumi Lietuvas v…",
    "u": "https://www.delfi.lv/46713439/arzemes/120147711/lietuva-izsauc-krievijas-diplomatu-saistiba-ar-uzbrukumiem-ukrainai-un-postijumiem-vestniecibai-kijiva",
    "src": "Delfi",
    "at": 1798043643000,
    "urgent": false,
-   "conf": 2,
-   "by": [
-    "TVNET"
-   ]
+   "conf": 1,
+   "by": []
   },
   {
    "t": "Russia is baring its teeth over Kaliningrad. Don’t mistake that for a bite – opinion",
@@ -411,6 +397,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
    "src": "LRT English",
    "at": 1797581820000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Orlen shuts down its petrol stations in Lithuania following cyberattack in Poland",
+   "d": "Polish energy company Orlen temporarily suspended operations at all 30 of its petrol stations in Lithuania on Thursday following a major cyberattack targeting one of the group’s key companies in Poland.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3147343/orlen-shuts-down-its-petrol-stations-in-lithuania-following-cyberattack-in-poland",
+   "src": "LRT English",
+   "at": 1797514320000,
    "urgent": false,
    "conf": 1,
    "by": []
