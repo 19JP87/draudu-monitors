@@ -259,7 +259,8 @@
   ]
  },
  "ERR News": {
-  "items": []
+  "items": [],
+  "fail_since": 1798166742210
  },
  "Postimees": {
   "items": []
