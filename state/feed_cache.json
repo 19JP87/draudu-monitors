@@ -100,17 +100,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120147715/krievija-pirms-pamiera-turpina-triecienus-ukrainai"
-   },
-   {
-    "t": "Lietuva izsauc Krievijas diplomātu saistībā ar uzbrukumiem Ukrainai un postījumiem vēstniecībai Kijivā",
-    "d": "Uz Lietuvas Ārlietu ministriju trešdien tika izsaukts Krievijas pilnvarotais lietvedis, kuram tika izteikts protests par to, ka Krievija turpina uzbrukumus Ukrainas civilajai infrastruktūrai, kuru laikā tika nodarīti postījumi Lietuvas v…",
-    "u": "https://www.delfi.lv/46713439/arzemes/120147711/lietuva-izsauc-krievijas-diplomatu-saistiba-ar-uzbrukumiem-ukrainai-un-postijumiem-vestniecibai-kijiva",
-    "src": "Delfi",
-    "pub": "Delfi",
-    "at": 1798043643000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120147711/lietuva-izsauc-krievijas-diplomatu-saistiba-ar-uzbrukumiem-ukrainai-un-postijumiem-vestniecibai-kijiva"
    }
   ]
  },
@@ -227,20 +216,6 @@
      "latvia/missile"
     ],
     "guid": "TVNET RUS:pm#8606178"
-   },
-   {
-    "t": "VDD сотрудничает с Германией по делу о причастности граждан Латвии к планированию поджога оружейного завода",
-    "d": "Служба государственной безопасности (VDD) сотрудничает с партнерскими службами Германии в связи с подозрениями о причастности латвийских граждан к планированию умышленного поджога предприятия в Германии, производящего компоненты беспилот…",
-    "u": "https://rus.tvnet.lv/8606830/vdd-sotrudnichaet-s-germaniey-po-delu-o-prichastnosti-grazhdan-latvii-k-planirovaniyu-podzhoga-oruzheynogo-zavoda",
-    "src": "TVNET RUS",
-    "pub": "TVNET",
-    "at": 1798043700000,
-    "urgent": false,
-    "sig": [
-     "germany/drone",
-     "germany/sabotage"
-    ],
-    "guid": "TVNET RUS:pm#8606830"
    }
   ]
  },
@@ -415,8 +390,7 @@
     "sig": [],
     "guid": "TV3:CBMipgFBVV95cUxPRnQwRHo4OG03ekIwcGctQ3NxRnh3SzFLdEdnQVU0Q0dPNGlxM2tQX056Tzg5SkJ1bVM5NExNbXhSalVhVURDR0VoNEhGbE9HMndXaTJ0QkdyQ1U5NzE3VjZ4YV9PMnJSX1REODJCbDM0Q1gwdFNlaE00RlFrbTRDX1lxVGFrUVdnTWRHT3pPOW1NZkV5QkZRQ1ZiRkJsX2ZQbHhHb2xR"
    }
-  ],
-  "fail_since": 1798173059449
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": []
