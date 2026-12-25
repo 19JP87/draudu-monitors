@@ -1,5 +1,5 @@
 {
- "updated": 1798175744768,
+ "updated": 1798177551785,
  "items": [
   {
    "t": "Russia struck critical infrastructure in Ukraine’s Kramatorsk on first day of Christmas truce, cutting power to entire city, local leader says",
@@ -232,16 +232,6 @@
    "by": []
   },
   {
-   "t": "Eksperti: Serbijas rūpnīcā notikušais sprādziens varētu būt Krievijas sabotāža",
-   "d": "Serbijā aizvien turpinās izmeklēšana par šomēnes sprāgstvielu rūpnīcā notikušajiem sprādzieniem, kā rezultātā gājuši bojā vismaz 20 cilvēki, bet vairāk nekā 1700 ievainoti. Medijos izskan versijas, ka tā bijusi sabotāža, par kuru atbildī…",
-   "u": "https://www.lsm.lv/raksts/zinas/arzemes/23.12.2026-eksperti-serbijas-rupnica-notikusais-spradziens-varetu-but-krievijas-sabotaza.a677504/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM",
-   "at": 1798047900000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Ukraine says Russian forces tried to damage dam at Kyiv hydroelectric plant",
    "d": "Ukrainian Foreign Minister Andrii Sybiha said Russian Armed Forces tried to damage the dam at the Kyiv Hydroelectric Power Plant during a massive attack.",
    "u": "https://meduza.io/en/news/2026/12/23/ukraine-says-russian-forces-tried-to-damage-dam-at-kyiv-hydroelectric-plant",
@@ -407,6 +397,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3147343/orlen-shuts-down-its-petrol-stations-in-lithuania-following-cyberattack-in-poland",
    "src": "LRT English",
    "at": 1797514320000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuania’s PM says Russia may move some forces from Africa to Kaliningrad",
+   "d": "Lithuanian Prime Minister Mindaugas Sinkevičius says Russia may transfer some military capabilities from Africa to its Kaliningrad exclave, but he does not expect the move to involve significant numbers of troops or equipment.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3147264/lithuania-s-pm-says-russia-may-move-some-forces-from-africa-to-kaliningrad",
+   "src": "LRT English",
+   "at": 1797508440000,
    "urgent": false,
    "conf": 1,
    "by": []
