@@ -180,8 +180,7 @@
   ]
  },
  "ERR News": {
-  "items": [],
-  "fail_since": 1798236942381
+  "items": []
  },
  "Postimees": {
   "items": []
@@ -333,19 +332,7 @@
   "items": []
  },
  "TV3": {
-  "items": [
-   {
-    "t": "Krievija apgalvo, ka Ukraina pārkāpusi pamieru, uzbrūkot ar simtiem dronu",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRnQwRHo4OG03ekIwcGctQ3NxRnh3SzFLdEdnQVU0Q0dPNGlxM2tQX056Tzg5SkJ1bVM5NExNbXhSalVhVURDR0VoNEhGbE9HMndXaTJ0QkdyQ1U5NzE3VjZ4YV9PMnJSX1REODJCbDM0Q1gwdFNlaE00RlFrbTRDX1lxVGFrUVdnTWRHT3pPOW1NZkV5QkZRQ1ZiRkJsX2ZQbHhHb2xR?oc=5",
-    "src": "TV3",
-    "pub": "TV3",
-    "at": 1798108047000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TV3:CBMipgFBVV95cUxPRnQwRHo4OG03ekIwcGctQ3NxRnh3SzFLdEdnQVU0Q0dPNGlxM2tQX056Tzg5SkJ1bVM5NExNbXhSalVhVURDR0VoNEhGbE9HMndXaTJ0QkdyQ1U5NzE3VjZ4YV9PMnJSX1REODJCbDM0Q1gwdFNlaE00RlFrbTRDX1lxVGFrUVdnTWRHT3pPOW1NZkV5QkZRQ1ZiRkJsX2ZQbHhHb2xR"
-   }
-  ]
+  "items": []
  },
  "Telegram: Ateo Breaking": {
   "items": []
