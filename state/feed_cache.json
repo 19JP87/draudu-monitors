@@ -99,8 +99,21 @@
  "TVNET": {
   "items": [
    {
+    "t": "Somija tur aizdomās Krievijas militāro lidmašīnu par gaisa telpas pārkāpumu",
+    "d": "Somijas Aizsardzības ministrija piektdienas vakarā konstatējusi gaisa telpas pārkāpumu virs Somu līča, par ko tiek turēta aizdomās Krievijas militārā lidmašīna, paziņoja ministrija.",
+    "u": "https://www.tvnet.lv/8607473/somija-tur-aizdomas-krievijas-militaro-lidmasinu-par-gaisa-telpas-parkapumu",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798233658000,
+    "urgent": false,
+    "sig": [
+     "finland/airspace"
+    ],
+    "guid": "TVNET:pm#8607473"
+   },
+   {
     "t": "Krievijas spēki apšaudījuši civiliedzīvotājus, kuri mēģināja evakuēties no Orihivas: gājusi bojā sieviete",
-    "d": "25. decembrī, Ziemassvētku pamiera laikā, Krievijas okupācijas karavīri ar droniem uzbruka trim Ukrainas civiliedzīvotājiem, kuri mēģināja izkļūt no Preobraženkas ciema, kas robežojas ar Orihivas pilsētu Ukrainas Zaporižjas apgabalā.",
+    "d": "25. decembrī, Ziemassvētku pamiera laikā, Krievijas okupācijas spēku karavīri ar droniem uzbruka trim Ukrainas civiliedzīvotājiem, kuri mēģināja izkļūt no Preobraženkas ciema, kas robežojas ar Orihivas pilsētu Ukrainas Zaporižjas apgabalā.",
     "u": "https://www.tvnet.lv/8607453/krievijas-speki-apsaudijusi-civiliedzivotajus-kuri-meginaja-evakueties-no-orihivas-gajusi-boja-sieviete",
     "src": "TVNET",
     "pub": "TVNET",
@@ -189,8 +202,7 @@
   ]
  },
  "ERR News": {
-  "items": [],
-  "fail_since": 1798234258369
+  "items": []
  },
  "Postimees": {
   "items": []

@@ -1,6 +1,19 @@
 {
- "updated": 1798234258369,
+ "updated": 1798235140685,
  "items": [
+  {
+   "t": "Somija tur aizdomās Krievijas militāro lidmašīnu par gaisa telpas pārkāpumu",
+   "d": "Somijas Aizsardzības ministrija piektdienas vakarā konstatējusi gaisa telpas pārkāpumu virs Somu līča, par ko tiek turēta aizdomās Krievijas militārā lidmašīna, paziņoja ministrija.",
+   "u": "https://www.tvnet.lv/8607473/somija-tur-aizdomas-krievijas-militaro-lidmasinu-par-gaisa-telpas-parkapumu",
+   "src": "TVNET",
+   "at": 1798233658000,
+   "urgent": false,
+   "conf": 3,
+   "by": [
+    "LSM",
+    "Delfi"
+   ]
+  },
   {
    "t": "Somija tur aizdomās Krievijas militāro lidmašīnu par gaisa telpas pārkāpumu",
    "d": "Somijas Aizsardzības ministrija piektdienas vakarā konstatējusi gaisa telpas pārkāpumu virs Somu līča, par ko tiek turēta aizdomās Krievijas militārā lidmašīna, paziņoja ministrija. Pārkāpums noticis Porvo tuvumā.",
@@ -16,7 +29,7 @@
   },
   {
    "t": "Krievijas spēki apšaudījuši civiliedzīvotājus, kuri mēģināja evakuēties no Orihivas: gājusi bojā sieviete",
-   "d": "25. decembrī, Ziemassvētku pamiera laikā, Krievijas okupācijas karavīri ar droniem uzbruka trim Ukrainas civiliedzīvotājiem, kuri mēģināja izkļūt no Preobraženkas ciema, kas robežojas ar Orihivas pilsētu Ukrainas Zaporižjas apgabalā.",
+   "d": "25. decembrī, Ziemassvētku pamiera laikā, Krievijas okupācijas spēku karavīri ar droniem uzbruka trim Ukrainas civiliedzīvotājiem, kuri mēģināja izkļūt no Preobraženkas ciema, kas robežojas ar Orihivas pilsētu Ukrainas Zaporižjas apgabalā.",
    "u": "https://www.tvnet.lv/8607453/krievijas-speki-apsaudijusi-civiliedzivotajus-kuri-meginaja-evakueties-no-orihivas-gajusi-boja-sieviete",
    "src": "TVNET",
    "at": 1798225568000,
@@ -422,16 +435,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3146367/lithuania-s-security-chief-warns-of-growing-recruitment-for-sabotage-through-telegram",
    "src": "LRT English",
    "at": 1797434640000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuanian FM says Russia planned false-flag provocations from Kaliningrad to blame Kyiv",
-   "d": "Russian intelligence services have attempted to organise false-flag operations from the Kaliningrad region and blame Ukraine, Lithuanian Foreign Minister Kęstutis Budrys said Wednesday.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3146362/lithuanian-fm-says-russia-planned-false-flag-provocations-from-kaliningrad-to-blame-kyiv",
-   "src": "LRT English",
-   "at": 1797431760000,
    "urgent": false,
    "conf": 1,
    "by": []
