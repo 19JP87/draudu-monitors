@@ -1,5 +1,5 @@
 {
- "updated": 1798223464624,
+ "updated": 1798224343330,
  "items": [
   {
    "t": "Ar virs Somijas notriekto spārnoto raķeti Krievija gadiem ilgi nogalina Ukrainas iedzīvotājus",
@@ -252,16 +252,6 @@
    "by": []
   },
   {
-   "t": "Maska uzņēmums \"SpaceX\" atzīst, ka ierobežojis satelītsakaru izmantošanu Ukrainā",
-   "d": "Īlona Maska uzņēmums \"SpaceX\" trešdien apstiprināja, ka bija noteicis ātruma ierobežojumus \"Starlink\" un \"Starshield\" termināļiem Ukrainā, lai bloķētu neatļautu dronu izmantošanu, bet daļēji atcēlis šos ierobežojumus, lai palīdzētu aizsa…",
-   "u": "https://www.tvnet.lv/8606992/maska-uznemums-spacex-atzist-ka-ierobezojis-satelitsakaru-izmantosanu-ukraina",
-   "src": "TVNET",
-   "at": 1798094158000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Russia pounds Ukraine with missiles and drones all day long — right before Christmas ceasefire begins. Seven killed in Kyiv alone.",
    "d": "Russian forces struck Kyiv with drones and missiles throughout December 23, Kyiv Mayor Vitali Klitschko and the Kyiv prosecutor’s office said. The attacks hit the Desnianskyi, Dniprovskyi, Podilskyi, and Shevchenkivskyi districts.",
    "u": "https://meduza.io/en/feature/2026/12/23/russia-pounds-ukraine-with-missiles-and-drones-all-day-long-right-before-christmas-ceasefire-begins-seven-killed-in-kyiv-alone",
@@ -427,6 +417,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3146367/lithuania-s-security-chief-warns-of-growing-recruitment-for-sabotage-through-telegram",
    "src": "LRT English",
    "at": 1797434640000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuanian FM says Russia planned false-flag provocations from Kaliningrad to blame Kyiv",
+   "d": "Russian intelligence services have attempted to organise false-flag operations from the Kaliningrad region and blame Ukraine, Lithuanian Foreign Minister Kęstutis Budrys said Wednesday.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3146362/lithuanian-fm-says-russia-planned-false-flag-provocations-from-kaliningrad-to-blame-kyiv",
+   "src": "LRT English",
+   "at": 1797431760000,
    "urgent": false,
    "conf": 1,
    "by": []

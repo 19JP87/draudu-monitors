@@ -166,17 +166,6 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET:pm#8607011"
-   },
-   {
-    "t": "Maska uzņēmums \"SpaceX\" atzīst, ka ierobežojis satelītsakaru izmantošanu Ukrainā",
-    "d": "Īlona Maska uzņēmums \"SpaceX\" trešdien apstiprināja, ka bija noteicis ātruma ierobežojumus \"Starlink\" un \"Starshield\" termināļiem Ukrainā, lai bloķētu neatļautu dronu izmantošanu, bet daļēji atcēlis šos ierobežojumus, lai palīdzētu aizsa…",
-    "u": "https://www.tvnet.lv/8606992/maska-uznemums-spacex-atzist-ka-ierobezojis-satelitsakaru-izmantosanu-ukraina",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798094158000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET:pm#8606992"
    }
   ]
  },
@@ -373,8 +362,7 @@
     "sig": [],
     "guid": "TV3:CBMipgFBVV95cUxPRnQwRHo4OG03ekIwcGctQ3NxRnh3SzFLdEdnQVU0Q0dPNGlxM2tQX056Tzg5SkJ1bVM5NExNbXhSalVhVURDR0VoNEhGbE9HMndXaTJ0QkdyQ1U5NzE3VjZ4YV9PMnJSX1REODJCbDM0Q1gwdFNlaE00RlFrbTRDX1lxVGFrUVdnTWRHT3pPOW1NZkV5QkZRQ1ZiRkJsX2ZQbHhHb2xR"
    }
-  ],
-  "fail_since": 1798223464624
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": []
