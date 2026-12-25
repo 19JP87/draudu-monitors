@@ -1,5 +1,5 @@
 {
- "updated": 1798202740257,
+ "updated": 1798206340421,
  "items": [
   {
    "t": "Finland says it shot down a Russian missile — the first time it has fired on a hostile target within its borders since World War II",
@@ -321,16 +321,6 @@
    "by": []
   },
   {
-   "t": "Russian missile strike kills two in Kyiv a day before Christmas ceasefire, leaving parts of the city without power, heating, and water",
-   "d": "A Russian missile attack on Kyiv killed two people and injured another 18 overnight on December 23, the State Emergency Service of Ukraine said.",
-   "u": "https://meduza.io/en/news/2026/12/23/russian-missile-strike-kills-two-in-kyiv-a-day-before-christmas-ceasefire-leaving-parts-of-the-city-without-power-heating-and-water",
-   "src": "Meduza",
-   "at": 1798013725000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Microsoft vulnerability affected Lithuanian Defence Ministry and military servers",
    "d": "Lithuania’s Defence Ministry and military servers, including those handling employees’ email accounts, were affected by cyber incidents linked to a global Microsoft vulnerability last week, Defence Minister Robertas Kaunas confirmed Tues…",
    "u": "https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers",
@@ -416,6 +406,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3147264/lithuania-s-pm-says-russia-may-move-some-forces-from-africa-to-kaliningrad",
    "src": "LRT English",
    "at": 1797508440000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuania’s security chief warns of growing recruitment for sabotage through Telegram",
+   "d": "People in Lithuania are increasingly being recruited through social networks, particularly the Telegram messaging platform, to carry out activities on behalf of hostile intelligence services, State Security Department Director Remigijus …",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3146367/lithuania-s-security-chief-warns-of-growing-recruitment-for-sabotage-through-telegram",
+   "src": "LRT English",
+   "at": 1797434640000,
    "urgent": false,
    "conf": 1,
    "by": []
