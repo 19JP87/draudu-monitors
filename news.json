@@ -1,6 +1,30 @@
 {
- "updated": 1798193744151,
+ "updated": 1798199141954,
  "items": [
+  {
+   "t": "Stubb: Object shot down by Finland \"highly likely\" a Russian cruise missile",
+   "d": "While describing the incident as serious and exceptional, the Finnish President emphasised that Finland is not facing any direct military threat.",
+   "u": "https://yle.fi/a/74-20264001?origin=rss",
+   "src": "Yle News",
+   "at": 1798198412000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "TVNET"
+   ]
+  },
+  {
+   "t": "Ziemeļvalstu un Baltijas valstu līderi pauž solidaritāti ar Somiju pēc trešdien notikušā gaisa telpas pārkāpuma",
+   "d": "Ziemeļvalstu un Baltijas valstu līderi pauž pilnīgu solidaritāti ar Somiju pēc 23. decembrī notikušā gaisa telpas pārkāpuma, kurā, visticamāk, bija iesaistīta Krievijas spārnotā raķete, paziņojumā pauž Latvijas Valsts prezidents Edgars R…",
+   "u": "https://www.tvnet.lv/8607323/ziemelvalstu-un-baltijas-valstu-lideri-pauz-solidaritati-ar-somiju-pec-tresdien-notikusa-gaisa-telpas-parkapuma",
+   "src": "TVNET",
+   "at": 1798198238000,
+   "urgent": true,
+   "conf": 2,
+   "by": [
+    "Yle"
+   ]
+  },
   {
    "t": "Ziemassvētku pamiers nav apturējis Krievijas uzbrukumus Ukrainas frontē",
    "d": "Piektdien, 25.&nbsp;decembrī, vēlu vakarā noslēgsies 48 stundu Ziemassvētku pamiers starp Krieviju un Ukrainu. Lai gan Krievija atturējās no masveida uzbrukumiem Ukrainai, frontē klusums tā arī nebija iestājies. Kā norādīja Ukrainas Bruņ…",
@@ -390,26 +414,6 @@
    "urgent": false,
    "conf": 1,
    "by": []
-  },
-  {
-   "t": "Lithuania’s security chief warns of growing recruitment for sabotage through Telegram",
-   "d": "People in Lithuania are increasingly being recruited through social networks, particularly the Telegram messaging platform, to carry out activities on behalf of hostile intelligence services, State Security Department Director Remigijus …",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3146367/lithuania-s-security-chief-warns-of-growing-recruitment-for-sabotage-through-telegram",
-   "src": "LRT English",
-   "at": 1797434640000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuanian FM says Russia planned false-flag provocations from Kaliningrad to blame Kyiv",
-   "d": "Russian intelligence services have attempted to organise false-flag operations from the Kaliningrad region and blame Ukraine, Lithuanian Foreign Minister Kęstutis Budrys said Wednesday.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3146362/lithuanian-fm-says-russia-planned-false-flag-provocations-from-kaliningrad-to-blame-kyiv",
-   "src": "LRT English",
-   "at": 1797431760000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
   }
  ],
  "trend": [
@@ -524,5 +528,12 @@
    "index": 37
   }
  ],
- "alerts": []
+ "alerts": [
+  {
+   "at": 1798199152369,
+   "title": "TVNET: Ziemeļvalstu un Baltijas valstu līderi pauž solidaritāti ar Somiju pēc trešdien notikušā gaisa telpas pārkāpuma",
+   "message": "Ziemeļvalstu un Baltijas valstu līderi pauž pilnīgu solidaritāti ar Somiju pēc 23. decembrī notikušā gaisa telpas pārkāpuma, kurā, visticamāk, bija iesaistīta Krievijas spārnotā raķete, paziņojumā pauž Latvijas Valsts prezidents Edgars R…\nAvoti: TVNET, Yle.",
+   "u": "https://www.tvnet.lv/8607323/ziemelvalstu-un-baltijas-valstu-lideri-pauz-solidaritati-ar-somiju-pec-tresdien-notikusa-gaisa-telpas-parkapuma"
+  }
+ ]
 }
