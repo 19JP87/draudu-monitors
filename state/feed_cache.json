@@ -2,6 +2,19 @@
  "LSM": {
   "items": [
    {
+    "t": "Somija tur aizdomās Krievijas militāro lidmašīnu par gaisa telpas pārkāpumu",
+    "d": "Somijas Aizsardzības ministrija piektdienas vakarā konstatējusi gaisa telpas pārkāpumu virs Somu līča, par ko tiek turēta aizdomās Krievijas militārā lidmašīna, paziņoja ministrija. Pārkāpums noticis Porvo tuvumā.",
+    "u": "https://www.lsm.lv/raksts/zinas/arzemes/25.12.2026-somija-tur-aizdomas-krievijas-militaro-lidmasinu-par-gaisa-telpas-parkapumu.a677618/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+    "src": "LSM",
+    "pub": "LSM",
+    "at": 1798233480000,
+    "urgent": false,
+    "sig": [
+     "finland/airspace"
+    ],
+    "guid": "LSM:677618"
+   },
+   {
     "t": "Ziemassvētku pamiers nav apturējis Krievijas uzbrukumus Ukrainas frontē",
     "d": "Piektdien, 25.&nbsp;decembrī, vēlu vakarā noslēgsies 48 stundu Ziemassvētku pamiers starp Krieviju un Ukrainu. Lai gan Krievija atturējās no masveida uzbrukumiem Ukrainai, frontē klusums tā arī nebija iestājies. Kā norādīja Ukrainas Bruņ…",
     "u": "https://www.lsm.lv/raksts/zinas/arzemes/25.12.2026-ziemassvetku-pamiers-nav-apturejis-krievijas-uzbrukumus-ukrainas-fronte.a677583/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -176,7 +189,8 @@
   ]
  },
  "ERR News": {
-  "items": []
+  "items": [],
+  "fail_since": 1798234258369
  },
  "Postimees": {
   "items": []

@@ -1,6 +1,19 @@
 {
- "updated": 1798227943835,
+ "updated": 1798234258369,
  "items": [
+  {
+   "t": "Somija tur aizdomās Krievijas militāro lidmašīnu par gaisa telpas pārkāpumu",
+   "d": "Somijas Aizsardzības ministrija piektdienas vakarā konstatējusi gaisa telpas pārkāpumu virs Somu līča, par ko tiek turēta aizdomās Krievijas militārā lidmašīna, paziņoja ministrija. Pārkāpums noticis Porvo tuvumā.",
+   "u": "https://www.lsm.lv/raksts/zinas/arzemes/25.12.2026-somija-tur-aizdomas-krievijas-militaro-lidmasinu-par-gaisa-telpas-parkapumu.a677618/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM",
+   "at": 1798233480000,
+   "urgent": false,
+   "conf": 3,
+   "by": [
+    "Delfi",
+    "TVNET"
+   ]
+  },
   {
    "t": "Krievijas spēki apšaudījuši civiliedzīvotājus, kuri mēģināja evakuēties no Orihivas: gājusi bojā sieviete",
    "d": "25. decembrī, Ziemassvētku pamiera laikā, Krievijas okupācijas karavīri ar droniem uzbruka trim Ukrainas civiliedzīvotājiem, kuri mēģināja izkļūt no Preobraženkas ciema, kas robežojas ar Orihivas pilsētu Ukrainas Zaporižjas apgabalā.",
@@ -32,8 +45,9 @@
    "src": "Delfi",
    "at": 1798219077000,
    "urgent": false,
-   "conf": 4,
+   "conf": 5,
    "by": [
+    "LSM",
     "TVNET",
     "Meduza",
     "Yle"
@@ -94,8 +108,9 @@
    "src": "TVNET",
    "at": 1798198238000,
    "urgent": true,
-   "conf": 4,
+   "conf": 5,
    "by": [
+    "LSM",
     "Delfi",
     "Meduza",
     "Yle"
@@ -417,16 +432,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3146362/lithuanian-fm-says-russia-planned-false-flag-provocations-from-kaliningrad-to-blame-kyiv",
    "src": "LRT English",
    "at": 1797431760000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuanian military says Russian troop buildup in Kaliningrad unlikely soon",
-   "d": "There are no 40,000 Russian troops stationed in the Kaliningrad region, and such a deployment is unlikely in the near future because of Russia’s war against Ukraine, the Lithuanian military said Monday.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3145217/lithuanian-military-says-russian-troop-buildup-in-kaliningrad-unlikely-soon",
-   "src": "LRT English",
-   "at": 1797332820000,
    "urgent": false,
    "conf": 1,
    "by": []
