@@ -180,7 +180,8 @@
   ]
  },
  "ERR News": {
-  "items": []
+  "items": [],
+  "fail_since": 1798238742369
  },
  "Postimees": {
   "items": []
