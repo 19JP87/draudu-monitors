@@ -1,6 +1,16 @@
 {
- "updated": 1798207274989,
+ "updated": 1798208141440,
  "items": [
+  {
+   "t": "Putin signs decree to draft 286,000 Russians for mandatory military service in 2027",
+   "d": "Vladimir Putin has signed a decree on conscription for mandatory military service in Russia in 2027. The document was published on the government’s official legal information portal.",
+   "u": "https://meduza.io/en/news/2026/12/25/putin-signs-decree-to-draft-286-000-russians-for-mandatory-military-service-in-2027",
+   "src": "Meduza",
+   "at": 1798207734000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "‘Why would it be Russia?’: Trump questions Moscow’s involvement in deadly Serbia factory explosions — despite U.S. intelligence pointing to Russian sabotage",
    "d": "Donald Trump said he knew nothing about Russia’s possible involvement in explosions at the Prva Iskra defense plant near Belgrade, the Associated Press reports.",
@@ -316,16 +326,6 @@
    "u": "https://meduza.io/en/news/2026/12/23/drone-attack-linked-to-russian-military-intelligence-may-have-caused-explosions-at-serbian-defense-plant-nyt-reports",
    "src": "Meduza",
    "at": 1798015687000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Russia’s main reinsurer reports losses exceeding 4,500% on terrorism and sabotage coverage",
-   "d": "Losses at the Russian National Reinsurance Company (RNPK) on risks tied to terrorist attacks and sabotage exceeded 4,500% during the first 11 months of 2026, the company’s head, Natalya Karpova, told the Russian business daily Vedomosti.",
-   "u": "https://meduza.io/en/news/2026/12/23/russia-s-main-reinsurer-reports-losses-exceeding-4-500-on-terrorism-and-sabotage-coverage",
-   "src": "Meduza",
-   "at": 1798014875000,
    "urgent": false,
    "conf": 1,
    "by": []

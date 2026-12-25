@@ -251,6 +251,17 @@
  "Meduza": {
   "items": [
    {
+    "t": "Putin signs decree to draft 286,000 Russians for mandatory military service in 2027",
+    "d": "Vladimir Putin has signed a decree on conscription for mandatory military service in Russia in 2027. The document was published on the government’s official legal information portal.",
+    "u": "https://meduza.io/en/news/2026/12/25/putin-signs-decree-to-draft-286-000-russians-for-mandatory-military-service-in-2027",
+    "src": "Meduza",
+    "pub": "Meduza",
+    "at": 1798207734000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Meduza:https://meduza.io/en/news/2026/12/25/putin-signs-decree-to-draft-286-000-russians-for-mandatory-military-service-in-2027"
+   },
+   {
     "t": "‘Why would it be Russia?’: Trump questions Moscow’s involvement in deadly Serbia factory explosions — despite U.S. intelligence pointing to Russian sabotage",
     "d": "Donald Trump said he knew nothing about Russia’s possible involvement in explosions at the Prva Iskra defense plant near Belgrade, the Associated Press reports.",
     "u": "https://meduza.io/en/news/2026/12/25/why-would-it-be-russia-trump-questions-moscow-s-involvement-in-deadly-serbia-factory-explosions-despite-u-s-intelligence-pointing-to-russian-sabotage",
@@ -332,8 +343,7 @@
     "sig": [],
     "guid": "Reuters:CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6"
    }
-  ],
-  "fail_since": 1798207274989
+  ]
  },
  "TV3": {
   "items": [
