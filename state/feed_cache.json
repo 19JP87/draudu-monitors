@@ -53,6 +53,19 @@
  "Delfi": {
   "items": [
    {
+    "t": "Ar virs Somijas notriekto spārnoto raķeti Krievija gadiem ilgi nogalina Ukrainas iedzīvotājus",
+    "d": "Lidojošais objekts, ko Somijas Gaisa spēki 23. decembrī notrieca valsts centrālajā daļā, visticamāk, bija Krievijas spārnotā raķete H-101. Šāda tipa ieročus Krievija regulāri izmanto uzbrukumos Ukrainas pilsētām un infrastruktūrai, radot…",
+    "u": "https://www.delfi.lv/46713439/arzemes/120147797/ar-virs-somijas-notriekto-sparnoto-raketi-krievija-gadiem-ilgi-nogalina-ukrainas-iedzivotajus",
+    "src": "Delfi",
+    "pub": "Delfi",
+    "at": 1798222785000,
+    "urgent": false,
+    "sig": [
+     "finland/missile"
+    ],
+    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120147797/ar-virs-somijas-notriekto-sparnoto-raketi-krievija-gadiem-ilgi-nogalina-ukrainas-iedzivotajus"
+   },
+   {
     "t": "\"Krievijas agresijai ir jābeidzas\" – Baltijas un Ziemeļvalstu līderi reaģē uz incidentu Somijā",
     "d": "Ziemeļvalstu un Baltijas valstu līderi pauduši pilnīgu solidaritāti ar Somiju pēc tās gaisa telpas pārkāpuma, kurā, visticamāk, bija iesaistīta Krievijas spārnotā raķete. Kopīgajā paziņojumā 25. decembrī valstu vadītāji uzsvēra, ka Kriev…",
     "u": "https://www.delfi.lv/193/politics/120147795/krievijas-agresijai-ir-jabeidzas-baltijas-un-ziemelvalstu-lideri-reage-uz-incidentu-somija",
@@ -334,19 +347,7 @@
   "items": []
  },
  "Reuters": {
-  "items": [
-   {
-    "t": "Two dead in Ukrainian drone strikes on Russia, governors say",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdnpVVWJ2ZFVMa1dLUDVPTnl0ZFItSDVJY3YxdnVfZTh3Vzk3ODBFQ0xEYTlQd2FGR2JQZjBTNTlWSzhPbzk3SXdXS056TlVVMENDS0hTVUktMThsNGgwblg5cGl3UDlReTFydVhNU0FZd1hRbVZQQ2lzNnVHZFdCZzRvaWttMVY0eVk4UHAxVmEyd1lIRHJKRGF3Y2F4QVE1YkFsNA?oc=5",
-    "src": "Reuters",
-    "pub": "Reuters",
-    "at": 1798093085000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Reuters:CBMipAFBVV95cUxQdnpVVWJ2ZFVMa1dLUDVPTnl0ZFItSDVJY3YxdnVfZTh3Vzk3ODBFQ0xEYTlQd2FGR2JQZjBTNTlWSzhPbzk3SXdXS056TlVVMENDS0hTVUktMThsNGgwblg5cGl3UDlReTFydVhNU0FZd1hRbVZQQ2lzNnVHZFdCZzRvaWttMVY0eVk4UHAxVmEyd1lIRHJKRGF3Y2F4QVE1YkFsNA"
-   }
-  ]
+  "items": []
  },
  "TV3": {
   "items": [
@@ -372,7 +373,8 @@
     "sig": [],
     "guid": "TV3:CBMipgFBVV95cUxPRnQwRHo4OG03ekIwcGctQ3NxRnh3SzFLdEdnQVU0Q0dPNGlxM2tQX056Tzg5SkJ1bVM5NExNbXhSalVhVURDR0VoNEhGbE9HMndXaTJ0QkdyQ1U5NzE3VjZ4YV9PMnJSX1REODJCbDM0Q1gwdFNlaE00RlFrbTRDX1lxVGFrUVdnTWRHT3pPOW1NZkV5QkZRQ1ZiRkJsX2ZQbHhHb2xR"
    }
-  ]
+  ],
+  "fail_since": 1798223464624
  },
  "Telegram: Ateo Breaking": {
   "items": []
