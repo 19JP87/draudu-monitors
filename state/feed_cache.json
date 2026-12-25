@@ -69,20 +69,6 @@
      "serbia/sabotage"
     ],
     "guid": "LSM:677504"
-   },
-   {
-    "t": "Polijā aicina gatavoties iespējamiem kiberuzbrukumiem svētkos",
-    "d": "Vērienīgu kiberuzbrukumu piedzīvojis Dānijas lielākais mazumtirgotājs \"Salling Group\", kam pieder arī veikalu tīkls \"Rimi\" Baltijas valstīs. Hakeru rīcībā varētu būt nonākuši līdz pat 175&nbsp;tūkstošiem pašreizējo un bijušo darbinieku p…",
-    "u": "https://www.lsm.lv/raksts/zinas/arzemes/23.12.2026-polija-aicina-gatavoties-iespejamiem-kiberuzbrukumiem-svetkos.a677503/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-    "src": "LSM",
-    "pub": "LSM",
-    "at": 1798043100000,
-    "urgent": false,
-    "sig": [
-     "baltic/cyber",
-     "poland/cyber"
-    ],
-    "guid": "LSM:677503"
    }
   ]
  },
@@ -429,7 +415,8 @@
     "sig": [],
     "guid": "TV3:CBMipgFBVV95cUxPRnQwRHo4OG03ekIwcGctQ3NxRnh3SzFLdEdnQVU0Q0dPNGlxM2tQX056Tzg5SkJ1bVM5NExNbXhSalVhVURDR0VoNEhGbE9HMndXaTJ0QkdyQ1U5NzE3VjZ4YV9PMnJSX1REODJCbDM0Q1gwdFNlaE00RlFrbTRDX1lxVGFrUVdnTWRHT3pPOW1NZkV5QkZRQ1ZiRkJsX2ZQbHhHb2xR"
    }
-  ]
+  ],
+  "fail_since": 1798173059449
  },
  "Telegram: Ateo Breaking": {
   "items": []

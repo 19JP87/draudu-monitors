@@ -1,5 +1,5 @@
 {
- "updated": 1798167684306,
+ "updated": 1798173059449,
  "items": [
   {
    "t": "Russia struck critical infrastructure in Ukraine’s Kramatorsk on first day of Christmas truce, cutting power to entire city, local leader says",
@@ -188,10 +188,8 @@
    "src": "TV3",
    "at": 1798050605000,
    "urgent": false,
-   "conf": 2,
-   "by": [
-    "LSM"
-   ]
+   "conf": 1,
+   "by": []
   },
   {
    "t": "Russia pounds Ukraine with missiles and drones all day long — right before Christmas ceasefire begins. Seven killed in Kyiv alone.",
@@ -285,18 +283,6 @@
    "conf": 2,
    "by": [
     "TVNET"
-   ]
-  },
-  {
-   "t": "Polijā aicina gatavoties iespējamiem kiberuzbrukumiem svētkos",
-   "d": "Vērienīgu kiberuzbrukumu piedzīvojis Dānijas lielākais mazumtirgotājs \"Salling Group\", kam pieder arī veikalu tīkls \"Rimi\" Baltijas valstīs. Hakeru rīcībā varētu būt nonākuši līdz pat 175&nbsp;tūkstošiem pašreizējo un bijušo darbinieku p…",
-   "u": "https://www.lsm.lv/raksts/zinas/arzemes/23.12.2026-polija-aicina-gatavoties-iespejamiem-kiberuzbrukumiem-svetkos.a677503/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM",
-   "at": 1798043100000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "TV3"
    ]
   },
   {
@@ -415,6 +401,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3151336/polish-envoy-urges-lithuania-to-buy-more-of-polish-defence-products",
    "src": "LRT English",
    "at": 1797860760000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Suspected Ukrainian aid warehouse arsonists detained in Latvia, Poland",
+   "d": "Three people were arrested in November in connection with a criminal case investigated by the State Security Service (VDD) concerning the arson attack on the building of the Ukrainian aid&nbsp;association “Tavi draugi”, the VDD reported.",
+   "u": "https://eng.lsm.lv/article/society/crime/21.12.2026-suspected-ukrainian-aid-warehouse-arsonists-detained-in-latvia-poland.a677049/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM English",
+   "at": 1797841560000,
    "urgent": false,
    "conf": 1,
    "by": []
