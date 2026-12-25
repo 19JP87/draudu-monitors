@@ -259,26 +259,13 @@
   ]
  },
  "ERR News": {
-  "items": [],
-  "fail_since": 1798166742210
+  "items": []
  },
  "Postimees": {
   "items": []
  },
  "LRT English": {
-  "items": [
-   {
-    "t": "Russia is baring its teeth over Kaliningrad. Don’t mistake that for a bite – opinion",
-    "d": "The flights, warnings and nuclear talk are real, but an army ready to attack Europe is not there, writes Daria Žukauskaitė (Zhukauskaite, a research associate at the Baltic International Security Centre (BISC).",
-    "u": "https://www.lrt.lt/en/news-in-english/19/3153177/russia-is-baring-its-teeth-over-kaliningrad-don-t-mistake-that-for-a-bite-opinion",
-    "src": "LRT English",
-    "pub": "LRT",
-    "at": 1798038000000,
-    "urgent": false,
-    "sig": [],
-    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3153177/russia-is-baring-its-teeth-over-kaliningrad-don-t-mistake-that-for-a-bite-opinion"
-   }
-  ]
+  "items": []
  },
  "Baltic Times": {
   "dates": {
@@ -402,7 +389,8 @@
     "sig": [],
     "guid": "Reuters:CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6"
    }
-  ]
+  ],
+  "fail_since": 1798167684306
  },
  "TV3": {
   "items": [
@@ -442,7 +430,8 @@
     "sig": [],
     "guid": "TV3:CBMipgFBVV95cUxPRnQwRHo4OG03ekIwcGctQ3NxRnh3SzFLdEdnQVU0Q0dPNGlxM2tQX056Tzg5SkJ1bVM5NExNbXhSalVhVURDR0VoNEhGbE9HMndXaTJ0QkdyQ1U5NzE3VjZ4YV9PMnJSX1REODJCbDM0Q1gwdFNlaE00RlFrbTRDX1lxVGFrUVdnTWRHT3pPOW1NZkV5QkZRQ1ZiRkJsX2ZQbHhHb2xR"
    }
-  ]
+  ],
+  "fail_since": 1798167684306
  },
  "Telegram: Ateo Breaking": {
   "items": []

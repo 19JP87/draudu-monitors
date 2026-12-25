@@ -1,5 +1,5 @@
 {
- "updated": 1798166742210,
+ "updated": 1798167684306,
  "items": [
   {
    "t": "Russia struck critical infrastructure in Ukraine’s Kramatorsk on first day of Christmas truce, cutting power to entire city, local leader says",
@@ -390,6 +390,16 @@
    "by": []
   },
   {
+   "t": "Estonian police warn of troubling trends in youth violence",
+   "d": "Police in Estonia are warning of a disturbing fascination with violence among kids and teens, including cases of planned attacks fueled by extremist online communities.",
+   "u": "https://news.err.ee/1610231353/estonian-police-warn-of-troubling-trends-in-youth-violence",
+   "src": "ERR News",
+   "at": 1797941760000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "‘It’s making us laugh’: Russians raise Soviet flag on Lithuania’s border with Kaliningrad",
    "d": "A Soviet flag appeared on the border with Lithuania in Vištytis, with the head of the local administration saying local residents raised Ukrainian flags in response.",
    "u": "https://www.lrt.lt/en/news-in-english/19/3148389/it-s-making-us-laugh-russians-raise-soviet-flag-on-lithuania-s-border-with-kaliningrad",
@@ -405,16 +415,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3151336/polish-envoy-urges-lithuania-to-buy-more-of-polish-defence-products",
    "src": "LRT English",
    "at": 1797860760000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Suspected Ukrainian aid warehouse arsonists detained in Latvia, Poland",
-   "d": "Three people were arrested in November in connection with a criminal case investigated by the State Security Service (VDD) concerning the arson attack on the building of the Ukrainian aid&nbsp;association “Tavi draugi”, the VDD reported.",
-   "u": "https://eng.lsm.lv/article/society/crime/21.12.2026-suspected-ukrainian-aid-warehouse-arsonists-detained-in-latvia-poland.a677049/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM English",
-   "at": 1797841560000,
    "urgent": false,
    "conf": 1,
    "by": []
