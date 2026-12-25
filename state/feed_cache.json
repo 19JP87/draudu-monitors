@@ -75,17 +75,6 @@
      "latvia/airspace"
     ],
     "guid": "Delfi:https://www.delfi.lv/life/56017202/tiklos/120147742/ziemassvetku-vecitim-lauts-ielidot-latvijas-gaisa-telpa"
-   },
-   {
-    "t": "Krievija pirms pamiera turpina triecienus Ukrainai",
-    "d": "Krievija trešdien visas dienas laikā pirms uguns pārtraukšanas režīma, kam būtu jāsākas pusnaktī, turpināja triecienus Kijivai ar raķetēm un droniem, pavēstīja pilsētas mērs Vitālijs Kličko.",
-    "u": "https://www.delfi.lv/46713439/arzemes/120147715/krievija-pirms-pamiera-turpina-triecienus-ukrainai",
-    "src": "Delfi",
-    "pub": "Delfi",
-    "at": 1798048802000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120147715/krievija-pirms-pamiera-turpina-triecienus-ukrainai"
    }
   ]
  },
@@ -201,7 +190,21 @@
   "items": []
  },
  "LRT English": {
-  "items": []
+  "items": [
+   {
+    "t": "Christmas gifts in Lithuania a century ago: from work tools to tree stumps",
+    "d": "The gift-giving culture we are familiar with today emerged in Lithuania around a century ago, ethnologist Audronė Daraškevičienė, an educator at the House of Histories museum, tells LRT RADIO in an interview.",
+    "u": "https://www.lrt.lt/en/news-in-english/19/3151309/christmas-gifts-in-lithuania-a-century-ago-from-work-tools-to-tree-stumps",
+    "src": "LRT English",
+    "pub": "LRT",
+    "at": 1798178400000,
+    "urgent": false,
+    "sig": [
+     "lithuania/drone"
+    ],
+    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3151309/christmas-gifts-in-lithuania-a-century-ago-from-work-tools-to-tree-stumps"
+   }
+  ]
  },
  "Baltic Times": {
   "dates": {
@@ -354,8 +357,7 @@
     "sig": [],
     "guid": "TV3:CBMipgFBVV95cUxPRnQwRHo4OG03ekIwcGctQ3NxRnh3SzFLdEdnQVU0Q0dPNGlxM2tQX056Tzg5SkJ1bVM5NExNbXhSalVhVURDR0VoNEhGbE9HMndXaTJ0QkdyQ1U5NzE3VjZ4YV9PMnJSX1REODJCbDM0Q1gwdFNlaE00RlFrbTRDX1lxVGFrUVdnTWRHT3pPOW1NZkV5QkZRQ1ZiRkJsX2ZQbHhHb2xR"
    }
-  ],
-  "fail_since": 1798177551785
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": []
