@@ -155,17 +155,6 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET:pm#8607059"
-   },
-   {
-    "t": "Ukrainas armija trešdien nogalinājusi vai ievainojusi 1448 Krievijas karavīrus",
-    "d": "Krievijas karaspēka dzīvā spēka zaudējumi Ukrainā līdz ceturtdienas rītam sasnieguši 1 703 459 karavīrus, ziņo Ukrainas armijas ģenerālštābs.",
-    "u": "https://www.tvnet.lv/8607011/ukrainas-armija-tresdien-nogalinajusi-vai-ievainojusi-1448-krievijas-karavirus",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798097946000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET:pm#8607011"
    }
   ]
  },
@@ -336,22 +325,10 @@
   "items": []
  },
  "Reuters": {
-  "items": [],
-  "fail_since": 1798227057973
+  "items": []
  },
  "TV3": {
   "items": [
-   {
-    "t": "Krievija pēdējās stundās pirms pamiera uz Ukrainu raidījusi 50 dronus",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORUdOU0Z2QzUxcGNhMFBmZVMwSm9WSnpNcno3MldsNnFvOUMweWFESXd5UW1ienNNRERKWlJSUkZTNW81dDkyOExNWUVDS3hWWjFiX3llU1ZJVU5uc2d6S3dmUGlvRTZpRFc2M2xHem1QRlBUQ1FvOG9hSmMwd2Zicmt6VHBELWFTSmJNdkFVYnRHWW1tbmc3dVJNd2ZxRF8zbjNZ?oc=5",
-    "src": "TV3",
-    "pub": "TV3",
-    "at": 1798097674000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TV3:CBMiowFBVV95cUxORUdOU0Z2QzUxcGNhMFBmZVMwSm9WSnpNcno3MldsNnFvOUMweWFESXd5UW1ienNNRERKWlJSUkZTNW81dDkyOExNWUVDS3hWWjFiX3llU1ZJVU5uc2d6S3dmUGlvRTZpRFc2M2xHem1QRlBUQ1FvOG9hSmMwd2Zicmt6VHBELWFTSmJNdkFVYnRHWW1tbmc3dVJNd2ZxRF8zbjNZ"
-   },
    {
     "t": "Krievija apgalvo, ka Ukraina pārkāpusi pamieru, uzbrūkot ar simtiem dronu",
     "d": "",
@@ -363,8 +340,7 @@
     "sig": [],
     "guid": "TV3:CBMipgFBVV95cUxPRnQwRHo4OG03ekIwcGctQ3NxRnh3SzFLdEdnQVU0Q0dPNGlxM2tQX056Tzg5SkJ1bVM5NExNbXhSalVhVURDR0VoNEhGbE9HMndXaTJ0QkdyQ1U5NzE3VjZ4YV9PMnJSX1REODJCbDM0Q1gwdFNlaE00RlFrbTRDX1lxVGFrUVdnTWRHT3pPOW1NZkV5QkZRQ1ZiRkJsX2ZQbHhHb2xR"
    }
-  ],
-  "fail_since": 1798227057973
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": []
