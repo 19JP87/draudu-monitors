@@ -1,5 +1,5 @@
 {
- "updated": 1798178468994,
+ "updated": 1798179343132,
  "items": [
   {
    "t": "Christmas gifts in Lithuania a century ago: from work tools to tree stumps",
@@ -212,26 +212,6 @@
    "by": []
   },
   {
-   "t": "Krievija pirms Ziemassvētku pamiera turpina uzbrukumus Ukrainas pilsētām",
-   "d": "Krievija trešdien visu dienu turpināja raķešu un dronu triecienus Kijivai, lai gan pusnaktī paredzēts sākt uguns pārtraukšanas režīmu, pavēstīja pilsētas mērs Vitālijs Kličko.",
-   "u": "https://www.tvnet.lv/8606889/krievija-pirms-ziemassvetku-pamiera-turpina-uzbrukumus-ukrainas-pilsetam",
-   "src": "TVNET",
-   "at": 1798049604000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "No noliktavu dedzināšanas līdz sprādzieniem rūpnīcās: Krievijas diversiju draudi Eiropā pieaug",
-   "d": "Krievijas organizētās diversijas Eiropā kļūst par arvien nopietnāku drošības apdraudējumu, un eksperti neprognozē, ka nākamgad šādu uzbrukumu skaits samazināsies. To galvenais mērķis ir kavēt rietumvalstu atbalstu Ukrainai. Aizdomās par …",
-   "u": "https://www.lsm.lv/raksts/zinas/latvija/23.12.2026-no-noliktavu-dedzinasanas-lidz-spradzieniem-rupnicas-krievijas-diversiju-draudi-eiropa-pieaug.a677314/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM",
-   "at": 1798049520000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Krievija pirms pamiera turpina triecienus Ukrainai",
    "d": "Krievija trešdien visas dienas laikā pirms uguns pārtraukšanas režīma, kam būtu jāsākas pusnaktī, turpināja triecienus Kijivai ar raķetēm un droniem, pavēstīja pilsētas mērs Vitālijs Kličko.",
    "u": "https://www.delfi.lv/46713439/arzemes/120147715/krievija-pirms-pamiera-turpina-triecienus-ukrainai",
@@ -407,6 +387,26 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3147343/orlen-shuts-down-its-petrol-stations-in-lithuania-following-cyberattack-in-poland",
    "src": "LRT English",
    "at": 1797514320000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuania’s PM says Russia may move some forces from Africa to Kaliningrad",
+   "d": "Lithuanian Prime Minister Mindaugas Sinkevičius says Russia may transfer some military capabilities from Africa to its Kaliningrad exclave, but he does not expect the move to involve significant numbers of troops or equipment.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3147264/lithuania-s-pm-says-russia-may-move-some-forces-from-africa-to-kaliningrad",
+   "src": "LRT English",
+   "at": 1797508440000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuania’s security chief warns of growing recruitment for sabotage through Telegram",
+   "d": "People in Lithuania are increasingly being recruited through social networks, particularly the Telegram messaging platform, to carry out activities on behalf of hostile intelligence services, State Security Department Director Remigijus …",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3146367/lithuania-s-security-chief-warns-of-growing-recruitment-for-sabotage-through-telegram",
+   "src": "LRT English",
+   "at": 1797434640000,
    "urgent": false,
    "conf": 1,
    "by": []
