@@ -1,5 +1,5 @@
 {
- "updated": 1798208141440,
+ "updated": 1798211745669,
  "items": [
   {
    "t": "Putin signs decree to draft 286,000 Russians for mandatory military service in 2027",
@@ -241,16 +241,6 @@
    "by": []
   },
   {
-   "t": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-   "src": "Reuters",
-   "at": 1798081714000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Polijā gatavojas iespējamiem kiberuzbrukumiem. Vai Latvijā jāgatavojas līdzīgam scenārijam?",
    "d": "",
    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdG1YdnREWjQ5NDNQUmRLSFh0VTZmS2o3RFVOWHZaODNKNGR4ZG93X3BxRkpCNVQ2UldWY1QzLVI2S2JBdjN4S3VPQ0xpdEMzVUY4bEFsdHR6czViU2dreE03cFJHeW1NMEMtV1NCUmh3N2tyT01FZjVtSmUyTXU1RVNVVmREbnFYSWM3bVJENmQxb1hfZEg4Q0RkM2tYSi1hRFo4XzRjdXJ0eWN0WDFVX3Y2QmRFbXdFSnhn?oc=5",
@@ -416,6 +406,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3147264/lithuania-s-pm-says-russia-may-move-some-forces-from-africa-to-kaliningrad",
    "src": "LRT English",
    "at": 1797508440000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuania’s security chief warns of growing recruitment for sabotage through Telegram",
+   "d": "People in Lithuania are increasingly being recruited through social networks, particularly the Telegram messaging platform, to carry out activities on behalf of hostile intelligence services, State Security Department Director Remigijus …",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3146367/lithuania-s-security-chief-warns-of-growing-recruitment-for-sabotage-through-telegram",
+   "src": "LRT English",
+   "at": 1797434640000,
    "urgent": false,
    "conf": 1,
    "by": []
