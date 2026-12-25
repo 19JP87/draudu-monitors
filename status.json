@@ -1,10 +1,10 @@
 {
   "level": 2,
   "trend": "flat",
-  "updated": "2026-12-25T01:25:00Z",
-  "headline": "Paaugstināta modrība: naktī uz 25.12. jaunu militāru draudu pazīmju Latvijai nav, Ukrainā Ziemassvētku pamiers ilgst līdz 25.12. vakaram.",
-  "summary": "Naktī uz 25.12. jaunu notikumu, kas tieši skartu Latvijas drošību, nav: Krievijas spēku koncentrācija pie Baltijas robežām nav novērota, un Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu. Ziemassvētku pamiers Ukrainā, kas beigsies 25.12. vakarā, lielākoties tiek ievērots, lai gan abas puses ziņo par pārkāpumiem frontē. Medvedevs 24.12. Ziemassvētku sveicienā asi apvainoja Eiropas līderus, bet konkrētu draudu Baltijas valstīm nav. Hibrīddraudi un kiberdraudi reģionā saglabājas augsti, valsts mēroga trauksmju vai ārvalstu brīdinājumu pilsoņiem nav.",
-  "next": "2026-12-25T07:20:00Z",
+  "updated": "2026-12-25T07:22:00Z",
+  "headline": "Paaugstināta modrība: 25.12. rītā jaunu militāru draudu pazīmju Latvijai nav, Ukrainā Ziemassvētku pamiers lielākoties tiek ievērots līdz 25.12. vakaram.",
+  "summary": "Kopš nakts jaunu notikumu, kas tieši skartu Latvijas drošību, nav: Krievijas spēku koncentrācija pie Baltijas robežām nav novērota, un Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu. Ziemassvētku pamiers Ukrainā 25.12. rītā lielākoties tiek ievērots; Eiropas līderi aicina to turpināt, bet Kremlis runā tikai par trim jau saskaņotajiem īsajiem pamieriem. Krievijas militāro blogeru un prokremliskā Baltijai adresētā kanāla saturs 25.12. rītā ir parasta propaganda bez jauniem draudiem. Hibrīddraudi un kiberdraudi reģionā saglabājas augsti, valsts mēroga trauksmju vai ārvalstu brīdinājumu pilsoņiem nav.",
+  "next": "2026-12-25T13:20:00Z",
   "indicators": [
     {
       "id": "forces",
@@ -13,7 +13,7 @@
       "weight": 3,
       "status": 1,
       "met": "2026-12-25",
-      "note": "Krievija paplašina garnizonus pie Somijas un Igaunijas, bet lielākā daļa tiem paredzēto spēku karo Ukrainā (Somijas armijas komandieris 13.12.; Igaunijas aizsardzības ministrs 21.12. tūlītējus draudus neredz). Somijā 23.12. notriektā bezpilota objekta izcelsme līdz 25.12. rītam oficiāli nav paziņota; Somijas armija militāru apdraudējumu neredz (DroneXL 24.12.). Apstiprinātu papildu vienību pārvietošanu vai lielas mācības pie Baltijas robežām līdz 25.12. naktij neatradām.",
+      "note": "Krievija paplašina garnizonus pie Somijas un Igaunijas, bet lielākā daļa tiem paredzēto spēku karo Ukrainā (Somijas armijas komandieris 13.12.; Igaunijas aizsardzības ministrs 21.12. tūlītējus draudus neredz). Somijā 23.12. notriektā bezpilota objekta izcelsme līdz 25.12. rītam oficiāli nav paziņota. Apstiprinātu papildu vienību pārvietošanu vai lielas mācības pie Baltijas robežām līdz 25.12. rītam neatradām.",
       "sources": [
         {
           "t": "DroneXL 24.12. (Somija)",
@@ -44,7 +44,7 @@
       "weight": 3,
       "status": 1,
       "met": "2026-12-25",
-      "note": "Putins 18.12. ar dekrētu piekto reizi šogad palielināja bruņoto spēku štatu (Meduza 18.12.). Ukrainas puse (LSM 22.12.) apgalvo, ka Krievija 2027. gadā plāno iesaukt ap miljonu cilvēku – neatkarīgi nepārbaudīts. Jaunas daļējas mobilizācijas vai masveida rezervistu iesaukšanas paziņojuma līdz 25.12. naktij nav.",
+      "note": "Putins 18.12. ar dekrētu piekto reizi šogad palielināja bruņoto spēku štatu (Meduza 18.12.). Ukrainas puse (LSM 22.12.) apgalvo, ka Krievija 2027. gadā plāno iesaukt ap miljonu cilvēku – neatkarīgi nepārbaudīts. Jaunas daļējas mobilizācijas vai masveida rezervistu iesaukšanas paziņojuma līdz 25.12. rītam nav.",
       "sources": [
         {
           "t": "Meduza 18.12.",
@@ -67,23 +67,23 @@
       "weight": 2,
       "status": 1,
       "met": "2026-12-25",
-      "note": "Ziemassvētku pamiers stājās spēkā 23.12. 21:01 UTC un ilgs līdz 25.12. vakaram; 24.12. tas lielākoties tika ievērots, bet abas puses ziņo par pārkāpumiem frontē, un Kramatorskā pēc trieciena infrastruktūrai pazuda elektrība (Meduza 24.12.). Putins 24.12. teica, ka miera līgumu var parakstīt tikai ar \"leģitīmu\" Ukrainas vadību; Zelenskis aicina pamieru pagarināt līdz janvāra sākumam (LSM, United24 24.12.). Krievija paziņojusi arī par pamieriem Jaunajā gadā un pareizticīgo Ziemassvētkos (Kyiv Independent).",
+      "note": "Ziemassvētku pamiers 25.12. rītā lielākoties tiek ievērots, lai gan abas puses ziņo par pārkāpumiem; tas beigsies 25.12. vēlā vakarā (RFE/RL 25.12.). Lielbritānijas, Francijas, Vācijas, Itālijas, Polijas un ES līderi kopīgā paziņojumā aicina pamieru turpināt arī pēc Ziemassvētkiem, bet Putins norāda tikai uz trim jau saskaņotajiem pamieriem (25.12., Jaunais gads, 7.01.); Kremlis noliedz zināšanas par ASV Eiropas pavēlniecības pamiera uzraudzības mehānismu, par kuru ziņo Ukraina (RFE/RL 25.12.).",
       "sources": [
+        {
+          "t": "RFE/RL 25.12.",
+          "u": "https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html"
+        },
+        {
+          "t": "Independent/Yahoo 25.12.",
+          "u": "https://uk.news.yahoo.com/ukraine-russia-war-latest-christmas-045630945.html"
+        },
         {
           "t": "Meduza 24.12. (Kramatorska)",
           "u": "https://meduza.io/en/news/2026/12/24/russia-struck-critical-infrastructure-in-ukraine-s-kramatorsk-on-first-day-of-christmas-truce-cutting-power-to-entire-city-local-leader-says"
         },
         {
-          "t": "United24 24.12.",
-          "u": "https://united24media.com/war-in-ukraine/russia-agrees-to-christmas-truce-as-putin-tells-g20-peace-needs-kyivs-legitimacy-25217"
-        },
-        {
           "t": "LSM 24.12.",
           "u": "https://www.lsm.lv/raksts/zinas/arzemes/24.12.2026-starp-ukrainu-un-krieviju-sacies-svetku-pamiers-izskan-zinas-par-ta-parkapsanu.a677538/"
-        },
-        {
-          "t": "TVNET 24.12. (Zelenskis)",
-          "u": "https://www.tvnet.lv/8607145/zelenskis-fronte-situacija-visuma-mieriga-tacu-tiek-registreti-parkapumi-no-krievijas-puses"
         },
         {
           "t": "Kyiv Independent (svētku pamieri)",
@@ -98,7 +98,7 @@
       "weight": 2,
       "status": 1,
       "met": "2026-12-25",
-      "note": "Valdība 22.12. pagarināja pastiprinātas robežapsardzības režīmu Baltkrievijas pierobežas novados līdz 2027. gada 30. jūnijam (LSM). Papildu Krievijas spēku, lielu kopīgu mācību vai nopietna robežincidenta līdz 25.12. naktij neatradām.",
+      "note": "Valdība 22.12. pagarināja pastiprinātas robežapsardzības režīmu Baltkrievijas pierobežas novados līdz 2027. gada 30. jūnijam (LSM). Papildu Krievijas spēku, lielu kopīgu mācību vai nopietna robežincidenta līdz 25.12. rītam neatradām.",
       "sources": [
         {
           "t": "LSM 22.12.",
@@ -117,7 +117,7 @@
       "weight": 3,
       "status": 1,
       "met": "2026-12-25",
-      "note": "SAB 16.12.: hibrīduzbrukumu skaits un mērogs 2027. gadā pieaugs, bet konvencionāla uzbrukuma iespēja Baltijai zema; VDD 22.12. iesaka svētkos nebraukt uz Krieviju un Baltkrieviju. Robežsardze 22.12. drošības apsvērumu dēļ liedza ieceļot sešiem ārzemniekiem (TVNET 23.12.). Konkrēta vai tuvāka militāra apdraudējuma brīdinājuma līdz 25.12. naktij nav.",
+      "note": "SAB 16.12.: hibrīduzbrukumu skaits un mērogs 2027. gadā pieaugs, bet konvencionāla uzbrukuma iespēja Baltijai zema; VDD 22.12. iesaka svētkos nebraukt uz Krieviju un Baltkrieviju. Robežsardze 22.12. drošības apsvērumu dēļ liedza ieceļot sešiem ārzemniekiem (TVNET 23.12.). Jauna vai konkrētāka militāra apdraudējuma brīdinājuma līdz 25.12. rītam nav.",
       "sources": [
         {
           "t": "LSM 16.12.",
@@ -140,7 +140,7 @@
       "weight": 2,
       "status": 2,
       "met": "2026-12-21",
-      "note": "Neminētas Rietumu amatpersonas pieļauj Krievijas uzbrukumu NATO teritorijai dažu nedēļu laikā, bet NATO un vairāku dienestu avoti gatavošanās pazīmes neredz – vērtējumi ir pretrunīgi (Meduza 21.12., atsaucoties uz \"Telegraph\" 17.12.). Dānijas militārā izlūkošana 16.12.: sadursmes risks visaugstākais Baltijas jūras reģionā. Jaunu sabiedroto brīdinājumu kopš 21.12. līdz 25.12. naktij neatradām; statuss saglabāts, jo kopš 21.12. vēl nav pagājušas 7 dienas.",
+      "note": "Neminētas Rietumu amatpersonas pieļauj Krievijas uzbrukumu NATO teritorijai dažu nedēļu laikā, bet NATO un vairāku dienestu avoti gatavošanās pazīmes neredz – vērtējumi ir pretrunīgi (Meduza 21.12., atsaucoties uz \"Telegraph\" 17.12.). Dānijas militārā izlūkošana 16.12.: sadursmes risks visaugstākais Baltijas jūras reģionā. Jaunu sabiedroto brīdinājumu kopš 21.12. līdz 25.12. rītam neatradām; statuss saglabāts, jo kopš 21.12. vēl nav pagājušas 7 dienas.",
       "sources": [
         {
           "t": "Meduza 21.12.",
@@ -159,7 +159,7 @@
       "weight": 1,
       "status": 2,
       "met": "2026-12-18",
-      "note": "Zaharova 18.12. pārmeta Latvijai \"naidīgas darbības\" saistībā ar iespējamu robežas slēgšanu, un TASS rakstīja par iespējamiem pretpasākumiem; pēc WSJ ziņām (20.12.) Krievija pieprasa NATO izvest spēkus no austrumu flanga. Medvedevs 24.12. Ziemassvētku sveicienā Telegram asi apvainoja Eiropas līderus un aicināja Eiropas tautas no tiem \"atbrīvoties\" – skarbs paziņojums bez konkrētiem draudiem Baltijai. Statuss saglabāts, jo 7 dienas kopš 18.12. noslēgsies tikai 25.12. beigās.",
+      "note": "Zaharova 18.12. pārmeta Latvijai \"naidīgas darbības\" saistībā ar iespējamu robežas slēgšanu, un TASS rakstīja par iespējamiem pretpasākumiem; pēc WSJ ziņām (20.12.) Krievija pieprasa NATO izvest spēkus no austrumu flanga. Medvedevs 24.12. Ziemassvētku sveicienā asi apvainoja Eiropas līderus – skarbs paziņojums bez konkrētiem draudiem Baltijai; 25.12. rītā jaunu draudu neatradām. Statuss saglabāts, jo 7 dienas kopš 18.12. noslēgsies tikai 25.12. beigās.",
       "sources": [
         {
           "t": "TASS 18.12. par Latviju",
@@ -178,7 +178,7 @@
       "weight": 1,
       "status": 2,
       "met": "2026-12-22",
-      "note": "Rybar 19.12. aicināja uz \"kontrolētu eskalāciju\" pret Eiropu (triecieni kuģiem, demonstratīvs kodolizmēģinājums), un \"Dva majora\" 22.12. attaisnoja triecienus tirdzniecības kuģiem. 24.12. vakarā un naktī uz 25.12. pārbaudītajos kanālos galvenās tēmas ir pamiers, fronte, Kuba un Kaukāzs; jaunu aicinājumu uz triecieniem pret Eiropu vai Baltiju nav. Statuss saglabāts, jo kopš 22.12. vēl nav pagājušas 7 dienas.",
+      "note": "Rybar 19.12. aicināja uz \"kontrolētu eskalāciju\" pret Eiropu (triecieni kuģiem, demonstratīvs kodolizmēģinājums), un \"Dva majora\" 22.12. attaisnoja triecienus tirdzniecības kuģiem. 25.12. rītā pārbaudītajos kanālos galvenās tēmas ir pamiers, Krimas tilts, FSB paziņojums par novērstu atentātu Maskavā un Polijas dronu iepirkuma kritika; jaunu aicinājumu uz triecieniem pret Eiropu vai Baltiju nav. Statuss saglabāts, jo kopš 22.12. vēl nav pagājušas 7 dienas.",
       "sources": [
         {
           "t": "Dva majora 22.12.",
@@ -189,8 +189,8 @@
           "u": "https://t.me/rybar/85455"
         },
         {
-          "t": "Rybar 24.12. (dienas apskats)",
-          "u": "https://t.me/rybar/85586"
+          "t": "Rybar 25.12. (rīta apskats)",
+          "u": "https://t.me/rybar/85588"
         }
       ]
     },
@@ -201,7 +201,7 @@
       "weight": 2,
       "status": 1,
       "met": "2026-12-18",
-      "note": "Putins 17.12. AM kolēģijā teica, ka Krievija atbildēs NATO, pilnveidojot kodoltriādi, un ka \"Sarmat\" pulks 2026. gadā nodots kaujas dežūrā; 18.12. Zaharova atgādināja par kodoldoktrīnu, bet Ģerasimovs apgalvoja, ka jaunās NATO valstis novāc šķēršļus kodolieroču izvietošanai (TASS, Latin Times). Lukašenko 17.12. atgādināja par Baltkrievijā izvietotajiem kodolieročiem. Ārkārtas kodolspēku mācību vai izmēģinājuma gatavošanas pazīmju līdz 25.12. naktij neatradām; pēdējā kritērija izpildes diena precizēta uz 18.12.",
+      "note": "Putins 17.12. AM kolēģijā teica, ka Krievija atbildēs NATO, pilnveidojot kodoltriādi; 18.12. Zaharova atgādināja par kodoldoktrīnu, bet Ģerasimovs apgalvoja, ka jaunās NATO valstis novāc šķēršļus kodolieroču izvietošanai (TASS, Latin Times). Lukašenko 17.12. atgādināja par Baltkrievijā izvietotajiem kodolieročiem. Ārkārtas kodolspēku mācību vai izmēģinājuma gatavošanas pazīmju līdz 25.12. rītam neatradām.",
       "sources": [
         {
           "t": "TASS 18.12. (Zaharova)",
@@ -228,7 +228,7 @@
       "weight": 2,
       "status": 2,
       "met": "2026-12-25",
-      "note": "Pēdējās 30 dienās: 27.11. Latvijas gaisa telpā ielidoja nezināms drons (NBS), un VDD 21.12. paziņoja, ka 19.07. dedzināšanu Rīgā veica GRU uzdevumā; lietā novembrī aizturēti trīs cilvēki. Vācijā 20.12. aizturēti divi Latvijas pilsoņi par plānotu dedzināšanu dronu detaļu ražotājam; VDD 23.12. apstiprināja sadarbību ar Vācijas dienestiem. Kanālā \"Антифашисты Прибалтики\" līdz 25.12. naktij tikai propaganda (arī Medvedeva sveiciena pārpublicējums), draudoša satura nav.",
+      "note": "Pēdējās 30 dienās: 27.11. Latvijas gaisa telpā ielidoja nezināms drons (NBS), un VDD 21.12. paziņoja, ka 19.07. dedzināšanu Rīgā veica GRU uzdevumā; lietā novembrī aizturēti trīs cilvēki. Vācijā 20.12. aizturēti divi Latvijas pilsoņi par plānotu dedzināšanu dronu detaļu ražotājam; VDD 23.12. apstiprināja sadarbību ar Vācijas dienestiem. Kanālā \"Антифашисты Прибалтики\" līdz 25.12. rītam tikai propaganda (Medvedeva sveiciens, ņirgāšanās par gadu vecu foto ar Zviedrijas karavīriem Rīgas ostā), draudoša satura nav.",
       "sources": [
         {
           "t": "LSM 21.12. (VDD)",
@@ -255,7 +255,7 @@
       "weight": 2,
       "status": 2,
       "met": "2026-12-18",
-      "note": "Pēc Putina 10.12. solījuma stiprināt Kaļiņingradu decembrī ievērojami pieauguši militārās transporta aviācijas lidojumi uz anklāvu (TWZ 18.12.); masveida karavīru pārvietošana nav novērota (Lietuvas armija 15.12.). 23.12. Polijas iznīcinātāji virs Baltijas jūras pārtvēra Krievijas izlūklidmašīnu Su-24MR ar izslēgtu transponderu (Defence Blog 23.12.). Jaunu kabeļu bojājumu vai incidentu līdz 25.12. naktij nav; statuss saglabāts, jo 7 dienas kopš 18.12. noslēgsies tikai 25.12. beigās.",
+      "note": "Pēc Putina 10.12. solījuma stiprināt Kaļiņingradu decembrī ievērojami pieauguši militārās transporta aviācijas lidojumi uz anklāvu (TWZ 18.12.); masveida karavīru pārvietošana nav novērota (Lietuvas armija 15.12.). 23.12. Polijas iznīcinātāji virs Baltijas jūras pārtvēra Krievijas izlūklidmašīnu Su-24MR ar izslēgtu transponderu (Defence Blog 23.12.). Jaunu kabeļu bojājumu vai incidentu līdz 25.12. rītam nav; statuss saglabāts, jo 7 dienas kopš 18.12. noslēgsies tikai 25.12. beigās.",
       "sources": [
         {
           "t": "TWZ 18.12.",
@@ -278,7 +278,7 @@
       "weight": 1,
       "status": 2,
       "met": "2026-12-25",
-      "note": "SAB vērtē kiberapdraudējumu Latvijā kā augstu; 18.12. kiberuzbrukums \"Orlen\" traucēja degvielas piegādi Lietuvā, un 22.12. Lietuvas AM apstiprināja, ka Microsoft ievainojamības incidentos skarti ministrijas un armijas serveri (LRT). 23.12. ziņots par kiberuzbrukumu \"Rimi\" īpašniecei \"Salling Group\", un Polija aicina gatavoties kiberuzbrukumiem svētkos (LSM 23.12.). Jaunu būtisku incidentu Latvijas iestādēs līdz 25.12. naktij neatradām.",
+      "note": "SAB vērtē kiberapdraudējumu Latvijā kā augstu; 18.12. kiberuzbrukums \"Orlen\" traucēja degvielas piegādi Lietuvā, un 22.12. Lietuvas AM apstiprināja, ka Microsoft ievainojamības incidentos skarti ministrijas un armijas serveri (LRT). 23.12. ziņots par kiberuzbrukumu \"Rimi\" īpašniecei \"Salling Group\", un Polija aicina gatavoties kiberuzbrukumiem svētkos (LSM 23.12.). Jaunu būtisku incidentu Latvijas iestādēs līdz 25.12. rītam neatradām.",
       "sources": [
         {
           "t": "LSM 23.12. (Salling, Polija)",
@@ -301,7 +301,7 @@
       "weight": 3,
       "status": 0,
       "met": "2026-12-25",
-      "note": "Ziņu par ārvalstu ceļošanas ieteikumu pastiprināšanu Baltijas valstīm, vēstniecību personāla samazināšanu vai aicinājumiem pilsoņiem izbraukt līdz 25.12. naktij neatradām. Igaunija kopš 01.12. slēgusi robežpunktus ar Krieviju; Latvija kopš 08.12. skenē visus iebraucošos transportlīdzekļus.",
+      "note": "Ziņu par ārvalstu ceļošanas ieteikumu pastiprināšanu Baltijas valstīm, vēstniecību personāla samazināšanu vai aicinājumiem pilsoņiem izbraukt līdz 25.12. rītam neatradām. Igaunija kopš 01.12. slēgusi robežpunktus ar Krieviju; Latvija kopš 08.12. skenē visus iebraucošos transportlīdzekļus.",
       "sources": [
         {
           "t": "ASV ceļošanas ieteikumi: Latvija",
@@ -342,7 +342,7 @@
     }
   ],
   "watch": [
-    "Vai Ziemassvētku pamiers Ukrainā beigsies 25.12. vakarā vai tiks pagarināts līdz janvārim.",
+    "Vai Ziemassvētku pamiers Ukrainā beigsies 25.12. vakarā vai tiks pagarināts, kā aicina Eiropas līderi.",
     "Somijā 23.12. notriektā objekta izcelsmes izmeklēšanas rezultāti.",
     "Kaļiņingrada: vai pēc transporta lidojumiem seko karavīru un tehnikas pārvietošana; Krievijas izlūklidojumi virs Baltijas jūras.",
     "Izmeklēšanas par GRU sabotāžu Eiropā un VDD paziņojumi par Latvijas pilsoņu lomu.",
