@@ -1,5 +1,5 @@
 {
- "updated": 1798164080191,
+ "updated": 1798164942047,
  "items": [
   {
    "t": "Russia struck critical infrastructure in Ukraine’s Kramatorsk on first day of Christmas truce, cutting power to entire city, local leader says",
@@ -320,16 +320,6 @@
    "by": []
   },
   {
-   "t": "Ukraina devusi triecienus diviem krievu iebrucēju izmantotiem tiltiem",
-   "d": "Naktī uz trešdienu Ukrainas armija devusi triecienus diviem tiltiem okupētajā Zaporižjas apgabala teritorijā un Krievijas Belgorodas apgabalā, ko krievi izmanto militārajām piegādēm, paziņojis Ukrainas ģenerālštābs.",
-   "u": "https://www.tvnet.lv/8606814/ukraina-devusi-triecienus-diviem-krievu-iebruceju-izmantotiem-tiltiem",
-   "src": "TVNET",
-   "at": 1798035029000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "A week before New Year’s, the ski slopes in Russia’s Sochi are nearly empty. Tour operators report a 30% drop in demand, and visitors post videos of deserted ski runs.",
    "d": "The ski season at the Rosa Khutor resort in Sochi opened on December 18 this year. However, a week before New Year’s, the slopes and runs are practically empty. According to tour operators, demand this year is down 25–30% from last year.…",
    "u": "https://meduza.io/en/feature/2026/12/23/a-week-before-new-year-s-the-ski-slopes-in-russia-s-sochi-are-nearly-empty-tour-operators-report-a-30-drop-in-demand-and-visitors-post-videos-of-deserted-ski-runs",
@@ -415,6 +405,16 @@
    "u": "https://news.err.ee/1610231353/estonian-police-warn-of-troubling-trends-in-youth-violence",
    "src": "ERR News",
    "at": 1797941760000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "‘It’s making us laugh’: Russians raise Soviet flag on Lithuania’s border with Kaliningrad",
+   "d": "A Soviet flag appeared on the border with Lithuania in Vištytis, with the head of the local administration saying local residents raised Ukrainian flags in response.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3148389/it-s-making-us-laugh-russians-raise-soviet-flag-on-lithuania-s-border-with-kaliningrad",
+   "src": "LRT English",
+   "at": 1797923160000,
    "urgent": false,
    "conf": 1,
    "by": []
