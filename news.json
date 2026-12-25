@@ -1,5 +1,5 @@
 {
- "updated": 1798179343132,
+ "updated": 1798181155306,
  "items": [
   {
    "t": "Christmas gifts in Lithuania a century ago: from work tools to tree stumps",
@@ -177,16 +177,6 @@
    "u": "https://rus.tvnet.lv/8606178/chto-dlya-latvii-strategiya",
    "src": "TVNET RUS",
    "at": 1798063200000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Ikdiena frontē vairs nav iedomājama bez droniem. LTV reportāža no Ukrainas",
-   "d": "Ikviena cilvēka&nbsp;kustība desmitiem kilometru platajā joslā abpus frontes līnijai Ukrainā var maksāt dzīvību. Šo dalījuma līniju starp Ukrainas spēkiem un Krievijas armiju frontē nepārtraukti pārrauga izlūkošanas un trieciendroni. Tād…",
-   "u": "https://www.lsm.lv/raksts/zinas/arzemes/23.12.2026-ikdiena-fronte-vairs-nav-iedomajama-bez-droniem-ltv-reportaza-no-ukrainas.a677420/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM",
-   "at": 1798050720000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -407,6 +397,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3146367/lithuania-s-security-chief-warns-of-growing-recruitment-for-sabotage-through-telegram",
    "src": "LRT English",
    "at": 1797434640000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuanian FM says Russia planned false-flag provocations from Kaliningrad to blame Kyiv",
+   "d": "Russian intelligence services have attempted to organise false-flag operations from the Kaliningrad region and blame Ukraine, Lithuanian Foreign Minister Kęstutis Budrys said Wednesday.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3146362/lithuanian-fm-says-russia-planned-false-flag-provocations-from-kaliningrad-to-blame-kyiv",
+   "src": "LRT English",
+   "at": 1797431760000,
    "urgent": false,
    "conf": 1,
    "by": []
