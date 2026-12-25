@@ -180,8 +180,7 @@
   ]
  },
  "ERR News": {
-  "items": [],
-  "fail_since": 1798238742369
+  "items": []
  },
  "Postimees": {
   "items": []
@@ -330,7 +329,8 @@
   "items": []
  },
  "Reuters": {
-  "items": []
+  "items": [],
+  "fail_since": 1798239667527
  },
  "TV3": {
   "items": []
