@@ -159,17 +159,6 @@
      "latvia/airspace"
     ],
     "guid": "TVNET:pm#8607105"
-   },
-   {
-    "t": "Pirms Ziemassvētku pamiera Krievija uz Ukrainu raidījusi desmitiem dronu",
-    "d": "Trešdienas vakarā pirms pamiera, kas stājās spēkā plkst. 23.00, krievi uz Ukrainu raidījuši 50 uzbrukuma lidrobotus un dronus imitatorus.",
-    "u": "https://www.tvnet.lv/8607059/pirms-ziemassvetku-pamiera-krievija-uz-ukrainu-raidijusi-desmitiem-dronu",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798107005000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET:pm#8607059"
    }
   ]
  },
@@ -191,7 +180,8 @@
   ]
  },
  "ERR News": {
-  "items": []
+  "items": [],
+  "fail_since": 1798236942381
  },
  "Postimees": {
   "items": []
