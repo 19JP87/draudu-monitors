@@ -33,17 +33,6 @@
     "urgent": false,
     "sig": [],
     "guid": "LSM:677538"
-   },
-   {
-    "t": "«SpaceX» apstiprina, ka bija noteicis ierobežojumus «Starlink» un «Starshield» Ukrainā",
-    "d": "Īlona Maska uzņēmums \"SpaceX\" trešdien apstiprināja, ka bija noteicis ātruma ierobežojumus \"Starlink\" un \"Starshield\" termināļiem Ukrainā, lai bloķētu neatļautu dronu izmantošanu, bet daļēji atcēlis šos ierobežojumus, lai palīdzētu aizsa…",
-    "u": "https://www.lsm.lv/raksts/zinas/arzemes/24.12.2026-spacex-apstiprina-ka-bija-noteicis-ierobezojumus-starlink-un-starshield-ukraina.a677533/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-    "src": "LSM",
-    "pub": "LSM",
-    "at": 1798097100000,
-    "urgent": false,
-    "sig": [],
-    "guid": "LSM:677533"
    }
   ]
  },
@@ -347,7 +336,8 @@
   "items": []
  },
  "Reuters": {
-  "items": []
+  "items": [],
+  "fail_since": 1798227057973
  },
  "TV3": {
   "items": [
@@ -373,7 +363,8 @@
     "sig": [],
     "guid": "TV3:CBMipgFBVV95cUxPRnQwRHo4OG03ekIwcGctQ3NxRnh3SzFLdEdnQVU0Q0dPNGlxM2tQX056Tzg5SkJ1bVM5NExNbXhSalVhVURDR0VoNEhGbE9HMndXaTJ0QkdyQ1U5NzE3VjZ4YV9PMnJSX1REODJCbDM0Q1gwdFNlaE00RlFrbTRDX1lxVGFrUVdnTWRHT3pPOW1NZkV5QkZRQ1ZiRkJsX2ZQbHhHb2xR"
    }
-  ]
+  ],
+  "fail_since": 1798227057973
  },
  "Telegram: Ateo Breaking": {
   "items": []
