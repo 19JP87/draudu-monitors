@@ -53,6 +53,20 @@
  "Delfi": {
   "items": [
    {
+    "t": "\"Krievijas agresijai ir jābeidzas\" – Baltijas un Ziemeļvalstu līderi reaģē uz incidentu Somijā",
+    "d": "Ziemeļvalstu un Baltijas valstu līderi pauduši pilnīgu solidaritāti ar Somiju pēc tās gaisa telpas pārkāpuma, kurā, visticamāk, bija iesaistīta Krievijas spārnotā raķete. Kopīgajā paziņojumā 25. decembrī valstu vadītāji uzsvēra, ka Kriev…",
+    "u": "https://www.delfi.lv/193/politics/120147795/krievijas-agresijai-ir-jabeidzas-baltijas-un-ziemelvalstu-lideri-reage-uz-incidentu-somija",
+    "src": "Delfi",
+    "pub": "Delfi",
+    "at": 1798219077000,
+    "urgent": false,
+    "sig": [
+     "finland/airspace",
+     "finland/missile"
+    ],
+    "guid": "Delfi:https://www.delfi.lv/193/politics/120147795/krievijas-agresijai-ir-jabeidzas-baltijas-un-ziemelvalstu-lideri-reage-uz-incidentu-somija"
+   },
+   {
     "t": "Ziemassvētku vecītim ļauts ielidot Latvijas gaisa telpā",
     "d": "Ziemassvētku priekšvakara, 24. decembra, pusdienlaikā ap pulksten 13 Civilās aviācijas aģentūra (CAA) savos sociālo mediju kontos pavēstījusi, ka arī Latvijā varam gaidīt Ziemassvētku vecīti – viesim ir saskaņots īpašs lidojuma plāns.",
     "u": "https://www.delfi.lv/life/56017202/tiklos/120147742/ziemassvetku-vecitim-lauts-ielidot-latvijas-gaisa-telpa",
@@ -332,7 +346,8 @@
     "sig": [],
     "guid": "Reuters:CBMipAFBVV95cUxQdnpVVWJ2ZFVMa1dLUDVPTnl0ZFItSDVJY3YxdnVfZTh3Vzk3ODBFQ0xEYTlQd2FGR2JQZjBTNTlWSzhPbzk3SXdXS056TlVVMENDS0hTVUktMThsNGgwblg5cGl3UDlReTFydVhNU0FZd1hRbVZQQ2lzNnVHZFdCZzRvaWttMVY0eVk4UHAxVmEyd1lIRHJKRGF3Y2F4QVE1YkFsNA"
    }
-  ]
+  ],
+  "fail_since": 1798219859664
  },
  "TV3": {
   "items": [
@@ -358,7 +373,8 @@
     "sig": [],
     "guid": "TV3:CBMipgFBVV95cUxPRnQwRHo4OG03ekIwcGctQ3NxRnh3SzFLdEdnQVU0Q0dPNGlxM2tQX056Tzg5SkJ1bVM5NExNbXhSalVhVURDR0VoNEhGbE9HMndXaTJ0QkdyQ1U5NzE3VjZ4YV9PMnJSX1REODJCbDM0Q1gwdFNlaE00RlFrbTRDX1lxVGFrUVdnTWRHT3pPOW1NZkV5QkZRQ1ZiRkJsX2ZQbHhHb2xR"
    }
-  ]
+  ],
+  "fail_since": 1798219859664
  },
  "Telegram: Ateo Breaking": {
   "items": []

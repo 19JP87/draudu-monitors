@@ -1,6 +1,20 @@
 {
- "updated": 1798217142887,
+ "updated": 1798219859664,
  "items": [
+  {
+   "t": "\"Krievijas agresijai ir jābeidzas\" – Baltijas un Ziemeļvalstu līderi reaģē uz incidentu Somijā",
+   "d": "Ziemeļvalstu un Baltijas valstu līderi pauduši pilnīgu solidaritāti ar Somiju pēc tās gaisa telpas pārkāpuma, kurā, visticamāk, bija iesaistīta Krievijas spārnotā raķete. Kopīgajā paziņojumā 25. decembrī valstu vadītāji uzsvēra, ka Kriev…",
+   "u": "https://www.delfi.lv/193/politics/120147795/krievijas-agresijai-ir-jabeidzas-baltijas-un-ziemelvalstu-lideri-reage-uz-incidentu-somija",
+   "src": "Delfi",
+   "at": 1798219077000,
+   "urgent": false,
+   "conf": 4,
+   "by": [
+    "TVNET",
+    "Meduza",
+    "Yle"
+   ]
+  },
   {
    "t": "Putin signs decree to draft 286,000 Russians for mandatory military service in 2027",
    "d": "Vladimir Putin has signed a decree on conscription for mandatory military service in Russia in 2027. The document was published on the government’s official legal information portal.",
@@ -28,8 +42,9 @@
    "src": "Meduza",
    "at": 1798202288000,
    "urgent": false,
-   "conf": 3,
+   "conf": 4,
    "by": [
+    "Delfi",
     "TVNET",
     "Yle"
    ]
@@ -41,8 +56,9 @@
    "src": "Yle News",
    "at": 1798198412000,
    "urgent": false,
-   "conf": 3,
+   "conf": 4,
    "by": [
+    "Delfi",
     "TVNET",
     "Meduza"
    ]
@@ -54,8 +70,9 @@
    "src": "TVNET",
    "at": 1798198238000,
    "urgent": true,
-   "conf": 3,
+   "conf": 4,
    "by": [
+    "Delfi",
     "Meduza",
     "Yle"
    ]
@@ -236,16 +253,6 @@
    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdnpVVWJ2ZFVMa1dLUDVPTnl0ZFItSDVJY3YxdnVfZTh3Vzk3ODBFQ0xEYTlQd2FGR2JQZjBTNTlWSzhPbzk3SXdXS056TlVVMENDS0hTVUktMThsNGgwblg5cGl3UDlReTFydVhNU0FZd1hRbVZQQ2lzNnVHZFdCZzRvaWttMVY0eVk4UHAxVmEyd1lIRHJKRGF3Y2F4QVE1YkFsNA?oc=5",
    "src": "Reuters",
    "at": 1798093085000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Polijā gatavojas iespējamiem kiberuzbrukumiem. Vai Latvijā jāgatavojas līdzīgam scenārijam?",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdG1YdnREWjQ5NDNQUmRLSFh0VTZmS2o3RFVOWHZaODNKNGR4ZG93X3BxRkpCNVQ2UldWY1QzLVI2S2JBdjN4S3VPQ0xpdEMzVUY4bEFsdHR6czViU2dreE03cFJHeW1NMEMtV1NCUmh3N2tyT01FZjVtSmUyTXU1RVNVVmREbnFYSWM3bVJENmQxb1hfZEg4Q0RkM2tYSi1hRFo4XzRjdXJ0eWN0WDFVX3Y2QmRFbXdFSnhn?oc=5",
-   "src": "TV3",
-   "at": 1798050605000,
    "urgent": false,
    "conf": 1,
    "by": []
