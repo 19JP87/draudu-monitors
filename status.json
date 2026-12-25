@@ -1,31 +1,24 @@
 {
-  "level": 2,
-  "trend": "flat",
-  "updated": "2026-12-25T13:29:00Z",
-  "headline": "Paaugstināta modrība: Somija 25.12. paziņoja, ka 23.12. notriektais objekts, visticamāk, bija Krievijas spārnotā raķete, bet tiešu militāru draudu neredz; jaunu draudu pazīmju Latvijai nav.",
-  "summary": "Somijas prezidents Stubs 25.12. paziņoja, ka 23.12. virs Somijas notriektais objekts, visticamāk, bija Krievijas spārnotā raķete H-101 ar sprāgstvielām, taču nav pamata uzskatīt, ka tā bija apzināti vērsta pret Somiju, un Somijai nav tieša militāra apdraudējuma; Ziemeļvalstu un Baltijas valstu līderi, arī Latvijas prezidents, pauda solidaritāti. Putins 25.12. parakstīja dekrētu par 286 000 iesaucamo 2027. gadā (par 25 000 vairāk nekā 2026. gadā) – tā ir kārtējā obligātā iesaukšana, nevis mobilizācija. Ziemassvētku pamiers Ukrainā lielākoties tiek ievērots un beigsies 25.12. vēlu vakarā. Krievijas spēku koncentrācija pie Baltijas robežām nav novērota, Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu, un valsts mēroga trauksmju vai ārvalstu brīdinājumu pilsoņiem nav.",
-  "next": "2026-12-25T19:20:00Z",
+  "headline": "Paaugstināta modrība: 25.12. vakarā jaunu militāru draudu pazīmju Latvijai nav; Somija pēc raķetes incidenta izsauca Krievijas vēstnieku, Krievija to vēl nav komentējusi.",
   "indicators": [
     {
-      "id": "forces",
       "group": "Militārie",
-      "name": "Spēki pie Baltijas un Somijas robežām",
-      "weight": 3,
-      "status": 1,
+      "id": "forces",
       "met": "2026-12-25",
-      "note": "Krievija paplašina garnizonus pie Somijas un Igaunijas, bet lielākā daļa tiem paredzēto spēku karo Ukrainā (Somijas armijas komandieris 13.12.; Igaunijas aizsardzības ministrs 21.12. tūlītējus draudus neredz). Somijas prezidents 25.12.: 23.12. notriektais objekts, visticamāk, bija Krievijas spārnotā raķete H-101 ar sprāgstvielām, apzinātas darbības pazīmju nav, tieša militāra apdraudējuma Somijai nav (Yle, Moscow Times 25.12.). Apstiprinātu papildu vienību pārvietošanu vai lielas mācības pie Baltijas robežām līdz 25.12. pēcpusdienai neatradām.",
+      "name": "Spēki pie Baltijas un Somijas robežām",
+      "note": "Krievija paplašina garnizonus pie Somijas un Igaunijas, bet lielākā daļa tiem paredzēto spēku karo Ukrainā (Somijas armijas komandieris 13.12.; Igaunijas aizsardzības ministrs 21.12. tūlītējus draudus neredz). Somijas prezidents 25.12.: 23.12. notriektais objekts, visticamāk, bija Krievijas spārnotā raķete H-101, apzināta uzbrukuma pazīmju nav; Somija 25.12. izsauca Krievijas vēstnieku (Yle, Al Jazeera 25.12.). Apstiprinātu papildu vienību pārvietošanu vai lielas mācības pie Baltijas robežām līdz 25.12. vakaram neatradām.",
       "sources": [
         {
           "t": "Yle 25.12. (Stubs)",
           "u": "https://yle.fi/a/74-20264001"
         },
         {
-          "t": "Moscow Times 25.12. (Somija)",
-          "u": "https://www.themoscowtimes.com/2026/12/25/finlands-president-says-object-shot-down-in-finland-was-russian-cruise-missile-a812617"
+          "t": "Al Jazeera 25.12. (vēstnieks)",
+          "u": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
         },
         {
-          "t": "Meduza 25.12. (Somija)",
-          "u": "https://meduza.io/en/news/2026/12/25/finland-says-it-shot-down-a-russian-missile-the-first-time-it-has-fired-on-a-hostile-target-within-its-borders-since-world-war-ii"
+          "t": "Moscow Times 25.12. (Somija)",
+          "u": "https://www.themoscowtimes.com/2026/12/25/finlands-president-says-object-shot-down-in-finland-was-russian-cruise-missile-a812617"
         },
         {
           "t": "ERR 21.12.",
@@ -35,15 +28,15 @@
           "t": "ISW/Critical Threats 20.12.",
           "u": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-20-2026"
         }
-      ]
+      ],
+      "status": 1,
+      "weight": 3
     },
     {
-      "id": "mob",
       "group": "Militārie",
-      "name": "Mobilizācija un armijas palielināšana",
-      "weight": 3,
-      "status": 1,
+      "id": "mob",
       "met": "2026-12-25",
+      "name": "Mobilizācija un armijas palielināšana",
       "note": "Putins 25.12. parakstīja dekrētu par 286 000 vīriešu iesaukšanu obligātajā dienestā 2027. gadā – par 25 000 vairāk nekā 2026. gadā (Moscow Times, Meduza 25.12.); 18.12. viņš piekto reizi šogad palielināja bruņoto spēku štatu (Meduza). Tā ir lielāka kārtējā iesaukšana, nevis jauna daļēja mobilizācija vai masveida rezervistu iesaukšana.",
       "sources": [
         {
@@ -51,54 +44,50 @@
           "u": "https://www.themoscowtimes.com/2026/12/25/putin-orders-conscription-of-286-000-new-recruits-in-2027-a812618"
         },
         {
-          "t": "Meduza 25.12. (krieviski)",
-          "u": "https://meduza.io/news/2026/12/25/putin-podpisal-ukaz-o-prizyve-286-tysyach-chelovek-na-voennuyu-sluzhbu-v-2027-godu"
+          "t": "Meduza 25.12.",
+          "u": "https://meduza.io/en/news/2026/12/25/putin-signs-decree-to-draft-286-000-russians-for-mandatory-military-service-in-2027"
         },
         {
           "t": "Meduza 18.12.",
           "u": "https://meduza.io/en/news/2026/12/18/putin-expands-russia-s-military-for-the-fifth-time-this-year-saying-more-troops-are-needed-because-new-nato-members-have-appeared"
-        },
-        {
-          "t": "Pravda.com.ua 29.12.2025 (2026. g. plāns)",
-          "u": "https://www.pravda.com.ua/eng/news/2025/12/29/8013893"
         }
-      ]
+      ],
+      "status": 1,
+      "weight": 3
     },
     {
-      "id": "ukr",
       "group": "Militārie",
-      "name": "Karš Ukrainā un spēku atbrīvošanās",
-      "weight": 2,
-      "status": 1,
+      "id": "ukr",
       "met": "2026-12-25",
-      "note": "48 stundu Ziemassvētku pamiers beigsies 25.12. vēlu vakarā; masveida raķešu triecienu nav, bet frontē turpinās sadursmes – Ukrainas ģenerālštābs 25.12. ziņo par 101 kaujas sadursmi diennaktī, Krievija apsūdz Ukrainu 3210 pārkāpumos (LSM, Moscow Times 25.12.). Peskovs 25.12.: saskaņoti trīs īsi pamieri (25.12., Jaunais gads, 7.01.), citu signālu nav.",
+      "name": "Karš Ukrainā un spēku atbrīvošanās",
+      "note": "48 stundu Ziemassvētku pamiers beidzas 25.12. vēlu vakarā; masveida raķešu triecienu nav, bet frontē turpinās sadursmes – Ukrainas ģenerālštābs 25.12. ziņoja par 101 kaujas sadursmi diennaktī, un 25.12. Krievijas droni Zaporižjas apgabalā nogalināja civiliedzīvotāju, kas mēģināja evakuēties (LSM, TVNET 25.12.). Peskovs 25.12.: saskaņoti trīs īsi pamieri (25.12., Jaunais gads, 7.01.), citu signālu nav.",
       "sources": [
         {
           "t": "LSM 25.12. (pamiers)",
           "u": "https://www.lsm.lv/raksts/zinas/arzemes/25.12.2026-ziemassvetku-pamiers-nav-apturejis-krievijas-uzbrukumus-ukrainas-fronte.a677583/"
         },
         {
-          "t": "Moscow Times 25.12. (pārkāpumi)",
-          "u": "https://www.themoscowtimes.com/2026/12/25/russia-accuses-ukraine-of-3-210-ceasefire-violations-a812613"
+          "t": "TVNET 25.12. (Orihiva)",
+          "u": "https://www.tvnet.lv/8607453/krievijas-speki-apsaudijusi-civiliedzivotajus-kuri-meginaja-evakueties-no-orihivas-gajusi-boja-sieviete"
         },
         {
-          "t": "RFE/RL 25.12.",
-          "u": "https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html"
+          "t": "Moscow Times 25.12. (pārkāpumi)",
+          "u": "https://www.themoscowtimes.com/2026/12/25/russia-accuses-ukraine-of-3-210-ceasefire-violations-a812613"
         },
         {
           "t": "Kyiv Independent (svētku pamieri)",
           "u": "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/"
         }
-      ]
+      ],
+      "status": 1,
+      "weight": 2
     },
     {
-      "id": "blr",
       "group": "Militārie",
-      "name": "Baltkrievija",
-      "weight": 2,
-      "status": 1,
+      "id": "blr",
       "met": "2026-12-25",
-      "note": "Valdība 22.12. pagarināja pastiprinātas robežapsardzības režīmu Baltkrievijas pierobežas novados līdz 2027. gada 30. jūnijam (LSM). Papildu Krievijas spēku, lielu kopīgu mācību vai nopietna robežincidenta līdz 25.12. pēcpusdienai neatradām.",
+      "name": "Baltkrievija",
+      "note": "Valdība 22.12. pagarināja pastiprinātas robežapsardzības režīmu Baltkrievijas pierobežas novados līdz 2027. gada 30. jūnijam (LSM). Papildu Krievijas spēku, lielu kopīgu mācību vai nopietna robežincidenta līdz 25.12. vakaram neatradām.",
       "sources": [
         {
           "t": "LSM 22.12.",
@@ -108,16 +97,16 @@
           "t": "Militarnyi (robežas režīms)",
           "u": "https://militarnyi.com/en/news/latvia-extends-enhanced-border-security-measures-along-belarusian-border-for-six-months/"
         }
-      ]
+      ],
+      "status": 1,
+      "weight": 2
     },
     {
-      "id": "lvintel",
       "group": "Oficiālie vērtējumi",
-      "name": "Latvijas drošības dienestu vērtējums",
-      "weight": 3,
-      "status": 1,
+      "id": "lvintel",
       "met": "2026-12-25",
-      "note": "SAB 16.12.: hibrīduzbrukumu skaits un mērogs 2027. gadā pieaugs, bet konvencionāla uzbrukuma iespēja Baltijai zema; VDD 22.12. iesaka svētkos nebraukt uz Krieviju un Baltkrieviju. 25.12. Valsts prezidents kopā ar Ziemeļvalstu un Baltijas līderiem pauda solidaritāti ar Somiju un apņēmību stiprināt pretgaisa aizsardzību (TVNET) – tas nav jauns brīdinājums iedzīvotājiem. Jauna vai konkrētāka militāra apdraudējuma brīdinājuma līdz 25.12. pēcpusdienai nav.",
+      "name": "Latvijas drošības dienestu vērtējums",
+      "note": "SAB 16.12.: hibrīduzbrukumu skaits un mērogs 2027. gadā pieaugs, bet konvencionāla uzbrukuma iespēja Baltijai zema; VDD 22.12. iesaka svētkos nebraukt uz Krieviju un Baltkrieviju. 25.12. Valsts prezidents kopā ar Ziemeļvalstu un Baltijas līderiem pauda solidaritāti ar Somiju (TVNET) – tas nav jauns brīdinājums iedzīvotājiem. Jauna vai konkrētāka militāra apdraudējuma brīdinājuma līdz 25.12. vakaram nav.",
       "sources": [
         {
           "t": "LSM 16.12.",
@@ -131,39 +120,39 @@
           "t": "TVNET 25.12. (līderu paziņojums)",
           "u": "https://www.tvnet.lv/8607323/ziemelvalstu-un-baltijas-valstu-lideri-pauz-solidaritati-ar-somiju-pec-tresdien-notikusa-gaisa-telpas-parkapuma"
         }
-      ]
+      ],
+      "status": 1,
+      "weight": 3
     },
     {
-      "id": "allies",
       "group": "Oficiālie vērtējumi",
-      "name": "Sabiedroto izlūkdienestu brīdinājumi",
-      "weight": 2,
-      "status": 2,
+      "id": "allies",
       "met": "2026-12-21",
-      "note": "Neminētas Rietumu amatpersonas pieļauj Krievijas uzbrukumu NATO teritorijai dažu nedēļu laikā, bet NATO un vairāku dienestu avoti gatavošanās pazīmes neredz – vērtējumi ir pretrunīgi (Meduza 21.12.). Somijas premjers 25.12. incidentu ar raķeti nosauca par bezatbildīgu un bīstamu un teica, ka eskalācijas risks ir reāls, bet prezidents tiešu militāru apdraudējumu neredz (TVNET, Yle 25.12.) – tas nav jauns brīdinājums par uzbrukumu. Statuss saglabāts, jo kopš 21.12. vēl nav pagājušas 7 dienas.",
+      "name": "Sabiedroto izlūkdienestu brīdinājumi",
+      "note": "Neminētas Rietumu amatpersonas pieļauj Krievijas uzbrukumu NATO teritorijai dažu nedēļu laikā, bet NATO un vairāku dienestu avoti gatavošanās pazīmes neredz – vērtējumi ir pretrunīgi (Meduza 21.12.). 25.12. NATO ģenerālsekretārs Rite incidentu Somijā saistīja ar Krievijas karu Ukrainā, ES augstā pārstāve Kallasa nosodīja Maskavu (Al Jazeera) – tas nav jauns brīdinājums par uzbrukumu. Statuss saglabāts, jo kopš 21.12. vēl nav pagājušas 7 dienas.",
       "sources": [
         {
           "t": "Meduza 21.12.",
           "u": "https://meduza.io/en/feature/2026/12/21/european-officials-fear-russia-could-attack-nato-within-weeks-putin-calls-the-warnings-nonsense-while-nato-says-it-sees-no-signs-of-an-impending-attack"
         },
         {
-          "t": "TVNET 25.12. (Orpo, Stubs)",
-          "u": "https://www.tvnet.lv/8607323/ziemelvalstu-un-baltijas-valstu-lideri-pauz-solidaritati-ar-somiju-pec-tresdien-notikusa-gaisa-telpas-parkapuma"
+          "t": "Al Jazeera 25.12. (Rite, Kallasa)",
+          "u": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
         },
         {
           "t": "United24 par Dāniju 16.12.",
           "u": "https://united24media.com/world/danish-intelligence-warns-the-baltic-sea-faces-the-highest-risk-of-a-russian-clash-with-nato-25304"
         }
-      ]
+      ],
+      "status": 2,
+      "weight": 2
     },
     {
-      "id": "rhet",
       "group": "Retorika",
-      "name": "Krievijas oficiālā retorika pret NATO",
-      "weight": 1,
-      "status": 2,
+      "id": "rhet",
       "met": "2026-12-18",
-      "note": "Zaharova 18.12. pārmeta Latvijai \"naidīgas darbības\" saistībā ar iespējamu robežas slēgšanu, un TASS rakstīja par iespējamiem pretpasākumiem; pēc WSJ ziņām (20.12.) Krievija pieprasa NATO izvest spēkus no austrumu flanga. Peskovs 24.12. atteicās komentēt Somijā notriekto objektu, norādot, ka pār Krieviju lido galvenokārt Ukrainas droni (TASS); jaunu konkrētu draudu Baltijai līdz 25.12. pēcpusdienai neatradām. Statuss saglabāts, jo 7 dienas kopš 18.12. noslēgsies tikai 25.12. beigās.",
+      "name": "Krievijas oficiālā retorika pret NATO",
+      "note": "Zaharova 18.12. pārmeta Latvijai \"naidīgas darbības\" saistībā ar iespējamu robežas slēgšanu, un TASS rakstīja par iespējamiem pretpasākumiem. Krievija līdz 25.12. vakaram nav komentējusi Somijas paziņojumu par raķeti H-101 (Peskovs 24.12. gaidīja izmeklēšanu; Al Jazeera 25.12.); jaunu konkrētu draudu Baltijai neatradām. Statuss saglabāts, jo 7 dienas kopš 18.12. noslēdzas 25.12. beigās; nākamajā pārbaudē to var pazemināt.",
       "sources": [
         {
           "t": "TASS 18.12. par Latviju",
@@ -174,19 +163,19 @@
           "u": "https://tass.com/politics/2240531"
         },
         {
-          "t": "Gazete Oksijen/WSJ 20.12.",
-          "u": "https://gazeteoksijen.com/dunya/wsj-trumpin-yeni-baris-hamlesi-putini-sevindirdi-avrupayi-alarma-gecirdi-300181"
+          "t": "Al Jazeera 25.12.",
+          "u": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
         }
-      ]
+      ],
+      "status": 2,
+      "weight": 1
     },
     {
-      "id": "blog",
       "group": "Retorika",
-      "name": "Militāro blogeru eskalācijas aicinājumi",
-      "weight": 1,
-      "status": 2,
+      "id": "blog",
       "met": "2026-12-22",
-      "note": "Rybar 19.12. aicināja uz \"kontrolētu eskalāciju\" pret Eiropu (triecieni kuģiem, demonstratīvs kodolizmēģinājums), un \"Dva majora\" 22.12. attaisnoja triecienus tirdzniecības kuģiem. 25.12. pārbaudītajos kanālos galvenās tēmas ir pamiers, Krimas tilts, Zaporižjas tilti, iesaukuma dekrēts un Somijas incidents; jaunu aicinājumu uz triecieniem pret Eiropu vai Baltiju nav. Statuss saglabāts, jo kopš 22.12. vēl nav pagājušas 7 dienas.",
+      "name": "Militāro blogeru eskalācijas aicinājumi",
+      "note": "Rybar 19.12. aicināja uz \"kontrolētu eskalāciju\" pret Eiropu (triecieni kuģiem, demonstratīvs kodolizmēģinājums), un \"Dva majora\" 22.12. attaisnoja triecienus tirdzniecības kuģiem. 25.12. vakarā pārbaudītajos kanālos galvenās tēmas ir pamiera pārkāpumi, Zaporižjas tilti, Moldova un Somijas incidents; jaunu aicinājumu uz triecieniem pret Eiropu vai Baltiju nav. Statuss saglabāts, jo kopš 22.12. vēl nav pagājušas 7 dienas.",
       "sources": [
         {
           "t": "Dva majora 22.12.",
@@ -197,19 +186,19 @@
           "u": "https://t.me/rybar/85455"
         },
         {
-          "t": "Colonelcassad 25.12. (iesaukums)",
-          "u": "https://t.me/boris_rozhin/238045"
+          "t": "Rybar 25.12. (Moldova)",
+          "u": "https://t.me/rybar/85598"
         }
-      ]
+      ],
+      "status": 2,
+      "weight": 1
     },
     {
-      "id": "nuke",
       "group": "Retorika",
-      "name": "Kodolsignāli",
-      "weight": 2,
-      "status": 1,
+      "id": "nuke",
       "met": "2026-12-18",
-      "note": "Putins 17.12. teica, ka Krievija atbildēs NATO, pilnveidojot kodoltriādi; 18.12. Zaharova atgādināja par kodoldoktrīnu, bet Ģerasimovs apgalvoja, ka jaunās NATO valstis novāc šķēršļus kodolieroču izvietošanai (TASS, Latin Times). Ārkārtas kodolspēku mācību vai izmēģinājuma gatavošanas pazīmju līdz 25.12. pēcpusdienai neatradām; statuss saglabāts, jo 7 dienas kopš 18.12. noslēgsies tikai 25.12. beigās.",
+      "name": "Kodolsignāli",
+      "note": "Putins 17.12. teica, ka Krievija atbildēs NATO, pilnveidojot kodoltriādi; 18.12. Zaharova atgādināja par kodoldoktrīnu, bet Ģerasimovs apgalvoja, ka jaunās NATO valstis novāc šķēršļus kodolieroču izvietošanai (TASS, Latin Times). Ārkārtas kodolspēku mācību vai izmēģinājuma gatavošanas pazīmju līdz 25.12. vakaram neatradām; statuss saglabāts, jo 7 dienas kopš 18.12. noslēdzas 25.12. beigās.",
       "sources": [
         {
           "t": "TASS 18.12. (Zaharova)",
@@ -223,16 +212,16 @@
           "t": "Izvestija 17.12. (Putins)",
           "u": "https://iz.ru/en/node/2221418"
         }
-      ]
+      ],
+      "status": 1,
+      "weight": 2
     },
     {
-      "id": "hybrid",
       "group": "Hibrīddraudi",
-      "name": "Hibrīdincidenti Latvijā",
-      "weight": 2,
-      "status": 2,
+      "id": "hybrid",
       "met": "2026-12-25",
-      "note": "Pēdējās 30 dienās: 27.11. Latvijas gaisa telpā ielidoja nezināms drons (NBS), un VDD 21.12. paziņoja, ka 19.07. dedzināšanu Rīgā veica GRU uzdevumā; lietā novembrī aizturēti trīs cilvēki. Vācijā 20.12. aizturēti divi Latvijas pilsoņi par plānotu dedzināšanu dronu detaļu ražotājam; Zviedrijā 22.12. apcietināts ārzemnieks par iespējamu sabotāžas gatavošanu (Sweden Herald). Kanālā \"Антифашисты Прибалтики\" līdz 25.12. pēcpusdienai tikai iebiedējoša propaganda par Baltijas \"nākotni\" un ņirgāšanās par drošības dienestiem, draudoša satura nav.",
+      "name": "Hibrīdincidenti Latvijā",
+      "note": "Pēdējās 30 dienās: 27.11. Latvijas gaisa telpā ielidoja nezināms drons (NBS), un VDD 21.12. paziņoja, ka 19.07. dedzināšanu Rīgā veica GRU uzdevumā; lietā novembrī aizturēti trīs cilvēki. Vācijā 20.12. aizturēti divi Latvijas pilsoņi par plānotu dedzināšanu dronu detaļu ražotājam. Kanālā \"Антифашисты Прибалтики\" līdz 25.12. vakaram tikai propaganda un ņirgāšanās par Baltijas valstīm un Somijas incidentu, draudoša satura nav.",
       "sources": [
         {
           "t": "LSM 21.12. (VDD)",
@@ -245,21 +234,17 @@
         {
           "t": "LSM 22.12. (Vācija)",
           "u": "https://www.lsm.lv/raksts/zinas/arzemes/22.12.2026-vacija-aiztur-divus-latvijas-pilsonus-par-iespejamo-terorakta-planosanu.a677322/"
-        },
-        {
-          "t": "Sweden Herald (SÄPO aizturēšana)",
-          "u": "https://swedenherald.com/article/sapo-one-person-detained-on-suspicion-of-preparing-sabotage-in-central-sweden"
         }
-      ]
+      ],
+      "status": 2,
+      "weight": 2
     },
     {
-      "id": "sea",
       "group": "Hibrīddraudi",
-      "name": "Jūras drošība un Kaļiņingrada",
-      "weight": 2,
-      "status": 2,
+      "id": "sea",
       "met": "2026-12-18",
-      "note": "Pēc Putina 10.12. solījuma stiprināt Kaļiņingradu decembrī ievērojami pieauguši militārās transporta aviācijas lidojumi uz anklāvu (TWZ 18.12.); masveida karavīru pārvietošana nav novērota (Lietuvas armija 15.12.). 23.12. Polijas iznīcinātāji virs Baltijas jūras pārtvēra Krievijas izlūklidmašīnu Su-24MR ar izslēgtu transponderu (Defence Blog). Jaunu kabeļu bojājumu vai incidentu līdz 25.12. pēcpusdienai nav; statuss saglabāts, jo 7 dienas kopš 18.12. noslēgsies tikai 25.12. beigās.",
+      "name": "Jūras drošība un Kaļiņingrada",
+      "note": "Pēc Putina 10.12. solījuma stiprināt Kaļiņingradu decembrī ievērojami pieauguši militārās transporta aviācijas lidojumi uz anklāvu (TWZ 18.12.); masveida karavīru pārvietošana nav novērota (Lietuvas armija 15.12.). 23.12. Polijas iznīcinātāji virs Baltijas jūras pārtvēra Krievijas izlūklidmašīnu Su-24MR (Defence Blog). Jaunu kabeļu bojājumu vai incidentu līdz 25.12. vakaram nav; statuss saglabāts, jo 7 dienas kopš 18.12. noslēdzas 25.12. beigās.",
       "sources": [
         {
           "t": "TWZ 18.12.",
@@ -273,16 +258,16 @@
           "t": "LRT 15.12.",
           "u": "https://www.lrt.lt/en/news-in-english/19/3145217/lithuanian-military-says-russian-troop-buildup-in-kaliningrad-unlikely-soon"
         }
-      ]
+      ],
+      "status": 2,
+      "weight": 2
     },
     {
-      "id": "cyber",
       "group": "Hibrīddraudi",
-      "name": "Kiberdraudi",
-      "weight": 1,
-      "status": 2,
+      "id": "cyber",
       "met": "2026-12-25",
-      "note": "SAB vērtē kiberapdraudējumu Latvijā kā augstu; 18.12. kiberuzbrukums \"Orlen\" traucēja degvielas piegādi Lietuvā, un 22.12. Lietuvas AM apstiprināja, ka Microsoft ievainojamības incidentos skarti ministrijas un armijas serveri (LRT). 23.12. ziņots par kiberuzbrukumu \"Rimi\" īpašniecei \"Salling Group\", un Polija aicina gatavoties kiberuzbrukumiem svētkos (LSM). Jaunu būtisku incidentu Latvijas iestādēs līdz 25.12. pēcpusdienai neatradām.",
+      "name": "Kiberdraudi",
+      "note": "SAB vērtē kiberapdraudējumu Latvijā kā augstu; 18.12. kiberuzbrukums \"Orlen\" traucēja degvielas piegādi Lietuvā, un 22.12. Lietuvas AM apstiprināja, ka Microsoft ievainojamības incidentos skarti ministrijas un armijas serveri (LRT). 23.12. ziņots par kiberuzbrukumu \"Rimi\" īpašniecei \"Salling Group\", un Polija aicina gatavoties kiberuzbrukumiem svētkos (LSM). Jaunu būtisku incidentu Latvijas iestādēs līdz 25.12. vakaram neatradām.",
       "sources": [
         {
           "t": "LSM 23.12. (Salling, Polija)",
@@ -296,16 +281,16 @@
           "t": "LRT 18.12. par Orlen",
           "u": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack"
         }
-      ]
+      ],
+      "status": 2,
+      "weight": 1
     },
     {
-      "id": "dipl",
       "group": "Diplomātiskie",
-      "name": "Vēstniecību evakuācija un brīdinājumi pilsoņiem",
-      "weight": 3,
-      "status": 0,
+      "id": "dipl",
       "met": "2026-12-25",
-      "note": "Ziņu par ārvalstu ceļošanas ieteikumu pastiprināšanu Baltijas valstīm, vēstniecību personāla samazināšanu vai aicinājumiem pilsoņiem izbraukt līdz 25.12. pēcpusdienai neatradām. Igaunija kopš 01.12. slēgusi robežpunktus ar Krieviju; Latvija kopš 08.12. skenē visus iebraucošos transportlīdzekļus.",
+      "name": "Vēstniecību evakuācija un brīdinājumi pilsoņiem",
+      "note": "Ziņu par ārvalstu ceļošanas ieteikumu pastiprināšanu Baltijas valstīm, vēstniecību personāla samazināšanu vai aicinājumiem pilsoņiem izbraukt līdz 25.12. vakaram neatradām. Igaunija kopš 01.12. slēgusi robežpunktus ar Krieviju; Latvija kopš 08.12. skenē visus iebraucošos transportlīdzekļus.",
       "sources": [
         {
           "t": "ASV ceļošanas ieteikumi: Latvija",
@@ -319,15 +304,15 @@
           "t": "Al Jazeera 01.12.",
           "u": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia"
         }
-      ]
+      ],
+      "status": 0,
+      "weight": 3
     },
     {
-      "id": "alert",
       "group": "Civilā aizsardzība",
-      "name": "Valsts agrīnās brīdināšanas sistēma",
-      "weight": 3,
-      "status": 0,
+      "id": "alert",
       "met": "2026-12-25",
+      "name": "Valsts agrīnās brīdināšanas sistēma",
       "note": "Pēdējās 7 dienās vietēju vai valsts mēroga brīdinājumu Latvijā neatradām; pēdējais atrastais vietējais gaisa telpas brīdinājums bija 27.11. (drons Ludzas novadā), plānotā sirēnu un šūnu apraides pārbaude – 25.11.",
       "sources": [
         {
@@ -342,14 +327,21 @@
           "t": "LV portāls 25.11.",
           "u": "https://lvportals.lv/dienaskartiba/397500-sodien-veikta-valsts-agrinas-bridinasanas-sistemas-parbaude-2026"
         }
-      ]
+      ],
+      "status": 0,
+      "weight": 3
     }
   ],
+  "level": 2,
+  "next": "2026-12-26T01:20:00Z",
+  "summary": "Somija 25.12. izsauca Krievijas vēstnieku un pieprasīja paskaidrojumu par 23.12. notriekto objektu, ko prezidents Stubs nosauca par visticamāk Krievijas spārnoto raķeti H-101; apzinātas darbības pazīmju nav, un Krievija līdz vakaram to nav komentējusi. NATO ģenerālsekretārs Rite un ES augstā pārstāve Kallasa pauda atbalstu Somijai, jauni NATO pasākumi nav paziņoti. Ziemassvētku pamiers Ukrainā beidzas 25.12. vēlu vakarā, frontē sadursmes turpinās. Krievijas spēku koncentrācija pie Baltijas robežām nav novērota, Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu, valsts mēroga trauksmju vai ārvalstu brīdinājumu pilsoņiem nav.",
+  "trend": "flat",
+  "updated": "2026-12-25T19:24:00Z",
   "watch": [
-    "Somijas raķetes incidenta izmeklēšana un iespējamā NATO reakcija, arī pretgaisa aizsardzības stiprināšana Baltijā.",
-    "Vai Ziemassvētku pamiers Ukrainā beigsies 25.12. vakarā un vai sekos masveida triecieni.",
+    "Krievijas reakcija uz Somijas paziņojumu par raķeti H-101 un vēstnieka izsaukšanu; iespējamie NATO pretgaisa aizsardzības pasākumi Baltijā.",
+    "Vai pēc Ziemassvētku pamiera beigām 25.12. vakarā sekos masveida triecieni Ukrainai.",
     "Kaļiņingrada: vai pēc transporta lidojumiem seko karavīru un tehnikas pārvietošana; Krievijas izlūklidojumi virs Baltijas jūras.",
-    "Izmeklēšanas par GRU sabotāžu Eiropā un VDD paziņojumi par Latvijas pilsoņu lomu.",
+    "Izmeklēšanas par GRU sabotāžu Eiropā un VDD paziņojumi.",
     "Kiberuzbrukumi svētku laikā, arī pret Baltijas tirdzniecības un enerģētikas uzņēmumiem.",
     "Jauni SAB vai NBS paziņojumi un dronu brīdinājumi pierobežā."
   ]
