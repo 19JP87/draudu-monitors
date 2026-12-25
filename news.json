@@ -1,5 +1,5 @@
 {
- "updated": 1798184744475,
+ "updated": 1798185671068,
  "items": [
   {
    "t": "Christmas gifts in Lithuania a century ago: from work tools to tree stumps",
@@ -177,16 +177,6 @@
    "u": "https://rus.tvnet.lv/8606178/chto-dlya-latvii-strategiya",
    "src": "TVNET RUS",
    "at": 1798063200000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Polijā gatavojas iespējamiem kiberuzbrukumiem. Vai Latvijā jāgatavojas līdzīgam scenārijam?",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdG1YdnREWjQ5NDNQUmRLSFh0VTZmS2o3RFVOWHZaODNKNGR4ZG93X3BxRkpCNVQ2UldWY1QzLVI2S2JBdjN4S3VPQ0xpdEMzVUY4bEFsdHR6czViU2dreE03cFJHeW1NMEMtV1NCUmh3N2tyT01FZjVtSmUyTXU1RVNVVmREbnFYSWM3bVJENmQxb1hfZEg4Q0RkM2tYSi1hRFo4XzRjdXJ0eWN0WDFVX3Y2QmRFbXdFSnhn?oc=5",
-   "src": "TV3",
-   "at": 1798050605000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -407,6 +397,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3145217/lithuanian-military-says-russian-troop-buildup-in-kaliningrad-unlikely-soon",
    "src": "LRT English",
    "at": 1797332820000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "EU Commissioner Kubilius: No evidence Putin plans to attack neighbours",
+   "d": "Russia has the military capability to launch aggression against neighbouring countries, but there is no evidence that President Vladimir Putin has made a political decision to do so, European Commissioner for Defence and Space Andrius Ku…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3145083/eu-commissioner-kubilius-no-evidence-putin-plans-to-attack-neighbours",
+   "src": "LRT English",
+   "at": 1797319860000,
    "urgent": false,
    "conf": 1,
    "by": []
