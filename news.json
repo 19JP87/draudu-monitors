@@ -1,5 +1,5 @@
 {
- "updated": 1798266659672,
+ "updated": 1798268471792,
  "items": [
   {
    "t": "Residents oppose planned drone training centre in southern Lithuania",
@@ -193,16 +193,6 @@
    "u": "https://meduza.io/en/news/2026/12/24/russia-struck-critical-infrastructure-in-ukraine-s-kramatorsk-on-first-day-of-christmas-truce-cutting-power-to-entire-city-local-leader-says",
    "src": "Meduza",
    "at": 1798139354000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Cik maksā dzīvība? Brīvprātīgajiem šoferiem trūkst naudas ievainoto evakuēšanai Ukrainā",
-   "d": "Lai gan daudzi apgalvo, ka dzīvības cena ir nenosakāma, \"Ganta fonds\" zina konkrētu cenu, cik maksā izglābtas dzīvības. Tie ir četri tūkstoši eiro mēnesī. Tik izmaksā viena evakuācijas auto degviela, lai no stabilizācijas punktiem uz sli…",
-   "u": "https://www.lsm.lv/raksts/zinas/latvija/24.12.2026-cik-maksa-dziviba-brivpratigajiem-soferiem-trukst-naudas-ievainoto-evakuesanai-ukraina.a677558/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM",
-   "at": 1798135620000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -433,6 +423,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3144204/lithuania-rejects-kyiv-s-claim-of-planned-russian-troop-buildup-in-kaliningrad",
    "src": "LRT English",
    "at": 1797243840000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuanian PM questions rush to buy Palantir military AI system",
+   "d": "Lithuanian Prime Minister Mindaugas Sinkevičius has questioned the need to rush into acquiring an artificial intelligence system developed by US company Palantir for the military, arguing that increased competition could eventually bring…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3144144/lithuanian-pm-questions-rush-to-buy-palantir-military-ai-system",
+   "src": "LRT English",
+   "at": 1797238320000,
    "urgent": false,
    "conf": 1,
    "by": []
