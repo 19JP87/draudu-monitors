@@ -1,6 +1,16 @@
 {
- "updated": 1798298144661,
+ "updated": 1798299062522,
  "items": [
+  {
+   "t": "🇵🇱 Очередная провокация над Балтикой: Польша перехватила российский самолёт-разведчик Сегодня утром два истребителя с авиабазы в Мальборке поднялись в воздух…",
+   "d": "",
+   "u": "https://t.me/nexta_live/128754",
+   "src": "Telegram: NEXTA Live (nepārbaudīts)",
+   "at": 1798298341000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Pēc okupantu uzbrukumiem bez apkures Kijivā palikuši 3000 daudzdzīvokļu namu",
    "d": "Krievijas raķešu triecieni atstājuši bez apkures vairāk nekā 3000 daudzdzīvokļu namu Ukrainas galvaspilsētā Kijivā, sestdien paziņoja prezidents Volodimirs Zelenskis.",
@@ -23,6 +33,18 @@
    "conf": 2,
    "by": [
     "TVNET"
+   ]
+  },
+  {
+   "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+   "src": "Reuters",
+   "at": 1798291887000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "ERR"
    ]
   },
   {
@@ -96,10 +118,11 @@
    "src": "ERR News",
    "at": 1798273260000,
    "urgent": false,
-   "conf": 3,
+   "conf": 4,
    "by": [
     "LSM",
-    "TVNET"
+    "TVNET",
+    "Reuters"
    ]
   },
   {
@@ -149,12 +172,11 @@
    "src": "TVNET",
    "at": 1798233658000,
    "urgent": false,
-   "conf": 5,
+   "conf": 4,
    "by": [
     "LSM",
     "Delfi",
-    "ERR",
-    "Reuters"
+    "ERR"
    ]
   },
   {
@@ -164,12 +186,11 @@
    "src": "LSM",
    "at": 1798233480000,
    "urgent": false,
-   "conf": 5,
+   "conf": 4,
    "by": [
     "Delfi",
     "TVNET",
-    "ERR",
-    "Reuters"
+    "ERR"
    ]
   },
   {
@@ -189,12 +210,11 @@
    "src": "Delfi",
    "at": 1798222785000,
    "urgent": false,
-   "conf": 5,
+   "conf": 4,
    "by": [
     "TVNET",
     "Meduza",
-    "Yle",
-    "Reuters"
+    "Yle"
    ]
   },
   {
@@ -204,13 +224,12 @@
    "src": "Delfi",
    "at": 1798219077000,
    "urgent": false,
-   "conf": 6,
+   "conf": 5,
    "by": [
     "LSM",
     "TVNET",
     "Meduza",
-    "Yle",
-    "Reuters"
+    "Yle"
    ]
   },
   {
@@ -240,12 +259,11 @@
    "src": "Meduza",
    "at": 1798202288000,
    "urgent": false,
-   "conf": 5,
+   "conf": 4,
    "by": [
     "Delfi",
     "TVNET",
-    "Yle",
-    "Reuters"
+    "Yle"
    ]
   },
   {
@@ -255,12 +273,11 @@
    "src": "Yle News",
    "at": 1798198412000,
    "urgent": false,
-   "conf": 5,
+   "conf": 4,
    "by": [
     "Delfi",
     "TVNET",
-    "Meduza",
-    "Reuters"
+    "Meduza"
    ]
   },
   {
@@ -270,27 +287,10 @@
    "src": "TVNET",
    "at": 1798198238000,
    "urgent": true,
-   "conf": 6,
+   "conf": 5,
    "by": [
     "LSM",
     "Delfi",
-    "Meduza",
-    "Yle",
-    "Reuters"
-   ]
-  },
-  {
-   "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-   "src": "Reuters",
-   "at": 1798196280000,
-   "urgent": false,
-   "conf": 6,
-   "by": [
-    "LSM",
-    "Delfi",
-    "TVNET",
     "Meduza",
     "Yle"
    ]
@@ -441,16 +441,6 @@
    "u": "https://eng.lsm.lv/article/society/crime/21.12.2026-suspected-ukrainian-aid-warehouse-arsonists-detained-in-latvia-poland.a677049/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM English",
    "at": 1797841560000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Seven of Orlen’s 30 petrol stations in Lithuania resume operations after cyberattack",
-   "d": "Seven of Orlen’s 30 petrol stations in Lithuania resumed operations on Friday morning after a cyberattack on the Polish energy group disrupted fuel distribution, with supplies restarting late on Thursday.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
-   "src": "LRT English",
-   "at": 1797581820000,
    "urgent": false,
    "conf": 1,
    "by": []
