@@ -1,5 +1,5 @@
 {
- "updated": 1798319741718,
+ "updated": 1798320658313,
  "items": [
   {
    "t": "Poland says Russian drone crashed on its territory",
@@ -78,18 +78,6 @@
    ]
   },
   {
-   "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-   "src": "Reuters",
-   "at": 1798291887000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "ERR"
-   ]
-  },
-  {
    "t": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
    "d": "",
    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
@@ -160,11 +148,10 @@
    "src": "ERR News",
    "at": 1798273260000,
    "urgent": false,
-   "conf": 4,
+   "conf": 3,
    "by": [
     "LSM",
-    "TVNET",
-    "Reuters"
+    "TVNET"
    ]
   },
   {
@@ -216,11 +203,12 @@
    "src": "TVNET",
    "at": 1798233658000,
    "urgent": false,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "LSM",
     "Delfi",
-    "ERR"
+    "ERR",
+    "Reuters"
    ]
   },
   {
@@ -230,11 +218,12 @@
    "src": "LSM",
    "at": 1798233480000,
    "urgent": false,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "Delfi",
     "TVNET",
-    "ERR"
+    "ERR",
+    "Reuters"
    ]
   },
   {
@@ -254,11 +243,12 @@
    "src": "Delfi",
    "at": 1798222785000,
    "urgent": false,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "TVNET",
     "Meduza",
-    "Yle"
+    "Yle",
+    "Reuters"
    ]
   },
   {
@@ -268,12 +258,13 @@
    "src": "Delfi",
    "at": 1798219077000,
    "urgent": false,
-   "conf": 5,
+   "conf": 6,
    "by": [
     "LSM",
     "TVNET",
     "Meduza",
-    "Yle"
+    "Yle",
+    "Reuters"
    ]
   },
   {
@@ -303,11 +294,12 @@
    "src": "Meduza",
    "at": 1798202288000,
    "urgent": false,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "Delfi",
     "TVNET",
-    "Yle"
+    "Yle",
+    "Reuters"
    ]
   },
   {
@@ -317,11 +309,12 @@
    "src": "Yle News",
    "at": 1798198412000,
    "urgent": false,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "Delfi",
     "TVNET",
-    "Meduza"
+    "Meduza",
+    "Reuters"
    ]
   },
   {
@@ -331,10 +324,27 @@
    "src": "TVNET",
    "at": 1798198238000,
    "urgent": true,
-   "conf": 5,
+   "conf": 6,
    "by": [
     "LSM",
     "Delfi",
+    "Meduza",
+    "Yle",
+    "Reuters"
+   ]
+  },
+  {
+   "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+   "src": "Reuters",
+   "at": 1798196280000,
+   "urgent": false,
+   "conf": 6,
+   "by": [
+    "LSM",
+    "Delfi",
+    "TVNET",
     "Meduza",
     "Yle"
    ]
