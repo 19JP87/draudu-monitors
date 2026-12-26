@@ -1,20 +1,19 @@
 {
- "updated": 1798251343090,
+ "updated": 1798252274005,
  "items": [
   {
    "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
    "d": "",
    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
    "src": "Reuters",
-   "at": 1798234821000,
+   "at": 1798243831000,
    "urgent": false,
-   "conf": 6,
+   "conf": 5,
    "by": [
     "LSM",
     "Delfi",
     "TVNET",
-    "Meduza",
-    "Yle"
+    "Meduza"
    ]
   },
   {
@@ -128,12 +127,11 @@
    "src": "Yle News",
    "at": 1798198412000,
    "urgent": false,
-   "conf": 5,
+   "conf": 4,
    "by": [
     "Delfi",
     "TVNET",
-    "Meduza",
-    "Reuters"
+    "Meduza"
    ]
   },
   {
@@ -143,13 +141,12 @@
    "src": "TVNET",
    "at": 1798198238000,
    "urgent": true,
-   "conf": 6,
+   "conf": 5,
    "by": [
     "LSM",
     "Delfi",
     "Meduza",
-    "Yle",
-    "Reuters"
+    "Yle"
    ]
   },
   {
@@ -203,31 +200,11 @@
    "by": []
   },
   {
-   "t": "Zelenskis: Frontē situācija visumā mierīga, taču tiek reģistrēti pārkāpumi no Krievijas puses",
-   "d": "Ukrainas prezidents Volodimirs Zelenskis ceturtdien paziņojis, ka kopš uguns pārtraukšanas sākuma nav reģistrēti raķešu uzbrukumi, aviācijas bumbu izmantošana un masveida dronu uzbrukumi, tomēr pēdējās stundās bijuši režīma pārkāpumi.",
-   "u": "https://www.tvnet.lv/8607145/zelenskis-fronte-situacija-visuma-mieriga-tacu-tiek-registreti-parkapumi-no-krievijas-puses",
-   "src": "TVNET",
-   "at": 1798121895000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Ziemassvētku vecītim ļauts ielidot Latvijas gaisa telpā",
    "d": "Ziemassvētku priekšvakara, 24. decembra, pusdienlaikā ap pulksten 13 Civilās aviācijas aģentūra (CAA) savos sociālo mediju kontos pavēstījusi, ka arī Latvijā varam gaidīt Ziemassvētku vecīti – viesim ir saskaņots īpašs lidojuma plāns.",
    "u": "https://www.delfi.lv/life/56017202/tiklos/120147742/ziemassvetku-vecitim-lauts-ielidot-latvijas-gaisa-telpa",
    "src": "Delfi",
    "at": 1798113168000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Krievija pēdējās stundās pirms pamiera uz Ukrainu raidījusi 50 dronus",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORUdOU0Z2QzUxcGNhMFBmZVMwSm9WSnpNcno3MldsNnFvOUMweWFESXd5UW1ienNNRERKWlJSUkZTNW81dDkyOExNWUVDS3hWWjFiX3llU1ZJVU5uc2d6S3dmUGlvRTZpRFc2M2xHem1QRlBUQ1FvOG9hSmMwd2Zicmt6VHBELWFTSmJNdkFVYnRHWW1tbmc3dVJNd2ZxRF8zbjNZ?oc=5",
-   "src": "TV3",
-   "at": 1798097674000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -438,6 +415,26 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3145083/eu-commissioner-kubilius-no-evidence-putin-plans-to-attack-neighbours",
    "src": "LRT English",
    "at": 1797319860000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuania rejects Kyiv’s claim of planned Russian troop buildup in Kaliningrad",
+   "d": "Lithuania has no intelligence indicating that Russia plans to deploy more than 40,000 additional troops to its Kaliningrad exclave in the near future, President Gitanas Nausėda’s chief national security adviser Deividas Matulionis said M…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3144204/lithuania-rejects-kyiv-s-claim-of-planned-russian-troop-buildup-in-kaliningrad",
+   "src": "LRT English",
+   "at": 1797243840000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuanian PM questions rush to buy Palantir military AI system",
+   "d": "Lithuanian Prime Minister Mindaugas Sinkevičius has questioned the need to rush into acquiring an artificial intelligence system developed by US company Palantir for the military, arguing that increased competition could eventually bring…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3144144/lithuanian-pm-questions-rush-to-buy-palantir-military-ai-system",
+   "src": "LRT English",
+   "at": 1797238320000,
    "urgent": false,
    "conf": 1,
    "by": []
