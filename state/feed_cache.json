@@ -69,19 +69,6 @@
      "finland/missile"
     ],
     "guid": "Delfi:https://www.delfi.lv/193/politics/120147795/krievijas-agresijai-ir-jabeidzas-baltijas-un-ziemelvalstu-lideri-reage-uz-incidentu-somija"
-   },
-   {
-    "t": "Ziemassvētku vecītim ļauts ielidot Latvijas gaisa telpā",
-    "d": "Ziemassvētku priekšvakara, 24. decembra, pusdienlaikā ap pulksten 13 Civilās aviācijas aģentūra (CAA) savos sociālo mediju kontos pavēstījusi, ka arī Latvijā varam gaidīt Ziemassvētku vecīti – viesim ir saskaņots īpašs lidojuma plāns.",
-    "u": "https://www.delfi.lv/life/56017202/tiklos/120147742/ziemassvetku-vecitim-lauts-ielidot-latvijas-gaisa-telpa",
-    "src": "Delfi",
-    "pub": "Delfi",
-    "at": 1798113168000,
-    "urgent": false,
-    "sig": [
-     "latvia/airspace"
-    ],
-    "guid": "Delfi:https://www.delfi.lv/life/56017202/tiklos/120147742/ziemassvetku-vecitim-lauts-ielidot-latvijas-gaisa-telpa"
    }
   ]
  },
@@ -344,10 +331,12 @@
     ],
     "guid": "Reuters:CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ"
    }
-  ]
+  ],
+  "fail_since": 1798243273593
  },
  "TV3": {
-  "items": []
+  "items": [],
+  "fail_since": 1798243273593
  },
  "Telegram: Ateo Breaking": {
   "items": []
