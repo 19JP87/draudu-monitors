@@ -320,7 +320,8 @@
   ]
  },
  "TV3": {
-  "items": []
+  "items": [],
+  "fail_since": 1798272083457
  },
  "Telegram: Ateo Breaking": {
   "items": []
