@@ -1,6 +1,26 @@
 {
- "updated": 1798281059954,
+ "updated": 1798283752861,
  "items": [
+  {
+   "t": "Krievijas provokācija vai nejaušība? Militārie eksperti komentē incidentu Somijas teritorijā",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZWFMWnc0V2IyXy1BdjM2SU0yR2dMaXBXTW1yM1E0UXJvNTRmWHBINDNzYWNHdko2VnZhNG5fSW9PelNBeUg0MHUxM3V4cno5ZUw3bGx3Y3RpREYwM2dPQjNtbVlsN0s4MzRIWk5TQW5McF9QVl9icmd4VUhiLTVLbDRYQ2MwcE1kM1gtcWN4RWxpNjd6V0pqeTEydHlHcFJTelpGVE1WVC1raWo2dVJWdVo3b21YbUZObHdSdFRR?oc=5",
+   "src": "TV3",
+   "at": 1798283271000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Krievija uzbrukusi Ukrainai ar ballistiskajām raķetēm un desmitiem dronu",
+   "d": "Krievijas karaspēks naktī uz sestdienu veicis triecienu Ukrainai ar ballistiskajām raķetēm un 73 droniem, pavēstīja Ukrainas Gaisa spēki.",
+   "u": "https://www.tvnet.lv/8607586/krievija-uzbrukusi-ukrainai-ar-ballistiskajam-raketem-un-desmitiem-dronu",
+   "src": "TVNET",
+   "at": 1798283259000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Andis Kudors: Ķīnas izlūkošana. \"Medus slazds\" un tehnoloģijas",
    "d": "Kad ASV eksperti Kristofers Volkers (Christopher Walker) un Džesika Ludviga (Jessica Ludwig) 2017. gadā nāca klajā ar priekšlikumu saukt autoritāro un totalitāro valstu maigo varu par aso varu, ASV politologi to attiecināja gan uz Krievi…",
@@ -38,11 +58,10 @@
    "src": "ERR News",
    "at": 1798273260000,
    "urgent": false,
-   "conf": 4,
+   "conf": 3,
    "by": [
     "LSM",
-    "TVNET",
-    "Reuters"
+    "TVNET"
    ]
   },
   {
@@ -84,21 +103,6 @@
    "urgent": false,
    "conf": 1,
    "by": []
-  },
-  {
-   "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-   "src": "Reuters",
-   "at": 1798261139000,
-   "urgent": false,
-   "conf": 5,
-   "by": [
-    "LSM",
-    "Delfi",
-    "TVNET",
-    "ERR"
-   ]
   },
   {
    "t": "Somija tur aizdomās Krievijas militāro lidmašīnu par gaisa telpas pārkāpumu",
@@ -198,11 +202,12 @@
    "src": "Meduza",
    "at": 1798202288000,
    "urgent": false,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "Delfi",
     "TVNET",
-    "Yle"
+    "Yle",
+    "Reuters"
    ]
   },
   {
@@ -212,11 +217,12 @@
    "src": "Yle News",
    "at": 1798198412000,
    "urgent": false,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "Delfi",
     "TVNET",
-    "Meduza"
+    "Meduza",
+    "Reuters"
    ]
   },
   {
@@ -226,10 +232,27 @@
    "src": "TVNET",
    "at": 1798198238000,
    "urgent": true,
-   "conf": 5,
+   "conf": 6,
    "by": [
     "LSM",
     "Delfi",
+    "Meduza",
+    "Yle",
+    "Reuters"
+   ]
+  },
+  {
+   "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+   "src": "Reuters",
+   "at": 1798196280000,
+   "urgent": false,
+   "conf": 6,
+   "by": [
+    "LSM",
+    "Delfi",
+    "TVNET",
     "Meduza",
     "Yle"
    ]
@@ -420,26 +443,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3147264/lithuania-s-pm-says-russia-may-move-some-forces-from-africa-to-kaliningrad",
    "src": "LRT English",
    "at": 1797508440000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuania’s security chief warns of growing recruitment for sabotage through Telegram",
-   "d": "People in Lithuania are increasingly being recruited through social networks, particularly the Telegram messaging platform, to carry out activities on behalf of hostile intelligence services, State Security Department Director Remigijus …",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3146367/lithuania-s-security-chief-warns-of-growing-recruitment-for-sabotage-through-telegram",
-   "src": "LRT English",
-   "at": 1797434640000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuanian FM says Russia planned false-flag provocations from Kaliningrad to blame Kyiv",
-   "d": "Russian intelligence services have attempted to organise false-flag operations from the Kaliningrad region and blame Ukraine, Lithuanian Foreign Minister Kęstutis Budrys said Wednesday.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3146362/lithuanian-fm-says-russia-planned-false-flag-provocations-from-kaliningrad-to-blame-kyiv",
-   "src": "LRT English",
-   "at": 1797431760000,
    "urgent": false,
    "conf": 1,
    "by": []

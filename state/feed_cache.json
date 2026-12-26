@@ -97,6 +97,17 @@
  "TVNET": {
   "items": [
    {
+    "t": "Krievija uzbrukusi Ukrainai ar ballistiskajām raķetēm un desmitiem dronu",
+    "d": "Krievijas karaspēks naktī uz sestdienu veicis triecienu Ukrainai ar ballistiskajām raķetēm un 73 droniem, pavēstīja Ukrainas Gaisa spēki.",
+    "u": "https://www.tvnet.lv/8607586/krievija-uzbrukusi-ukrainai-ar-ballistiskajam-raketem-un-desmitiem-dronu",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798283259000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8607586"
+   },
+   {
     "t": "Ukrainas armija piektdien nogalinājusi vai ievainojusi 1015 Krievijas iebrucējus",
     "d": "Krievijas karaspēka dzīvā spēka zaudējumi Ukrainā līdz sestdienas rītam sasnieguši 1 705 641 karavīru, ziņo Ukrainas armijas ģenerālštābs.",
     "u": "https://www.tvnet.lv/8607559/ukrainas-armija-piektdien-nogalinajusi-vai-ievainojusi-1015-krievijas-iebrucejus",
@@ -357,7 +368,7 @@
     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
     "src": "Reuters",
     "pub": "Reuters",
-    "at": 1798261139000,
+    "at": 1798196280000,
     "urgent": false,
     "sig": [
      "finland/airspace",
@@ -368,8 +379,19 @@
   ]
  },
  "TV3": {
-  "items": [],
-  "fail_since": 1798282869991
+  "items": [
+   {
+    "t": "Krievijas provokācija vai nejaušība? Militārie eksperti komentē incidentu Somijas teritorijā",
+    "d": "",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZWFMWnc0V2IyXy1BdjM2SU0yR2dMaXBXTW1yM1E0UXJvNTRmWHBINDNzYWNHdko2VnZhNG5fSW9PelNBeUg0MHUxM3V4cno5ZUw3bGx3Y3RpREYwM2dPQjNtbVlsN0s4MzRIWk5TQW5McF9QVl9icmd4VUhiLTVLbDRYQ2MwcE1kM1gtcWN4RWxpNjd6V0pqeTEydHlHcFJTelpGVE1WVC1raWo2dVJWdVo3b21YbUZObHdSdFRR?oc=5",
+    "src": "TV3",
+    "pub": "TV3",
+    "at": 1798283271000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TV3:CBMivgFBVV95cUxQZWFMWnc0V2IyXy1BdjM2SU0yR2dMaXBXTW1yM1E0UXJvNTRmWHBINDNzYWNHdko2VnZhNG5fSW9PelNBeUg0MHUxM3V4cno5ZUw3bGx3Y3RpREYwM2dPQjNtbVlsN0s4MzRIWk5TQW5McF9QVl9icmd4VUhiLTVLbDRYQ2MwcE1kM1gtcWN4RWxpNjd6V0pqeTEydHlHcFJTelpGVE1WVC1raWo2dVJWdVo3b21YbUZObHdSdFRR"
+   }
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": []
