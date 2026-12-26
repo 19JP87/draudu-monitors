@@ -1,6 +1,26 @@
 {
- "updated": 1798275672222,
+ "updated": 1798278342430,
  "items": [
+  {
+   "t": "Russia attacks Kyiv immediately after first Christmas ceasefire ends",
+   "d": "The first of three holiday ceasefires between Russia and Ukraine ended overnight on December 26. The two sides had agreed to three separate truces — for New Year’s and for Christmas under both the Gregorian and Julian calendars — coverin…",
+   "u": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends",
+   "src": "Meduza",
+   "at": 1798277870000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Ukrainas armija piektdien nogalinājusi vai ievainojusi 1015 Krievijas iebrucējus",
+   "d": "Krievijas karaspēka dzīvā spēka zaudējumi Ukrainā līdz sestdienas rītam sasnieguši 1 705 641 karavīru, ziņo Ukrainas armijas ģenerālštābs.",
+   "u": "https://www.tvnet.lv/8607559/ukrainas-armija-piektdien-nogalinajusi-vai-ievainojusi-1015-krievijas-iebrucejus",
+   "src": "TVNET",
+   "at": 1798277801000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Estonian leaders support Finland after suspected Russian missile shot down",
    "d": "Estonian leaders have voiced solidarity with Finland after its air force shot down a suspected Russian cruise missile that entered Finnish airspace on December 23.",
@@ -315,16 +335,6 @@
    "by": []
   },
   {
-   "t": "Drone attack linked to Russian military intelligence may have caused explosions at Serbian defense plant, NYT reports",
-   "d": "Western intelligence services believe a drone attack caused the explosion at the Serbian defense plant “Prva Iskra,” Western officials familiar with the investigation told The New York Times.",
-   "u": "https://meduza.io/en/news/2026/12/23/drone-attack-linked-to-russian-military-intelligence-may-have-caused-explosions-at-serbian-defense-plant-nyt-reports",
-   "src": "Meduza",
-   "at": 1798015687000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Microsoft vulnerability affected Lithuanian Defence Ministry and military servers",
    "d": "Lithuania’s Defence Ministry and military servers, including those handling employees’ email accounts, were affected by cyber incidents linked to a global Microsoft vulnerability last week, Defence Minister Robertas Kaunas confirmed Tues…",
    "u": "https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers",
@@ -430,16 +440,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3146362/lithuanian-fm-says-russia-planned-false-flag-provocations-from-kaliningrad-to-blame-kyiv",
    "src": "LRT English",
    "at": 1797431760000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuanian military says Russian troop buildup in Kaliningrad unlikely soon",
-   "d": "There are no 40,000 Russian troops stationed in the Kaliningrad region, and such a deployment is unlikely in the near future because of Russia’s war against Ukraine, the Lithuanian military said Monday.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3145217/lithuanian-military-says-russian-troop-buildup-in-kaliningrad-unlikely-soon",
-   "src": "LRT English",
-   "at": 1797332820000,
    "urgent": false,
    "conf": 1,
    "by": []

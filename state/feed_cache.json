@@ -86,6 +86,17 @@
  "TVNET": {
   "items": [
    {
+    "t": "Ukrainas armija piektdien nogalinājusi vai ievainojusi 1015 Krievijas iebrucējus",
+    "d": "Krievijas karaspēka dzīvā spēka zaudējumi Ukrainā līdz sestdienas rītam sasnieguši 1 705 641 karavīru, ziņo Ukrainas armijas ģenerālštābs.",
+    "u": "https://www.tvnet.lv/8607559/ukrainas-armija-piektdien-nogalinajusi-vai-ievainojusi-1015-krievijas-iebrucejus",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798277801000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8607559"
+   },
+   {
     "t": "Kijivā atkal dārd sprādzieni: Krievija uzbrūk Ukrainai ar ballistiskajām raķetēm",
     "d": "Neilgi pēc divu dienu Ziemassvētku pamiera beigām Krievija uz Ukrainu raidīja ballistiskās raķetes, un pēc uzbrukuma traucēta ūdensapgāde Kijivā, sestdien paziņoja Ukrainas amatpersonas.",
     "u": "https://www.tvnet.lv/8607526/kijiva-atkal-dard-spradzieni-krievija-uzbruk-ukrainai-ar-ballistiskajam-raketem",
@@ -166,26 +177,14 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610233942"
    }
-  ]
+  ],
+  "fail_since": 1798278342430
  },
  "Postimees": {
   "items": []
  },
  "LRT English": {
   "items": [
-   {
-    "t": "Residents oppose planned drone training centre in southern Lithuania",
-    "d": "Plans to establish a drone competence centre in Varėna District in southern Lithuania have sparked opposition from local residents and criticism from municipal authorities over the transparency of the land transfer process.",
-    "u": "https://www.lrt.lt/en/news-in-english/19/3151251/residents-oppose-planned-drone-training-centre-in-southern-lithuania",
-    "src": "LRT English",
-    "pub": "LRT",
-    "at": 1798264800000,
-    "urgent": false,
-    "sig": [
-     "lithuania/drone"
-    ],
-    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3151251/residents-oppose-planned-drone-training-centre-in-southern-lithuania"
-   },
    {
     "t": "Christmas gifts in Lithuania a century ago: from work tools to tree stumps",
     "d": "The gift-giving culture we are familiar with today emerged in Lithuania around a century ago, ethnologist Audronė Daraškevičienė, an educator at the House of Histories museum, tells LRT RADIO in an interview.",
@@ -198,6 +197,19 @@
      "lithuania/drone"
     ],
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3151309/christmas-gifts-in-lithuania-a-century-ago-from-work-tools-to-tree-stumps"
+   },
+   {
+    "t": "Residents oppose planned drone training centre in southern Lithuania",
+    "d": "Plans to establish a drone competence centre in Varėna District in southern Lithuania have sparked opposition from local residents and criticism from municipal authorities over the transparency of the land transfer process.",
+    "u": "https://www.lrt.lt/en/news-in-english/19/3151251/residents-oppose-planned-drone-training-centre-in-southern-lithuania",
+    "src": "LRT English",
+    "pub": "LRT",
+    "at": 1798264800000,
+    "urgent": false,
+    "sig": [
+     "lithuania/drone"
+    ],
+    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3151251/residents-oppose-planned-drone-training-centre-in-southern-lithuania"
    }
   ]
  },
@@ -258,6 +270,17 @@
  },
  "Meduza": {
   "items": [
+   {
+    "t": "Russia attacks Kyiv immediately after first Christmas ceasefire ends",
+    "d": "The first of three holiday ceasefires between Russia and Ukraine ended overnight on December 26. The two sides had agreed to three separate truces — for New Year’s and for Christmas under both the Gregorian and Julian calendars — coverin…",
+    "u": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends",
+    "src": "Meduza",
+    "pub": "Meduza",
+    "at": 1798277870000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Meduza:https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends"
+   },
    {
     "t": "Putin signs decree to draft 286,000 Russians for mandatory military service in 2027",
     "d": "Vladimir Putin has signed a decree on conscription for mandatory military service in Russia in 2027. The document was published on the government’s official legal information portal.",
