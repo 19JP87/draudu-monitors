@@ -137,21 +137,7 @@
   ]
  },
  "TVNET RUS": {
-  "items": [
-   {
-    "t": "Воздушное пространство Латвии готово к Санта-Клаусу! Следите за его путешествием онлайн",
-    "d": "Агентство гражданской авиации (CAA) получило и согласовало план полета Санта-Клауса, разрешив ему сегодня вечером, 24 декабря, пролететь через воздушное пространство Латвии, чтобы доставить подарки детям по всей стране. Об этом говорится…",
-    "u": "https://rus.tvnet.lv/8607110/vozdushnoe-prostranstvo-latvii-gotovo-k-santa-klausu-sledite-za-ego-puteshestviem-onlayn",
-    "src": "TVNET RUS",
-    "pub": "TVNET",
-    "at": 1798115814000,
-    "urgent": false,
-    "sig": [
-     "latvia/airspace"
-    ],
-    "guid": "TVNET RUS:pm#8607110"
-   }
-  ]
+  "items": []
  },
  "ERR News": {
   "items": []

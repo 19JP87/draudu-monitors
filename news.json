@@ -1,5 +1,5 @@
 {
- "updated": 1798245057095,
+ "updated": 1798245939801,
  "items": [
   {
    "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
@@ -213,28 +213,14 @@
    "by": []
   },
   {
-   "t": "Воздушное пространство Латвии готово к Санта-Клаусу! Следите за его путешествием онлайн",
-   "d": "Агентство гражданской авиации (CAA) получило и согласовало план полета Санта-Клауса, разрешив ему сегодня вечером, 24 декабря, пролететь через воздушное пространство Латвии, чтобы доставить подарки детям по всей стране. Об этом говорится…",
-   "u": "https://rus.tvnet.lv/8607110/vozdushnoe-prostranstvo-latvii-gotovo-k-santa-klausu-sledite-za-ego-puteshestviem-onlayn",
-   "src": "TVNET RUS",
-   "at": 1798115814000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "Delfi"
-   ]
-  },
-  {
    "t": "Ziemassvētku vecītim ļauts ielidot Latvijas gaisa telpā",
    "d": "Ziemassvētku priekšvakara, 24. decembra, pusdienlaikā ap pulksten 13 Civilās aviācijas aģentūra (CAA) savos sociālo mediju kontos pavēstījusi, ka arī Latvijā varam gaidīt Ziemassvētku vecīti – viesim ir saskaņots īpašs lidojuma plāns.",
    "u": "https://www.delfi.lv/life/56017202/tiklos/120147742/ziemassvetku-vecitim-lauts-ielidot-latvijas-gaisa-telpa",
    "src": "Delfi",
    "at": 1798113168000,
    "urgent": false,
-   "conf": 2,
-   "by": [
-    "TVNET"
-   ]
+   "conf": 1,
+   "by": []
   },
   {
    "t": "Krievija pēdējās stundās pirms pamiera uz Ukrainu raidījusi 50 dronus",
@@ -442,6 +428,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3145217/lithuanian-military-says-russian-troop-buildup-in-kaliningrad-unlikely-soon",
    "src": "LRT English",
    "at": 1797332820000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "EU Commissioner Kubilius: No evidence Putin plans to attack neighbours",
+   "d": "Russia has the military capability to launch aggression against neighbouring countries, but there is no evidence that President Vladimir Putin has made a political decision to do so, European Commissioner for Defence and Space Andrius Ku…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3145083/eu-commissioner-kubilius-no-evidence-putin-plans-to-attack-neighbours",
+   "src": "LRT English",
+   "at": 1797319860000,
    "urgent": false,
    "conf": 1,
    "by": []
