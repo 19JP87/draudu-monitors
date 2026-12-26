@@ -177,20 +177,6 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET:pm#8607453"
-   },
-   {
-    "t": "Ziemeļvalstu un Baltijas valstu līderi pauž solidaritāti ar Somiju pēc trešdien notikušā gaisa telpas pārkāpuma",
-    "d": "Ziemeļvalstu un Baltijas valstu līderi pauž pilnīgu solidaritāti ar Somiju pēc 23. decembrī notikušā gaisa telpas pārkāpuma, kurā, visticamāk, bija iesaistīta Krievijas spārnotā raķete, paziņojumā pauž Latvijas Valsts prezidents Edgars R…",
-    "u": "https://www.tvnet.lv/8607323/ziemelvalstu-un-baltijas-valstu-lideri-pauz-solidaritati-ar-somiju-pec-tresdien-notikusa-gaisa-telpas-parkapuma",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798198238000,
-    "urgent": true,
-    "sig": [
-     "finland/airspace",
-     "finland/missile"
-    ],
-    "guid": "TVNET:pm#8607323"
    }
   ]
  },

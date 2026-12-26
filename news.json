@@ -1,5 +1,5 @@
 {
- "updated": 1798326071337,
+ "updated": 1798327855944,
  "items": [
   {
    "t": "Polijas gaisa telpā ielidojis Krievijas drons",
@@ -260,9 +260,8 @@
    "src": "Delfi",
    "at": 1798222785000,
    "urgent": false,
-   "conf": 5,
+   "conf": 4,
    "by": [
-    "TVNET",
     "Meduza",
     "Yle",
     "Reuters"
@@ -311,10 +310,9 @@
    "src": "Meduza",
    "at": 1798202288000,
    "urgent": false,
-   "conf": 5,
+   "conf": 4,
    "by": [
     "Delfi",
-    "TVNET",
     "Yle",
     "Reuters"
    ]
@@ -326,27 +324,10 @@
    "src": "Yle News",
    "at": 1798198412000,
    "urgent": false,
-   "conf": 5,
+   "conf": 4,
    "by": [
     "Delfi",
-    "TVNET",
     "Meduza",
-    "Reuters"
-   ]
-  },
-  {
-   "t": "Ziemeļvalstu un Baltijas valstu līderi pauž solidaritāti ar Somiju pēc trešdien notikušā gaisa telpas pārkāpuma",
-   "d": "Ziemeļvalstu un Baltijas valstu līderi pauž pilnīgu solidaritāti ar Somiju pēc 23. decembrī notikušā gaisa telpas pārkāpuma, kurā, visticamāk, bija iesaistīta Krievijas spārnotā raķete, paziņojumā pauž Latvijas Valsts prezidents Edgars R…",
-   "u": "https://www.tvnet.lv/8607323/ziemelvalstu-un-baltijas-valstu-lideri-pauz-solidaritati-ar-somiju-pec-tresdien-notikusa-gaisa-telpas-parkapuma",
-   "src": "TVNET",
-   "at": 1798198238000,
-   "urgent": true,
-   "conf": 6,
-   "by": [
-    "LSM",
-    "Delfi",
-    "Meduza",
-    "Yle",
     "Reuters"
    ]
   },
@@ -462,6 +443,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3148389/it-s-making-us-laugh-russians-raise-soviet-flag-on-lithuania-s-border-with-kaliningrad",
    "src": "LRT English",
    "at": 1797923160000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Polish envoy urges Lithuania to buy more of Polish defence products",
+   "d": "Poland is ready to strengthen defence cooperation with Lithuania, consider various forms of Polish military involvement in bolstering Lithuania’s defences and encourage the Lithuanian military to make greater use of Polish defence indust…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3151336/polish-envoy-urges-lithuania-to-buy-more-of-polish-defence-products",
+   "src": "LRT English",
+   "at": 1797860760000,
    "urgent": false,
    "conf": 1,
    "by": []
