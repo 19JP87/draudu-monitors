@@ -44,6 +44,17 @@
  "Delfi": {
   "items": [
    {
+    "t": "Krievijas uzbrukumi atstājuši bez apkures vairāk nekā 3000 daudzdzīvokļu namu Kijivā, saka Zelenskis",
+    "d": "Krievijas raķešu triecieni atstājuši bez apkures vairāk nekā 3000 daudzdzīvokļu namu Ukrainas galvaspilsētā Kijivā, sestdien paziņoja prezidents Volodimirs Zelenskis.",
+    "u": "https://www.delfi.lv/46713439/arzemes/120147832/krievijas-uzbrukumi-atstajusi-bez-apkures-vairak-neka-3000-daudzdzivoklu-namu-kijiva-saka-zelenskis",
+    "src": "Delfi",
+    "pub": "Delfi",
+    "at": 1798293328000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120147832/krievijas-uzbrukumi-atstajusi-bez-apkures-vairak-neka-3000-daudzdzivoklu-namu-kijiva-saka-zelenskis"
+   },
+   {
     "t": "Andis Kudors: Ķīnas izlūkošana. \"Medus slazds\" un tehnoloģijas",
     "d": "Kad ASV eksperti Kristofers Volkers (Christopher Walker) un Džesika Ludviga (Jessica Ludwig) 2017. gadā nāca klajā ar priekšlikumu saukt autoritāro un totalitāro valstu maigo varu par aso varu, ASV politologi to attiecināja gan uz Krievi…",
     "u": "https://www.delfi.lv/898102/versijas/120147818/andis-kudors-kinas-izlukosana-medus-slazds-un-tehnologijas",
@@ -387,7 +398,8 @@
     "sig": [],
     "guid": "Reuters:CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ"
    }
-  ]
+  ],
+  "fail_since": 1798294553666
  },
  "TV3": {
   "items": [
@@ -402,7 +414,8 @@
     "sig": [],
     "guid": "TV3:CBMivgFBVV95cUxQZWFMWnc0V2IyXy1BdjM2SU0yR2dMaXBXTW1yM1E0UXJvNTRmWHBINDNzYWNHdko2VnZhNG5fSW9PelNBeUg0MHUxM3V4cno5ZUw3bGx3Y3RpREYwM2dPQjNtbVlsN0s4MzRIWk5TQW5McF9QVl9icmd4VUhiLTVLbDRYQ2MwcE1kM1gtcWN4RWxpNjd6V0pqeTEydHlHcFJTelpGVE1WVC1raWo2dVJWdVo3b21YbUZObHdSdFRR"
    }
-  ]
+  ],
+  "fail_since": 1798294553666
  },
  "Telegram: Ateo Breaking": {
   "items": []

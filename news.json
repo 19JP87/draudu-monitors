@@ -1,6 +1,16 @@
 {
- "updated": 1798288258607,
+ "updated": 1798294553666,
  "items": [
+  {
+   "t": "Krievijas uzbrukumi atstājuši bez apkures vairāk nekā 3000 daudzdzīvokļu namu Kijivā, saka Zelenskis",
+   "d": "Krievijas raķešu triecieni atstājuši bez apkures vairāk nekā 3000 daudzdzīvokļu namu Ukrainas galvaspilsētā Kijivā, sestdien paziņoja prezidents Volodimirs Zelenskis.",
+   "u": "https://www.delfi.lv/46713439/arzemes/120147832/krievijas-uzbrukumi-atstajusi-bez-apkures-vairak-neka-3000-daudzdzivoklu-namu-kijiva-saka-zelenskis",
+   "src": "Delfi",
+   "at": 1798293328000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
    "d": "",
@@ -437,16 +447,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3147343/orlen-shuts-down-its-petrol-stations-in-lithuania-following-cyberattack-in-poland",
    "src": "LRT English",
    "at": 1797514320000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuania’s PM says Russia may move some forces from Africa to Kaliningrad",
-   "d": "Lithuanian Prime Minister Mindaugas Sinkevičius says Russia may transfer some military capabilities from Africa to its Kaliningrad exclave, but he does not expect the move to involve significant numbers of troops or equipment.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3147264/lithuania-s-pm-says-russia-may-move-some-forces-from-africa-to-kaliningrad",
-   "src": "LRT English",
-   "at": 1797508440000,
    "urgent": false,
    "conf": 1,
    "by": []
