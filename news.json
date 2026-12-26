@@ -1,6 +1,18 @@
 {
- "updated": 1798304469770,
+ "updated": 1798306259114,
  "items": [
+  {
+   "t": "Knapi stundu pēc Ziemassvētku pamiera beigām Krievija sāk masveida uzbrukumu Ukrainai",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVmNlMF8teS1weXJkYmJVblloRGhpNWw4TVlvcGZtYWZnUlFCZ3U4Q19xQlozZ3Y4SEhaeVhGRTBwT2otbjl6T05vaTRPV3NTRV9FTmVmRkg1S2Q5eHQzSEUxalpaWkZBVllSOGw4LTRZTHNFZ3BhQlpVVExuVGxEY21veElJbUNZd3VINXRfS1BfRm41SU41cXFrb08yTjQ1bm1BaGNaLWx0OGtyaDZPSmZaWmtkMWlk?oc=5",
+   "src": "TV3",
+   "at": 1798304721000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "Delfi"
+   ]
+  },
   {
    "t": "❗️Польские истребители перехватили российский самолет-разведчик над Балтийским морем — министр обороны страны Владислав Косиняк-Камыш сообщил, что Ил-20 обна…",
    "d": "",
@@ -152,8 +164,10 @@
    "src": "Delfi",
    "at": 1798270208000,
    "urgent": false,
-   "conf": 1,
-   "by": []
+   "conf": 2,
+   "by": [
+    "TV3"
+   ]
   },
   {
    "t": "Kijivā atkal dārd sprādzieni: Krievija uzbrūk Ukrainai ar ballistiskajām raķetēm",
@@ -431,16 +445,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3148389/it-s-making-us-laugh-russians-raise-soviet-flag-on-lithuania-s-border-with-kaliningrad",
    "src": "LRT English",
    "at": 1797923160000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Polish envoy urges Lithuania to buy more of Polish defence products",
-   "d": "Poland is ready to strengthen defence cooperation with Lithuania, consider various forms of Polish military involvement in bolstering Lithuania’s defences and encourage the Lithuanian military to make greater use of Polish defence indust…",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3151336/polish-envoy-urges-lithuania-to-buy-more-of-polish-defence-products",
-   "src": "LRT English",
-   "at": 1797860760000,
    "urgent": false,
    "conf": 1,
    "by": []
