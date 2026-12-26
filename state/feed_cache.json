@@ -44,6 +44,17 @@
  "Delfi": {
   "items": [
    {
+    "t": "Andis Kudors: Ķīnas izlūkošana. \"Medus slazds\" un tehnoloģijas",
+    "d": "Kad ASV eksperti Kristofers Volkers (Christopher Walker) un Džesika Ludviga (Jessica Ludwig) 2017. gadā nāca klajā ar priekšlikumu saukt autoritāro un totalitāro valstu maigo varu par aso varu, ASV politologi to attiecināja gan uz Krievi…",
+    "u": "https://www.delfi.lv/898102/versijas/120147818/andis-kudors-kinas-izlukosana-medus-slazds-un-tehnologijas",
+    "src": "Delfi",
+    "pub": "Delfi",
+    "at": 1798278530000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Delfi:https://www.delfi.lv/898102/versijas/120147818/andis-kudors-kinas-izlukosana-medus-slazds-un-tehnologijas"
+   },
+   {
     "t": "Neilgi pēc Ziemassvētku pamiera beigām Krievija uzbrukusi Kijivai",
     "d": "Krievija naktī uz sestdienu, 26. decembri, veikusi ballistisko raķešu triecienu Kijivai, ievainojot vismaz 11 cilvēkus, vēsta BBC. Uzbrukums noticis neilgi pēc divu dienu Ziemassvētku pamiera beigām.",
     "u": "https://www.delfi.lv/46713439/arzemes/120147810/neilgi-pec-ziemassvetku-pamiera-beigam-krievija-uzbrukusi-kijivai",
@@ -177,27 +188,13 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610233942"
    }
-  ],
-  "fail_since": 1798278342430
+  ]
  },
  "Postimees": {
   "items": []
  },
  "LRT English": {
   "items": [
-   {
-    "t": "Christmas gifts in Lithuania a century ago: from work tools to tree stumps",
-    "d": "The gift-giving culture we are familiar with today emerged in Lithuania around a century ago, ethnologist Audronė Daraškevičienė, an educator at the House of Histories museum, tells LRT RADIO in an interview.",
-    "u": "https://www.lrt.lt/en/news-in-english/19/3151309/christmas-gifts-in-lithuania-a-century-ago-from-work-tools-to-tree-stumps",
-    "src": "LRT English",
-    "pub": "LRT",
-    "at": 1798178400000,
-    "urgent": false,
-    "sig": [
-     "lithuania/drone"
-    ],
-    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3151309/christmas-gifts-in-lithuania-a-century-ago-from-work-tools-to-tree-stumps"
-   },
    {
     "t": "Residents oppose planned drone training centre in southern Lithuania",
     "d": "Plans to establish a drone competence centre in Varėna District in southern Lithuania have sparked opposition from local residents and criticism from municipal authorities over the transparency of the land transfer process.",
@@ -210,6 +207,19 @@
      "lithuania/drone"
     ],
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3151251/residents-oppose-planned-drone-training-centre-in-southern-lithuania"
+   },
+   {
+    "t": "Christmas gifts in Lithuania a century ago: from work tools to tree stumps",
+    "d": "The gift-giving culture we are familiar with today emerged in Lithuania around a century ago, ethnologist Audronė Daraškevičienė, an educator at the House of Histories museum, tells LRT RADIO in an interview.",
+    "u": "https://www.lrt.lt/en/news-in-english/19/3151309/christmas-gifts-in-lithuania-a-century-ago-from-work-tools-to-tree-stumps",
+    "src": "LRT English",
+    "pub": "LRT",
+    "at": 1798178400000,
+    "urgent": false,
+    "sig": [
+     "lithuania/drone"
+    ],
+    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3151309/christmas-gifts-in-lithuania-a-century-ago-from-work-tools-to-tree-stumps"
    }
   ]
  },
