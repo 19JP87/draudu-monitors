@@ -151,7 +151,22 @@
   "items": []
  },
  "ERR News": {
-  "items": []
+  "items": [
+   {
+    "t": "Estonian leaders support Finland after suspected Russian missile shot down",
+    "d": "Estonian leaders have voiced solidarity with Finland after its air force shot down a suspected Russian cruise missile that entered Finnish airspace on December 23.",
+    "u": "https://news.err.ee/1610233942/estonian-leaders-support-finland-after-suspected-russian-missile-shot-down",
+    "src": "ERR News",
+    "pub": "ERR",
+    "at": 1798273260000,
+    "urgent": false,
+    "sig": [
+     "finland/airspace",
+     "finland/missile"
+    ],
+    "guid": "ERR News:https://news.err.ee/1610233942"
+   }
+  ]
  },
  "Postimees": {
   "items": []

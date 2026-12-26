@@ -1,6 +1,20 @@
 {
- "updated": 1798271083626,
+ "updated": 1798275672222,
  "items": [
+  {
+   "t": "Estonian leaders support Finland after suspected Russian missile shot down",
+   "d": "Estonian leaders have voiced solidarity with Finland after its air force shot down a suspected Russian cruise missile that entered Finnish airspace on December 23.",
+   "u": "https://news.err.ee/1610233942/estonian-leaders-support-finland-after-suspected-russian-missile-shot-down",
+   "src": "ERR News",
+   "at": 1798273260000,
+   "urgent": false,
+   "conf": 4,
+   "by": [
+    "LSM",
+    "TVNET",
+    "Reuters"
+   ]
+  },
   {
    "t": "Pēc pamiera beigām Krievija uzbrūk Ukrainai ar ballistiskajām raķetēm",
    "d": "Neilgi pēc divu dienu Ziemassvētku pamiera beigām Krievija uz Ukrainu raidīja ballistiskās raķetes, un pēc uzbrukuma traucēta ūdensapgāde Kijivā, sestdien paziņoja Ukrainas amatpersonas.",
@@ -48,11 +62,12 @@
    "src": "Reuters",
    "at": 1798261139000,
    "urgent": false,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "LSM",
     "Delfi",
-    "TVNET"
+    "TVNET",
+    "ERR"
    ]
   },
   {
@@ -62,10 +77,11 @@
    "src": "TVNET",
    "at": 1798233658000,
    "urgent": false,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "LSM",
     "Delfi",
+    "ERR",
     "Reuters"
    ]
   },
@@ -76,10 +92,11 @@
    "src": "LSM",
    "at": 1798233480000,
    "urgent": false,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "Delfi",
     "TVNET",
+    "ERR",
     "Reuters"
    ]
   },
@@ -423,16 +440,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3145217/lithuanian-military-says-russian-troop-buildup-in-kaliningrad-unlikely-soon",
    "src": "LRT English",
    "at": 1797332820000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "EU Commissioner Kubilius: No evidence Putin plans to attack neighbours",
-   "d": "Russia has the military capability to launch aggression against neighbouring countries, but there is no evidence that President Vladimir Putin has made a political decision to do so, European Commissioner for Defence and Space Andrius Ku…",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3145083/eu-commissioner-kubilius-no-evidence-putin-plans-to-attack-neighbours",
-   "src": "LRT English",
-   "at": 1797319860000,
    "urgent": false,
    "conf": 1,
    "by": []
