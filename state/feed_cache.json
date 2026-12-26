@@ -133,19 +133,6 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET:pm#8607145"
-   },
-   {
-    "t": "Latvijas gaisa telpa gatava Ziemassvētku vecītim! Seko līdzi viņa ceļojumam tiešsaistē",
-    "d": "Civilās aviācijas aģentūra (CAA) saņēmusi un saskaņojusi Ziemassvētku vecīša lidojuma plānu, ļaujot viņam šovakar, 24. decembrī, veikt lidojumu Latvijas gaisa telpā, lai nogādātu dāvanas bērniem visā Latvijā, liecina aģentūras svētku paz…",
-    "u": "https://www.tvnet.lv/8607105/latvijas-gaisa-telpa-gatava-ziemassvetku-vecitim-seko-lidzi-vina-celojumam-tiessaiste",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798115327000,
-    "urgent": false,
-    "sig": [
-     "latvia/airspace"
-    ],
-    "guid": "TVNET:pm#8607105"
    }
   ]
  },
