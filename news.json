@@ -1,6 +1,36 @@
 {
- "updated": 1798268471792,
+ "updated": 1798271083626,
  "items": [
+  {
+   "t": "Pēc pamiera beigām Krievija uzbrūk Ukrainai ar ballistiskajām raķetēm",
+   "d": "Neilgi pēc divu dienu Ziemassvētku pamiera beigām Krievija uz Ukrainu raidīja ballistiskās raķetes, un pēc uzbrukuma traucēta ūdensapgāde Kijivā, sestdien paziņoja Ukrainas amatpersonas.",
+   "u": "https://www.lsm.lv/raksts/zinas/arzemes/26.12.2026-pec-pamiera-beigam-krievija-uzbruk-ukrainai-ar-ballistiskajam-raketem.a677624/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM",
+   "at": 1798270620000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Neilgi pēc Ziemassvētku pamiera beigām Krievija uzbrukusi Kijivai",
+   "d": "Krievija naktī uz sestdienu, 26. decembri, veikusi ballistisko raķešu triecienu Kijivai, ievainojot vismaz 11 cilvēkus, vēsta BBC. Uzbrukums noticis neilgi pēc divu dienu Ziemassvētku pamiera beigām.",
+   "u": "https://www.delfi.lv/46713439/arzemes/120147810/neilgi-pec-ziemassvetku-pamiera-beigam-krievija-uzbrukusi-kijivai",
+   "src": "Delfi",
+   "at": 1798270208000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Kijivā atkal dārd sprādzieni: Krievija uzbrūk Ukrainai ar ballistiskajām raķetēm",
+   "d": "Neilgi pēc divu dienu Ziemassvētku pamiera beigām Krievija uz Ukrainu raidīja ballistiskās raķetes, un pēc uzbrukuma traucēta ūdensapgāde Kijivā, sestdien paziņoja Ukrainas amatpersonas.",
+   "u": "https://www.tvnet.lv/8607526/kijiva-atkal-dard-spradzieni-krievija-uzbruk-ukrainai-ar-ballistiskajam-raketem",
+   "src": "TVNET",
+   "at": 1798270180000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Residents oppose planned drone training centre in southern Lithuania",
    "d": "Plans to establish a drone competence centre in Varėna District in southern Lithuania have sparked opposition from local residents and criticism from municipal authorities over the transparency of the land transfer process.",
@@ -208,16 +238,6 @@
    "by": []
   },
   {
-   "t": "Krievija pēdējās stundās pirms pamiera uz Ukrainu raidījusi 50 dronus",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORUdOU0Z2QzUxcGNhMFBmZVMwSm9WSnpNcno3MldsNnFvOUMweWFESXd5UW1ienNNRERKWlJSUkZTNW81dDkyOExNWUVDS3hWWjFiX3llU1ZJVU5uc2d6S3dmUGlvRTZpRFc2M2xHem1QRlBUQ1FvOG9hSmMwd2Zicmt6VHBELWFTSmJNdkFVYnRHWW1tbmc3dVJNd2ZxRF8zbjNZ?oc=5",
-   "src": "TV3",
-   "at": 1798097674000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Russia pounds Ukraine with missiles and drones all day long — right before Christmas ceasefire begins. Seven killed in Kyiv alone.",
    "d": "Russian forces struck Kyiv with drones and missiles throughout December 23, Kyiv Mayor Vitali Klitschko and the Kyiv prosecutor’s office said. The attacks hit the Desnianskyi, Dniprovskyi, Podilskyi, and Shevchenkivskyi districts.",
    "u": "https://meduza.io/en/feature/2026/12/23/russia-pounds-ukraine-with-missiles-and-drones-all-day-long-right-before-christmas-ceasefire-begins-seven-killed-in-kyiv-alone",
@@ -413,26 +433,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3145083/eu-commissioner-kubilius-no-evidence-putin-plans-to-attack-neighbours",
    "src": "LRT English",
    "at": 1797319860000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuania rejects Kyiv’s claim of planned Russian troop buildup in Kaliningrad",
-   "d": "Lithuania has no intelligence indicating that Russia plans to deploy more than 40,000 additional troops to its Kaliningrad exclave in the near future, President Gitanas Nausėda’s chief national security adviser Deividas Matulionis said M…",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3144204/lithuania-rejects-kyiv-s-claim-of-planned-russian-troop-buildup-in-kaliningrad",
-   "src": "LRT English",
-   "at": 1797243840000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuanian PM questions rush to buy Palantir military AI system",
-   "d": "Lithuanian Prime Minister Mindaugas Sinkevičius has questioned the need to rush into acquiring an artificial intelligence system developed by US company Palantir for the military, arguing that increased competition could eventually bring…",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3144144/lithuanian-pm-questions-rush-to-buy-palantir-military-ai-system",
-   "src": "LRT English",
-   "at": 1797238320000,
    "urgent": false,
    "conf": 1,
    "by": []

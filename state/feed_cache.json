@@ -2,6 +2,17 @@
  "LSM": {
   "items": [
    {
+    "t": "Pēc pamiera beigām Krievija uzbrūk Ukrainai ar ballistiskajām raķetēm",
+    "d": "Neilgi pēc divu dienu Ziemassvētku pamiera beigām Krievija uz Ukrainu raidīja ballistiskās raķetes, un pēc uzbrukuma traucēta ūdensapgāde Kijivā, sestdien paziņoja Ukrainas amatpersonas.",
+    "u": "https://www.lsm.lv/raksts/zinas/arzemes/26.12.2026-pec-pamiera-beigam-krievija-uzbruk-ukrainai-ar-ballistiskajam-raketem.a677624/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+    "src": "LSM",
+    "pub": "LSM",
+    "at": 1798270620000,
+    "urgent": false,
+    "sig": [],
+    "guid": "LSM:677624"
+   },
+   {
     "t": "Somija tur aizdomās Krievijas militāro lidmašīnu par gaisa telpas pārkāpumu",
     "d": "Somijas Aizsardzības ministrija piektdienas vakarā konstatējusi gaisa telpas pārkāpumu virs Somu līča, par ko tiek turēta aizdomās Krievijas militārā lidmašīna, paziņoja ministrija. Pārkāpums noticis Porvo tuvumā.",
     "u": "https://www.lsm.lv/raksts/zinas/arzemes/25.12.2026-somija-tur-aizdomas-krievijas-militaro-lidmasinu-par-gaisa-telpas-parkapumu.a677618/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -33,6 +44,17 @@
  "Delfi": {
   "items": [
    {
+    "t": "Neilgi pēc Ziemassvētku pamiera beigām Krievija uzbrukusi Kijivai",
+    "d": "Krievija naktī uz sestdienu, 26. decembri, veikusi ballistisko raķešu triecienu Kijivai, ievainojot vismaz 11 cilvēkus, vēsta BBC. Uzbrukums noticis neilgi pēc divu dienu Ziemassvētku pamiera beigām.",
+    "u": "https://www.delfi.lv/46713439/arzemes/120147810/neilgi-pec-ziemassvetku-pamiera-beigam-krievija-uzbrukusi-kijivai",
+    "src": "Delfi",
+    "pub": "Delfi",
+    "at": 1798270208000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120147810/neilgi-pec-ziemassvetku-pamiera-beigam-krievija-uzbrukusi-kijivai"
+   },
+   {
     "t": "Ar virs Somijas notriekto spārnoto raķeti Krievija gadiem ilgi nogalina Ukrainas iedzīvotājus",
     "d": "Lidojošais objekts, ko Somijas Gaisa spēki 23. decembrī notrieca valsts centrālajā daļā, visticamāk, bija Krievijas spārnotā raķete H-101. Šāda tipa ieročus Krievija regulāri izmanto uzbrukumos Ukrainas pilsētām un infrastruktūrai, radot…",
     "u": "https://www.delfi.lv/46713439/arzemes/120147797/ar-virs-somijas-notriekto-sparnoto-raketi-krievija-gadiem-ilgi-nogalina-ukrainas-iedzivotajus",
@@ -63,6 +85,17 @@
  },
  "TVNET": {
   "items": [
+   {
+    "t": "Kijivā atkal dārd sprādzieni: Krievija uzbrūk Ukrainai ar ballistiskajām raķetēm",
+    "d": "Neilgi pēc divu dienu Ziemassvētku pamiera beigām Krievija uz Ukrainu raidīja ballistiskās raķetes, un pēc uzbrukuma traucēta ūdensapgāde Kijivā, sestdien paziņoja Ukrainas amatpersonas.",
+    "u": "https://www.tvnet.lv/8607526/kijiva-atkal-dard-spradzieni-krievija-uzbruk-ukrainai-ar-ballistiskajam-raketem",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798270180000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8607526"
+   },
    {
     "t": "Somija tur aizdomās Krievijas militāro lidmašīnu par gaisa telpas pārkāpumu",
     "d": "Somijas Aizsardzības ministrija piektdienas vakarā konstatējusi gaisa telpas pārkāpumu virs Somu līča, par ko tiek turēta aizdomās Krievijas militārā lidmašīna, paziņoja ministrija.",
