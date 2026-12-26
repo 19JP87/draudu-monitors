@@ -24,17 +24,6 @@
     "urgent": false,
     "sig": [],
     "guid": "LSM:677583"
-   },
-   {
-    "t": "Cik maksā dzīvība? Brīvprātīgajiem šoferiem trūkst naudas ievainoto evakuēšanai Ukrainā",
-    "d": "Lai gan daudzi apgalvo, ka dzīvības cena ir nenosakāma, \"Ganta fonds\" zina konkrētu cenu, cik maksā izglābtas dzīvības. Tie ir četri tūkstoši eiro mēnesī. Tik izmaksā viena evakuācijas auto degviela, lai no stabilizācijas punktiem uz sli…",
-    "u": "https://www.lsm.lv/raksts/zinas/latvija/24.12.2026-cik-maksa-dziviba-brivpratigajiem-soferiem-trukst-naudas-ievainoto-evakuesanai-ukraina.a677558/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-    "src": "LSM",
-    "pub": "LSM",
-    "at": 1798135620000,
-    "urgent": false,
-    "sig": [],
-    "guid": "LSM:677558"
    }
   ]
  },
@@ -137,19 +126,6 @@
  "LRT English": {
   "items": [
    {
-    "t": "Residents oppose planned drone training centre in southern Lithuania",
-    "d": "Plans to establish a drone competence centre in Varėna District in southern Lithuania have sparked opposition from local residents and criticism from municipal authorities over the transparency of the land transfer process.",
-    "u": "https://www.lrt.lt/en/news-in-english/19/3151251/residents-oppose-planned-drone-training-centre-in-southern-lithuania",
-    "src": "LRT English",
-    "pub": "LRT",
-    "at": 1798264800000,
-    "urgent": false,
-    "sig": [
-     "lithuania/drone"
-    ],
-    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3151251/residents-oppose-planned-drone-training-centre-in-southern-lithuania"
-   },
-   {
     "t": "Christmas gifts in Lithuania a century ago: from work tools to tree stumps",
     "d": "The gift-giving culture we are familiar with today emerged in Lithuania around a century ago, ethnologist Audronė Daraškevičienė, an educator at the House of Histories museum, tells LRT RADIO in an interview.",
     "u": "https://www.lrt.lt/en/news-in-english/19/3151309/christmas-gifts-in-lithuania-a-century-ago-from-work-tools-to-tree-stumps",
@@ -161,6 +137,19 @@
      "lithuania/drone"
     ],
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3151309/christmas-gifts-in-lithuania-a-century-ago-from-work-tools-to-tree-stumps"
+   },
+   {
+    "t": "Residents oppose planned drone training centre in southern Lithuania",
+    "d": "Plans to establish a drone competence centre in Varėna District in southern Lithuania have sparked opposition from local residents and criticism from municipal authorities over the transparency of the land transfer process.",
+    "u": "https://www.lrt.lt/en/news-in-english/19/3151251/residents-oppose-planned-drone-training-centre-in-southern-lithuania",
+    "src": "LRT English",
+    "pub": "LRT",
+    "at": 1798264800000,
+    "urgent": false,
+    "sig": [
+     "lithuania/drone"
+    ],
+    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3151251/residents-oppose-planned-drone-training-centre-in-southern-lithuania"
    }
   ]
  },
@@ -309,8 +298,7 @@
   ]
  },
  "TV3": {
-  "items": [],
-  "fail_since": 1798264884749
+  "items": []
  },
  "Telegram: Ateo Breaking": {
   "items": []

@@ -1,5 +1,5 @@
 {
- "updated": 1798264884749,
+ "updated": 1798265743873,
  "items": [
   {
    "t": "Residents oppose planned drone training centre in southern Lithuania",
@@ -218,6 +218,16 @@
    "by": []
   },
   {
+   "t": "Krievija pēdējās stundās pirms pamiera uz Ukrainu raidījusi 50 dronus",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORUdOU0Z2QzUxcGNhMFBmZVMwSm9WSnpNcno3MldsNnFvOUMweWFESXd5UW1ienNNRERKWlJSUkZTNW81dDkyOExNWUVDS3hWWjFiX3llU1ZJVU5uc2d6S3dmUGlvRTZpRFc2M2xHem1QRlBUQ1FvOG9hSmMwd2Zicmt6VHBELWFTSmJNdkFVYnRHWW1tbmc3dVJNd2ZxRF8zbjNZ?oc=5",
+   "src": "TV3",
+   "at": 1798097674000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "Two dead in Ukrainian drone strikes on Russia, governors say",
    "d": "",
    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdnpVVWJ2ZFVMa1dLUDVPTnl0ZFItSDVJY3YxdnVfZTh3Vzk3ODBFQ0xEYTlQd2FGR2JQZjBTNTlWSzhPbzk3SXdXS056TlVVMENDS0hTVUktMThsNGgwblg5cGl3UDlReTFydVhNU0FZd1hRbVZQQ2lzNnVHZFdCZzRvaWttMVY0eVk4UHAxVmEyd1lIRHJKRGF3Y2F4QVE1YkFsNA?oc=5",
@@ -423,16 +433,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3145083/eu-commissioner-kubilius-no-evidence-putin-plans-to-attack-neighbours",
    "src": "LRT English",
    "at": 1797319860000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuania rejects Kyiv’s claim of planned Russian troop buildup in Kaliningrad",
-   "d": "Lithuania has no intelligence indicating that Russia plans to deploy more than 40,000 additional troops to its Kaliningrad exclave in the near future, President Gitanas Nausėda’s chief national security adviser Deividas Matulionis said M…",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3144204/lithuania-rejects-kyiv-s-claim-of-planned-russian-troop-buildup-in-kaliningrad",
-   "src": "LRT English",
-   "at": 1797243840000,
    "urgent": false,
    "conf": 1,
    "by": []
