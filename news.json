@@ -1,6 +1,18 @@
 {
- "updated": 1798285545263,
+ "updated": 1798287361348,
  "items": [
+  {
+   "t": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+   "src": "Reuters",
+   "at": 1798284455000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "Meduza"
+   ]
+  },
   {
    "t": "Krievijas provokācija vai nejaušība? Militārie eksperti komentē incidentu Somijas teritorijā",
    "d": "",
@@ -38,8 +50,10 @@
    "src": "Meduza",
    "at": 1798277870000,
    "urgent": false,
-   "conf": 1,
-   "by": []
+   "conf": 2,
+   "by": [
+    "Reuters"
+   ]
   },
   {
    "t": "Ukrainas armija piektdien nogalinājusi vai ievainojusi 1015 Krievijas iebrucējus",
@@ -58,11 +72,10 @@
    "src": "ERR News",
    "at": 1798273260000,
    "urgent": false,
-   "conf": 4,
+   "conf": 3,
    "by": [
     "LSM",
-    "TVNET",
-    "Reuters"
+    "TVNET"
    ]
   },
   {
@@ -104,21 +117,6 @@
    "urgent": false,
    "conf": 1,
    "by": []
-  },
-  {
-   "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-   "src": "Reuters",
-   "at": 1798261139000,
-   "urgent": false,
-   "conf": 5,
-   "by": [
-    "LSM",
-    "Delfi",
-    "TVNET",
-    "ERR"
-   ]
   },
   {
    "t": "Somija tur aizdomās Krievijas militāro lidmašīnu par gaisa telpas pārkāpumu",
@@ -218,11 +216,12 @@
    "src": "Meduza",
    "at": 1798202288000,
    "urgent": false,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "Delfi",
     "TVNET",
-    "Yle"
+    "Yle",
+    "Reuters"
    ]
   },
   {
@@ -232,11 +231,12 @@
    "src": "Yle News",
    "at": 1798198412000,
    "urgent": false,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "Delfi",
     "TVNET",
-    "Meduza"
+    "Meduza",
+    "Reuters"
    ]
   },
   {
@@ -246,10 +246,27 @@
    "src": "TVNET",
    "at": 1798198238000,
    "urgent": true,
-   "conf": 5,
+   "conf": 6,
    "by": [
     "LSM",
     "Delfi",
+    "Meduza",
+    "Yle",
+    "Reuters"
+   ]
+  },
+  {
+   "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+   "src": "Reuters",
+   "at": 1798196280000,
+   "urgent": false,
+   "conf": 6,
+   "by": [
+    "LSM",
+    "Delfi",
+    "TVNET",
     "Meduza",
     "Yle"
    ]
@@ -315,31 +332,11 @@
    "by": []
   },
   {
-   "t": "Krievija pirms pamiera turpina triecienus Ukrainai",
-   "d": "Krievija trešdien visas dienas laikā pirms uguns pārtraukšanas režīma, kam būtu jāsākas pusnaktī, turpināja triecienus Kijivai ar raķetēm un droniem, pavēstīja pilsētas mērs Vitālijs Kličko.",
-   "u": "https://www.delfi.lv/46713439/arzemes/120147715/krievija-pirms-pamiera-turpina-triecienus-ukrainai",
-   "src": "Delfi",
-   "at": 1798048802000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Ukraine says Russian forces tried to damage dam at Kyiv hydroelectric plant",
    "d": "Ukrainian Foreign Minister Andrii Sybiha said Russian Armed Forces tried to damage the dam at the Kyiv Hydroelectric Power Plant during a massive attack.",
    "u": "https://meduza.io/en/news/2026/12/23/ukraine-says-russian-forces-tried-to-damage-dam-at-kyiv-hydroelectric-plant",
    "src": "Meduza",
    "at": 1798047120000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Russia is baring its teeth over Kaliningrad. Don’t mistake that for a bite – opinion",
-   "d": "The flights, warnings and nuclear talk are real, but an army ready to attack Europe is not there, writes Daria Žukauskaitė (Zhukauskaite, a research associate at the Baltic International Security Centre (BISC).",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3153177/russia-is-baring-its-teeth-over-kaliningrad-don-t-mistake-that-for-a-bite-opinion",
-   "src": "LRT English",
-   "at": 1798038000000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -355,51 +352,11 @@
    "by": []
   },
   {
-   "t": "Microsoft vulnerability affected Lithuanian Defence Ministry and military servers",
-   "d": "Lithuania’s Defence Ministry and military servers, including those handling employees’ email accounts, were affected by cyber incidents linked to a global Microsoft vulnerability last week, Defence Minister Robertas Kaunas confirmed Tues…",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers",
-   "src": "LRT English",
-   "at": 1798010700000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Latvian Defence Minister's priority for 2027 is more drones",
    "d": "Defence Minister Raivis Melnis, in an interview with LSM.lv, asked to name a priority task for 2027, said that he would develop the Joint Anti-Drone Centre and increase the number of autonomous systems within the National Armed Forces (N…",
    "u": "https://eng.lsm.lv/article/society/defence/23.12.2026-latvian-defence-ministers-priority-for-2027-is-more-drones.a677383/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM English",
    "at": 1798010400000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuania bans Russian, Belarusian citizens from buying property near strategic sites",
-   "d": "Lithuania’s parliament on Tuesday approved amendments banning Russian and Belarusian citizens from acquiring property near strategically important sites and military facilities, while also introducing restrictions on public events involv…",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3152459/lithuania-bans-russian-belarusian-citizens-from-buying-property-near-strategic-sites",
-   "src": "LRT English",
-   "at": 1797953460000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "‘It’s making us laugh’: Russians raise Soviet flag on Lithuania’s border with Kaliningrad",
-   "d": "A Soviet flag appeared on the border with Lithuania in Vištytis, with the head of the local administration saying local residents raised Ukrainian flags in response.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3148389/it-s-making-us-laugh-russians-raise-soviet-flag-on-lithuania-s-border-with-kaliningrad",
-   "src": "LRT English",
-   "at": 1797923160000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Polish envoy urges Lithuania to buy more of Polish defence products",
-   "d": "Poland is ready to strengthen defence cooperation with Lithuania, consider various forms of Polish military involvement in bolstering Lithuania’s defences and encourage the Lithuanian military to make greater use of Polish defence indust…",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3151336/polish-envoy-urges-lithuania-to-buy-more-of-polish-defence-products",
-   "src": "LRT English",
-   "at": 1797860760000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -415,31 +372,81 @@
    "by": []
   },
   {
-   "t": "Seven of Orlen’s 30 petrol stations in Lithuania resume operations after cyberattack",
-   "d": "Seven of Orlen’s 30 petrol stations in Lithuania resumed operations on Friday morning after a cyberattack on the Polish energy group disrupted fuel distribution, with supplies restarting late on Thursday.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
-   "src": "LRT English",
-   "at": 1797581820000,
+   "t": "ERKKI KOORT ⟩ A destroyed bridge, a sunken warship, and a lost city: why even Moscow's military bloggers no longer believe in victory",
+   "d": "Frustration is deepening in Moscow because the Kremlin has essentially forged the Ukrainian state, trained the Ukrainian army into a formidable force, and seems to be inadvertently doing everything to ensure that Kyiv emerges as a force …",
+   "u": "https://news.postimees.ee/8597341/erkki-koort-a-destroyed-bridge-a-sunken-warship-and-a-lost-city-why-even-moscow-s-military-bloggers-no-longer-believe-in-victory",
+   "src": "Postimees",
+   "at": 1796705795000,
    "urgent": false,
    "conf": 1,
    "by": []
   },
   {
-   "t": "Orlen shuts down its petrol stations in Lithuania following cyberattack in Poland",
-   "d": "Polish energy company Orlen temporarily suspended operations at all 30 of its petrol stations in Lithuania on Thursday following a major cyberattack targeting one of the group’s key companies in Poland.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3147343/orlen-shuts-down-its-petrol-stations-in-lithuania-following-cyberattack-in-poland",
-   "src": "LRT English",
-   "at": 1797514320000,
+   "t": "MART KULDKEPP ⟩ The Ghost of the Submarine Orzeł in Estonian Airspace",
+   "d": "On 23 November, the Russian Foreign Ministry summoned Estonia's chargé d'affaires and presented a series of accusations: the Estonian government is allegedly allowing Ukrainian drones to use Estonian territory to attack Russia, Russian s…",
+   "u": "https://news.postimees.ee/8595073/mart-kuldkepp-the-ghost-of-the-submarine-orzel-in-estonian-airspace",
+   "src": "Postimees",
+   "at": 1796306052000,
    "urgent": false,
    "conf": 1,
    "by": []
   },
   {
-   "t": "Lithuania’s PM says Russia may move some forces from Africa to Kaliningrad",
-   "d": "Lithuanian Prime Minister Mindaugas Sinkevičius says Russia may transfer some military capabilities from Africa to its Kaliningrad exclave, but he does not expect the move to involve significant numbers of troops or equipment.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3147264/lithuania-s-pm-says-russia-may-move-some-forces-from-africa-to-kaliningrad",
-   "src": "LRT English",
-   "at": 1797508440000,
+   "t": "EDITORIAL ⟩ Estonia's Extraordinary Opportunity in Narva",
+   "d": "The closure of the Estonian-Russian border crossing points in Narva turned into quite a spectacle in foreign media, amplifying primarily the views of those who took the border closure hard. On Tuesday morning, when the cameras and microp…",
+   "u": "https://news.postimees.ee/8594745/editorial-estonia-s-extraordinary-opportunity-in-narva",
+   "src": "Postimees",
+   "at": 1796292000000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "MEELIS OIDSALU ⟩ Estonia's border closing decision has received hypocritical criticism from the north, east, and south",
+   "d": "Critics of Estonia's border closing in Moscow, Riga, and Helsinki tend to forget both the chronology of events and their own past decisions and positions. In containing Russia, we must not fall out with our allies, but there is no reason…",
+   "u": "https://news.postimees.ee/8594378/meelis-oidsalu-estonia-s-border-closing-decision-has-received-hypocritical-criticism-from-the-north-east-and-south",
+   "src": "Postimees",
+   "at": 1796229120000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Estonia closed land border crossing points with Russia",
+   "d": "At 19.00 today, 30 November, the Police and Border Guard Board closed the Narva, Koidula, Luhamaa and Saatse border crossing points. As of 1 December, all land border crossing points between Estonia and Russia will be closed, and neither…",
+   "u": "https://news.postimees.ee/8592954/estonia-closed-land-border-crossing-points-with-russia",
+   "src": "Postimees",
+   "at": 1796064313000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "INTERVIEW ⟩ Latvian foreign minister says Estonia is right to close border with Russia",
+   "d": "Latvian Foreign Minister Ģirts Jaunzems, who took his oath of office just two weeks ago, acknowledged that after meeting with his Estonian counterpart, he better understands the decision to close the road border crossings with Russia. At…",
+   "u": "https://news.postimees.ee/8592888/interview-latvian-foreign-minister-says-estonia-is-right-to-close-border-with-russia",
+   "src": "Postimees",
+   "at": 1796055990000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "PHOTOS ⟩ Last open day at Koidula border crossing point was calm",
+   "d": "It was significantly calmer than usual at the Koidula border crossing point on the Estonian-Russian border at midday on Monday. In Southern Estonia, there were more journalists who had come to cover the story of the border's last open da…",
+   "u": "https://news.postimees.ee/8592865/photos-last-open-day-at-koidula-border-crossing-point-was-calm",
+   "src": "Postimees",
+   "at": 1796053439000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "EDITORIAL ⟩ The War Has Reached the Baltic Sea",
+   "d": "This November, Ukrainian drones have already hit two Russian ships in the Gulf of Finland. On 11 November, the missile ship Naro-Fominsk was hit, and on the morning of 21 November, the dry cargo ship Sparta II, which is sanctioned for tr…",
+   "u": "https://news.postimees.ee/8588306/editorial-the-war-has-reached-the-baltic-sea",
+   "src": "Postimees",
+   "at": 1795428500000,
    "urgent": false,
    "conf": 1,
    "by": []
