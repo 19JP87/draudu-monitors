@@ -1,5 +1,5 @@
 {
- "updated": 1798283752861,
+ "updated": 1798285545263,
  "items": [
   {
    "t": "Krievijas provokācija vai nejaušība? Militārie eksperti komentē incidentu Somijas teritorijā",
@@ -58,10 +58,11 @@
    "src": "ERR News",
    "at": 1798273260000,
    "urgent": false,
-   "conf": 3,
+   "conf": 4,
    "by": [
     "LSM",
-    "TVNET"
+    "TVNET",
+    "Reuters"
    ]
   },
   {
@@ -103,6 +104,21 @@
    "urgent": false,
    "conf": 1,
    "by": []
+  },
+  {
+   "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+   "src": "Reuters",
+   "at": 1798261139000,
+   "urgent": false,
+   "conf": 5,
+   "by": [
+    "LSM",
+    "Delfi",
+    "TVNET",
+    "ERR"
+   ]
   },
   {
    "t": "Somija tur aizdomās Krievijas militāro lidmašīnu par gaisa telpas pārkāpumu",
@@ -202,12 +218,11 @@
    "src": "Meduza",
    "at": 1798202288000,
    "urgent": false,
-   "conf": 5,
+   "conf": 4,
    "by": [
     "Delfi",
     "TVNET",
-    "Yle",
-    "Reuters"
+    "Yle"
    ]
   },
   {
@@ -217,12 +232,11 @@
    "src": "Yle News",
    "at": 1798198412000,
    "urgent": false,
-   "conf": 5,
+   "conf": 4,
    "by": [
     "Delfi",
     "TVNET",
-    "Meduza",
-    "Reuters"
+    "Meduza"
    ]
   },
   {
@@ -232,27 +246,10 @@
    "src": "TVNET",
    "at": 1798198238000,
    "urgent": true,
-   "conf": 6,
+   "conf": 5,
    "by": [
     "LSM",
     "Delfi",
-    "Meduza",
-    "Yle",
-    "Reuters"
-   ]
-  },
-  {
-   "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-   "src": "Reuters",
-   "at": 1798196280000,
-   "urgent": false,
-   "conf": 6,
-   "by": [
-    "LSM",
-    "Delfi",
-    "TVNET",
     "Meduza",
     "Yle"
    ]

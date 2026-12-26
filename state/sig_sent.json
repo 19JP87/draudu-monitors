@@ -1,12 +1,1 @@
-{
- "finland/airspace": {
-  "at": 1798199141954,
-  "unverified": false,
-  "confirmed": true
- },
- "finland/missile": {
-  "at": 1798199141954,
-  "unverified": false,
-  "confirmed": true
- }
-}
+{}
