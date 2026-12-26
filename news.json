@@ -1,15 +1,30 @@
 {
- "updated": 1798322464125,
+ "updated": 1798323346636,
  "items": [
+  {
+   "t": "Polijas gaisa telpā ielidojis Krievijas drons",
+   "d": "Krievijas bezpilota lidaparāts sestdienas vakarā ielidojis Polijas gaisa telpā, taču Polijas armija pieļauj, ka tas bijis neapzināts gaisa telpas pārkāpums.",
+   "u": "https://www.tvnet.lv/8607748/polijas-gaisa-telpa-ielidojis-krievijas-drons",
+   "src": "TVNET",
+   "at": 1798322292000,
+   "urgent": false,
+   "conf": 3,
+   "by": [
+    "Reuters",
+    "Telegram: NEXTA Live"
+   ]
+  },
   {
    "t": "Poland says Russian drone crashed on its territory",
    "d": "",
    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5",
    "src": "Reuters",
-   "at": 1798319024000,
+   "at": 1798321208000,
    "urgent": false,
-   "conf": 1,
-   "by": []
+   "conf": 2,
+   "by": [
+    "TVNET"
+   ]
   },
   {
    "t": "🫡 Россия возобновила массированные удары по Украине, в российской армии полетели генеральские головы, а НАТО вновь поднимает истребители Коротко — о том, что…",
@@ -47,11 +62,13 @@
    "t": "🇵🇱 Очередная провокация над Балтикой: Польша перехватила российский самолёт-разведчик Сегодня утром два истребителя с авиабазы в Мальборке поднялись в воздух…",
    "d": "",
    "u": "https://t.me/nexta_live/128754",
-   "src": "Telegram: NEXTA Live (nepārbaudīts)",
+   "src": "Telegram: NEXTA Live (apstiprina TVNET)",
    "at": 1798298341000,
    "urgent": false,
-   "conf": 1,
-   "by": []
+   "conf": 2,
+   "by": [
+    "TVNET"
+   ]
   },
   {
    "t": "Pēc okupantu uzbrukumiem bez apkures Kijivā palikuši 3000 daudzdzīvokļu namu",
@@ -338,16 +355,6 @@
     "Meduza",
     "Yle"
    ]
-  },
-  {
-   "t": "Ziemassvētku pamiers nav apturējis Krievijas uzbrukumus Ukrainas frontē",
-   "d": "Piektdien, 25.&nbsp;decembrī, vēlu vakarā noslēgsies 48 stundu Ziemassvētku pamiers starp Krieviju un Ukrainu. Lai gan Krievija atturējās no masveida uzbrukumiem Ukrainai, frontē klusums tā arī nebija iestājies. Kā norādīja Ukrainas Bruņ…",
-   "u": "https://www.lsm.lv/raksts/zinas/arzemes/25.12.2026-ziemassvetku-pamiers-nav-apturejis-krievijas-uzbrukumus-ukrainas-fronte.a677583/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM",
-   "at": 1798193400000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
   },
   {
    "t": "Christmas gifts in Lithuania a century ago: from work tools to tree stumps",
