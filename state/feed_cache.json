@@ -137,6 +137,19 @@
  "LRT English": {
   "items": [
    {
+    "t": "Residents oppose planned drone training centre in southern Lithuania",
+    "d": "Plans to establish a drone competence centre in Varėna District in southern Lithuania have sparked opposition from local residents and criticism from municipal authorities over the transparency of the land transfer process.",
+    "u": "https://www.lrt.lt/en/news-in-english/19/3151251/residents-oppose-planned-drone-training-centre-in-southern-lithuania",
+    "src": "LRT English",
+    "pub": "LRT",
+    "at": 1798264800000,
+    "urgent": false,
+    "sig": [
+     "lithuania/drone"
+    ],
+    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3151251/residents-oppose-planned-drone-training-centre-in-southern-lithuania"
+   },
+   {
     "t": "Christmas gifts in Lithuania a century ago: from work tools to tree stumps",
     "d": "The gift-giving culture we are familiar with today emerged in Lithuania around a century ago, ethnologist Audronė Daraškevičienė, an educator at the House of Histories museum, tells LRT RADIO in an interview.",
     "u": "https://www.lrt.lt/en/news-in-english/19/3151309/christmas-gifts-in-lithuania-a-century-ago-from-work-tools-to-tree-stumps",
@@ -296,7 +309,8 @@
   ]
  },
  "TV3": {
-  "items": []
+  "items": [],
+  "fail_since": 1798264884749
  },
  "Telegram: Ateo Breaking": {
   "items": []
