@@ -210,7 +210,8 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610233942"
    }
-  ]
+  ],
+  "fail_since": 1798295311230
  },
  "Postimees": {
   "items": []
@@ -398,8 +399,7 @@
     "sig": [],
     "guid": "Reuters:CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ"
    }
-  ],
-  "fail_since": 1798294553666
+  ]
  },
  "TV3": {
   "items": [
@@ -414,8 +414,7 @@
     "sig": [],
     "guid": "TV3:CBMivgFBVV95cUxQZWFMWnc0V2IyXy1BdjM2SU0yR2dMaXBXTW1yM1E0UXJvNTRmWHBINDNzYWNHdko2VnZhNG5fSW9PelNBeUg0MHUxM3V4cno5ZUw3bGx3Y3RpREYwM2dPQjNtbVlsN0s4MzRIWk5TQW5McF9QVl9icmd4VUhiLTVLbDRYQ2MwcE1kM1gtcWN4RWxpNjd6V0pqeTEydHlHcFJTelpGVE1WVC1raWo2dVJWdVo3b21YbUZObHdSdFRR"
    }
-  ],
-  "fail_since": 1798294553666
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": []
