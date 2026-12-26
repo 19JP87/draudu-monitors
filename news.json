@@ -1,5 +1,5 @@
 {
- "updated": 1798252274005,
+ "updated": 1798253140122,
  "items": [
   {
    "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
@@ -205,6 +205,16 @@
    "u": "https://www.delfi.lv/life/56017202/tiklos/120147742/ziemassvetku-vecitim-lauts-ielidot-latvijas-gaisa-telpa",
    "src": "Delfi",
    "at": 1798113168000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Krievija pēdējās stundās pirms pamiera uz Ukrainu raidījusi 50 dronus",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORUdOU0Z2QzUxcGNhMFBmZVMwSm9WSnpNcno3MldsNnFvOUMweWFESXd5UW1ienNNRERKWlJSUkZTNW81dDkyOExNWUVDS3hWWjFiX3llU1ZJVU5uc2d6S3dmUGlvRTZpRFc2M2xHem1QRlBUQ1FvOG9hSmMwd2Zicmt6VHBELWFTSmJNdkFVYnRHWW1tbmc3dVJNd2ZxRF8zbjNZ?oc=5",
+   "src": "TV3",
+   "at": 1798097674000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -425,16 +435,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3144204/lithuania-rejects-kyiv-s-claim-of-planned-russian-troop-buildup-in-kaliningrad",
    "src": "LRT English",
    "at": 1797243840000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuanian PM questions rush to buy Palantir military AI system",
-   "d": "Lithuanian Prime Minister Mindaugas Sinkevičius has questioned the need to rush into acquiring an artificial intelligence system developed by US company Palantir for the military, arguing that increased competition could eventually bring…",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3144144/lithuanian-pm-questions-rush-to-buy-palantir-military-ai-system",
-   "src": "LRT English",
-   "at": 1797238320000,
    "urgent": false,
    "conf": 1,
    "by": []
