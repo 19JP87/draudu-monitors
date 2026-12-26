@@ -1,6 +1,16 @@
 {
- "updated": 1798316144271,
+ "updated": 1798319741718,
  "items": [
+  {
+   "t": "Poland says Russian drone crashed on its territory",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5",
+   "src": "Reuters",
+   "at": 1798319024000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "🫡 Россия возобновила массированные удары по Украине, в российской армии полетели генеральские головы, а НАТО вновь поднимает истребители Коротко — о том, что…",
    "d": "",
@@ -65,6 +75,18 @@
    "conf": 2,
    "by": [
     "TVNET"
+   ]
+  },
+  {
+   "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+   "src": "Reuters",
+   "at": 1798291887000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "ERR"
    ]
   },
   {
@@ -138,10 +160,11 @@
    "src": "ERR News",
    "at": 1798273260000,
    "urgent": false,
-   "conf": 3,
+   "conf": 4,
    "by": [
     "LSM",
-    "TVNET"
+    "TVNET",
+    "Reuters"
    ]
   },
   {
@@ -193,12 +216,11 @@
    "src": "TVNET",
    "at": 1798233658000,
    "urgent": false,
-   "conf": 5,
+   "conf": 4,
    "by": [
     "LSM",
     "Delfi",
-    "ERR",
-    "Reuters"
+    "ERR"
    ]
   },
   {
@@ -208,12 +230,11 @@
    "src": "LSM",
    "at": 1798233480000,
    "urgent": false,
-   "conf": 5,
+   "conf": 4,
    "by": [
     "Delfi",
     "TVNET",
-    "ERR",
-    "Reuters"
+    "ERR"
    ]
   },
   {
@@ -233,12 +254,11 @@
    "src": "Delfi",
    "at": 1798222785000,
    "urgent": false,
-   "conf": 5,
+   "conf": 4,
    "by": [
     "TVNET",
     "Meduza",
-    "Yle",
-    "Reuters"
+    "Yle"
    ]
   },
   {
@@ -248,13 +268,12 @@
    "src": "Delfi",
    "at": 1798219077000,
    "urgent": false,
-   "conf": 6,
+   "conf": 5,
    "by": [
     "LSM",
     "TVNET",
     "Meduza",
-    "Yle",
-    "Reuters"
+    "Yle"
    ]
   },
   {
@@ -284,12 +303,11 @@
    "src": "Meduza",
    "at": 1798202288000,
    "urgent": false,
-   "conf": 5,
+   "conf": 4,
    "by": [
     "Delfi",
     "TVNET",
-    "Yle",
-    "Reuters"
+    "Yle"
    ]
   },
   {
@@ -299,12 +317,11 @@
    "src": "Yle News",
    "at": 1798198412000,
    "urgent": false,
-   "conf": 5,
+   "conf": 4,
    "by": [
     "Delfi",
     "TVNET",
-    "Meduza",
-    "Reuters"
+    "Meduza"
    ]
   },
   {
@@ -314,27 +331,10 @@
    "src": "TVNET",
    "at": 1798198238000,
    "urgent": true,
-   "conf": 6,
+   "conf": 5,
    "by": [
     "LSM",
     "Delfi",
-    "Meduza",
-    "Yle",
-    "Reuters"
-   ]
-  },
-  {
-   "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-   "src": "Reuters",
-   "at": 1798196280000,
-   "urgent": false,
-   "conf": 6,
-   "by": [
-    "LSM",
-    "Delfi",
-    "TVNET",
     "Meduza",
     "Yle"
    ]
@@ -445,16 +445,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3148389/it-s-making-us-laugh-russians-raise-soviet-flag-on-lithuania-s-border-with-kaliningrad",
    "src": "LRT English",
    "at": 1797923160000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Polish envoy urges Lithuania to buy more of Polish defence products",
-   "d": "Poland is ready to strengthen defence cooperation with Lithuania, consider various forms of Polish military involvement in bolstering Lithuania’s defences and encourage the Lithuanian military to make greater use of Polish defence indust…",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3151336/polish-envoy-urges-lithuania-to-buy-more-of-polish-defence-products",
-   "src": "LRT English",
-   "at": 1797860760000,
    "urgent": false,
    "conf": 1,
    "by": []
