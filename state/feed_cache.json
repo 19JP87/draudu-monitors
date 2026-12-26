@@ -108,6 +108,17 @@
  "TVNET": {
   "items": [
    {
+    "t": "Pēc okupantu uzbrukumiem bez apkures Kijivā palikuši 3000 daudzdzīvokļu namu",
+    "d": "Krievijas raķešu triecieni atstājuši bez apkures vairāk nekā 3000 daudzdzīvokļu namu Ukrainas galvaspilsētā Kijivā, sestdien paziņoja prezidents Volodimirs Zelenskis.",
+    "u": "https://www.tvnet.lv/8607655/pec-okupantu-uzbrukumiem-bez-apkures-kijiva-palikusi-3000-daudzdzivoklu-namu",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798295460000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8607655"
+   },
+   {
     "t": "Krievija uzbrukusi Ukrainai ar ballistiskajām raķetēm un desmitiem dronu",
     "d": "Krievijas karaspēks naktī uz sestdienu veicis triecienu Ukrainai ar ballistiskajām raķetēm un 73 droniem, pavēstīja Ukrainas Gaisa spēki.",
     "u": "https://www.tvnet.lv/8607586/krievija-uzbrukusi-ukrainai-ar-ballistiskajam-raketem-un-desmitiem-dronu",
@@ -379,7 +390,7 @@
     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
     "src": "Reuters",
     "pub": "Reuters",
-    "at": 1798196280000,
+    "at": 1798291887000,
     "urgent": false,
     "sig": [
      "finland/airspace",
