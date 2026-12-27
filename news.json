@@ -1,5 +1,5 @@
 {
- "updated": 1798400741354,
+ "updated": 1798402542372,
  "items": [
   {
    "t": "WSJ: У диверсий на европейских заводах есть одна общая черта Большинство подозрительных взрывов и пожаров на европейских предприятиях происходили глубокой но…",
@@ -222,16 +222,6 @@
     "TVNET",
     "TV3"
    ]
-  },
-  {
-   "t": "🫡 Россия возобновила массированные удары по Украине, в российской армии полетели генеральские головы, а НАТО вновь поднимает истребители Коротко — о том, что…",
-   "d": "",
-   "u": "https://t.me/nexta_live/128770",
-   "src": "Telegram: NEXTA Live (nepārbaudīts)",
-   "at": 1798315398000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
   },
   {
    "t": "Knapi stundu pēc Ziemassvētku pamiera beigām Krievija sāk masveida uzbrukumu Ukrainai",
@@ -467,6 +457,16 @@
    "u": "https://meduza.io/en/news/2026/12/24/russia-struck-critical-infrastructure-in-ukraine-s-kramatorsk-on-first-day-of-christmas-truce-cutting-power-to-entire-city-local-leader-says",
    "src": "Meduza",
    "at": 1798139354000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Baltic Sea states compile damage caused by Russian hybrid attacks",
+   "d": "TALLINN - Ministers and senior officials responsible for internal security from the Nordic and Baltic countries, Germany, and Poland, who gather......",
+   "u": "https://www.baltictimes.com/baltic_sea_states_compile_damage_caused_by_russian_hybrid_attacks/",
+   "src": "Baltic Times",
+   "at": 0,
    "urgent": false,
    "conf": 1,
    "by": []
