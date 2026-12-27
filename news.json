@@ -1,5 +1,5 @@
 {
- "updated": 1798380076900,
+ "updated": 1798380952880,
  "items": [
   {
    "t": "Neraugoties uz pamieru, Krievija turpinājusi masveida uzbrukumus Ukrainai, apgalvo Zelenskis",
@@ -383,6 +383,16 @@
    ]
   },
   {
+   "t": "Christmas gifts in Lithuania a century ago: from work tools to tree stumps",
+   "d": "The gift-giving culture we are familiar with today emerged in Lithuania around a century ago, ethnologist Audronė Daraškevičienė, an educator at the House of Histories museum, tells LRT RADIO in an interview.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3151309/christmas-gifts-in-lithuania-a-century-ago-from-work-tools-to-tree-stumps",
+   "src": "LRT English",
+   "at": 1798178400000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "Russia struck critical infrastructure in Ukraine’s Kramatorsk on first day of Christmas truce, cutting power to entire city, local leader says",
    "d": "Russian forces struck Kramatorsk on the first day of the Christmas ceasefire, according to Oleksandr Honcharenko, the head of the city’s military administration.",
    "u": "https://meduza.io/en/news/2026/12/24/russia-struck-critical-infrastructure-in-ukraine-s-kramatorsk-on-first-day-of-christmas-truce-cutting-power-to-entire-city-local-leader-says",
@@ -413,6 +423,16 @@
    "by": []
   },
   {
+   "t": "Russia is baring its teeth over Kaliningrad. Don’t mistake that for a bite – opinion",
+   "d": "The flights, warnings and nuclear talk are real, but an army ready to attack Europe is not there, writes Daria Žukauskaitė (Zhukauskaite, a research associate at the Baltic International Security Centre (BISC).",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3153177/russia-is-baring-its-teeth-over-kaliningrad-don-t-mistake-that-for-a-bite-opinion",
+   "src": "LRT English",
+   "at": 1798038000000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "A week before New Year’s, the ski slopes in Russia’s Sochi are nearly empty. Tour operators report a 30% drop in demand, and visitors post videos of deserted ski runs.",
    "d": "The ski season at the Rosa Khutor resort in Sochi opened on December 18 this year. However, a week before New Year’s, the slopes and runs are practically empty. According to tour operators, demand this year is down 25–30% from last year.…",
    "u": "https://meduza.io/en/feature/2026/12/23/a-week-before-new-year-s-the-ski-slopes-in-russia-s-sochi-are-nearly-empty-tour-operators-report-a-30-drop-in-demand-and-visitors-post-videos-of-deserted-ski-runs",
@@ -423,31 +443,11 @@
    "by": []
   },
   {
-   "t": "Latvian Defence Minister's priority for 2027 is more drones",
-   "d": "Defence Minister Raivis Melnis, in an interview with LSM.lv, asked to name a priority task for 2027, said that he would develop the Joint Anti-Drone Centre and increase the number of autonomous systems within the National Armed Forces (N…",
-   "u": "https://eng.lsm.lv/article/society/defence/23.12.2026-latvian-defence-ministers-priority-for-2027-is-more-drones.a677383/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM English",
-   "at": 1798010400000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Suspected Ukrainian aid warehouse arsonists detained in Latvia, Poland",
-   "d": "Three people were arrested in November in connection with a criminal case investigated by the State Security Service (VDD) concerning the arson attack on the building of the Ukrainian aid&nbsp;association “Tavi draugi”, the VDD reported.",
-   "u": "https://eng.lsm.lv/article/society/crime/21.12.2026-suspected-ukrainian-aid-warehouse-arsonists-detained-in-latvia-poland.a677049/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM English",
-   "at": 1797841560000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "ERKKI KOORT ⟩ A destroyed bridge, a sunken warship, and a lost city: why even Moscow's military bloggers no longer believe in victory",
-   "d": "Frustration is deepening in Moscow because the Kremlin has essentially forged the Ukrainian state, trained the Ukrainian army into a formidable force, and seems to be inadvertently doing everything to ensure that Kyiv emerges as a force …",
-   "u": "https://news.postimees.ee/8597341/erkki-koort-a-destroyed-bridge-a-sunken-warship-and-a-lost-city-why-even-moscow-s-military-bloggers-no-longer-believe-in-victory",
-   "src": "Postimees",
-   "at": 1796705795000,
+   "t": "Microsoft vulnerability affected Lithuanian Defence Ministry and military servers",
+   "d": "Lithuania’s Defence Ministry and military servers, including those handling employees’ email accounts, were affected by cyber incidents linked to a global Microsoft vulnerability last week, Defence Minister Robertas Kaunas confirmed Tues…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers",
+   "src": "LRT English",
+   "at": 1798010700000,
    "urgent": false,
    "conf": 1,
    "by": []
