@@ -33,6 +33,20 @@
  "Delfi": {
   "items": [
    {
+    "t": "Polijas gaisa telpā ielidojis Krievijas drons",
+    "d": "Krievijas bezpilota lidaparāts sestdienas vakarā ielidojis Polijas gaisa telpā, taču Polijas armija pieļauj, ka tas bijis neapzināts gaisa telpas pārkāpums.",
+    "u": "https://www.delfi.lv/46713439/arzemes/120147860/polijas-gaisa-telpa-ielidojis-krievijas-drons",
+    "src": "Delfi",
+    "pub": "Delfi",
+    "at": 1798355207000,
+    "urgent": false,
+    "sig": [
+     "poland/airspace",
+     "poland/drone"
+    ],
+    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120147860/polijas-gaisa-telpa-ielidojis-krievijas-drons"
+   },
+   {
     "t": "Krievijas uzbrukumi atstājuši bez apkures vairāk nekā 3000 daudzdzīvokļu namu Kijivā, saka Zelenskis",
     "d": "Krievijas raķešu triecieni atstājuši bez apkures vairāk nekā 3000 daudzdzīvokļu namu Ukrainas galvaspilsētā Kijivā, sestdien paziņoja prezidents Volodimirs Zelenskis.",
     "u": "https://www.delfi.lv/46713439/arzemes/120147832/krievijas-uzbrukumi-atstajusi-bez-apkures-vairak-neka-3000-daudzdzivoklu-namu-kijiva-saka-zelenskis",
@@ -139,17 +153,6 @@
      "finland/airspace"
     ],
     "guid": "TVNET:pm#8607473"
-   },
-   {
-    "t": "Krievijas spēki apšaudījuši civiliedzīvotājus, kuri mēģināja evakuēties no Orihivas: gājusi bojā sieviete",
-    "d": "25. decembrī, Ziemassvētku pamiera laikā, Krievijas okupācijas spēku karavīri ar droniem uzbruka trim Ukrainas civiliedzīvotājiem, kuri mēģināja izkļūt no Preobraženkas ciema, kas robežojas ar Orihivas pilsētu Ukrainas Zaporižjas apgabalā.",
-    "u": "https://www.tvnet.lv/8607453/krievijas-speki-apsaudijusi-civiliedzivotajus-kuri-meginaja-evakueties-no-orihivas-gajusi-boja-sieviete",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798225568000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET:pm#8607453"
    }
   ]
  },
@@ -312,6 +315,20 @@
     "guid": "TV3:CBMivgFBVV95cUxQZWFMWnc0V2IyXy1BdjM2SU0yR2dMaXBXTW1yM1E0UXJvNTRmWHBINDNzYWNHdko2VnZhNG5fSW9PelNBeUg0MHUxM3V4cno5ZUw3bGx3Y3RpREYwM2dPQjNtbVlsN0s4MzRIWk5TQW5McF9QVl9icmd4VUhiLTVLbDRYQ2MwcE1kM1gtcWN4RWxpNjd6V0pqeTEydHlHcFJTelpGVE1WVC1raWo2dVJWdVo3b21YbUZObHdSdFRR"
    },
    {
+    "t": "Polijas gaisa telpā ielidojis Krievijas drons",
+    "d": "",
+    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR09XdzA2ZnBadU4zb1oxa1RDZ0Nld215SjdKWTNfcnNPSXdUUVdRdHp0TElqSVFzbnFSX2hIZnZ5eXYwc21fUjQxMXRsWndROGl6VHBOQ1VGRFBMSVJyLVUwRjJsaVg4ODAwZHYwZllrM0pvUHdSMEhpd0NVMUpvZE9Cdw?oc=5",
+    "src": "TV3",
+    "pub": "TV3",
+    "at": 1798354114000,
+    "urgent": false,
+    "sig": [
+     "poland/airspace",
+     "poland/drone"
+    ],
+    "guid": "TV3:CBMigwFBVV95cUxPR09XdzA2ZnBadU4zb1oxa1RDZ0Nld215SjdKWTNfcnNPSXdUUVdRdHp0TElqSVFzbnFSX2hIZnZ5eXYwc21fUjQxMXRsWndROGl6VHBOQ1VGRFBMSVJyLVUwRjJsaVg4ODAwZHYwZllrM0pvUHdSMEhpd0NVMUpvZE9Cdw"
+   },
+   {
     "t": "Knapi stundu pēc Ziemassvētku pamiera beigām Krievija sāk masveida uzbrukumu Ukrainai",
     "d": "",
     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVmNlMF8teS1weXJkYmJVblloRGhpNWw4TVlvcGZtYWZnUlFCZ3U4Q19xQlozZ3Y4SEhaeVhGRTBwT2otbjl6T05vaTRPV3NTRV9FTmVmRkg1S2Q5eHQzSEUxalpaWkZBVllSOGw4LTRZTHNFZ3BhQlpVVExuVGxEY21veElJbUNZd3VINXRfS1BfRm41SU41cXFrb08yTjQ1bm1BaGNaLWx0OGtyaDZPSmZaWmtkMWlk?oc=5",
@@ -322,8 +339,7 @@
     "sig": [],
     "guid": "TV3:CBMiuAFBVV95cUxQVmNlMF8teS1weXJkYmJVblloRGhpNWw4TVlvcGZtYWZnUlFCZ3U4Q19xQlozZ3Y4SEhaeVhGRTBwT2otbjl6T05vaTRPV3NTRV9FTmVmRkg1S2Q5eHQzSEUxalpaWkZBVllSOGw4LTRZTHNFZ3BhQlpVVExuVGxEY21veElJbUNZd3VINXRfS1BfRm41SU41cXFrb08yTjQ1bm1BaGNaLWx0OGtyaDZPSmZaWmtkMWlk"
    }
-  ],
-  "fail_since": 1798354880561
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": [

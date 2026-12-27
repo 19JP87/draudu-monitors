@@ -1,6 +1,34 @@
 {
- "updated": 1798352143154,
+ "updated": 1798355758541,
  "items": [
+  {
+   "t": "Polijas gaisa telpā ielidojis Krievijas drons",
+   "d": "Krievijas bezpilota lidaparāts sestdienas vakarā ielidojis Polijas gaisa telpā, taču Polijas armija pieļauj, ka tas bijis neapzināts gaisa telpas pārkāpums.",
+   "u": "https://www.delfi.lv/46713439/arzemes/120147860/polijas-gaisa-telpa-ielidojis-krievijas-drons",
+   "src": "Delfi",
+   "at": 1798355207000,
+   "urgent": false,
+   "conf": 4,
+   "by": [
+    "TVNET",
+    "Reuters",
+    "TV3"
+   ]
+  },
+  {
+   "t": "Polijas gaisa telpā ielidojis Krievijas drons",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR09XdzA2ZnBadU4zb1oxa1RDZ0Nld215SjdKWTNfcnNPSXdUUVdRdHp0TElqSVFzbnFSX2hIZnZ5eXYwc21fUjQxMXRsWndROGl6VHBOQ1VGRFBMSVJyLVUwRjJsaVg4ODAwZHYwZllrM0pvUHdSMEhpd0NVMUpvZE9Cdw?oc=5",
+   "src": "TV3",
+   "at": 1798354114000,
+   "urgent": false,
+   "conf": 4,
+   "by": [
+    "Delfi",
+    "TVNET",
+    "Reuters"
+   ]
+  },
   {
    "t": "Polijas gaisa telpā ielidojis Krievijas drons",
    "d": "Krievijas bezpilota lidaparāts sestdienas vakarā ielidojis Polijas gaisa telpā, taču Polijas armija pieļauj, ka tas bijis neapzināts gaisa telpas pārkāpums.",
@@ -8,9 +36,11 @@
    "src": "TVNET",
    "at": 1798322292000,
    "urgent": false,
-   "conf": 3,
+   "conf": 5,
    "by": [
+    "Delfi",
     "Reuters",
+    "TV3",
     "Telegram: NEXTA Live"
    ]
   },
@@ -21,9 +51,11 @@
    "src": "Reuters",
    "at": 1798321208000,
    "urgent": false,
-   "conf": 2,
+   "conf": 4,
    "by": [
-    "TVNET"
+    "Delfi",
+    "TVNET",
+    "TV3"
    ]
   },
   {
@@ -244,16 +276,6 @@
    ]
   },
   {
-   "t": "Krievijas spēki apšaudījuši civiliedzīvotājus, kuri mēģināja evakuēties no Orihivas: gājusi bojā sieviete",
-   "d": "25. decembrī, Ziemassvētku pamiera laikā, Krievijas okupācijas spēku karavīri ar droniem uzbruka trim Ukrainas civiliedzīvotājiem, kuri mēģināja izkļūt no Preobraženkas ciema, kas robežojas ar Orihivas pilsētu Ukrainas Zaporižjas apgabalā.",
-   "u": "https://www.tvnet.lv/8607453/krievijas-speki-apsaudijusi-civiliedzivotajus-kuri-meginaja-evakueties-no-orihivas-gajusi-boja-sieviete",
-   "src": "TVNET",
-   "at": 1798225568000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Ar virs Somijas notriekto spārnoto raķeti Krievija gadiem ilgi nogalina Ukrainas iedzīvotājus",
    "d": "Lidojošais objekts, ko Somijas Gaisa spēki 23. decembrī notrieca valsts centrālajā daļā, visticamāk, bija Krievijas spārnotā raķete H-101. Šāda tipa ieročus Krievija regulāri izmanto uzbrukumos Ukrainas pilsētām un infrastruktūrai, radot…",
    "u": "https://www.delfi.lv/46713439/arzemes/120147797/ar-virs-somijas-notriekto-sparnoto-raketi-krievija-gadiem-ilgi-nogalina-ukrainas-iedzivotajus",
@@ -443,16 +465,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3148389/it-s-making-us-laugh-russians-raise-soviet-flag-on-lithuania-s-border-with-kaliningrad",
    "src": "LRT English",
    "at": 1797923160000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Polish envoy urges Lithuania to buy more of Polish defence products",
-   "d": "Poland is ready to strengthen defence cooperation with Lithuania, consider various forms of Polish military involvement in bolstering Lithuania’s defences and encourage the Lithuanian military to make greater use of Polish defence indust…",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3151336/polish-envoy-urges-lithuania-to-buy-more-of-polish-defence-products",
-   "src": "LRT English",
-   "at": 1797860760000,
    "urgent": false,
    "conf": 1,
    "by": []
