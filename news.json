@@ -1,5 +1,5 @@
 {
- "updated": 1798385453823,
+ "updated": 1798388144036,
  "items": [
   {
    "t": "WSJ: Krievijas iespējamajām sabotāžām Eiropā ir viena vienojoša iezīme",
@@ -156,16 +156,6 @@
    "by": [
     "Delfi"
    ]
-  },
-  {
-   "t": "❗️Польские истребители перехватили российский самолет-разведчик над Балтийским морем — министр обороны страны Владислав Косиняк-Камыш сообщил, что Ил-20 обна…",
-   "d": "",
-   "u": "https://t.me/Ateobreaking/183382",
-   "src": "Telegram: Ateo Breaking (nepārbaudīts)",
-   "at": 1798300961000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
   },
   {
    "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
@@ -449,6 +439,16 @@
    "u": "https://meduza.io/en/feature/2026/12/23/a-week-before-new-year-s-the-ski-slopes-in-russia-s-sochi-are-nearly-empty-tour-operators-report-a-30-drop-in-demand-and-visitors-post-videos-of-deserted-ski-runs",
    "src": "Meduza",
    "at": 1798028029000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Microsoft vulnerability affected Lithuanian Defence Ministry and military servers",
+   "d": "Lithuania’s Defence Ministry and military servers, including those handling employees’ email accounts, were affected by cyber incidents linked to a global Microsoft vulnerability last week, Defence Minister Robertas Kaunas confirmed Tues…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers",
+   "src": "LRT English",
+   "at": 1798010700000,
    "urgent": false,
    "conf": 1,
    "by": []
