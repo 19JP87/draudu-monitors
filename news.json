@@ -1,6 +1,16 @@
 {
- "updated": 1798359342592,
+ "updated": 1798361143539,
  "items": [
+  {
+   "t": "Somijas aizsardzības ministrs: Krievija kļūdas dēļ palaidusi spārnoto raķeti Somijas gaisa telpā",
+   "d": "Somijas aizsardzības ministrs Anti Hakanens paziņojis, ka ir pazīmes, kas liecina, ka Krievija kļūdas dēļ palaidusi spārnoto raķeti Somijas gaisa telpā.",
+   "u": "https://www.tvnet.lv/8607821/somijas-aizsardzibas-ministrs-krievija-kludas-del-palaidusi-sparnoto-raketi-somijas-gaisa-telpa",
+   "src": "TVNET",
+   "at": 1798360687000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Krievi naktī uz svētdienu veikuši triecienu Ukrainai ar 229 droniem",
    "d": "Krievijas karaspēks naktī uz svētdienu veicis triecienu Ukrainai ar 229 droniem, pavēstīja Ukrainas Gaisa spēki.",
@@ -455,16 +465,6 @@
    "u": "https://eng.lsm.lv/article/society/defence/23.12.2026-latvian-defence-ministers-priority-for-2027-is-more-drones.a677383/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM English",
    "at": 1798010400000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuania bans Russian, Belarusian citizens from buying property near strategic sites",
-   "d": "Lithuania’s parliament on Tuesday approved amendments banning Russian and Belarusian citizens from acquiring property near strategically important sites and military facilities, while also introducing restrictions on public events involv…",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3152459/lithuania-bans-russian-belarusian-citizens-from-buying-property-near-strategic-sites",
-   "src": "LRT English",
-   "at": 1797953460000,
    "urgent": false,
    "conf": 1,
    "by": []

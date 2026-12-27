@@ -84,6 +84,20 @@
  "TVNET": {
   "items": [
    {
+    "t": "Somijas aizsardzības ministrs: Krievija kļūdas dēļ palaidusi spārnoto raķeti Somijas gaisa telpā",
+    "d": "Somijas aizsardzības ministrs Anti Hakanens paziņojis, ka ir pazīmes, kas liecina, ka Krievija kļūdas dēļ palaidusi spārnoto raķeti Somijas gaisa telpā.",
+    "u": "https://www.tvnet.lv/8607821/somijas-aizsardzibas-ministrs-krievija-kludas-del-palaidusi-sparnoto-raketi-somijas-gaisa-telpa",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798360687000,
+    "urgent": false,
+    "sig": [
+     "finland/airspace",
+     "finland/missile"
+    ],
+    "guid": "TVNET:pm#8607821"
+   },
+   {
     "t": "Krievi naktī uz svētdienu veikuši triecienu Ukrainai ar 229 droniem",
     "d": "Krievijas karaspēks naktī uz svētdienu veicis triecienu Ukrainai ar 229 droniem, pavēstīja Ukrainas Gaisa spēki.",
     "u": "https://www.tvnet.lv/8607802/krievi-nakti-uz-svetdienu-veikusi-triecienu-ukrainai-ar-229-droniem",
