@@ -1,1 +1,8 @@
-{}
+{
+ "poland/drone": {
+  "at": 1798393542974,
+  "unverified": false,
+  "confirmed": true,
+  "region": true
+ }
+}

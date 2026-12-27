@@ -1,6 +1,19 @@
 {
- "updated": 1798392658743,
+ "updated": 1798393542974,
  "items": [
+  {
+   "t": "Tuvumā esošajām mājām izsprāga logi. Polijā nokritušais drons bijis aprīkots ar sprāgstvielām",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYWRoN1NRVTI0RkhVX2xTWFBDNXBlSlJsRTRCYW9ILUszV0lPcm9kX0QyVkJIYzIxNW1NOGZhdEtSOEdsQUJWdHFUc05TVjF4N3dMbGxFQUxfaGJzSzlMOHJzTU9KTk9NZG9XMlBzX1lSXzBHYm8zZWp6dGdTa1VwWnFQRmRVU01NZEk3bWFwaE1EUGIydmptNWgzSUZwanNka1R0VDZPbWdVdmNNTENOSG5ROExDVk9ySmdPUVBhdFJPQQ?oc=5",
+   "src": "TV3",
+   "at": 1798392446000,
+   "urgent": true,
+   "conf": 3,
+   "by": [
+    "Delfi",
+    "TVNET"
+   ]
+  },
   {
    "t": "Krievijas uzbrukumi nodarījuši postījumus pusei Zaporižjas daudzdzīvokļu ēku",
    "d": "Krievijas uzbrukumi nodarījuši postījumus 50% daudzdzīvokļu ēku un aptuveni 30% privātmāju Zaporižjas pilsētā, ziņo amatpersonas.",
@@ -454,16 +467,6 @@
    "urgent": false,
    "conf": 1,
    "by": []
-  },
-  {
-   "t": "Russia pounds Ukraine with missiles and drones all day long — right before Christmas ceasefire begins. Seven killed in Kyiv alone.",
-   "d": "Russian forces struck Kyiv with drones and missiles throughout December 23, Kyiv Mayor Vitali Klitschko and the Kyiv prosecutor’s office said. The attacks hit the Desnianskyi, Dniprovskyi, Podilskyi, and Shevchenkivskyi districts.",
-   "u": "https://meduza.io/en/feature/2026/12/23/russia-pounds-ukraine-with-missiles-and-drones-all-day-long-right-before-christmas-ceasefire-begins-seven-killed-in-kyiv-alone",
-   "src": "Meduza",
-   "at": 1798049668000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
   }
  ],
  "trend": [
@@ -614,6 +617,12 @@
    "title": "TVNET: Ziemeļvalstu un Baltijas valstu līderi pauž solidaritāti ar Somiju pēc trešdien notikušā gaisa telpas pārkāpuma",
    "message": "Ziemeļvalstu un Baltijas valstu līderi pauž pilnīgu solidaritāti ar Somiju pēc 23. decembrī notikušā gaisa telpas pārkāpuma, kurā, visticamāk, bija iesaistīta Krievijas spārnotā raķete, paziņojumā pauž Latvijas Valsts prezidents Edgars R…\nAvoti: TVNET, Yle.",
    "u": "https://www.tvnet.lv/8607323/ziemelvalstu-un-baltijas-valstu-lideri-pauz-solidaritati-ar-somiju-pec-tresdien-notikusa-gaisa-telpas-parkapuma"
+  },
+  {
+   "at": 1798393552637,
+   "title": "Reģionā – TV3: Tuvumā esošajām mājām izsprāga logi. Polijā nokritušais drons bijis aprīkots ar sprāgstvielām",
+   "message": "Tuvumā esošajām mājām izsprāga logi. Polijā nokritušais drons bijis aprīkots ar sprāgstvielām\nAvoti: TV3, Delfi, TVNET.",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYWRoN1NRVTI0RkhVX2xTWFBDNXBlSlJsRTRCYW9ILUszV0lPcm9kX0QyVkJIYzIxNW1NOGZhdEtSOEdsQUJWdHFUc05TVjF4N3dMbGxFQUxfaGJzSzlMOHJzTU9KTk9NZG9XMlBzX1lSXzBHYm8zZWp6dGdTa1VwWnFQRmRVU01NZEk3bWFwaE1EUGIydmptNWgzSUZwanNka1R0VDZPbWdVdmNNTENOSG5ROExDVk9ySmdPUVBhdFJPQQ?oc=5"
   }
  ]
 }
