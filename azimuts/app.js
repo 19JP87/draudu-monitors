@@ -50,9 +50,9 @@ function tape(h,w){const c=$('#tape'),d=Math.min(2,devicePixelRatio||1),W=c.clie
  for(let a=Math.ceil((h-span/2)/15)*15;a<=h+span/2;a+=15){const k=(a%360+360)%360,X=W/2+(a-h)/span*W,card={0:'Z',45:'ZA',90:'A',135:'DA',180:'D',225:'DR',270:'R',315:'ZR'}[k];x.fillStyle=card?'#fff':'#9cc4b5';if(card){x.font=(card.length<2?'700 20px':'700 15px')+' BarlowC';x.fillText(card,X,k%90?21:23)}else{x.font='600 11px Barlow';x.fillText(k,X,20)}x.fillRect(X-.75,H-6,1.5,6)}
  x.fillStyle='#FF4FA0';x.beginPath();x.moveTo(W/2-6,0);x.lineTo(W/2+6,0);x.lineTo(W/2,8);x.fill();x.fillRect(W/2-1,H-9,2,9)}
 async function begin(cfg,duel,daily){G={cfg,duel,daily,rd:0,pl:0,used:new Set(),res:[],id:Math.random()};const id=G.id;screen('game');loading('Sagatavoju spēli…');
- try{if(cfg.s===2){const k=store.get('gkey','');if(!k){leave();return settings()}await GG.load(k);if(!G||G.id!==id)return;GG.init($('#gview'),cbs);gm.g=gm.g||GG.map($('#gmap'),pick)}else{if(!Pano.ready){Pano.init($('#pano'),cbs);Pano.ready=1}gm.o=gm.o||FM.create($('#map'),pick)}}
- catch(e){console.error(e);if(G&&G.id===id)leave();return toast(e.message&&/oogle/.test(e.message)?e.message:'Šis telefons nevar parādīt 3D skatu')}
- const g=cfg.s===2;$('#gview').hidden=!g;$('#gmap').hidden=!g;$('#pano').hidden=g;$('#map').hidden=g;Pano.size&&!g&&Pano.size();
+ try{if(cfg.s===2){const k=store.get('gkey','');if(!k){leave();return settings()}await GG.load(k);if(!G||G.id!==id)return;GG.init($('#gview'),cbs);gm.g=gm.g||GG.map($('#gmap'),pick)}else{if(!Pano.ready){Pano.init($('#pano'),cbs);Pano.ready=1}gm.o=gm.o||makeMap($('#map'),pick)}}
+ catch(e){console.error(e);if(G&&G.id===id)leave();return toast(e.message&&/oogle/.test(e.message)?e.message:'Kļūda: '+(e.message||e))}
+ const g=cfg.s===2;$('#gview').hidden=!g;$('#gmap').hidden=!g;$('#pano').hidden=g;Soft.hide(g);$('#map').hidden=g;Pano.size&&!g&&Pano.size();
  view().opts({move:cfg.m===0,look:cfg.m<2});round()}
 function loading(t){$('#load').classList.toggle('off',!t);if(t)$('#load span').innerHTML=t}
 async function round(){const g=G,rd=g.rd;g.pl=0;closeSheet();$('#credit').textContent='';loading('Meklēju vietu…');clearInterval(timer);$('#timer').hidden=true;hud();$('#steps').hidden=true;
@@ -82,9 +82,10 @@ function finish(){const A=total(0),B=G.duel?total(1):0,c=G.cfg,code=mkCode(c,c.x
  const el=$('#final');el.innerHTML=`<header>${G.duel?`<h1 style="font-size:46px">${A===B?'Neizšķirts':`Uzvar ${A>B?1:2}. spēlētājs`}</h1><p>${nf(A)} pret ${nf(B)} punktiem</p>`:`<div class="big">${nf(A)}</div><p>no ${nf(ROUNDS*MAXR)} punktiem, ${REG[c.r].n}${G.rec?'. Jauns rekords!':''}</p>`}</header>
  <div id="fmap"></div><section><table>${G.res.map((r,i)=>`<tr><td>${i+1}. ${flag(r.cc)} ${esc(CO[r.cc]?CO[r.cc].n:r.cc)}</td>${r.g.map(g=>`<td style="text-align:right">${g?km(g.d)+'<br><b>'+nf(g.pts)+'</b>':'<b>0</b>'}</td>`).join('')}</tr>`).join('')}</table><small>Maršruta kods: <b>${code}</b>. Ar to cits telefons dabū tās pašas vietas.</small></section>
  <section class="go"><button class="primary" id="shr">Izaicināt draugu</button><div class="pair"><button id="new">Spēlēt vēlreiz</button><button id="hm">Sākums</button></div></section>`;
- screen('final');const list=G.res.map((r,i)=>({t:r.t,g:r.g.map(g=>g&&{ll:g.ll}),n:String(i+1)}));fmap=c.s===2?GG.map($('#fmap')):FM.create('fmap');setTimeout(()=>fmap.reveal(list),200);
+ screen('final');const list=G.res.map((r,i)=>({t:r.t,g:r.g.map(g=>g&&{ll:g.ll}),n:String(i+1)}));fmap=c.s===2?GG.map($('#fmap')):makeMap('fmap');setTimeout(()=>fmap.reveal(list),200);
  const duel=G.duel;$('#shr').onclick=()=>share(`Azimuts, ${REG[c.r].n}: ${nf(A)} punkti ${sq}\nPārspēj mani! Maršruta kods: ${code}`);
  $('#new').onclick=()=>{free();begin({...c,x:rand4()},duel)};$('#hm').onclick=()=>{free();G=null;screen('home')}}
+function makeMap(el,p){if(!Pano.soft())try{return FM.create(el,p)}catch(e){console.warn(e);const b=typeof el==='string'?$('#'+el):el;b.replaceChildren();b.className=''}return LM.create(el,p)}
 function free(){if(fmap&&fmap.raw)fmap.raw.remove();fmap=null}
 function share(t){const web=location.protocol==='https:'&&!/androidplatform/.test(location.host);const u='\n'+(web?location.origin+location.pathname:'https://19jp87.github.io/draudu-monitors/azimuts/')+'#'+/[A-Z]\d{3}-\w{4}/.exec(t)[0];if(window.Android&&Android.share)return Android.share(t+u);if(navigator.share)navigator.share({text:t+u}).catch(()=>{});else navigator.clipboard.writeText(t+u).then(()=>toast('Nokopēts')).catch(()=>toast('Neizdevās nokopēt'))}
 function leave(){clearInterval(timer);G=null;closeSheet();if(Pano.ready)Pano.stop();screen('home')}

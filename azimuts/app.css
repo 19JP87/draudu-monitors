@@ -72,3 +72,5 @@ dialog input{width:100%;border:2px solid #b9cdc4;border-radius:10px;padding:10px
 .pin{width:26px;height:26px;border-radius:50%;border:5px solid var(--mag);background:rgba(255,255,255,.85);display:flex;align-items:center;justify-content:center}
 .pin.b{border-color:#1C5FC4}.pin.t{background:var(--g);border-color:#fff;color:#fff;font:700 13px BarlowC;box-shadow:0 0 0 2px var(--g)}
 @media(min-width:800px){#sheet:not(.res){left:auto;right:16px;bottom:16px;width:520px;height:70%;border-radius:16px}#bar{left:auto;width:420px;right:16px}#sheet.res{flex-direction:row}#sheet.res #result{width:400px;max-height:none}#guessui{padding-bottom:12px}}
+.cn span{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font:600 12px Barlow,system-ui,sans-serif;color:#0F3D33;text-shadow:0 0 2px #fff,0 0 3px #fff,0 0 3px #fff}
+#sheet .leaflet-container,#fmap.leaflet-container{font:inherit}#mapbox,#fmap{isolation:isolate}
