@@ -182,17 +182,6 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET:pm#8607586"
-   },
-   {
-    "t": "Ukrainas armija piektdien nogalinājusi vai ievainojusi 1015 Krievijas iebrucējus",
-    "d": "Krievijas karaspēka dzīvā spēka zaudējumi Ukrainā līdz sestdienas rītam sasnieguši 1 705 641 karavīru, ziņo Ukrainas armijas ģenerālštābs.",
-    "u": "https://www.tvnet.lv/8607559/ukrainas-armija-piektdien-nogalinajusi-vai-ievainojusi-1015-krievijas-iebrucejus",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798277801000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET:pm#8607559"
    }
   ]
  },
@@ -295,19 +284,7 @@
   "items": []
  },
  "Meduza": {
-  "items": [
-   {
-    "t": "Russia attacks Kyiv immediately after first Christmas ceasefire ends",
-    "d": "The first of three holiday ceasefires between Russia and Ukraine ended overnight on December 26. The two sides had agreed to three separate truces — for New Year’s and for Christmas under both the Gregorian and Julian calendars — coverin…",
-    "u": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends",
-    "src": "Meduza",
-    "pub": "Meduza",
-    "at": 1798277870000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Meduza:https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends"
-   }
-  ]
+  "items": []
  },
  "Yle News": {
   "items": []

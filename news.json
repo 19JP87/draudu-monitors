@@ -1,5 +1,5 @@
 {
- "updated": 1798403458663,
+ "updated": 1798407940208,
  "items": [
   {
    "t": "WSJ: У диверсий на европейских заводах есть одна общая черта Большинство подозрительных взрывов и пожаров на европейских предприятиях происходили глубокой но…",
@@ -326,16 +326,6 @@
    ]
   },
   {
-   "t": "Ukrainas armija piektdien nogalinājusi vai ievainojusi 1015 Krievijas iebrucējus",
-   "d": "Krievijas karaspēka dzīvā spēka zaudējumi Ukrainā līdz sestdienas rītam sasnieguši 1 705 641 karavīru, ziņo Ukrainas armijas ģenerālštābs.",
-   "u": "https://www.tvnet.lv/8607559/ukrainas-armija-piektdien-nogalinajusi-vai-ievainojusi-1015-krievijas-iebrucejus",
-   "src": "TVNET",
-   "at": 1798277801000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Estonian leaders support Finland after suspected Russian missile shot down",
    "d": "Estonian leaders have voiced solidarity with Finland after its air force shot down a suspected Russian cruise missile that entered Finnish airspace on December 23.",
    "u": "https://news.err.ee/1610233942/estonian-leaders-support-finland-after-suspected-russian-missile-shot-down",
@@ -462,6 +452,16 @@
    "t": "Lithuanian FM says Russia tried to stage false flag operations from Kaliningrad",
    "d": "VILNIUS - Russian intelligence services attempted to stage provocations from the Kaliningrad region targeting neighbouring countries and blame U......",
    "u": "https://www.baltictimes.com/lithuanian_fm_says_russia_tried_to_stage_false_flag_operations_from_kaliningrad/",
+   "src": "Baltic Times",
+   "at": 0,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Security guard sentenced to nearly 9 years in prison for gathering intelligence for Russia",
+   "d": "RIGA - The Riga City Court has found security guard Igors Andrejevs guilty of gathering intelligence in Latvia and passing it on to Russian spec......",
+   "u": "https://www.baltictimes.com/security_guard_sentenced_to_nearly_9_years_in_prison_for_gathering_intelligence_for_russia/",
    "src": "Baltic Times",
    "at": 0,
    "urgent": false,
