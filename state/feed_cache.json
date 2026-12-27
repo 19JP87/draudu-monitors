@@ -272,21 +272,7 @@
   "items": []
  },
  "LRT English": {
-  "items": [
-   {
-    "t": "Residents oppose planned drone training centre in southern Lithuania",
-    "d": "Plans to establish a drone competence centre in Varėna District in southern Lithuania have sparked opposition from local residents and criticism from municipal authorities over the transparency of the land transfer process.",
-    "u": "https://www.lrt.lt/en/news-in-english/19/3151251/residents-oppose-planned-drone-training-centre-in-southern-lithuania",
-    "src": "LRT English",
-    "pub": "LRT",
-    "at": 1798264800000,
-    "urgent": false,
-    "sig": [
-     "lithuania/drone"
-    ],
-    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3151251/residents-oppose-planned-drone-training-centre-in-southern-lithuania"
-   }
-  ]
+  "items": []
  },
  "Baltic Times": {
   "dates": {
@@ -407,7 +393,8 @@
     "sig": [],
     "guid": "Reuters:CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ"
    }
-  ]
+  ],
+  "fail_since": 1798394466297
  },
  "TV3": {
   "items": [
