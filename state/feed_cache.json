@@ -231,24 +231,7 @@
   ]
  },
  "ERR News": {
-  "items": [
-   {
-    "t": "Estonian leaders support Finland after suspected Russian missile shot down",
-    "d": "Estonian leaders have voiced solidarity with Finland after its air force shot down a suspected Russian cruise missile that entered Finnish airspace on December 23.",
-    "u": "https://news.err.ee/1610233942/estonian-leaders-support-finland-after-suspected-russian-missile-shot-down",
-    "src": "ERR News",
-    "pub": "ERR",
-    "at": 1798273260000,
-    "urgent": false,
-    "sig": [
-     "finland/airspace",
-     "finland/missile",
-     "finland/shootdown"
-    ],
-    "guid": "ERR News:https://news.err.ee/1610233942",
-    "region": true
-   }
-  ]
+  "items": []
  },
  "Postimees": {
   "items": []
@@ -375,7 +358,8 @@
     "sig": [],
     "guid": "Reuters:CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ"
    }
-  ]
+  ],
+  "fail_since": 1798403458663
  },
  "TV3": {
   "items": [
@@ -443,7 +427,8 @@
     "sig": [],
     "guid": "TV3:CBMiuAFBVV95cUxQVmNlMF8teS1weXJkYmJVblloRGhpNWw4TVlvcGZtYWZnUlFCZ3U4Q19xQlozZ3Y4SEhaeVhGRTBwT2otbjl6T05vaTRPV3NTRV9FTmVmRkg1S2Q5eHQzSEUxalpaWkZBVllSOGw4LTRZTHNFZ3BhQlpVVExuVGxEY21veElJbUNZd3VINXRfS1BfRm41SU41cXFrb08yTjQ1bm1BaGNaLWx0OGtyaDZPSmZaWmtkMWlk"
    }
-  ]
+  ],
+  "fail_since": 1798403458663
  },
  "Telegram: Ateo Breaking": {
   "items": [
