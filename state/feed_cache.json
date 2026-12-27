@@ -284,6 +284,20 @@
  "Reuters": {
   "items": [
    {
+    "t": "Poland says Russian drone crashed on its territory",
+    "d": "",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5",
+    "src": "Reuters",
+    "pub": "Reuters",
+    "at": 1798321208000,
+    "urgent": false,
+    "sig": [
+     "poland/drone"
+    ],
+    "guid": "Reuters:CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3",
+    "region": true
+   },
+   {
     "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
     "d": "",
     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
@@ -297,20 +311,6 @@
      "finland/shootdown"
     ],
     "guid": "Reuters:CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ",
-    "region": true
-   },
-   {
-    "t": "Poland says Russian drone crashed on its territory",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5",
-    "src": "Reuters",
-    "pub": "Reuters",
-    "at": 1798321208000,
-    "urgent": false,
-    "sig": [
-     "poland/drone"
-    ],
-    "guid": "Reuters:CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3",
     "region": true
    },
    {
@@ -392,8 +392,7 @@
     "sig": [],
     "guid": "TV3:CBMiuAFBVV95cUxQVmNlMF8teS1weXJkYmJVblloRGhpNWw4TVlvcGZtYWZnUlFCZ3U4Q19xQlozZ3Y4SEhaeVhGRTBwT2otbjl6T05vaTRPV3NTRV9FTmVmRkg1S2Q5eHQzSEUxalpaWkZBVllSOGw4LTRZTHNFZ3BhQlpVVExuVGxEY21veElJbUNZd3VINXRfS1BfRm41SU41cXFrb08yTjQ1bm1BaGNaLWx0OGtyaDZPSmZaWmtkMWlk"
    }
-  ],
-  "fail_since": 1798408866668
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": [
