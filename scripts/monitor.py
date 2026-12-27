@@ -220,6 +220,38 @@ def is_urgent(text):
     return bool(URGENT.search(text) or URGENT_RU.search(text))
 
 
+# Explanations, overviews and opinions: they stay in the list, but are neither marked urgent nor notified.
+BACKGROUND = re.compile(
+    r"(\bgadiem\b|^kāpēc\b|analītiķ|\b(apskats|pārskats|atskats|viedoklis|komentārs|intervija)\b|\beksperts?:|\beksperti:|"
+    r"\bfor years\b|^why\b|\b(analysis|analysts?|explainer|explained|opinion|interview|timeline)\b|"
+    r"^почему\b|\bаналитик|\b(обзор|интервью|мнение|колонка)\b|\bгодами\b|\bэксперты?:)", I)
+# An alarm that is on right now is always urgent, whatever else the headline says.
+ALARM = re.compile(r"(šūnu apraid|sirēn|izņēmuma stāvok|state of emergency|air raid|siren|"
+                   r"воздушн\w* тревог|повітрян\w* тривог|чрезвычайн\w* положени|надзвичайн\w* стан|сирен)", I)
+
+
+def is_background(title):
+    return bool(BACKGROUND.search(title) and not ALARM.search(title))
+
+
+def lead_urgent(text):
+    """A Telegram post is urgent when its opening names both the place and the event. A place mentioned only
+    further down is usually an example or background, not where something is happening now."""
+    lead = text[:200]
+    if is_background(lead):
+        return False
+    if is_place(lead) and is_urgent(lead):
+        return True
+    start = 0
+    for part in re.split(r"(?<=[.!?…])\s+", text):
+        if start >= 350:
+            break
+        if is_place(part[:300]) and is_urgent(part[:300]):
+            return True
+        start += len(part) + 1
+    return False
+
+
 NAMES = ["Normāls", "Paaugstināta modrība", "Saspīlējums", "Augsts risks", "Akūts"]
 
 
@@ -461,11 +493,11 @@ def main():
                 continue
             if not is_relevant(title, desc):
                 continue
-            urgent = bool(is_place(title) and is_urgent(title))
+            urgent = bool(is_place(title) and is_urgent(title) and not is_background(title))
             item = {"t": title, "d": desc[:237] + "…" if len(desc) > 240 else desc,
                     "u": link if link.startswith("https://") else "", "src": src, "pub": pub, "at": t,
                     "urgent": urgent, "sig": sorted(signatures(title + " " + desc[:300])), "guid": guid}
-            if not urgent and is_regional(title):
+            if not urgent and is_regional(title) and not is_background(title):
                 item["region"] = True  # urgent only once two other media publishers confirm it
             fresh.append(item)
             if (urgent or item.get("region")) and guid not in seen_set and t and now - t < 6 * 3600 * 1000:
@@ -493,7 +525,7 @@ def main():
                 continue
             if DIGEST.search(text[:400]):  # daily round-ups repeat earlier posts
                 continue
-            urgent = is_urgent(text)
+            urgent = lead_urgent(text)
             title = text if len(text) <= 160 else text[:157] + "…"
             item = {"t": title, "d": "", "u": link, "src": "Telegram: " + src + " (nepārbaudīts)",
                     "pub": "Telegram: " + src, "at": t, "urgent": urgent, "sig": sorted(signatures(text[:400])), "guid": guid}
