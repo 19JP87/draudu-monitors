@@ -1,6 +1,16 @@
 {
- "updated": 1798397141786,
+ "updated": 1798398942674,
  "items": [
+  {
+   "t": "WSJ: У диверсий на европейских заводах есть одна общая черта Большинство подозрительных взрывов и пожаров на европейских предприятиях происходили глубокой но…",
+   "d": "",
+   "u": "https://t.me/nexta_live/128808",
+   "src": "Telegram: NEXTA Live (nepārbaudīts)",
+   "at": 1798398074000,
+   "urgent": true,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Medijs: Ar provokācijām Ziemassvētkos Putins var pārbaudīt gatavību paplašināt karu ārpus Ukrainas robežām",
    "d": "Pēdējo dienu laikā vairākās Eiropas valstīs ir reģistrēti gaisa telpas pārkāpumi saistībā ar Krievijas uzbrukumiem Ukrainai. Polijā nogāzās drons, kas, visticamāk, bija krievu izcelsmes, savukārt Somijā ziņots par Krievijas raķetes un mi…",
@@ -460,16 +470,6 @@
     "Delfi",
     "Meduza"
    ]
-  },
-  {
-   "t": "Christmas gifts in Lithuania a century ago: from work tools to tree stumps",
-   "d": "The gift-giving culture we are familiar with today emerged in Lithuania around a century ago, ethnologist Audronė Daraškevičienė, an educator at the House of Histories museum, tells LRT RADIO in an interview.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3151309/christmas-gifts-in-lithuania-a-century-ago-from-work-tools-to-tree-stumps",
-   "src": "LRT English",
-   "at": 1798178400000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
   }
  ],
  "trend": [
@@ -626,6 +626,12 @@
    "title": "Reģionā – TV3: Tuvumā esošajām mājām izsprāga logi. Polijā nokritušais drons bijis aprīkots ar sprāgstvielām",
    "message": "Tuvumā esošajām mājām izsprāga logi. Polijā nokritušais drons bijis aprīkots ar sprāgstvielām\nAvoti: TV3, Delfi, TVNET.",
    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYWRoN1NRVTI0RkhVX2xTWFBDNXBlSlJsRTRCYW9ILUszV0lPcm9kX0QyVkJIYzIxNW1NOGZhdEtSOEdsQUJWdHFUc05TVjF4N3dMbGxFQUxfaGJzSzlMOHJzTU9KTk9NZG9XMlBzX1lSXzBHYm8zZWp6dGdTa1VwWnFQRmRVU01NZEk3bWFwaE1EUGIydmptNWgzSUZwanNka1R0VDZPbWdVdmNNTENOSG5ROExDVk9ySmdPUVBhdFJPQQ?oc=5"
+  },
+  {
+   "at": 1798398952683,
+   "title": "Telegram (nepārbaudīts): NEXTA Live",
+   "message": "WSJ: У диверсий на европейских заводах есть одна общая черта Большинство подозрительных взрывов и пожаров на европейских предприятиях происходили глубокой но…\nVēl neapstiprināts citos avotos.",
+   "u": "https://t.me/nexta_live/128808"
   }
  ]
 }
