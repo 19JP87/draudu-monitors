@@ -1,6 +1,16 @@
 {
- "updated": 1798381854461,
+ "updated": 1798382742004,
  "items": [
+  {
+   "t": "WSJ: Krievijas iespējamajām sabotāžām Eiropā ir viena vienojoša iezīme",
+   "d": "Lielākā daļa sprādzienu un ugunsgrēku Eiropas uzņēmumos, kuri jau kopš 2022. gada saistīti ar iespējamām Krievijas sabotāžām, notikuši vēlu naktī vai agri no rīta.",
+   "u": "https://www.tvnet.lv/8607949/wsj-krievijas-iespejamajam-sabotazam-eiropa-ir-viena-vienojosa-iezime",
+   "src": "TVNET",
+   "at": 1798381929000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Neraugoties uz pamieru, Krievija turpinājusi masveida uzbrukumus Ukrainai, apgalvo Zelenskis",
    "d": "Neraugoties uz 48 stundu ilgo pamieru, Krievija nedēļas garumā turpināja masveida uzbrukumus Ukrainai, paziņoja Ukrainas prezidents Volodimirs Zelenskis.",
@@ -442,16 +452,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3153177/russia-is-baring-its-teeth-over-kaliningrad-don-t-mistake-that-for-a-bite-opinion",
    "src": "LRT English",
    "at": 1798038000000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "A week before New Year’s, the ski slopes in Russia’s Sochi are nearly empty. Tour operators report a 30% drop in demand, and visitors post videos of deserted ski runs.",
-   "d": "The ski season at the Rosa Khutor resort in Sochi opened on December 18 this year. However, a week before New Year’s, the slopes and runs are practically empty. According to tour operators, demand this year is down 25–30% from last year.…",
-   "u": "https://meduza.io/en/feature/2026/12/23/a-week-before-new-year-s-the-ski-slopes-in-russia-s-sochi-are-nearly-empty-tour-operators-report-a-30-drop-in-demand-and-visitors-post-videos-of-deserted-ski-runs",
-   "src": "Meduza",
-   "at": 1798028029000,
    "urgent": false,
    "conf": 1,
    "by": []
