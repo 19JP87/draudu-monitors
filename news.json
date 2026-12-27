@@ -1,5 +1,5 @@
 {
- "updated": 1798390866320,
+ "updated": 1798392658743,
  "items": [
   {
    "t": "Krievijas uzbrukumi nodarījuši postījumus pusei Zaporižjas daudzdzīvokļu ēku",
@@ -56,15 +56,56 @@
    ]
   },
   {
+   "t": "Krievija varēja nejauši palaist raķeti uz Somiju, pauž ministrs",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPckRUbDBUbm4yQ2tFZVZVWVlhVWhOdjk1Z0N6SmROY1RRRkVBdmdHTDNkN09GVlJ4aTdDTTQ0LUluWms3SEY2Nkx4X3B1U1l4RkFIOFlxWHhqRlV4eW9kNmwtLTFlVi1rNnhpR1YwZUZtbFExTGtYTTIxdjEwcnN0YVBKc280N3UyTm1jaXdEZFZqY254X3FHSDZR?oc=5",
+   "src": "TV3",
+   "at": 1798367549000,
+   "urgent": false,
+   "conf": 3,
+   "by": [
+    "Delfi",
+    "TVNET"
+   ]
+  },
+  {
    "t": "Krievija varēja nejauši palaist raķeti uz Somiju, pieļauj ministrs",
    "d": "Somijas aizsardzības ministrs Anti Hakanens paziņojis, ka ir pazīmes, kas liecina, ka Krievija kļūdas dēļ palaidusi spārnoto raķeti Somijas gaisa telpā.",
    "u": "https://www.delfi.lv/46713439/arzemes/120147870/krievija-vareja-nejausi-palaist-raketi-uz-somiju-pielauj-ministrs",
    "src": "Delfi",
    "at": 1798365322000,
    "urgent": false,
-   "conf": 2,
+   "conf": 3,
    "by": [
-    "TVNET"
+    "TVNET",
+    "TV3"
+   ]
+  },
+  {
+   "t": "Министр обороны Финляндии раскрыл новые подробности инцидента с российской ракетой, залетевшей в воздушное пространство страны",
+   "d": "Министр обороны Финляндии Антти Хяккянен заявил, что есть признаки, указывающие на то, что Россия по ошибке запустила крылатую ракету в воздушное пространство Финляндии.",
+   "u": "https://rus.tvnet.lv/8607841/ministr-oborony-finlyandii-raskryl-novye-podrobnosti-incidenta-s-rossiyskoy-raketoy-zaletevshey-v-vozdushnoe-prostranstvo-strany",
+   "src": "TVNET RUS",
+   "at": 1798364173000,
+   "urgent": false,
+   "conf": 3,
+   "by": [
+    "Delfi",
+    "TV3"
+   ]
+  },
+  {
+   "t": "Российский беспилотник нарушил воздушное пространство Польши",
+   "d": "В субботу вечером российский беспилотник залетел в воздушное пространство Польши, однако польские военные допускают, что нарушение границы произошло непреднамеренно - вероятно, из-за воздействия украинских средств радиоэлектронной борьбы.",
+   "u": "https://rus.tvnet.lv/8607809/rossiyskiy-bespilotnik-narushil-vozdushnoe-prostranstvo-polshi",
+   "src": "TVNET RUS",
+   "at": 1798361131000,
+   "urgent": true,
+   "conf": 4,
+   "by": [
+    "Delfi",
+    "Reuters",
+    "TV3"
    ]
   },
   {
@@ -74,9 +115,10 @@
    "src": "TVNET",
    "at": 1798360687000,
    "urgent": false,
-   "conf": 2,
+   "conf": 3,
    "by": [
-    "Delfi"
+    "Delfi",
+    "TV3"
    ]
   },
   {
@@ -95,7 +137,7 @@
    "u": "https://www.delfi.lv/46713439/arzemes/120147860/polijas-gaisa-telpa-ielidojis-krievijas-drons",
    "src": "Delfi",
    "at": 1798355207000,
-   "urgent": false,
+   "urgent": true,
    "conf": 4,
    "by": [
     "TVNET",
@@ -109,7 +151,7 @@
    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR09XdzA2ZnBadU4zb1oxa1RDZ0Nld215SjdKWTNfcnNPSXdUUVdRdHp0TElqSVFzbnFSX2hIZnZ5eXYwc21fUjQxMXRsWndROGl6VHBOQ1VGRFBMSVJyLVUwRjJsaVg4ODAwZHYwZllrM0pvUHdSMEhpd0NVMUpvZE9Cdw?oc=5",
    "src": "TV3",
    "at": 1798354114000,
-   "urgent": false,
+   "urgent": true,
    "conf": 4,
    "by": [
     "Delfi",
@@ -137,7 +179,7 @@
    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5",
    "src": "Reuters",
    "at": 1798321208000,
-   "urgent": false,
+   "urgent": true,
    "conf": 4,
    "by": [
     "Delfi",
@@ -327,7 +369,7 @@
    "u": "https://www.delfi.lv/46713439/arzemes/120147797/ar-virs-somijas-notriekto-sparnoto-raketi-krievija-gadiem-ilgi-nogalina-ukrainas-iedzivotajus",
    "src": "Delfi",
    "at": 1798222785000,
-   "urgent": false,
+   "urgent": true,
    "conf": 3,
    "by": [
     "Meduza",
@@ -373,7 +415,7 @@
    "u": "https://meduza.io/en/news/2026/12/25/finland-says-it-shot-down-a-russian-missile-the-first-time-it-has-fired-on-a-hostile-target-within-its-borders-since-world-war-ii",
    "src": "Meduza",
    "at": 1798202288000,
-   "urgent": false,
+   "urgent": true,
    "conf": 3,
    "by": [
     "Delfi",
@@ -386,7 +428,7 @@
    "u": "https://yle.fi/a/74-20264001?origin=rss",
    "src": "Yle News",
    "at": 1798198412000,
-   "urgent": false,
+   "urgent": true,
    "conf": 3,
    "by": [
     "Delfi",
@@ -419,36 +461,6 @@
    "u": "https://meduza.io/en/feature/2026/12/23/russia-pounds-ukraine-with-missiles-and-drones-all-day-long-right-before-christmas-ceasefire-begins-seven-killed-in-kyiv-alone",
    "src": "Meduza",
    "at": 1798049668000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Ukraine says Russian forces tried to damage dam at Kyiv hydroelectric plant",
-   "d": "Ukrainian Foreign Minister Andrii Sybiha said Russian Armed Forces tried to damage the dam at the Kyiv Hydroelectric Power Plant during a massive attack.",
-   "u": "https://meduza.io/en/news/2026/12/23/ukraine-says-russian-forces-tried-to-damage-dam-at-kyiv-hydroelectric-plant",
-   "src": "Meduza",
-   "at": 1798047120000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Russia is baring its teeth over Kaliningrad. Don’t mistake that for a bite – opinion",
-   "d": "The flights, warnings and nuclear talk are real, but an army ready to attack Europe is not there, writes Daria Žukauskaitė (Zhukauskaite, a research associate at the Baltic International Security Centre (BISC).",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3153177/russia-is-baring-its-teeth-over-kaliningrad-don-t-mistake-that-for-a-bite-opinion",
-   "src": "LRT English",
-   "at": 1798038000000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "A week before New Year’s, the ski slopes in Russia’s Sochi are nearly empty. Tour operators report a 30% drop in demand, and visitors post videos of deserted ski runs.",
-   "d": "The ski season at the Rosa Khutor resort in Sochi opened on December 18 this year. However, a week before New Year’s, the slopes and runs are practically empty. According to tour operators, demand this year is down 25–30% from last year.…",
-   "u": "https://meduza.io/en/feature/2026/12/23/a-week-before-new-year-s-the-ski-slopes-in-russia-s-sochi-are-nearly-empty-tour-operators-report-a-30-drop-in-demand-and-visitors-post-videos-of-deserted-ski-runs",
-   "src": "Meduza",
-   "at": 1798028029000,
    "urgent": false,
    "conf": 1,
    "by": []
