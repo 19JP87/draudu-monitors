@@ -1,5 +1,5 @@
 {
- "updated": 1798399813142,
+ "updated": 1798400741354,
  "items": [
   {
    "t": "WSJ: У диверсий на европейских заводах есть одна общая черта Большинство подозрительных взрывов и пожаров на европейских предприятиях происходили глубокой но…",
@@ -7,7 +7,7 @@
    "u": "https://t.me/nexta_live/128808",
    "src": "Telegram: NEXTA Live (nepārbaudīts)",
    "at": 1798398074000,
-   "urgent": true,
+   "urgent": false,
    "conf": 1,
    "by": []
   },
@@ -358,16 +358,6 @@
    ]
   },
   {
-   "t": "Pēc pamiera beigām Krievija uzbrūk Ukrainai ar ballistiskajām raķetēm",
-   "d": "Neilgi pēc divu dienu Ziemassvētku pamiera beigām Krievija uz Ukrainu raidīja ballistiskās raķetes, un pēc uzbrukuma traucēta ūdensapgāde Kijivā, sestdien paziņoja Ukrainas amatpersonas.",
-   "u": "https://www.lsm.lv/raksts/zinas/arzemes/26.12.2026-pec-pamiera-beigam-krievija-uzbruk-ukrainai-ar-ballistiskajam-raketem.a677624/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM",
-   "at": 1798270620000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Neilgi pēc Ziemassvētku pamiera beigām Krievija uzbrukusi Kijivai",
    "d": "Krievija naktī uz sestdienu, 26. decembri, veikusi ballistisko raķešu triecienu Kijivai, ievainojot vismaz 11 cilvēkus, vēsta BBC. Uzbrukums noticis neilgi pēc divu dienu Ziemassvētku pamiera beigām.",
    "u": "https://www.delfi.lv/46713439/arzemes/120147810/neilgi-pec-ziemassvetku-pamiera-beigam-krievija-uzbrukusi-kijivai",
@@ -395,7 +385,7 @@
    "u": "https://www.delfi.lv/46713439/arzemes/120147797/ar-virs-somijas-notriekto-sparnoto-raketi-krievija-gadiem-ilgi-nogalina-ukrainas-iedzivotajus",
    "src": "Delfi",
    "at": 1798222785000,
-   "urgent": true,
+   "urgent": false,
    "conf": 3,
    "by": [
     "Meduza",
@@ -467,6 +457,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3151309/christmas-gifts-in-lithuania-a-century-ago-from-work-tools-to-tree-stumps",
    "src": "LRT English",
    "at": 1798178400000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Russia struck critical infrastructure in Ukraine’s Kramatorsk on first day of Christmas truce, cutting power to entire city, local leader says",
+   "d": "Russian forces struck Kramatorsk on the first day of the Christmas ceasefire, according to Oleksandr Honcharenko, the head of the city’s military administration.",
+   "u": "https://meduza.io/en/news/2026/12/24/russia-struck-critical-infrastructure-in-ukraine-s-kramatorsk-on-first-day-of-christmas-truce-cutting-power-to-entire-city-local-leader-says",
+   "src": "Meduza",
+   "at": 1798139354000,
    "urgent": false,
    "conf": 1,
    "by": []
