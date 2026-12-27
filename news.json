@@ -1,6 +1,16 @@
 {
- "updated": 1798357542314,
+ "updated": 1798359342592,
  "items": [
+  {
+   "t": "Krievi naktī uz svētdienu veikuši triecienu Ukrainai ar 229 droniem",
+   "d": "Krievijas karaspēks naktī uz svētdienu veicis triecienu Ukrainai ar 229 droniem, pavēstīja Ukrainas Gaisa spēki.",
+   "u": "https://www.tvnet.lv/8607802/krievi-nakti-uz-svetdienu-veikusi-triecienu-ukrainai-ar-229-droniem",
+   "src": "TVNET",
+   "at": 1798358296000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Polijas gaisa telpā ielidojis Krievijas drons",
    "d": "Krievijas bezpilota lidaparāts sestdienas vakarā ielidojis Polijas gaisa telpā, taču Polijas armija pieļauj, ka tas bijis neapzināts gaisa telpas pārkāpums.",
@@ -455,16 +465,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3152459/lithuania-bans-russian-belarusian-citizens-from-buying-property-near-strategic-sites",
    "src": "LRT English",
    "at": 1797953460000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "‘It’s making us laugh’: Russians raise Soviet flag on Lithuania’s border with Kaliningrad",
-   "d": "A Soviet flag appeared on the border with Lithuania in Vištytis, with the head of the local administration saying local residents raised Ukrainian flags in response.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3148389/it-s-making-us-laugh-russians-raise-soviet-flag-on-lithuania-s-border-with-kaliningrad",
-   "src": "LRT English",
-   "at": 1797923160000,
    "urgent": false,
    "conf": 1,
    "by": []
