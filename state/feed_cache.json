@@ -97,6 +97,22 @@
  "TVNET": {
   "items": [
    {
+    "t": "Medijs: Ar provokācijām Ziemassvētkos Putins var pārbaudīt gatavību paplašināt karu ārpus Ukrainas robežām",
+    "d": "Pēdējo dienu laikā vairākās Eiropas valstīs ir reģistrēti gaisa telpas pārkāpumi saistībā ar Krievijas uzbrukumiem Ukrainai. Polijā nogāzās drons, kas, visticamāk, bija krievu izcelsmes, savukārt Somijā ziņots par Krievijas raķetes un mi…",
+    "u": "https://www.tvnet.lv/8607997/medijs-ar-provokacijam-ziemassvetkos-putins-var-parbaudit-gatavibu-paplasinat-karu-arpus-ukrainas-robezam",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798395872000,
+    "urgent": false,
+    "sig": [
+     "finland/airspace",
+     "finland/border",
+     "finland/drone",
+     "finland/missile"
+    ],
+    "guid": "TVNET:pm#8607997"
+   },
+   {
     "t": "Krievijas uzbrukumi nodarījuši postījumus pusei Zaporižjas daudzdzīvokļu ēku",
     "d": "Krievijas uzbrukumi nodarījuši postījumus 50% daudzdzīvokļu ēku un aptuveni 30% privātmāju Zaporižjas pilsētā, ziņo amatpersonas.",
     "u": "https://www.tvnet.lv/8607979/krievijas-uzbrukumi-nodarijusi-postijumus-pusei-zaporizjas-daudzdzivoklu-eku",
@@ -266,8 +282,7 @@
     "guid": "ERR News:https://news.err.ee/1610233942",
     "region": true
    }
-  ],
-  "fail_since": 1798396263300
+  ]
  },
  "Postimees": {
   "items": []
@@ -462,7 +477,8 @@
     "sig": [],
     "guid": "TV3:CBMiuAFBVV95cUxQVmNlMF8teS1weXJkYmJVblloRGhpNWw4TVlvcGZtYWZnUlFCZ3U4Q19xQlozZ3Y4SEhaeVhGRTBwT2otbjl6T05vaTRPV3NTRV9FTmVmRkg1S2Q5eHQzSEUxalpaWkZBVllSOGw4LTRZTHNFZ3BhQlpVVExuVGxEY21veElJbUNZd3VINXRfS1BfRm41SU41cXFrb08yTjQ1bm1BaGNaLWx0OGtyaDZPSmZaWmtkMWlk"
    }
-  ]
+  ],
+  "fail_since": 1798397141786
  },
  "Telegram: Ateo Breaking": {
   "items": [

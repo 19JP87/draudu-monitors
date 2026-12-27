@@ -1,6 +1,19 @@
 {
- "updated": 1798393542974,
+ "updated": 1798397141786,
  "items": [
+  {
+   "t": "Medijs: Ar provokācijām Ziemassvētkos Putins var pārbaudīt gatavību paplašināt karu ārpus Ukrainas robežām",
+   "d": "Pēdējo dienu laikā vairākās Eiropas valstīs ir reģistrēti gaisa telpas pārkāpumi saistībā ar Krievijas uzbrukumiem Ukrainai. Polijā nogāzās drons, kas, visticamāk, bija krievu izcelsmes, savukārt Somijā ziņots par Krievijas raķetes un mi…",
+   "u": "https://www.tvnet.lv/8607997/medijs-ar-provokacijam-ziemassvetkos-putins-var-parbaudit-gatavibu-paplasinat-karu-arpus-ukrainas-robezam",
+   "src": "TVNET",
+   "at": 1798395872000,
+   "urgent": false,
+   "conf": 3,
+   "by": [
+    "Delfi",
+    "TV3"
+   ]
+  },
   {
    "t": "Tuvumā esošajām mājām izsprāga logi. Polijā nokritušais drons bijis aprīkots ar sprāgstvielām",
    "d": "",
@@ -454,16 +467,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3151309/christmas-gifts-in-lithuania-a-century-ago-from-work-tools-to-tree-stumps",
    "src": "LRT English",
    "at": 1798178400000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Russia struck critical infrastructure in Ukraine’s Kramatorsk on first day of Christmas truce, cutting power to entire city, local leader says",
-   "d": "Russian forces struck Kramatorsk on the first day of the Christmas ceasefire, according to Oleksandr Honcharenko, the head of the city’s military administration.",
-   "u": "https://meduza.io/en/news/2026/12/24/russia-struck-critical-infrastructure-in-ukraine-s-kramatorsk-on-first-day-of-christmas-truce-cutting-power-to-entire-city-local-leader-says",
-   "src": "Meduza",
-   "at": 1798139354000,
    "urgent": false,
    "conf": 1,
    "by": []
