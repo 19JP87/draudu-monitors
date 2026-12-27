@@ -199,7 +199,8 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610233942"
    }
-  ]
+  ],
+  "fail_since": 1798331458477
  },
  "Postimees": {
   "items": []
@@ -385,8 +386,7 @@
     "sig": [],
     "guid": "TV3:CBMiuAFBVV95cUxQVmNlMF8teS1weXJkYmJVblloRGhpNWw4TVlvcGZtYWZnUlFCZ3U4Q19xQlozZ3Y4SEhaeVhGRTBwT2otbjl6T05vaTRPV3NTRV9FTmVmRkg1S2Q5eHQzSEUxalpaWkZBVllSOGw4LTRZTHNFZ3BhQlpVVExuVGxEY21veElJbUNZd3VINXRfS1BfRm41SU41cXFrb08yTjQ1bm1BaGNaLWx0OGtyaDZPSmZaWmtkMWlk"
    }
-  ],
-  "fail_since": 1798328749070
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": [
