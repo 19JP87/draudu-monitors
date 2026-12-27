@@ -96,6 +96,17 @@
  "TVNET": {
   "items": [
    {
+    "t": "Krievijas uzbrukumi nodarījuši postījumus pusei Zaporižjas daudzdzīvokļu ēku",
+    "d": "Krievijas uzbrukumi nodarījuši postījumus 50% daudzdzīvokļu ēku un aptuveni 30% privātmāju Zaporižjas pilsētā, ziņo amatpersonas.",
+    "u": "https://www.tvnet.lv/8607979/krievijas-uzbrukumi-nodarijusi-postijumus-pusei-zaporizjas-daudzdzivoklu-eku",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798389995000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8607979"
+   },
+   {
     "t": "WSJ: Krievijas iespējamajām sabotāžām Eiropā ir viena vienojoša iezīme",
     "d": "Lielākā daļa sprādzienu un ugunsgrēku Eiropas uzņēmumos, kuri jau kopš 2022. gada saistīti ar iespējamām Krievijas sabotāžām, notikuši vēlu naktī vai agri no rīta.",
     "u": "https://www.tvnet.lv/8607949/wsj-krievijas-iespejamajam-sabotazam-eiropa-ir-viena-vienojosa-iezime",
@@ -359,7 +370,8 @@
     "sig": [],
     "guid": "Reuters:CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ"
    }
-  ]
+  ],
+  "fail_since": 1798390866320
  },
  "TV3": {
   "items": [

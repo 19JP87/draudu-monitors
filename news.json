@@ -1,6 +1,16 @@
 {
- "updated": 1798388144036,
+ "updated": 1798390866320,
  "items": [
+  {
+   "t": "Krievijas uzbrukumi nodarījuši postījumus pusei Zaporižjas daudzdzīvokļu ēku",
+   "d": "Krievijas uzbrukumi nodarījuši postījumus 50% daudzdzīvokļu ēku un aptuveni 30% privātmāju Zaporižjas pilsētā, ziņo amatpersonas.",
+   "u": "https://www.tvnet.lv/8607979/krievijas-uzbrukumi-nodarijusi-postijumus-pusei-zaporizjas-daudzdzivoklu-eku",
+   "src": "TVNET",
+   "at": 1798389995000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "WSJ: Krievijas iespējamajām sabotāžām Eiropā ir viena vienojoša iezīme",
    "d": "Lielākā daļa sprādzienu un ugunsgrēku Eiropas uzņēmumos, kuri jau kopš 2022. gada saistīti ar iespējamām Krievijas sabotāžām, notikuši vēlu naktī vai agri no rīta.",
@@ -439,16 +449,6 @@
    "u": "https://meduza.io/en/feature/2026/12/23/a-week-before-new-year-s-the-ski-slopes-in-russia-s-sochi-are-nearly-empty-tour-operators-report-a-30-drop-in-demand-and-visitors-post-videos-of-deserted-ski-runs",
    "src": "Meduza",
    "at": 1798028029000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Microsoft vulnerability affected Lithuanian Defence Ministry and military servers",
-   "d": "Lithuania’s Defence Ministry and military servers, including those handling employees’ email accounts, were affected by cyber incidents linked to a global Microsoft vulnerability last week, Defence Minister Robertas Kaunas confirmed Tues…",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers",
-   "src": "LRT English",
-   "at": 1798010700000,
    "urgent": false,
    "conf": 1,
    "by": []
