@@ -85,10 +85,31 @@ STRONG = re.compile(r"(dron|gaisa telp|sabotāž|diversij|kiberuzbr|raķet|sprā
                     r"дрон|беспилот|бпла|диверс|взрыв|ракет|кибератак)", I)
 CONTEXT = re.compile(r"(ukrain|украин|україн|росси|росі|беларус|білорус|путин|кремл)", I)
 
+# Neighbouring countries (Finland, Poland): an incident there is news for the region, but it is notified
+# only when at least two other media publishers report it too (see main).
+NEIGHBOUR = re.compile(r"(somij|finland|finnish|polij|poland|\bpolish\b|финлянд|фінлянд|польш|польск|польщ)", I)
+# a shoot-down that happened (not "urge NATO to shoot down"), or an unidentified flying object
+SHOOT_RE = (r"notrie(c|ku|kt[a-zāēīū])|shot down|shoots down|сбит[ыйао]?\b|сбил|збит|збил|"
+            r"lidojoš\w* objekt|flying object|aerial object|unidentified object|неопознанн\w* (объект|летающ)")
+SHOOT = re.compile(SHOOT_RE, I)
+# Incident words that make a headline about a neighbour relevant when Russia or Belarus is named in it
+INCIDENT = re.compile(r"(dron|gaisa telp|raķet|sabotāž|diversij|drone|airspace|missile|sabotage|"
+                      r"дрон|беспилот|бпла|безпілот|воздушн\w* пространств|повітрян\w* прост|ракет|сабот|диверс)", I)
+ACTOR_RU = re.compile(r"(росси|росій|кремл|путин|беларус|білорус)", I)
+
+
+def is_regional(title):
+    """A neighbour (Finland, Poland) and an urgent incident in the headline, e.g. 'Finland shoots down flying object'."""
+    return bool(NEIGHBOUR.search(title) and (is_urgent(title) or SHOOT.search(title)))
+
 
 def is_relevant(title, desc):
     """A security word plus a Baltic place or a Russian/Belarusian/NATO actor, and not a civil topic."""
     text = title + " " + desc
+    if NEIGHBOUR.search(title) and not CIVIL.search(title) and (
+            SHOOT.search(title) or is_urgent(title)
+            or (INCIDENT.search(title) and (ACTOR.search(title) or ACTOR_RU.search(title)))):
+        return True  # an incident in Finland or Poland ("Finland shoots down flying object", "Russian missile")
     if not (is_threat(text) and (is_place(text) or ACTOR.search(text))):
         return False
     if is_place(title) and is_urgent(title):
@@ -112,7 +133,7 @@ SIG_PLACES = {
     "riga": r"\brīg|\briga\b|\bриг[аеуи]\b|\bризьк",
     "latvia": r"latvij|latvia|латви|латві",
     "estonia": r"igaunij|estonia|эстони|естоні",
-    "finland": r"somij|finland|финлянд|фінлянд",
+    "finland": r"somij|finland|finnish|финлянд|фінлянд",
     "narva": r"narv|нарв",
     "lithuania": r"lietuv|lithuania|\bлитв|\bлитов",
     "kaliningrad": r"kaļiņingrad|kaliningrad|калининград|калінінград|exclave|eksklāv|эксклав|ексклав",
@@ -135,6 +156,7 @@ SIG_EVENTS = {
     "missile": r"raķet|missile|ракет",
     "cyber": r"kiberuzbr|cyber-?attack|кибератак|кібератак",
     "detained": r"aiztur|detain|arrest|задерж|затрим|арест",
+    "shootdown": SHOOT_RE,
 }
 # "In <country>": an event abroad must not count as one in Latvia only because Latvian citizens are mentioned.
 FOREIGN = {
@@ -317,6 +339,8 @@ def update_trend(status):
 
 
 HOUR = 3600 * 1000
+MAX_AGE = 96 * HOUR  # feed items older than 4 days are not shown
+SIG_KEEP = {False: 24 * HOUR, True: 72 * HOUR}  # how long a notified event signature blocks repeats (regional: longer)
 
 
 def merge_cache(cache, src, fresh, now, keep_ms):
@@ -433,14 +457,18 @@ def main():
             t = when(tag(it, "pubDate"))
             if not t:  # a feed without dates: the time we first saw the item (0 for what was there before we started)
                 t = dates[guid] = (known_dates.get(guid, now) if known_dates is not None else 0)
+            if t and now - t > MAX_AGE:  # old articles some feeds keep repeating
+                continue
             if not is_relevant(title, desc):
                 continue
             urgent = bool(is_place(title) and is_urgent(title))
             item = {"t": title, "d": desc[:237] + "…" if len(desc) > 240 else desc,
                     "u": link if link.startswith("https://") else "", "src": src, "pub": pub, "at": t,
                     "urgent": urgent, "sig": sorted(signatures(title + " " + desc[:300])), "guid": guid}
+            if not urgent and is_regional(title):
+                item["region"] = True  # urgent only once two other media publishers confirm it
             fresh.append(item)
-            if urgent and guid not in seen_set and t and now - t < 6 * 3600 * 1000:
+            if (urgent or item.get("region")) and guid not in seen_set and t and now - t < 6 * 3600 * 1000:
                 cands.append((item, guid, False))
             if guid not in seen_set:
                 seen.append(guid)
@@ -498,9 +526,11 @@ def main():
         media = [x for x in b if not x.startswith("Telegram")]
         if it["pub"].startswith("Telegram") and media:  # a Telegram post that media also report is no longer unverified
             it["src"] = it["pub"] + " (apstiprina " + ", ".join(media[:2]) + ")"
+        if it.get("region") and len(media) >= 2:  # an incident in Finland or Poland that two other media confirm
+            it["urgent"] = True
 
     sig_sent = load(os.path.join(STATE, "sig_sent.json"), {})
-    sig_sent = {k: v for k, v in sig_sent.items() if now - v.get("at", 0) < 24 * 3600 * 1000}
+    sig_sent = {k: v for k, v in sig_sent.items() if now - v.get("at", 0) < SIG_KEEP[bool(v.get("region"))]}
     sent = 0
     for item, guid, unverified in cands:
         if first_run or sent >= 4:
@@ -508,6 +538,9 @@ def main():
         b = item["by"]
         media = [x for x in b if not x.startswith("Telegram")]
         sigs = item["sig"]
+        region = bool(item.get("region"))
+        if region and not (item["urgent"] and sigs):  # not confirmed yet, or nothing to recognise repeats by
+            continue
         known = [sig_sent[k] for k in sigs if k in sig_sent]
         if known:
             # same event already notified: only send a confirmation if it was unverified and now has media backing
@@ -525,20 +558,22 @@ def main():
             head = "Telegram (nepārbaudīts): " + item["pub"].replace("Telegram: ", "") if weak else \
                    "Telegram, apstiprina " + ", ".join(media[:3])
         else:
-            head = item["src"]
+            head = ("Reģionā – " if region else "") + item["src"]
         line = ("Avoti: " + ", ".join([item["pub"]] + b[:4]) + ".") if b else \
                ("Vēl neapstiprināts citos avotos." if weak else "Pagaidām viens avots.")
         body = (item["d"] or item["t"])[:500] + "\n" + line
         ntfy(head + ": " + item["t"][:150] if not unverified else head, body if not unverified else item["t"][:500] + "\n" + line,
-             item["u"] or PAGE, 4 if weak else 5, ["warning"] if weak else ["rotating_light"])
+             item["u"] or PAGE, 4 if weak or region else 5, ["warning"] if weak or region else ["rotating_light"])
         for k in sigs:
             sig_sent[k] = {"at": now, "unverified": weak, "confirmed": not weak}
+            if region:
+                sig_sent[k]["region"] = True
         sent += 1
     save(os.path.join(STATE, "sig_sent.json"), sig_sent)
     tg_sent = sum(1 for c in cands if c[2])
 
     relevant.sort(key=lambda x: x["at"], reverse=True)
-    items = [{k: v for k, v in x.items() if k not in ("sig", "pub", "guid")} for x in relevant[:40]]
+    items = [{k: v for k, v in x.items() if k not in ("sig", "pub", "guid", "region")} for x in relevant[:40]]
     news_path = os.path.join(ROOT, "news.json")
     old = load(news_path, {})
     new_items = bool(items) and items != old.get("items")
