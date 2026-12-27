@@ -1,5 +1,5 @@
 {
- "updated": 1798382742004,
+ "updated": 1798385453823,
  "items": [
   {
    "t": "WSJ: Krievijas iespējamajām sabotāžām Eiropā ir viena vienojoša iezīme",
@@ -114,12 +114,11 @@
    "src": "TVNET",
    "at": 1798322292000,
    "urgent": false,
-   "conf": 5,
+   "conf": 4,
    "by": [
     "Delfi",
     "Reuters",
-    "TV3",
-    "Telegram: NEXTA Live"
+    "TV3"
    ]
   },
   {
@@ -167,18 +166,6 @@
    "urgent": false,
    "conf": 1,
    "by": []
-  },
-  {
-   "t": "🇵🇱 Очередная провокация над Балтикой: Польша перехватила российский самолёт-разведчик Сегодня утром два истребителя с авиабазы в Мальборке поднялись в воздух…",
-   "d": "",
-   "u": "https://t.me/nexta_live/128754",
-   "src": "Telegram: NEXTA Live (apstiprina TVNET)",
-   "at": 1798298341000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "TVNET"
-   ]
   },
   {
    "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
@@ -452,6 +439,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3153177/russia-is-baring-its-teeth-over-kaliningrad-don-t-mistake-that-for-a-bite-opinion",
    "src": "LRT English",
    "at": 1798038000000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "A week before New Year’s, the ski slopes in Russia’s Sochi are nearly empty. Tour operators report a 30% drop in demand, and visitors post videos of deserted ski runs.",
+   "d": "The ski season at the Rosa Khutor resort in Sochi opened on December 18 this year. However, a week before New Year’s, the slopes and runs are practically empty. According to tour operators, demand this year is down 25–30% from last year.…",
+   "u": "https://meduza.io/en/feature/2026/12/23/a-week-before-new-year-s-the-ski-slopes-in-russia-s-sochi-are-nearly-empty-tour-operators-report-a-30-drop-in-demand-and-visitors-post-videos-of-deserted-ski-runs",
+   "src": "Meduza",
+   "at": 1798028029000,
    "urgent": false,
    "conf": 1,
    "by": []
