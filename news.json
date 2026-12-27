@@ -1,6 +1,18 @@
 {
- "updated": 1798372867271,
+ "updated": 1798373743113,
  "items": [
+  {
+   "t": "Neraugoties uz pamieru, Krievija turpinājusi masveida uzbrukumus Ukrainai, apgalvo Zelenskis",
+   "d": "Neraugoties uz 48 stundu ilgo pamieru, Krievija nedēļas garumā turpināja masveida uzbrukumus Ukrainai, paziņoja Ukrainas prezidents Volodimirs Zelenskis.",
+   "u": "https://www.delfi.lv/46713439/arzemes/120147877/neraugoties-uz-pamieru-krievija-turpinajusi-masveida-uzbrukumus-ukrainai-apgalvo-zelenskis",
+   "src": "Delfi",
+   "at": 1798372943000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "TVNET"
+   ]
+  },
   {
    "t": "Польша усилила проверки на границе с Калининградской областью — посольство РФ На пунктах пропуска Мамоново-2 и Багратионовск время ожидания въезда в Россию д…",
    "d": "",
@@ -18,8 +30,10 @@
    "src": "TVNET",
    "at": 1798368188000,
    "urgent": false,
-   "conf": 1,
-   "by": []
+   "conf": 2,
+   "by": [
+    "Delfi"
+   ]
   },
   {
    "t": "Krievija varēja nejauši palaist raķeti uz Somiju, pieļauj ministrs",
@@ -434,16 +448,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers",
    "src": "LRT English",
    "at": 1798010700000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Latvian Defence Minister's priority for 2027 is more drones",
-   "d": "Defence Minister Raivis Melnis, in an interview with LSM.lv, asked to name a priority task for 2027, said that he would develop the Joint Anti-Drone Centre and increase the number of autonomous systems within the National Armed Forces (N…",
-   "u": "https://eng.lsm.lv/article/society/defence/23.12.2026-latvian-defence-ministers-priority-for-2027-is-more-drones.a677383/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM English",
-   "at": 1798010400000,
    "urgent": false,
    "conf": 1,
    "by": []
