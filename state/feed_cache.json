@@ -85,6 +85,17 @@
  "TVNET": {
   "items": [
    {
+    "t": "Zelenskis: Neraugoties uz 48 stundu ilgo pamieru, Krievija turpināja masveida uzbrukumus Ukrainai",
+    "d": "Neraugoties uz 48 stundu ilgo pamieru, Krievija nedēļas laikā turpinājusi masveida uzbrukumus Ukrainai, paziņojis Ukrainas prezidents Volodimirs Zelenskis.",
+    "u": "https://www.tvnet.lv/8607864/zelenskis-neraugoties-uz-48-stundu-ilgo-pamieru-krievija-turpinaja-masveida-uzbrukumus-ukrainai",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798368188000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8607864"
+   },
+   {
     "t": "Somijas aizsardzības ministrs: Krievija kļūdas dēļ palaidusi spārnoto raķeti Somijas gaisa telpā",
     "d": "Somijas aizsardzības ministrs Anti Hakanens paziņojis, ka ir pazīmes, kas liecina, ka Krievija kļūdas dēļ palaidusi spārnoto raķeti Somijas gaisa telpā.",
     "u": "https://www.tvnet.lv/8607821/somijas-aizsardzibas-ministrs-krievija-kludas-del-palaidusi-sparnoto-raketi-somijas-gaisa-telpa",
@@ -312,7 +323,8 @@
     "sig": [],
     "guid": "Reuters:CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ"
    }
-  ]
+  ],
+  "fail_since": 1798369270857
  },
  "TV3": {
   "items": [
@@ -352,7 +364,8 @@
     "sig": [],
     "guid": "TV3:CBMiuAFBVV95cUxQVmNlMF8teS1weXJkYmJVblloRGhpNWw4TVlvcGZtYWZnUlFCZ3U4Q19xQlozZ3Y4SEhaeVhGRTBwT2otbjl6T05vaTRPV3NTRV9FTmVmRkg1S2Q5eHQzSEUxalpaWkZBVllSOGw4LTRZTHNFZ3BhQlpVVExuVGxEY21veElJbUNZd3VINXRfS1BfRm41SU41cXFrb08yTjQ1bm1BaGNaLWx0OGtyaDZPSmZaWmtkMWlk"
    }
-  ]
+  ],
+  "fail_since": 1798369270857
  },
  "Telegram: Ateo Breaking": {
   "items": [
