@@ -1,5 +1,5 @@
 {
- "updated": 1798411540614,
+ "updated": 1798412469980,
  "items": [
   {
    "t": "WSJ: У диверсий на европейских заводах есть одна общая черта Большинство подозрительных взрывов и пожаров на европейских предприятиях происходили глубокой но…",
@@ -242,8 +242,10 @@
    "src": "Reuters",
    "at": 1798297020000,
    "urgent": false,
-   "conf": 1,
-   "by": []
+   "conf": 2,
+   "by": [
+    "ERR"
+   ]
   },
   {
    "t": "Pēc okupantu uzbrukumiem bez apkures Kijivā palikuši 3000 daudzdzīvokļu namu",
@@ -317,6 +319,18 @@
    "u": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends",
    "src": "Meduza",
    "at": 1798277870000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "Reuters"
+   ]
+  },
+  {
+   "t": "Estonian leaders support Finland after suspected Russian missile shot down",
+   "d": "Estonian leaders have voiced solidarity with Finland after its air force shot down a suspected Russian cruise missile that entered Finnish airspace on December 23.",
+   "u": "https://news.err.ee/1610233942/estonian-leaders-support-finland-after-suspected-russian-missile-shot-down",
+   "src": "ERR News",
+   "at": 1798273260000,
    "urgent": false,
    "conf": 2,
    "by": [
