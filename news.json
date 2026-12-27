@@ -1,5 +1,5 @@
 {
- "updated": 1798356665664,
+ "updated": 1798357542314,
  "items": [
   {
    "t": "Polijas gaisa telpā ielidojis Krievijas drons",
@@ -252,11 +252,12 @@
    "src": "TVNET",
    "at": 1798233658000,
    "urgent": false,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "LSM",
     "Delfi",
-    "ERR"
+    "ERR",
+    "Reuters"
    ]
   },
   {
@@ -266,11 +267,12 @@
    "src": "LSM",
    "at": 1798233480000,
    "urgent": false,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "Delfi",
     "TVNET",
-    "ERR"
+    "ERR",
+    "Reuters"
    ]
   },
   {
@@ -280,10 +282,11 @@
    "src": "Delfi",
    "at": 1798222785000,
    "urgent": false,
-   "conf": 3,
+   "conf": 4,
    "by": [
     "Meduza",
-    "Yle"
+    "Yle",
+    "Reuters"
    ]
   },
   {
@@ -293,12 +296,13 @@
    "src": "Delfi",
    "at": 1798219077000,
    "urgent": false,
-   "conf": 5,
+   "conf": 6,
    "by": [
     "LSM",
     "TVNET",
     "Meduza",
-    "Yle"
+    "Yle",
+    "Reuters"
    ]
   },
   {
@@ -328,10 +332,11 @@
    "src": "Meduza",
    "at": 1798202288000,
    "urgent": false,
-   "conf": 3,
+   "conf": 4,
    "by": [
     "Delfi",
-    "Yle"
+    "Yle",
+    "Reuters"
    ]
   },
   {
@@ -341,10 +346,27 @@
    "src": "Yle News",
    "at": 1798198412000,
    "urgent": false,
-   "conf": 3,
+   "conf": 4,
    "by": [
     "Delfi",
-    "Meduza"
+    "Meduza",
+    "Reuters"
+   ]
+  },
+  {
+   "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+   "src": "Reuters",
+   "at": 1798196280000,
+   "urgent": false,
+   "conf": 6,
+   "by": [
+    "LSM",
+    "Delfi",
+    "TVNET",
+    "Meduza",
+    "Yle"
    ]
   },
   {
@@ -443,16 +465,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3148389/it-s-making-us-laugh-russians-raise-soviet-flag-on-lithuania-s-border-with-kaliningrad",
    "src": "LRT English",
    "at": 1797923160000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Polish envoy urges Lithuania to buy more of Polish defence products",
-   "d": "Poland is ready to strengthen defence cooperation with Lithuania, consider various forms of Polish military involvement in bolstering Lithuania’s defences and encourage the Lithuanian military to make greater use of Polish defence indust…",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3151336/polish-envoy-urges-lithuania-to-buy-more-of-polish-defence-products",
-   "src": "LRT English",
-   "at": 1797860760000,
    "urgent": false,
    "conf": 1,
    "by": []
