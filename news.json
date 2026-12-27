@@ -1,5 +1,5 @@
 {
- "updated": 1798366542793,
+ "updated": 1798367456490,
  "items": [
   {
    "t": "Krievija varēja nejauši palaist raķeti uz Somiju, pieļauj ministrs",
@@ -231,10 +231,8 @@
    "src": "ERR News",
    "at": 1798273260000,
    "urgent": false,
-   "conf": 2,
-   "by": [
-    "LSM"
-   ]
+   "conf": 1,
+   "by": []
   },
   {
    "t": "Pēc pamiera beigām Krievija uzbrūk Ukrainai ar ballistiskajām raķetēm",
@@ -279,20 +277,6 @@
    "by": []
   },
   {
-   "t": "Somija tur aizdomās Krievijas militāro lidmašīnu par gaisa telpas pārkāpumu",
-   "d": "Somijas Aizsardzības ministrija piektdienas vakarā konstatējusi gaisa telpas pārkāpumu virs Somu līča, par ko tiek turēta aizdomās Krievijas militārā lidmašīna, paziņoja ministrija. Pārkāpums noticis Porvo tuvumā.",
-   "u": "https://www.lsm.lv/raksts/zinas/arzemes/25.12.2026-somija-tur-aizdomas-krievijas-militaro-lidmasinu-par-gaisa-telpas-parkapumu.a677618/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM",
-   "at": 1798233480000,
-   "urgent": false,
-   "conf": 4,
-   "by": [
-    "Delfi",
-    "ERR",
-    "Reuters"
-   ]
-  },
-  {
    "t": "Ar virs Somijas notriekto spārnoto raķeti Krievija gadiem ilgi nogalina Ukrainas iedzīvotājus",
    "d": "Lidojošais objekts, ko Somijas Gaisa spēki 23. decembrī notrieca valsts centrālajā daļā, visticamāk, bija Krievijas spārnotā raķete H-101. Šāda tipa ieročus Krievija regulāri izmanto uzbrukumos Ukrainas pilsētām un infrastruktūrai, radot…",
    "u": "https://www.delfi.lv/46713439/arzemes/120147797/ar-virs-somijas-notriekto-sparnoto-raketi-krievija-gadiem-ilgi-nogalina-ukrainas-iedzivotajus",
@@ -313,9 +297,8 @@
    "src": "Delfi",
    "at": 1798219077000,
    "urgent": false,
-   "conf": 5,
+   "conf": 4,
    "by": [
-    "LSM",
     "Meduza",
     "Yle",
     "Reuters"
@@ -376,9 +359,8 @@
    "src": "Reuters",
    "at": 1798196280000,
    "urgent": false,
-   "conf": 5,
+   "conf": 4,
    "by": [
-    "LSM",
     "Delfi",
     "Meduza",
     "Yle"
@@ -460,6 +442,16 @@
    "u": "https://eng.lsm.lv/article/society/defence/23.12.2026-latvian-defence-ministers-priority-for-2027-is-more-drones.a677383/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM English",
    "at": 1798010400000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuania bans Russian, Belarusian citizens from buying property near strategic sites",
+   "d": "Lithuania’s parliament on Tuesday approved amendments banning Russian and Belarusian citizens from acquiring property near strategically important sites and military facilities, while also introducing restrictions on public events involv…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3152459/lithuania-bans-russian-belarusian-citizens-from-buying-property-near-strategic-sites",
+   "src": "LRT English",
+   "at": 1797953460000,
    "urgent": false,
    "conf": 1,
    "by": []
