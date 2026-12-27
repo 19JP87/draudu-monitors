@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="lv"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>Azimuts</title>
+<meta name="description" content="Uzmini vietu pasaulē pēc ielas skata.">
+<meta name="theme-color" content="#0F3D33">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Azimuts"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="icon" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="vendor/maplibre-gl.css"><link rel="stylesheet" href="app.css">
+</head><body>
+<main id="home" class="screen">
+  <header><h1>Azimuts</h1><p>Paskaties apkārt. Atrodi sevi kartē.</p></header>
+  <section><h2>Teritorija</h2><div id="regions" class="tiles" role="radiogroup" aria-label="Teritorija"></div><p id="regionNote" class="note"></p></section>
+  <section><h2>Noteikumi</h2>
+    <div class="row"><span>Kustība</span><div class="seg" id="segMove"></div></div>
+    <div class="row"><span>Laiks raundam</span><div class="seg" id="segTime"></div></div>
+    <div class="row"><span>Skati</span><div class="seg" id="segSrc"></div></div>
+    <p id="srcNote" class="note"></p>
+  </section>
+  <section class="go"><button class="primary" id="play">Sākt spēli</button>
+    <div class="pair"><button id="duel">Divatā vienā telefonā</button><button id="daily">Dienas maršruts</button></div></section>
+  <section><h2>Spēlēt to pašu maršrutu</h2><form id="codeForm" class="codeform"><input id="code" maxlength="9" autocomplete="off" autocapitalize="characters" placeholder="Kods, piem., P010-K7QX" aria-label="Maršruta kods"><button>Spēlēt</button></form></section>
+  <section id="bestBox"></section>
+  <footer><button class="link" id="openRules">Kā spēlēt</button><button class="link" id="openSettings">Google Maps iestatījumi</button></footer>
+</main>
+
+<div id="game" hidden>
+  <div id="view"><canvas id="pano"></canvas><div id="gview" hidden></div></div>
+  <div id="top"><div id="hud"><button id="quit" aria-label="Beigt spēli">✕</button><span id="round"></span><span id="who" hidden></span><span id="timer" hidden></span><span id="score"></span></div>
+    <canvas id="tape" aria-hidden="true"></canvas></div>
+  <div id="load"><i></i><span>Meklēju vietu…</span></div>
+  <div id="steps" hidden><button id="stepB">◀ Atpakaļ</button><button id="stepF">Tālāk ▶</button></div>
+  <div id="bar"><button id="toStart" aria-label="Uz sākumpunktu">⚑ Sākums</button><button class="primary" id="openMap">Atvērt karti</button></div>
+  <div id="credit"></div>
+  <div id="sheet"><div id="mapbox"><div id="map"></div><div id="gmap" hidden></div></div>
+    <div id="guessui"><div class="ringrow"><span id="ringLabel">Drošības aplis</span><div class="seg" id="segRing"></div></div>
+      <div class="pair"><button id="closeMap">Skats</button><button class="primary" id="confirm" disabled>Ieliec punktu kartē</button></div></div>
+    <div id="result" hidden></div></div>
+</div>
+<main id="final" class="screen" hidden></main>
+<dialog id="dlg"></dialog><div id="toast" role="status"></div>
+<script src="vendor/three.min.js"></script><script src="vendor/maplibre-gl.js"></script>
+<script src="pano.js"></script><script src="maps.js"></script><script src="google.js"></script><script src="app.js"></script>
+</body></html>
