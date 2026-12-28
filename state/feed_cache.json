@@ -128,21 +128,6 @@
      "finland/missile"
     ],
     "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120147870/krievija-vareja-nejausi-palaist-raketi-uz-somiju-pielauj-ministrs"
-   },
-   {
-    "t": "Polijas gaisa telpā ielidojis Krievijas drons",
-    "d": "Krievijas bezpilota lidaparāts sestdienas vakarā ielidojis Polijas gaisa telpā, taču Polijas armija pieļauj, ka tas bijis neapzināts gaisa telpas pārkāpums.",
-    "u": "https://www.delfi.lv/46713439/arzemes/120147860/polijas-gaisa-telpa-ielidojis-krievijas-drons",
-    "src": "Delfi",
-    "pub": "Delfi",
-    "at": 1798355207000,
-    "urgent": false,
-    "sig": [
-     "poland/airspace",
-     "poland/drone"
-    ],
-    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120147860/polijas-gaisa-telpa-ielidojis-krievijas-drons",
-    "region": true
    }
   ]
  },
@@ -718,8 +703,7 @@
     ],
     "guid": "TV3:CBMimgFBVV95cUxPckRUbDBUbm4yQ2tFZVZVWVlhVWhOdjk1Z0N6SmROY1RRRkVBdmdHTDNkN09GVlJ4aTdDTTQ0LUluWms3SEY2Nkx4X3B1U1l4RkFIOFlxWHhqRlV4eW9kNmwtLTFlVi1rNnhpR1YwZUZtbFExTGtYTTIxdjEwcnN0YVBKc280N3UyTm1jaXdEZFZqY254X3FHSDZR"
    }
-  ],
-  "fail_since": 1798484479547
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": []
