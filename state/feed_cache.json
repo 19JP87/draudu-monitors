@@ -1,6 +1,18 @@
 {
  "LSM": {
-  "items": []
+  "items": [
+   {
+    "t": "Ukraina ar pašu ražotām raķetēm uzbrūk mērķiem Krievijā",
+    "d": "Ukrainas armija pirmo reizi devusi triecienu pa mērķi Krievijas teritorijā, izmantojot vienīgi savā valstī ražotās ballistiskās raķetes. Uzbrukums bija vērsts pret rūpnīcu Krievijas Brjanskas apgabalā.",
+    "u": "https://www.lsm.lv/raksts/zinas/arzemes/28.12.2026-ukraina-ar-pasu-razotam-raketem-uzbruk-merkiem-krievija.a677701/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+    "src": "LSM",
+    "pub": "LSM",
+    "at": 1798434123000,
+    "urgent": false,
+    "sig": [],
+    "guid": "LSM:677701"
+   }
+  ]
  },
  "LSM English": {
   "items": []
@@ -176,8 +188,7 @@
   ]
  },
  "ERR News": {
-  "items": [],
-  "fail_since": 1798433143856
+  "items": []
  },
  "Postimees": {
   "items": []
@@ -310,17 +321,6 @@
     ],
     "guid": "TV3:CBMigwFBVV95cUxPR09XdzA2ZnBadU4zb1oxa1RDZ0Nld215SjdKWTNfcnNPSXdUUVdRdHp0TElqSVFzbnFSX2hIZnZ5eXYwc21fUjQxMXRsWndROGl6VHBOQ1VGRFBMSVJyLVUwRjJsaVg4ODAwZHYwZllrM0pvUHdSMEhpd0NVMUpvZE9Cdw",
     "region": true
-   },
-   {
-    "t": "Knapi stundu pēc Ziemassvētku pamiera beigām Krievija sāk masveida uzbrukumu Ukrainai",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVmNlMF8teS1weXJkYmJVblloRGhpNWw4TVlvcGZtYWZnUlFCZ3U4Q19xQlozZ3Y4SEhaeVhGRTBwT2otbjl6T05vaTRPV3NTRV9FTmVmRkg1S2Q5eHQzSEUxalpaWkZBVllSOGw4LTRZTHNFZ3BhQlpVVExuVGxEY21veElJbUNZd3VINXRfS1BfRm41SU41cXFrb08yTjQ1bm1BaGNaLWx0OGtyaDZPSmZaWmtkMWlk?oc=5",
-    "src": "TV3",
-    "pub": "TV3",
-    "at": 1798304721000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TV3:CBMiuAFBVV95cUxQVmNlMF8teS1weXJkYmJVblloRGhpNWw4TVlvcGZtYWZnUlFCZ3U4Q19xQlozZ3Y4SEhaeVhGRTBwT2otbjl6T05vaTRPV3NTRV9FTmVmRkg1S2Q5eHQzSEUxalpaWkZBVllSOGw4LTRZTHNFZ3BhQlpVVExuVGxEY21veElJbUNZd3VINXRfS1BfRm41SU41cXFrb08yTjQ1bm1BaGNaLWx0OGtyaDZPSmZaWmtkMWlk"
    }
   ]
  },

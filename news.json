@@ -1,6 +1,16 @@
 {
- "updated": 1798434070542,
+ "updated": 1798434942635,
  "items": [
+  {
+   "t": "Ukraina ar pašu ražotām raķetēm uzbrūk mērķiem Krievijā",
+   "d": "Ukrainas armija pirmo reizi devusi triecienu pa mērķi Krievijas teritorijā, izmantojot vienīgi savā valstī ražotās ballistiskās raķetes. Uzbrukums bija vērsts pret rūpnīcu Krievijas Brjanskas apgabalā.",
+   "u": "https://www.lsm.lv/raksts/zinas/arzemes/28.12.2026-ukraina-ar-pasu-razotam-raketem-uzbruk-merkiem-krievija.a677701/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM",
+   "at": 1798434123000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "WSJ: У диверсий на европейских заводах есть одна общая черта Большинство подозрительных взрывов и пожаров на европейских предприятиях происходили глубокой но…",
    "d": "",
@@ -224,26 +234,16 @@
    ]
   },
   {
-   "t": "Knapi stundu pēc Ziemassvētku pamiera beigām Krievija sāk masveida uzbrukumu Ukrainai",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVmNlMF8teS1weXJkYmJVblloRGhpNWw4TVlvcGZtYWZnUlFCZ3U4Q19xQlozZ3Y4SEhaeVhGRTBwT2otbjl6T05vaTRPV3NTRV9FTmVmRkg1S2Q5eHQzSEUxalpaWkZBVllSOGw4LTRZTHNFZ3BhQlpVVExuVGxEY21veElJbUNZd3VINXRfS1BfRm41SU41cXFrb08yTjQ1bm1BaGNaLWx0OGtyaDZPSmZaWmtkMWlk?oc=5",
-   "src": "TV3",
-   "at": 1798304721000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "Delfi"
-   ]
-  },
-  {
    "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
    "d": "",
    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
    "src": "Reuters",
    "at": 1798297020000,
    "urgent": false,
-   "conf": 1,
-   "by": []
+   "conf": 2,
+   "by": [
+    "ERR"
+   ]
   },
   {
    "t": "Krievijas uzbrukumi atstājuši bez apkures vairāk nekā 3000 daudzdzīvokļu namu Kijivā, saka Zelenskis",
@@ -286,16 +286,26 @@
    "by": []
   },
   {
+   "t": "Estonian leaders support Finland after suspected Russian missile shot down",
+   "d": "Estonian leaders have voiced solidarity with Finland after its air force shot down a suspected Russian cruise missile that entered Finnish airspace on December 23.",
+   "u": "https://news.err.ee/1610233942/estonian-leaders-support-finland-after-suspected-russian-missile-shot-down",
+   "src": "ERR News",
+   "at": 1798273260000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "Reuters"
+   ]
+  },
+  {
    "t": "Neilgi pēc Ziemassvētku pamiera beigām Krievija uzbrukusi Kijivai",
    "d": "Krievija naktī uz sestdienu, 26. decembri, veikusi ballistisko raķešu triecienu Kijivai, ievainojot vismaz 11 cilvēkus, vēsta BBC. Uzbrukums noticis neilgi pēc divu dienu Ziemassvētku pamiera beigām.",
    "u": "https://www.delfi.lv/46713439/arzemes/120147810/neilgi-pec-ziemassvetku-pamiera-beigam-krievija-uzbrukusi-kijivai",
    "src": "Delfi",
    "at": 1798270208000,
    "urgent": false,
-   "conf": 2,
-   "by": [
-    "TV3"
-   ]
+   "conf": 1,
+   "by": []
   },
   {
    "t": "Residents oppose planned drone training centre in southern Lithuania",
