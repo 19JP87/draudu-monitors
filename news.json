@@ -1,5 +1,5 @@
 {
- "updated": 1798470076913,
+ "updated": 1798470945506,
  "items": [
   {
    "t": "Estonian PM: US attack on Cuba diverting attention from Ukraine war",
@@ -426,16 +426,6 @@
    "by": []
   },
   {
-   "t": "Estonian leaders support Finland after suspected Russian missile shot down",
-   "d": "Estonian leaders have voiced solidarity with Finland after its air force shot down a suspected Russian cruise missile that entered Finnish airspace on December 23.",
-   "u": "https://news.err.ee/1610233942/estonian-leaders-support-finland-after-suspected-russian-missile-shot-down",
-   "src": "ERR News",
-   "at": 1798273260000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Residents oppose planned drone training centre in southern Lithuania",
    "d": "Plans to establish a drone competence centre in Varėna District in southern Lithuania have sparked opposition from local residents and criticism from municipal authorities over the transparency of the land transfer process.",
    "u": "https://www.lrt.lt/en/news-in-english/19/3151251/residents-oppose-planned-drone-training-centre-in-southern-lithuania",
@@ -451,6 +441,16 @@
    "u": "https://meduza.io/en/news/2026/12/25/putin-signs-decree-to-draft-286-000-russians-for-mandatory-military-service-in-2027",
    "src": "Meduza",
    "at": 1798207734000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "‘Why would it be Russia?’: Trump questions Moscow’s involvement in deadly Serbia factory explosions — despite U.S. intelligence pointing to Russian sabotage",
+   "d": "Donald Trump said he knew nothing about Russia’s possible involvement in explosions at the Prva Iskra defense plant near Belgrade, the Associated Press reports.",
+   "u": "https://meduza.io/en/news/2026/12/25/why-would-it-be-russia-trump-questions-moscow-s-involvement-in-deadly-serbia-factory-explosions-despite-u-s-intelligence-pointing-to-russian-sabotage",
+   "src": "Meduza",
+   "at": 1798206666000,
    "urgent": false,
    "conf": 1,
    "by": []
