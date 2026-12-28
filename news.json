@@ -1,6 +1,19 @@
 {
- "updated": 1798461073483,
+ "updated": 1798463745337,
  "items": [
+  {
+   "t": "MPs demand better briefing after Russian missile shot down over Finland",
+   "d": "Parliament's defence, foreign affairs and administrative committees are all meeting on Monday.",
+   "u": "https://yle.fi/a/74-20264215?origin=rss",
+   "src": "Yle News",
+   "at": 1798463213000,
+   "urgent": true,
+   "conf": 3,
+   "by": [
+    "TVNET",
+    "Reuters"
+   ]
+  },
   {
    "t": "Russia’s Father Frost gives military equipment to soldiers on the front lines and visits Russian mercenaries in Africa",
    "d": "In early December, Russia’s official Ded Moroz (Father Frost) from Veliky Ustyug (yes, Russia really does have one) set off on his first tour of Africa.",
@@ -385,16 +398,6 @@
    ]
   },
   {
-   "t": "Krievijas uzbrukumi atstājuši bez apkures vairāk nekā 3000 daudzdzīvokļu namu Kijivā, saka Zelenskis",
-   "d": "Krievijas raķešu triecieni atstājuši bez apkures vairāk nekā 3000 daudzdzīvokļu namu Ukrainas galvaspilsētā Kijivā, sestdien paziņoja prezidents Volodimirs Zelenskis.",
-   "u": "https://www.delfi.lv/46713439/arzemes/120147832/krievijas-uzbrukumi-atstajusi-bez-apkures-vairak-neka-3000-daudzdzivoklu-namu-kijiva-saka-zelenskis",
-   "src": "Delfi",
-   "at": 1798293328000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Russia attacks Kyiv immediately after first Christmas ceasefire ends",
    "d": "The first of three holiday ceasefires between Russia and Ukraine ended overnight on December 26. The two sides had agreed to three separate truces — for New Year’s and for Christmas under both the Gregorian and Julian calendars — coverin…",
    "u": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends",
@@ -625,6 +628,12 @@
    "title": "Antifašisti Pribaltiki: vispārīgs aicinājums uz vardarbību",
    "message": "Kanāls 27.12. vakarā ierakstā par Igaunijas medijiem aicināja \"likvidēt\" cilvēkus, ko tas dēvē par nacistiem. Tas ir vispārīgs vardarbības aicinājums bez konkrēta mērķa, vietas vai datuma. Par šādu saturu var ziņot VDD (vdd.gov.lv).",
    "u": ""
+  },
+  {
+   "at": 1798463756016,
+   "title": "Reģionā – Yle News: MPs demand better briefing after Russian missile shot down over Finland",
+   "message": "Parliament's defence, foreign affairs and administrative committees are all meeting on Monday.\nAvoti: Yle, TVNET, Reuters.",
+   "u": "https://yle.fi/a/74-20264215?origin=rss"
   }
  ]
 }

@@ -387,6 +387,21 @@
  "Yle News": {
   "items": [
    {
+    "t": "MPs demand better briefing after Russian missile shot down over Finland",
+    "d": "Parliament's defence, foreign affairs and administrative committees are all meeting on Monday.",
+    "u": "https://yle.fi/a/74-20264215?origin=rss",
+    "src": "Yle News",
+    "pub": "Yle",
+    "at": 1798463213000,
+    "urgent": false,
+    "sig": [
+     "finland/missile",
+     "finland/shootdown"
+    ],
+    "guid": "Yle News:https://yle.fi/a/74-20264215",
+    "region": true
+   },
+   {
     "t": "Nato plans AWACS air surveillance over Nordics following missile incursions",
     "d": "Finland intercepted a Russian missile in its airspace last Wednesday.",
     "u": "https://yle.fi/a/74-20264138?origin=rss",
