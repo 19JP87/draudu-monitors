@@ -164,6 +164,28 @@ details.low[open] summary::after{transform:rotate(-135deg);margin-top:4px}
 #set input[type=url]{width:100%;font:inherit;font-size:16px;min-height:44px;padding:8px 12px;border-radius:8px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
 #set .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
 #info{font-size:14px;margin-top:12px;white-space:pre-line}
+/* previous assessments */
+#histbtn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;margin-top:16px;padding:8px 16px;min-height:48px;background:rgba(255,255,255,.12);color:#fff;border-radius:12px;text-align:left;font-size:15px;line-height:1.3}
+#histbtn small{display:block;font-weight:400;font-size:13px;opacity:.85}
+#histbtn::after{content:"";flex:none;width:9px;height:9px;border-right:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:rotate(-45deg);margin-right:4px}
+#hback{background:rgba(255,255,255,.14);color:#fff;flex:none;padding:0 16px 0 12px}
+#hist h2{font-size:22px;margin:22px 0 10px}
+#hist h2:first-child{margin-top:0}
+#hist details.low{margin-top:0;margin-bottom:10px}
+#hist details.low summary{padding:10px 16px;align-items:flex-start;font-weight:400}
+#hist details.low summary::after{margin-top:8px}
+#hist details.low[open] summary::after{margin-top:12px}
+.hm{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:14px;color:var(--mute);margin-bottom:4px}
+.hm b{color:var(--ink);font-size:15px}
+.hm i{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;color:#fff;font:700 13px/1 "sans-serif-condensed",sans-serif}
+.hm .new{background:var(--accbg);color:var(--acc);border-radius:9px;padding:0 8px;font-weight:700;font-size:12.5px}
+.hh{display:block;line-height:1.35}
+.unread .hh{font-weight:600}
+.hb{padding:12px 16px 14px}
+.hb p{margin:0}
+.hb h4{margin:14px 0 4px;font-size:15px}
+.hb .ch{padding:8px 0;border-top:1px solid var(--line);font-size:15px}
+.hb .ch small{display:block;color:var(--mute);font-size:14px;margin-top:2px}
 </style>
 </head>
 <body>
@@ -183,6 +205,7 @@ details.low[open] summary::after{transform:rotate(-135deg);margin-top:4px}
  <p id="head"></p>
  <p id="sum"></p>
  <div id="gauge" style="display:none"><span>Indekss</span><div class="bar"><i id="gbar"></i></div><b id="gval"></b></div>
+ <button id="histbtn" style="display:none"><span>Iepriekšējie novērtējumi<small id="histcnt"></small></span></button>
  <div id="stale"></div>
  <div id="src"></div>
 </header>
@@ -216,6 +239,16 @@ details.low[open] summary::after{transform:rotate(-135deg);margin-top:4px}
  <ol id="actlist"></ol>
  <details class="low" id="lowbox"><summary><span>Arī zemāko līmeņu pasākumi<small id="lowcnt"></small></span></summary><ol id="actlow"></ol></details>
  <div class="zs"><h3>Zemessargiem</h3><ul id="zslist"></ul><p class="sm mute" style="margin:8px 0 0">Noteicošie ir vienības komandiera rīkojumi un apziņošanas kārtība.</p></div>
+</section>
+</div>
+
+<!-- ============ IEPRIEKŠĒJIE NOVĒRTĒJUMI (no galvenās cilnes) ============ -->
+<div class="tab" id="t-hist">
+<div class="th"><h1>Iepriekšējie novērtējumi</h1><button id="hback">‹ Atpakaļ</button></div>
+<section id="hist" class="band">
+ <p class="sm mute" style="margin:0 0 14px">Pēdējo 14 dienu novērtējumi, jaunākie augšā. Pieskaries, lai izlasītu.</p>
+ <button class="btn2" id="hall" style="display:none;margin:0 0 16px">Atzīmēt visus kā izlasītus</button>
+ <div id="histlist"></div>
 </section>
 </div>
 
@@ -335,14 +368,15 @@ const CHECK=[
 ];
 const SN=[{n:'Mierīgs',c:'var(--l1)'},{n:'Vērojams',c:'var(--l2)'},{n:'Paaugstināts',c:'var(--l3)'},{n:'Kritisks',c:'var(--l4)'}];
 const LS={get:k=>{try{return localStorage.getItem('dm-'+k)||''}catch(e){return ''}},set:(k,v)=>{try{localStorage.setItem('dm-'+k,v)}catch(e){}}};
-const store={status:LS.get('status'),news:LS.get('news')||'[]',trend:LS.get('trend')||'[]',sent:LS.get('sent')||'[]',info:{},alerts:(()=>{try{return JSON.parse(LS.get('alerts')||'[]')}catch(e){return []}})()};
-const A={getStatus:()=>store.status||'{}',getNews:()=>store.news,getTrend:()=>store.trend,getAlerts:()=>store.sent,getInfo:()=>JSON.stringify(store.info),getPref:LS.get,setPref:LS.set,
+const store={status:LS.get('status'),news:LS.get('news')||'[]',trend:LS.get('trend')||'[]',sent:LS.get('sent')||'[]',hist:LS.get('hist')||'[]',info:{},alerts:(()=>{try{return JSON.parse(LS.get('alerts')||'[]')}catch(e){return []}})()};
+const A={getStatus:()=>store.status||'{}',getNews:()=>store.news,getTrend:()=>store.trend,getAlerts:()=>store.sent,getHistory:()=>store.hist,getInfo:()=>JSON.stringify(store.info),getPref:LS.get,setPref:LS.set,
  refresh:()=>load(),openUrl:u=>{window.open(u,'_blank','noopener')},dial112:()=>{location.href='tel:112'}};
 async function load(){
  const errs=[];
  try{const r=await fetch('alerts.json?t='+Date.now(),{cache:'no-store'});if(r.ok){const j=await r.json();store.alerts=Array.isArray(j)?j:[];LS.set('alerts',JSON.stringify(store.alerts))}}catch(e){}
  try{const r=await fetch('status.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);const t=await r.text();JSON.parse(t);store.status=t;LS.set('status',t);store.info.statusFetched=Date.now()}catch(e){errs.push('novērtējums nav ielādēts')}
  try{const r=await fetch('news.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);const j=await r.json();store.news=JSON.stringify(Array.isArray(j.items)?j.items:[]);LS.set('news',store.news);if(Array.isArray(j.trend)){store.trend=JSON.stringify(j.trend);LS.set('trend',store.trend)}if(Array.isArray(j.alerts)){store.sent=JSON.stringify(j.alerts);LS.set('sent',store.sent)}store.info.lastRun=j.updated||0}catch(e){errs.push('ziņas nav ielādētas')}
+ try{const r=await fetch('state/history.json?t='+Date.now(),{cache:'no-store'});if(r.ok){const j=await r.json();if(Array.isArray(j)){store.hist=JSON.stringify(j);LS.set('hist',store.hist)}}}catch(e){}
  store.info.errors=errs.length?errs.join(', ')+(navigator.onLine===false?' (nav interneta)':''):'';
  store.info.remote=!!store.status;
  window.onData();
@@ -370,15 +404,16 @@ function nextRun(s){
 }
 
 /* ---------- cilnes ---------- */
-const TABS=['news','prep','main','ind','set'];
+const TABS=['news','prep','main','ind','set','hist'];
 let cur='main';const scroll={};
 function go(t,push){
  if(!TABS.includes(t)||t===cur)return;
  scroll[cur]=window.scrollY;
  $('t-'+cur).classList.remove('on');$('t-'+t).classList.add('on');
- document.querySelectorAll('#tabs button').forEach(b=>{const on=b.dataset.tab===t;b.classList.toggle('on',on);b.setAttribute('aria-current',on?'page':'false')});
+ document.querySelectorAll('#tabs button').forEach(b=>{const on=b.dataset.tab===(t==='hist'?'main':t);b.classList.toggle('on',on);b.setAttribute('aria-current',on?'page':'false')});
  cur=t;window.scrollTo(0,scroll[t]||0);
- if(t==='main')renderTrend();
+ if(t==='main'){renderTrend();markCurrent()}
+ if(t==='hist')drawHist();
  if(t==='news'&&A)A.setPref('newsSeen',String(Date.now())),badge();
 }
 document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{if(b.dataset.tab===cur)window.scrollTo({top:0,behavior:'smooth'});else go(b.dataset.tab)});
@@ -430,6 +465,55 @@ function renderTrend(list){
  $('tfrom').textContent=new Date(t0).toLocaleDateString('lv-LV',{day:'numeric',month:'short'});
 }
 window.addEventListener('resize',()=>renderTrend());
+
+/* iepriekšējie novērtējumi: "nelasīts" ir tas, kas nebija redzams galvenajā ekrānā, kamēr bija jaunākais */
+let histAll=[],histRead=null;
+function readSet(){
+ if(histRead)return histRead;
+ const p=parse(A?A.getPref('histRead'):'',null);
+ histRead=p&&typeof p==='object'&&p.from?p:null;
+ return histRead;
+}
+const isRead=at=>{const r=readSet();return !r||new Date(at)<=new Date(r.from)||(r.at||[]).includes(at)};
+function saveRead(){if(A&&histRead)A.setPref('histRead',JSON.stringify(histRead))}
+function markRead(at){
+ if(!at||isRead(at)&&readSet())return;
+ if(!histRead)histRead={from:at,at:[]};else histRead.at=[...(histRead.at||[]),at].slice(-80);
+ saveRead();histCount();
+}
+function markCurrent(){if(cur==='main'&&document.visibilityState!=='hidden'&&lastStatus.updated)markRead(lastStatus.updated)}
+const past=()=>histAll.filter(h=>h.at!==lastStatus.updated);
+function histCount(){
+ const p=past(),n=p.filter(h=>!isRead(h.at)).length;
+ $('histbtn').style.display=p.length?'':'none';
+ $('histcnt').textContent=n?`${n} ${n%10===1&&n%100!==11?'nelasīts':'nelasīti'}, kopš pēdējoreiz skatījies`:'14 dienu vēsture';
+ $('hall').style.display=n?'':'none';
+}
+function drawHist(){
+ let day='',out='';
+ const idx=new Map(histAll.map((h,i)=>[h.at,histAll[i-1]]));
+ for(const h of [...past()].reverse()){
+  const d=new Date(h.at),k=d.toLocaleDateString('lv-LV',{weekday:'long',day:'numeric',month:'long'});
+  if(k!==day){day=k;out+=`<h2>${esc(k[0].toUpperCase()+k.slice(1))}</h2>`}
+  const L=Math.min(5,Math.max(1,h.level|0)),un=!isRead(h.at),pr=idx.get(h.at),df=pr&&typeof pr.index==='number'&&typeof h.index==='number'?h.index-pr.index:0;
+  let t=String(h.headline||'');const pre=LV[L-1].n+': ';if(t.startsWith(pre)){t=t.slice(pre.length);t=t.charAt(0).toUpperCase()+t.slice(1)}
+  const ch=(Array.isArray(h.changes)?h.changes:[]).map(c=>`<div class="ch"><b>${esc(c.name)}</b>: ${esc((SN[c.from]||{n:'Nav datu'}).n)} → ${esc((SN[c.to]||{n:'Nav datu'}).n)}<small>${esc(c.note)}</small></div>`).join('');
+  const lc=pr&&(pr.level|0)!==(h.level|0)?`<h4>Līmenis mainījās: ${pr.level|0} → ${h.level|0}</h4>`:'';
+  out+=`<details class="low${un?' unread':''}" data-at="${esc(h.at)}"><summary><span><span class="hm"><b>${esc(hm(d))}</b><i style="background:${COL[L-1]}">${L}</i>${typeof h.index==='number'?`Indekss ${h.index}${df?` (${df>0?'+':'−'}${Math.abs(df)})`:''}`:''}${un?'<span class="new">Nelasīts</span>':''}</span><span class="hh">${esc(t)}</span></span></summary><div class="hb"><p>${esc(h.summary)}</p>${lc}${ch?`<h4>Indikatoru izmaiņas</h4>${ch}`:''}</div></details>`;
+ }
+ $('histlist').innerHTML=out||'<p class="mute">Iepriekšējo novērtējumu vēl nav.</p>';
+ document.querySelectorAll('#histlist details').forEach(e=>e.addEventListener('toggle',()=>{if(e.open&&e.classList.contains('unread')){markRead(e.dataset.at);e.classList.remove('unread');const n=e.querySelector('.new');if(n)n.remove()}}));
+ histCount();
+}
+function renderHist(list){
+ histAll=(Array.isArray(list)?list:[]).filter(h=>h&&h.at&&!isNaN(new Date(h.at))).sort((a,b)=>new Date(a.at)-new Date(b.at));
+ markCurrent();histCount();
+ if(cur==='hist'&&!document.querySelector('#histlist details[open]'))drawHist();
+}
+$('histbtn').onclick=()=>go('hist');
+$('hback').onclick=()=>go('main');
+$('hall').onclick=()=>{if(histRead&&lastStatus.updated){histRead={from:lastStatus.updated,at:[]};saveRead()}drawHist()};
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')markCurrent()});
 
 let lastStatus={};
 function renderTimes(){
@@ -520,6 +604,7 @@ window.onData=function(){
  renderNews(info);renderInfo(info);
  renderTrend(parse(A.getTrend?A.getTrend():'[]',[]));
  renderSent(parse(A.getAlerts?A.getAlerts():'[]',[]));
+ renderHist(parse(A.getHistory?A.getHistory():'[]',[]));
 };
 setInterval(renderTimes,60000);
 

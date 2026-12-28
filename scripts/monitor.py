@@ -370,6 +370,29 @@ def update_trend(status):
     return trend
 
 
+def history_entry(status, prev_ind):
+    """What the apps show for a past assessment: its text and the indicators whose status changed."""
+    ind = {x["id"]: x.get("status") for x in status.get("indicators") or [] if x.get("id")}
+    changes = [{"name": x.get("name", ""), "from": prev_ind[x["id"]], "to": x.get("status"), "note": str(x.get("note", ""))[:600]}
+               for x in status.get("indicators") or [] if x.get("id") in prev_ind and prev_ind[x["id"]] != x.get("status")]
+    return {"at": status["updated"], "level": status["level"], "trend": status.get("trend", ""), "index": risk_index(status),
+            "headline": str(status.get("headline", ""))[:400], "summary": str(status.get("summary", ""))[:2000],
+            "changes": changes, "ind": ind}
+
+
+def update_history(status):
+    """Keeps the assessments of the last 14 days in state/history.json, newest last."""
+    path = os.path.join(STATE, "history.json")
+    hist = load(path, [])
+    if not isinstance(hist, list):
+        hist = []
+    at, level = status.get("updated"), status.get("level")
+    if not (isinstance(at, str) and isinstance(level, int) and 1 <= level <= 5) or any(x.get("at") == at for x in hist):
+        return
+    hist.append(history_entry(status, hist[-1].get("ind", {}) if hist else {}))
+    save(path, sorted(hist, key=lambda x: x.get("at", ""))[-56:])
+
+
 HOUR = 3600 * 1000
 MAX_AGE = 96 * HOUR  # feed items older than 4 days are not shown
 SIG_KEEP = {False: 24 * HOUR, True: 72 * HOUR}  # how long a notified event signature blocks repeats (regional: longer)
@@ -426,6 +449,10 @@ def main():
     except Exception as ex:  # the trend chart must never stop the news check
         trend = None
         print("error: trend:", ex, file=sys.stderr)
+    try:
+        update_history(status)
+    except Exception as ex:  # nor may the history
+        print("error: history:", ex, file=sys.stderr)
     level = status.get("level")
     if isinstance(level, int) and 1 <= level <= 5:
         prev = last.get("level")
