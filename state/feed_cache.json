@@ -20,6 +20,17 @@
  "Delfi": {
   "items": [
    {
+    "t": "Krievija uz Ukrainu šonakt raidījusi 197 lidrobotus",
+    "d": "Naktī uz pirmdienu krievi uz Ukrainu raidījuši 197 uzbrukuma lidrobotus un dronus imitatorus, ziņo Ukrainas Gaisa spēki.",
+    "u": "https://www.delfi.lv/46713439/arzemes/120147918/sonakt-krievija-uz-ukrainu-raidijusi-197-lidrobotus",
+    "src": "Delfi",
+    "pub": "Delfi",
+    "at": 1798440119000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120147918/sonakt-krievija-uz-ukrainu-raidijusi-197-lidrobotus"
+   },
+   {
     "t": "Neraugoties uz pamieru, Krievija turpinājusi masveida uzbrukumus Ukrainai, apgalvo Zelenskis",
     "d": "Neraugoties uz 48 stundu ilgo pamieru, Krievija nedēļas garumā turpināja masveida uzbrukumus Ukrainai, paziņoja Ukrainas prezidents Volodimirs Zelenskis.",
     "u": "https://www.delfi.lv/46713439/arzemes/120147877/neraugoties-uz-pamieru-krievija-turpinajusi-masveida-uzbrukumus-ukrainai-apgalvo-zelenskis",
@@ -63,6 +74,17 @@
  },
  "TVNET": {
   "items": [
+   {
+    "t": "Starp svētku pamieriem Krievija turpina uzbrukumus Ukrainai – naktī raidīti 197 droni",
+    "d": "Naktī uz pirmdienu krievi uz Ukrainu raidījuši 197 uzbrukuma lidrobotus un dronus imitatorus, ziņo Ukrainas Gaisa spēki.",
+    "u": "https://www.tvnet.lv/8608106/starp-svetku-pamieriem-krievija-turpina-uzbrukumus-ukrainai-nakti-raiditi-197-droni",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798440376000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8608106"
+   },
    {
     "t": "Medijs: Ar provokācijām Ziemassvētkos Putins var pārbaudīt gatavību paplašināt karu ārpus Ukrainas robežām",
     "d": "Pēdējo dienu laikā vairākās Eiropas valstīs ir reģistrēti gaisa telpas pārkāpumi saistībā ar Krievijas uzbrukumiem Ukrainai. Polijā nogāzās drons, kas, visticamāk, bija krievu izcelsmes, savukārt Somijā ziņots par Krievijas raķetes un mi…",
@@ -338,7 +360,8 @@
     "guid": "TV3:CBMigwFBVV95cUxPR09XdzA2ZnBadU4zb1oxa1RDZ0Nld215SjdKWTNfcnNPSXdUUVdRdHp0TElqSVFzbnFSX2hIZnZ5eXYwc21fUjQxMXRsWndROGl6VHBOQ1VGRFBMSVJyLVUwRjJsaVg4ODAwZHYwZllrM0pvUHdSMEhpd0NVMUpvZE9Cdw",
     "region": true
    }
-  ]
+  ],
+  "fail_since": 1798441270058
  },
  "Telegram: Ateo Breaking": {
   "items": [

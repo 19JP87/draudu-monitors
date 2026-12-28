@@ -1,6 +1,26 @@
 {
- "updated": 1798440354499,
+ "updated": 1798441270058,
  "items": [
+  {
+   "t": "Starp svētku pamieriem Krievija turpina uzbrukumus Ukrainai – naktī raidīti 197 droni",
+   "d": "Naktī uz pirmdienu krievi uz Ukrainu raidījuši 197 uzbrukuma lidrobotus un dronus imitatorus, ziņo Ukrainas Gaisa spēki.",
+   "u": "https://www.tvnet.lv/8608106/starp-svetku-pamieriem-krievija-turpina-uzbrukumus-ukrainai-nakti-raiditi-197-droni",
+   "src": "TVNET",
+   "at": 1798440376000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Krievija uz Ukrainu šonakt raidījusi 197 lidrobotus",
+   "d": "Naktī uz pirmdienu krievi uz Ukrainu raidījuši 197 uzbrukuma lidrobotus un dronus imitatorus, ziņo Ukrainas Gaisa spēki.",
+   "u": "https://www.delfi.lv/46713439/arzemes/120147918/sonakt-krievija-uz-ukrainu-raidijusi-197-lidrobotus",
+   "src": "Delfi",
+   "at": 1798440119000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Nato plans AWACS air surveillance over Nordics following missile incursions",
    "d": "Finland intercepted a Russian missile in its airspace last Wednesday.",
@@ -261,16 +281,6 @@
    "u": "https://www.delfi.lv/46713439/arzemes/120147832/krievijas-uzbrukumi-atstajusi-bez-apkures-vairak-neka-3000-daudzdzivoklu-namu-kijiva-saka-zelenskis",
    "src": "Delfi",
    "at": 1798293328000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Krievijas provokācija vai nejaušība? Militārie eksperti komentē incidentu Somijas teritorijā",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZWFMWnc0V2IyXy1BdjM2SU0yR2dMaXBXTW1yM1E0UXJvNTRmWHBINDNzYWNHdko2VnZhNG5fSW9PelNBeUg0MHUxM3V4cno5ZUw3bGx3Y3RpREYwM2dPQjNtbVlsN0s4MzRIWk5TQW5McF9QVl9icmd4VUhiLTVLbDRYQ2MwcE1kM1gtcWN4RWxpNjd6V0pqeTEydHlHcFJTelpGVE1WVC1raWo2dVJWdVo3b21YbUZObHdSdFRR?oc=5",
-   "src": "TV3",
-   "at": 1798283271000,
    "urgent": false,
    "conf": 1,
    "by": []
