@@ -86,6 +86,20 @@
  "TVNET": {
   "items": [
    {
+    "t": "Pēc Krievijas raķetes incidenta Somijā NATO pastiprinās gaisa telpas uzraudzību Ziemeļeiropā",
+    "d": "NATO janvārī Eiropas ziemeļos izvietos agrīnās brīdināšanas un kontroles sistēmas (AWACS) lidmašīnu, Somijas raidorganizācijai \"Yle\" paziņoja augsta ranga alianses pārstāvis.",
+    "u": "https://www.tvnet.lv/8608339/pec-krievijas-raketes-incidenta-somija-nato-pastiprinas-gaisa-telpas-uzraudzibu-ziemeleiropa",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798454261000,
+    "urgent": false,
+    "sig": [
+     "finland/airspace",
+     "finland/missile"
+    ],
+    "guid": "TVNET:pm#8608339"
+   },
+   {
     "t": "Starp svētku pamieriem Krievija turpina uzbrukumus Ukrainai – naktī raidīti 197 droni",
     "d": "Naktī uz pirmdienu krievi uz Ukrainu raidījuši 197 uzbrukuma lidrobotus un dronus imitatorus, ziņo Ukrainas Gaisa spēki.",
     "u": "https://www.tvnet.lv/8608106/starp-svetku-pamieriem-krievija-turpina-uzbrukumus-ukrainai-nakti-raiditi-197-droni",
@@ -344,7 +358,8 @@
   "items": []
  },
  "Reuters": {
-  "items": []
+  "items": [],
+  "fail_since": 1798454756154
  },
  "TV3": {
   "items": [
@@ -390,7 +405,8 @@
     "guid": "TV3:CBMigwFBVV95cUxPR09XdzA2ZnBadU4zb1oxa1RDZ0Nld215SjdKWTNfcnNPSXdUUVdRdHp0TElqSVFzbnFSX2hIZnZ5eXYwc21fUjQxMXRsWndROGl6VHBOQ1VGRFBMSVJyLVUwRjJsaVg4ODAwZHYwZllrM0pvUHdSMEhpd0NVMUpvZE9Cdw",
     "region": true
    }
-  ]
+  ],
+  "fail_since": 1798454756154
  },
  "Telegram: Ateo Breaking": {
   "items": [

@@ -1,6 +1,18 @@
 {
- "updated": 1798452945210,
+ "updated": 1798454756154,
  "items": [
+  {
+   "t": "Pēc Krievijas raķetes incidenta Somijā NATO pastiprinās gaisa telpas uzraudzību Ziemeļeiropā",
+   "d": "NATO janvārī Eiropas ziemeļos izvietos agrīnās brīdināšanas un kontroles sistēmas (AWACS) lidmašīnu, Somijas raidorganizācijai \"Yle\" paziņoja augsta ranga alianses pārstāvis.",
+   "u": "https://www.tvnet.lv/8608339/pec-krievijas-raketes-incidenta-somija-nato-pastiprinas-gaisa-telpas-uzraudzibu-ziemeleiropa",
+   "src": "TVNET",
+   "at": 1798454261000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "Yle"
+   ]
+  },
   {
    "t": "Russian Embassy in Cuba urges citizens to stock up on food and water and stay away from military sites",
    "d": "The Russian Embassy in Cuba has urged Russian citizens on the island to stay away from military and government facilities and to follow official statements and guidance from the embassy and local authorities.",
@@ -78,8 +90,10 @@
    "src": "Yle News",
    "at": 1798439094000,
    "urgent": false,
-   "conf": 1,
-   "by": []
+   "conf": 2,
+   "by": [
+    "TVNET"
+   ]
   },
   {
    "t": "Ukraina ar pašu ražotām raķetēm uzbrūk militāriem mērķiem Krievijā",
@@ -227,10 +241,9 @@
    "src": "TVNET RUS",
    "at": 1798361131000,
    "urgent": true,
-   "conf": 4,
+   "conf": 3,
    "by": [
     "Delfi",
-    "Reuters",
     "TV3"
    ]
   },
@@ -264,10 +277,9 @@
    "src": "Delfi",
    "at": 1798355207000,
    "urgent": true,
-   "conf": 4,
+   "conf": 3,
    "by": [
     "TVNET",
-    "Reuters",
     "TV3"
    ]
   },
@@ -278,37 +290,10 @@
    "src": "TV3",
    "at": 1798354114000,
    "urgent": true,
-   "conf": 4,
+   "conf": 3,
    "by": [
     "Delfi",
-    "TVNET",
-    "Reuters"
-   ]
-  },
-  {
-   "t": "Poland says Russian drone crashed on its territory",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5",
-   "src": "Reuters",
-   "at": 1798321208000,
-   "urgent": true,
-   "conf": 4,
-   "by": [
-    "Delfi",
-    "TVNET",
-    "TV3"
-   ]
-  },
-  {
-   "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-   "src": "Reuters",
-   "at": 1798297020000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "ERR"
+    "TVNET"
    ]
   },
   {
@@ -317,16 +302,6 @@
    "u": "https://www.delfi.lv/46713439/arzemes/120147832/krievijas-uzbrukumi-atstajusi-bez-apkures-vairak-neka-3000-daudzdzivoklu-namu-kijiva-saka-zelenskis",
    "src": "Delfi",
    "at": 1798293328000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Krievijas provokācija vai nejaušība? Militārie eksperti komentē incidentu Somijas teritorijā",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZWFMWnc0V2IyXy1BdjM2SU0yR2dMaXBXTW1yM1E0UXJvNTRmWHBINDNzYWNHdko2VnZhNG5fSW9PelNBeUg0MHUxM3V4cno5ZUw3bGx3Y3RpREYwM2dPQjNtbVlsN0s4MzRIWk5TQW5McF9QVl9icmd4VUhiLTVLbDRYQ2MwcE1kM1gtcWN4RWxpNjd6V0pqeTEydHlHcFJTelpGVE1WVC1raWo2dVJWdVo3b21YbUZObHdSdFRR?oc=5",
-   "src": "TV3",
-   "at": 1798283271000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -348,10 +323,8 @@
    "src": "ERR News",
    "at": 1798273260000,
    "urgent": false,
-   "conf": 2,
-   "by": [
-    "Reuters"
-   ]
+   "conf": 1,
+   "by": []
   },
   {
    "t": "Residents oppose planned drone training centre in southern Lithuania",
@@ -441,6 +414,16 @@
    "t": "Lithuanian FM says Russia tried to stage false flag operations from Kaliningrad",
    "d": "VILNIUS - Russian intelligence services attempted to stage provocations from the Kaliningrad region targeting neighbouring countries and blame U......",
    "u": "https://www.baltictimes.com/lithuanian_fm_says_russia_tried_to_stage_false_flag_operations_from_kaliningrad/",
+   "src": "Baltic Times",
+   "at": 0,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Security guard sentenced to nearly 9 years in prison for gathering intelligence for Russia",
+   "d": "RIGA - The Riga City Court has found security guard Igors Andrejevs guilty of gathering intelligence in Latvia and passing it on to Russian spec......",
+   "u": "https://www.baltictimes.com/security_guard_sentenced_to_nearly_9_years_in_prison_for_gathering_intelligence_for_russia/",
    "src": "Baltic Times",
    "at": 0,
    "urgent": false,
