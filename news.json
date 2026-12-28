@@ -1,6 +1,21 @@
 {
- "updated": 1798478144103,
+ "updated": 1798479063670,
  "items": [
+  {
+   "t": "Putins paziņo, ka Krievijas raķete ielidojusi Somijā “tehniskas kļūmes” dēļ",
+   "d": "Raķete, kas 23. decembrī ielidoja Somijas gaisa telpā, bija no gaisa palaižamā spārnotā raķete H-101. Incidents neesot bijis tīšs, jo raķete novirzījusies no kursa “tehniskas kļūmes” dēļ. Tā telefonsarunā ar Somijas prezidentu Aleksandru…",
+   "u": "https://www.tvnet.lv/8608693/putins-pazino-ka-krievijas-rakete-ielidojusi-somija-tehniskas-klumes-del",
+   "src": "TVNET",
+   "at": 1798478151000,
+   "urgent": true,
+   "conf": 5,
+   "by": [
+    "Meduza",
+    "Yle",
+    "Reuters",
+    "TV3"
+   ]
+  },
   {
    "t": "Putins sazvanījies ar Stubu un atzinis, ka Krievijas raķete ielidojusi Somijā tehniskas kļūmes dēļ",
    "d": "",
@@ -464,20 +479,6 @@
     "TVNET",
     "Reuters",
     "TV3"
-   ]
-  },
-  {
-   "t": "Polijas gaisa telpā ielidojis Krievijas drons",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR09XdzA2ZnBadU4zb1oxa1RDZ0Nld215SjdKWTNfcnNPSXdUUVdRdHp0TElqSVFzbnFSX2hIZnZ5eXYwc21fUjQxMXRsWndROGl6VHBOQ1VGRFBMSVJyLVUwRjJsaVg4ODAwZHYwZllrM0pvUHdSMEhpd0NVMUpvZE9Cdw?oc=5",
-   "src": "TV3",
-   "at": 1798354114000,
-   "urgent": true,
-   "conf": 4,
-   "by": [
-    "Delfi",
-    "TVNET",
-    "Reuters"
    ]
   }
  ],

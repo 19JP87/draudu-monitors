@@ -99,6 +99,21 @@
  "TVNET": {
   "items": [
    {
+    "t": "Putins paziņo, ka Krievijas raķete ielidojusi Somijā “tehniskas kļūmes” dēļ",
+    "d": "Raķete, kas 23. decembrī ielidoja Somijas gaisa telpā, bija no gaisa palaižamā spārnotā raķete H-101. Incidents neesot bijis tīšs, jo raķete novirzījusies no kursa “tehniskas kļūmes” dēļ. Tā telefonsarunā ar Somijas prezidentu Aleksandru…",
+    "u": "https://www.tvnet.lv/8608693/putins-pazino-ka-krievijas-rakete-ielidojusi-somija-tehniskas-klumes-del",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798478151000,
+    "urgent": false,
+    "sig": [
+     "finland/airspace",
+     "finland/missile"
+    ],
+    "guid": "TVNET:pm#8608693",
+    "region": true
+   },
+   {
     "t": "Raķešu eksperts, balstoties uz esošajiem pierādījumiem: Krievijas raķete tika mērķtiecīgi vērsta pret Somiju",
     "d": "Somijā notriektās Krievijas spārnotās raķetes neparastā trajektorija liecina, ka tā drīzāk bija apzināta, nevis nejauša rīcība, apgalvo Norvēģijas Aizsardzības pētījumu institūta vecākais pētnieks un starptautiski atzīts raķešu bruņojuma…",
     "u": "https://www.tvnet.lv/8608623/rakesu-eksperts-balstoties-uz-esosajiem-pieradijumiem-krievijas-rakete-tika-merktiecigi-versta-pret-somiju",
@@ -348,7 +363,8 @@
     "sig": [],
     "guid": "ERR News:https://news.err.ee/1610234860"
    }
-  ]
+  ],
+  "fail_since": 1798479063670
  },
  "Postimees": {
   "items": []
