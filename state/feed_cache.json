@@ -340,20 +340,6 @@
      "riga/airspace"
     ],
     "guid": "TVNET RUS:pm#8608269"
-   },
-   {
-    "t": "Министр обороны Финляндии раскрыл новые подробности инцидента с российской ракетой, залетевшей в воздушное пространство страны",
-    "d": "Министр обороны Финляндии Антти Хяккянен заявил, что есть признаки, указывающие на то, что Россия по ошибке запустила крылатую ракету в воздушное пространство Финляндии.",
-    "u": "https://rus.tvnet.lv/8607841/ministr-oborony-finlyandii-raskryl-novye-podrobnosti-incidenta-s-rossiyskoy-raketoy-zaletevshey-v-vozdushnoe-prostranstvo-strany",
-    "src": "TVNET RUS",
-    "pub": "TVNET",
-    "at": 1798364173000,
-    "urgent": false,
-    "sig": [
-     "finland/airspace",
-     "finland/missile"
-    ],
-    "guid": "TVNET RUS:pm#8607841"
    }
   ]
  },
