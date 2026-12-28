@@ -1,5 +1,5 @@
 {
- "updated": 1798425942092,
+ "updated": 1798430479311,
  "items": [
   {
    "t": "WSJ: У диверсий на европейских заводах есть одна общая черта Большинство подозрительных взрывов и пожаров на европейских предприятиях происходили глубокой но…",
@@ -236,33 +236,11 @@
    ]
   },
   {
-   "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-   "src": "Reuters",
-   "at": 1798297020000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "ERR"
-   ]
-  },
-  {
    "t": "Krievijas uzbrukumi atstājuši bez apkures vairāk nekā 3000 daudzdzīvokļu namu Kijivā, saka Zelenskis",
    "d": "Krievijas raķešu triecieni atstājuši bez apkures vairāk nekā 3000 daudzdzīvokļu namu Ukrainas galvaspilsētā Kijivā, sestdien paziņoja prezidents Volodimirs Zelenskis.",
    "u": "https://www.delfi.lv/46713439/arzemes/120147832/krievijas-uzbrukumi-atstajusi-bez-apkures-vairak-neka-3000-daudzdzivoklu-namu-kijiva-saka-zelenskis",
    "src": "Delfi",
    "at": 1798293328000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Krievijas provokācija vai nejaušība? Militārie eksperti komentē incidentu Somijas teritorijā",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZWFMWnc0V2IyXy1BdjM2SU0yR2dMaXBXTW1yM1E0UXJvNTRmWHBINDNzYWNHdko2VnZhNG5fSW9PelNBeUg0MHUxM3V4cno5ZUw3bGx3Y3RpREYwM2dPQjNtbVlsN0s4MzRIWk5TQW5McF9QVl9icmd4VUhiLTVLbDRYQ2MwcE1kM1gtcWN4RWxpNjd6V0pqeTEydHlHcFJTelpGVE1WVC1raWo2dVJWdVo3b21YbUZObHdSdFRR?oc=5",
-   "src": "TV3",
-   "at": 1798283271000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -294,10 +272,8 @@
    "src": "ERR News",
    "at": 1798273260000,
    "urgent": false,
-   "conf": 2,
-   "by": [
-    "Reuters"
-   ]
+   "conf": 1,
+   "by": []
   },
   {
    "t": "Neilgi pēc Ziemassvētku pamiera beigām Krievija uzbrukusi Kijivai",
