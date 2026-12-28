@@ -291,6 +291,20 @@
  "ERR News": {
   "items": [
    {
+    "t": "Mustjõgi river nears 30-year December high close to Latvian border",
+    "d": "Water levels in the Mustjõgi river in South Estonia have climbed close to a 30-year December high following a period of unusually mild weather, heavy rain and melting snow.",
+    "u": "https://news.err.ee/1610234983/mustjogi-river-nears-30-year-december-high-close-to-latvian-border",
+    "src": "ERR News",
+    "pub": "ERR",
+    "at": 1798472760000,
+    "urgent": false,
+    "sig": [
+     "estonia/border",
+     "latvia/border"
+    ],
+    "guid": "ERR News:https://news.err.ee/1610234983"
+   },
+   {
     "t": "Estonian PM: US attack on Cuba diverting attention from Ukraine war",
     "d": "Prime Minister Kristen Michal said Estonia would not miss Cuba's communists, but the U.S. attack on Cuba was unwelcome because it diverts attention from Russia's aggression in Ukraine.",
     "u": "https://news.err.ee/1610235121/estonian-pm-us-attack-on-cuba-diverting-attention-from-ukraine-war",
@@ -508,8 +522,7 @@
     "sig": [],
     "guid": "Reuters:CBMipwFBVV95cUxPR2FUQ1NCOVNVRWNEMEZ5dmNkUTNYYWxoM1RnTk9CVkhjbW5PZkJsQ1k2Z0pVZU91bmpnZ2dZVXNUNzQ4Nzc0VHBSeVo4RW50b3JLSU5TUGlkb1MyOTcwdEppR24zNTQ4WTV5WTVEcml3UlNubEg5TVQxdC1VTzlMN0tDdHR2bVZJZS1ZUmhpWU5qWDVma2c5WkpOUlNhM2xrUlNNaVZGTQ"
    }
-  ],
-  "fail_since": 1798472746667
+  ]
  },
  "TV3": {
   "items": [

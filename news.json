@@ -1,6 +1,18 @@
 {
- "updated": 1798472746667,
+ "updated": 1798473676672,
  "items": [
+  {
+   "t": "Mustjõgi river nears 30-year December high close to Latvian border",
+   "d": "Water levels in the Mustjõgi river in South Estonia have climbed close to a 30-year December high following a period of unusually mild weather, heavy rain and melting snow.",
+   "u": "https://news.err.ee/1610234983/mustjogi-river-nears-30-year-december-high-close-to-latvian-border",
+   "src": "ERR News",
+   "at": 1798472760000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "TVNET"
+   ]
+  },
   {
    "t": "Russian strikes kill four people in Ukraine as Ukrainian drones injure 15 in southern Russia, officials say",
    "d": "Ukraine regularly strikes targets in Russia with long-range Flamingo missiles. Ukraine used the missiles in its latest attacks on the Crimean Bridge. You can read more about Flamingo missiles here. The photos below show the launch of a F…",
@@ -109,8 +121,10 @@
    "src": "TVNET",
    "at": 1798458961000,
    "urgent": false,
-   "conf": 1,
-   "by": []
+   "conf": 2,
+   "by": [
+    "ERR"
+   ]
   },
   {
    "t": "Latvijas zinātnieki ceļ trauksmi par zinātnes politizāciju",
@@ -368,9 +382,10 @@
    "src": "TVNET RUS",
    "at": 1798361131000,
    "urgent": true,
-   "conf": 3,
+   "conf": 4,
    "by": [
     "Delfi",
+    "Reuters",
     "TV3"
    ]
   },
@@ -404,9 +419,10 @@
    "src": "Delfi",
    "at": 1798355207000,
    "urgent": true,
-   "conf": 3,
+   "conf": 4,
    "by": [
     "TVNET",
+    "Reuters",
     "TV3"
    ]
   },
@@ -417,10 +433,25 @@
    "src": "TV3",
    "at": 1798354114000,
    "urgent": true,
-   "conf": 3,
+   "conf": 4,
    "by": [
     "Delfi",
-    "TVNET"
+    "TVNET",
+    "Reuters"
+   ]
+  },
+  {
+   "t": "Poland says Russian drone crashed on its territory",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5",
+   "src": "Reuters",
+   "at": 1798321208000,
+   "urgent": true,
+   "conf": 4,
+   "by": [
+    "Delfi",
+    "TVNET",
+    "TV3"
    ]
   },
   {
@@ -429,26 +460,6 @@
    "u": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends",
    "src": "Meduza",
    "at": 1798277870000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Estonian leaders support Finland after suspected Russian missile shot down",
-   "d": "Estonian leaders have voiced solidarity with Finland after its air force shot down a suspected Russian cruise missile that entered Finnish airspace on December 23.",
-   "u": "https://news.err.ee/1610233942/estonian-leaders-support-finland-after-suspected-russian-missile-shot-down",
-   "src": "ERR News",
-   "at": 1798273260000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Residents oppose planned drone training centre in southern Lithuania",
-   "d": "Plans to establish a drone competence centre in Varėna District in southern Lithuania have sparked opposition from local residents and criticism from municipal authorities over the transparency of the land transfer process.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3151251/residents-oppose-planned-drone-training-centre-in-southern-lithuania",
-   "src": "LRT English",
-   "at": 1798264800000,
    "urgent": false,
    "conf": 1,
    "by": []
