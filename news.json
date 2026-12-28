@@ -1,6 +1,16 @@
 {
- "updated": 1798482662923,
+ "updated": 1798483560167,
  "items": [
+  {
+   "t": "Zelenskis brīdina par Krievijas plāniem rīkot jaunu vērienīgu raķešu uzbrukumu Ukrainai",
+   "d": "Krievija plāno jaunu masveida raķešu triecienu Ukrainai, kurā varētu tikt izmantotas aptuveni 70 dažāda tipa raķetes, par to Ukrainas prezidentam Volodimiram Zelenskim ziņoja Galvenās izlūkošanas pārvaldes vadītājs Olehs Ivaščenko.",
+   "u": "https://www.tvnet.lv/8608711/zelenskis-bridina-par-krievijas-planiem-rikot-jaunu-verienigu-rakesu-uzbrukumu-ukrainai",
+   "src": "TVNET",
+   "at": 1798483114000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Austrijas kanclers: Mums jābūt gataviem iespējamam militāram konfliktam starp Krieviju un ES",
    "d": "Austrijai jāgatavojas iespējamam militāram konfliktam starp Krieviju un Eiropas Savienību (ES), intervijā ziņu aģentūrai APA paziņojis valsts kanclers Kristians Štokers. Viņš uzsvēris, ka Austrija, neraugoties uz savu neitrālo statusu, n…",
@@ -484,18 +494,6 @@
    "conf": 2,
    "by": [
     "TVNET"
-   ]
-  },
-  {
-   "t": "Zelenskis: Neraugoties uz 48 stundu ilgo pamieru, Krievija turpināja masveida uzbrukumus Ukrainai",
-   "d": "Neraugoties uz 48 stundu ilgo pamieru, Krievija nedēļas laikā turpinājusi masveida uzbrukumus Ukrainai, paziņojis Ukrainas prezidents Volodimirs Zelenskis.",
-   "u": "https://www.tvnet.lv/8607864/zelenskis-neraugoties-uz-48-stundu-ilgo-pamieru-krievija-turpinaja-masveida-uzbrukumus-ukrainai",
-   "src": "TVNET",
-   "at": 1798368188000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "Delfi"
    ]
   }
  ],
