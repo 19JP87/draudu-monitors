@@ -1,6 +1,26 @@
 {
- "updated": 1798481749383,
+ "updated": 1798482662923,
  "items": [
+  {
+   "t": "Austrijas kanclers: Mums jābūt gataviem iespējamam militāram konfliktam starp Krieviju un ES",
+   "d": "Austrijai jāgatavojas iespējamam militāram konfliktam starp Krieviju un Eiropas Savienību (ES), intervijā ziņu aģentūrai APA paziņojis valsts kanclers Kristians Štokers. Viņš uzsvēris, ka Austrija, neraugoties uz savu neitrālo statusu, n…",
+   "u": "https://www.lsm.lv/raksts/zinas/arzemes/28.12.2026-austrijas-kanclers-mums-jabut-gataviem-iespejamam-militaram-konfliktam-starp-krieviju-un-es.a677867/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM",
+   "at": 1798482000000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Президент Латвии высказался об ударе США по Кубе",
+   "d": "Латвия призывает к деэскалации напряженности в отношениях между США и Кубой, заявил президент Эдгар Ринкевич.",
+   "u": "https://rus.tvnet.lv/8608704/prezident-latvii-vyskazalsya-ob-udare-ssha-po-kube",
+   "src": "TVNET RUS",
+   "at": 1798482000000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "The Wall Street Journal analyzed 43 explosions and fires in Europe that officials link to Russia. More than a third happened in the same 90-minute window before dawn.",
    "d": "A third of the explosions and arson attacks in Europe in which Russia is suspected of involvement took place between about 3 and 4:30 a.m., The Wall Street Journal reported, citing its own analysis.",
@@ -476,32 +496,6 @@
    "conf": 2,
    "by": [
     "Delfi"
-   ]
-  },
-  {
-   "t": "Krievija varēja nejauši palaist raķeti uz Somiju, pauž ministrs",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPckRUbDBUbm4yQ2tFZVZVWVlhVWhOdjk1Z0N6SmROY1RRRkVBdmdHTDNkN09GVlJ4aTdDTTQ0LUluWms3SEY2Nkx4X3B1U1l4RkFIOFlxWHhqRlV4eW9kNmwtLTFlVi1rNnhpR1YwZUZtbFExTGtYTTIxdjEwcnN0YVBKc280N3UyTm1jaXdEZFZqY254X3FHSDZR?oc=5",
-   "src": "TV3",
-   "at": 1798367549000,
-   "urgent": false,
-   "conf": 3,
-   "by": [
-    "Delfi",
-    "TVNET"
-   ]
-  },
-  {
-   "t": "Krievija varēja nejauši palaist raķeti uz Somiju, pieļauj ministrs",
-   "d": "Somijas aizsardzības ministrs Anti Hakanens paziņojis, ka ir pazīmes, kas liecina, ka Krievija kļūdas dēļ palaidusi spārnoto raķeti Somijas gaisa telpā.",
-   "u": "https://www.delfi.lv/46713439/arzemes/120147870/krievija-vareja-nejausi-palaist-raketi-uz-somiju-pielauj-ministrs",
-   "src": "Delfi",
-   "at": 1798365322000,
-   "urgent": false,
-   "conf": 3,
-   "by": [
-    "TVNET",
-    "TV3"
    ]
   }
  ],

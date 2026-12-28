@@ -2,6 +2,17 @@
  "LSM": {
   "items": [
    {
+    "t": "Austrijas kanclers: Mums jābūt gataviem iespējamam militāram konfliktam starp Krieviju un ES",
+    "d": "Austrijai jāgatavojas iespējamam militāram konfliktam starp Krieviju un Eiropas Savienību (ES), intervijā ziņu aģentūrai APA paziņojis valsts kanclers Kristians Štokers. Viņš uzsvēris, ka Austrija, neraugoties uz savu neitrālo statusu, n…",
+    "u": "https://www.lsm.lv/raksts/zinas/arzemes/28.12.2026-austrijas-kanclers-mums-jabut-gataviem-iespejamam-militaram-konfliktam-starp-krieviju-un-es.a677867/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+    "src": "LSM",
+    "pub": "LSM",
+    "at": 1798482000000,
+    "urgent": false,
+    "sig": [],
+    "guid": "LSM:677867"
+   },
+   {
     "t": "Putins atvainojies par raķetes ielidošanu Somijā, skaidro to ar tehniskām problēmām",
     "d": "Krievijas diktators Vladimirs Putins telefonsarunas gaitā atvainojies Somijas prezidentam Aleksandram Stubam par Krievijas raķetes ielidošanu Somijas gaisa telpā 23. decembrī. Šo incidentu viņš skaidrojis ar raķetes tehniskām problēmām, …",
     "u": "https://www.lsm.lv/raksts/zinas/arzemes/28.12.2026-putins-atvainojies-par-raketes-ielidosanu-somija-skaidro-to-ar-tehniskam-problemam.a677865/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -286,6 +297,17 @@
  },
  "TVNET RUS": {
   "items": [
+   {
+    "t": "Президент Латвии высказался об ударе США по Кубе",
+    "d": "Латвия призывает к деэскалации напряженности в отношениях между США и Кубой, заявил президент Эдгар Ринкевич.",
+    "u": "https://rus.tvnet.lv/8608704/prezident-latvii-vyskazalsya-ob-udare-ssha-po-kube",
+    "src": "TVNET RUS",
+    "pub": "TVNET",
+    "at": 1798482000000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET RUS:pm#8608704"
+   },
    {
     "t": "ГЛАВНОЕ ЗА 28 ДЕКАБРЯ ⟩ Парковка в Риге подорожает, изменится налог на недвижимость и США ударили по Кубе",
     "d": "Уходящий день принес сразу несколько важных новостей - стало известно, как может измениться налог на недвижимость, в Риге планируется повысить плату за парковку автомобилей как минимум на треть, а США нанесли удар по Кубе. Об этих и друг…",
@@ -618,7 +640,8 @@
     "sig": [],
     "guid": "Reuters:CBMipwFBVV95cUxPR2FUQ1NCOVNVRWNEMEZ5dmNkUTNYYWxoM1RnTk9CVkhjbW5PZkJsQ1k2Z0pVZU91bmpnZ2dZVXNUNzQ4Nzc0VHBSeVo4RW50b3JLSU5TUGlkb1MyOTcwdEppR24zNTQ4WTV5WTVEcml3UlNubEg5TVQxdC1VTzlMN0tDdHR2bVZJZS1ZUmhpWU5qWDVma2c5WkpOUlNhM2xrUlNNaVZGTQ"
    }
-  ]
+  ],
+  "fail_since": 1798482662923
  },
  "TV3": {
   "items": [
