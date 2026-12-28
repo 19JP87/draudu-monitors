@@ -16,5 +16,15 @@
   "unverified": false,
   "confirmed": true,
   "region": true
+ },
+ "latvia/invasion": {
+  "at": 1798468264792,
+  "unverified": false,
+  "confirmed": true
+ },
+ "lithuania/invasion": {
+  "at": 1798468264792,
+  "unverified": false,
+  "confirmed": true
  }
 }

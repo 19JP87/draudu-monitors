@@ -99,6 +99,20 @@
  "TVNET": {
   "items": [
    {
+    "t": "Arī Lietuva aizliegusi iebrukt valstī Latvijas \"melnajā sarakstā\" iekļautajam Leonīdam Ragozinam",
+    "d": "Lietuva noteikusi iebraukšanas aizliegumu Krievijas pilsonim Leonīdam Ragozinam, kurš oktobrī tika iekļauts Latvijas \"melnajā sarakstā\", ziņo portāls \"Meduza\".",
+    "u": "https://www.tvnet.lv/8608590/ari-lietuva-aizliegusi-iebrukt-valsti-latvijas-melnaja-saraksta-ieklautajam-leonidam-ragozinam",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798467463000,
+    "urgent": true,
+    "sig": [
+     "latvia/invasion",
+     "lithuania/invasion"
+    ],
+    "guid": "TVNET:pm#8608590"
+   },
+   {
     "t": "Brīvdienās konstatēti 25 migrantu mēģinājumi iekļūt Latvijā",
     "d": "Valsts robežsardze aizvadītajās svētku brīvdienās novērsusi 25 cilvēku mēģinājumus nelikumīgi šķērsot Latvijas un Baltkrievijas valsts robežu no Baltkrievijas.",
     "u": "https://www.tvnet.lv/8608426/brivdienas-konstateti-25-migrantu-meginajumi-ieklut-latvija",
@@ -458,7 +472,8 @@
     "sig": [],
     "guid": "Reuters:CBMipwFBVV95cUxPR2FUQ1NCOVNVRWNEMEZ5dmNkUTNYYWxoM1RnTk9CVkhjbW5PZkJsQ1k2Z0pVZU91bmpnZ2dZVXNUNzQ4Nzc0VHBSeVo4RW50b3JLSU5TUGlkb1MyOTcwdEppR24zNTQ4WTV5WTVEcml3UlNubEg5TVQxdC1VTzlMN0tDdHR2bVZJZS1ZUmhpWU5qWDVma2c5WkpOUlNhM2xrUlNNaVZGTQ"
    }
-  ]
+  ],
+  "fail_since": 1798468264792
  },
  "TV3": {
   "items": [
