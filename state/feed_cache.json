@@ -287,6 +287,17 @@
  "TVNET RUS": {
   "items": [
    {
+    "t": "ГЛАВНОЕ ЗА 28 ДЕКАБРЯ ⟩ Парковка в Риге подорожает, изменится налог на недвижимость и США ударили по Кубе",
+    "d": "Уходящий день принес сразу несколько важных новостей - стало известно, как может измениться налог на недвижимость, в Риге планируется повысить плату за парковку автомобилей как минимум на треть, а США нанесли удар по Кубе. Об этих и друг…",
+    "u": "https://rus.tvnet.lv/8608111/glavnoe-za-28-dekabrya-parkovka-v-rige-podorozhaet-izmenitsya-nalog-na-nedvizhimost-i-ssha-udarili-po-kube",
+    "src": "TVNET RUS",
+    "pub": "TVNET",
+    "at": 1798480734000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET RUS:pm#8608111"
+   },
+   {
     "t": "Путин заявил, что российская ракета залетела в Финляндию из-за \"технической ошибки\"",
     "d": "Ракета, которая 23 декабря вошла в воздушное пространство Финляндии, была крылатой ракетой воздушного базирования Х-101. Инцидент якобы не был преднамеренным, поскольку ракета отклонилась от курса из-за \"технической ошибки\". Об этом в те…",
     "u": "https://rus.tvnet.lv/8608696/putin-zayavil-chto-rossiyskaya-raketa-zaletela-v-finlyandiyu-iz-za-tehnicheskoy-oshibki",
@@ -470,6 +481,17 @@
  },
  "Meduza": {
   "items": [
+   {
+    "t": "The Wall Street Journal analyzed 43 explosions and fires in Europe that officials link to Russia. More than a third happened in the same 90-minute window before dawn.",
+    "d": "A third of the explosions and arson attacks in Europe in which Russia is suspected of involvement took place between about 3 and 4:30 a.m., The Wall Street Journal reported, citing its own analysis.",
+    "u": "https://meduza.io/en/feature/2026/12/28/the-wall-street-journal-analyzed-43-explosions-and-fires-in-europe-that-officials-link-to-russia-more-than-a-third-happened-in-the-same-90-minute-window-before-dawn",
+    "src": "Meduza",
+    "pub": "Meduza",
+    "at": 1798481229000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Meduza:https://meduza.io/en/feature/2026/12/28/the-wall-street-journal-analyzed-43-explosions-and-fires-in-europe-that-officials-link-to-russia-more-than-a-third-happened-in-the-same-90-minute-window-before-dawn"
+   },
    {
     "t": "Putin called Finnish President Alexander Stubb about a Russian missile shot down in Finland and blamed the incident on a ‘technical malfunction,’ Helsinki says",
     "d": "Finnish President Alexander Stubb spoke by phone with Russian President Vladimir Putin, Stubb’s office said.",
