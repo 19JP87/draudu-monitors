@@ -99,7 +99,7 @@
  "TVNET": {
   "items": [
    {
-    "t": "Rakešu eksperts, balstoties uz esošajiem pierādījumiem: Krievijas raķete tika mērķtiecīgi vērsta pret Somiju",
+    "t": "Raķešu eksperts, balstoties uz esošajiem pierādījumiem: Krievijas raķete tika mērķtiecīgi vērsta pret Somiju",
     "d": "Somijā notriektās Krievijas spārnotās raķetes neparastā trajektorija liecina, ka tā drīzāk bija apzināta, nevis nejauša rīcība, apgalvo Norvēģijas Aizsardzības pētījumu institūta vecākais pētnieks un starptautiski atzīts raķešu bruņojuma…",
     "u": "https://www.tvnet.lv/8608623/rakesu-eksperts-balstoties-uz-esosajiem-pieradijumiem-krievijas-rakete-tika-merktiecigi-versta-pret-somiju",
     "src": "TVNET",
@@ -400,6 +400,17 @@
  "Meduza": {
   "items": [
    {
+    "t": "Russian strikes kill four people in Ukraine as Ukrainian drones injure 15 in southern Russia, officials say",
+    "d": "Ukraine regularly strikes targets in Russia with long-range Flamingo missiles. Ukraine used the missiles in its latest attacks on the Crimean Bridge. You can read more about Flamingo missiles here. The photos below show the launch of a F…",
+    "u": "https://meduza.io/en/feature/2026/12/28/russian-strikes-kill-four-people-in-ukraine-as-ukrainian-drones-injure-15-in-southern-russia-officials-say",
+    "src": "Meduza",
+    "pub": "Meduza",
+    "at": 1798472557000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Meduza:https://meduza.io/en/feature/2026/12/28/russian-strikes-kill-four-people-in-ukraine-as-ukrainian-drones-injure-15-in-southern-russia-officials-say"
+   },
+   {
     "t": "Russia’s Father Frost gives military equipment to soldiers on the front lines and visits Russian mercenaries in Africa",
     "d": "In early December, Russia’s official Ded Moroz, or Father Frost, (yes, Russia really does have one) from Veliky Ustyug set off on his first tour of Africa.",
     "u": "https://meduza.io/en/feature/2026/12/28/russia-s-father-frost-gives-military-equipment-to-soldiers-on-the-front-lines-and-visits-russian-mercenaries-in-africa",
@@ -497,7 +508,8 @@
     "sig": [],
     "guid": "Reuters:CBMipwFBVV95cUxPR2FUQ1NCOVNVRWNEMEZ5dmNkUTNYYWxoM1RnTk9CVkhjbW5PZkJsQ1k2Z0pVZU91bmpnZ2dZVXNUNzQ4Nzc0VHBSeVo4RW50b3JLSU5TUGlkb1MyOTcwdEppR24zNTQ4WTV5WTVEcml3UlNubEg5TVQxdC1VTzlMN0tDdHR2bVZJZS1ZUmhpWU5qWDVma2c5WkpOUlNhM2xrUlNNaVZGTQ"
    }
-  ]
+  ],
+  "fail_since": 1798472746667
  },
  "TV3": {
   "items": [
