@@ -1,6 +1,16 @@
 {
- "updated": 1798448471955,
+ "updated": 1798449342852,
  "items": [
+  {
+   "t": "Ukrainian drone strikes damage homes in southern Russia, injuring nine. Reports say aircraft factory in Smolensk region was also targeted.",
+   "d": "Ukrainian drones attacked several Russian regions overnight on December 28.",
+   "u": "https://meduza.io/en/news/2026/12/28/ukrainian-drone-strikes-damage-homes-in-southern-russia-injuring-nine-reports-say-aircraft-factory-in-smolensk-region-was-also-targeted",
+   "src": "Meduza",
+   "at": 1798448375000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Karš Ukrainā fotogrāfu acīm. 2026. gada 27. decembris",
    "d": "Krievijas iebrukumu Ukrainā iemūžina starptautisko ziņu aģentūru fotogrāfi. 2026. gada 27. decembra fotogrāfijas.&nbsp;",
@@ -274,6 +284,18 @@
    ]
   },
   {
+   "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+   "src": "Reuters",
+   "at": 1798297020000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "ERR"
+   ]
+  },
+  {
    "t": "Krievijas uzbrukumi atstājuši bez apkures vairāk nekā 3000 daudzdzīvokļu namu Kijivā, saka Zelenskis",
    "d": "Krievijas raķešu triecieni atstājuši bez apkures vairāk nekā 3000 daudzdzīvokļu namu Ukrainas galvaspilsētā Kijivā, sestdien paziņoja prezidents Volodimirs Zelenskis.",
    "u": "https://www.delfi.lv/46713439/arzemes/120147832/krievijas-uzbrukumi-atstajusi-bez-apkures-vairak-neka-3000-daudzdzivoklu-namu-kijiva-saka-zelenskis",
@@ -312,6 +334,18 @@
    "urgent": false,
    "conf": 1,
    "by": []
+  },
+  {
+   "t": "Estonian leaders support Finland after suspected Russian missile shot down",
+   "d": "Estonian leaders have voiced solidarity with Finland after its air force shot down a suspected Russian cruise missile that entered Finnish airspace on December 23.",
+   "u": "https://news.err.ee/1610233942/estonian-leaders-support-finland-after-suspected-russian-missile-shot-down",
+   "src": "ERR News",
+   "at": 1798273260000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "Reuters"
+   ]
   },
   {
    "t": "Residents oppose planned drone training centre in southern Lithuania",
