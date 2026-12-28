@@ -358,8 +358,32 @@
   "items": []
  },
  "Reuters": {
-  "items": [],
-  "fail_since": 1798454756154
+  "items": [
+   {
+    "t": "Ukrainian drone strikes injure 9 in southern Russia, officials say",
+    "d": "",
+    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR2FUQ1NCOVNVRWNEMEZ5dmNkUTNYYWxoM1RnTk9CVkhjbW5PZkJsQ1k2Z0pVZU91bmpnZ2dZVXNUNzQ4Nzc0VHBSeVo4RW50b3JLSU5TUGlkb1MyOTcwdEppR24zNTQ4WTV5WTVEcml3UlNubEg5TVQxdC1VTzlMN0tDdHR2bVZJZS1ZUmhpWU5qWDVma2c5WkpOUlNhM2xrUlNNaVZGTQ?oc=5",
+    "src": "Reuters",
+    "pub": "Reuters",
+    "at": 1798433709000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Reuters:CBMipwFBVV95cUxPR2FUQ1NCOVNVRWNEMEZ5dmNkUTNYYWxoM1RnTk9CVkhjbW5PZkJsQ1k2Z0pVZU91bmpnZ2dZVXNUNzQ4Nzc0VHBSeVo4RW50b3JLSU5TUGlkb1MyOTcwdEppR24zNTQ4WTV5WTVEcml3UlNubEg5TVQxdC1VTzlMN0tDdHR2bVZJZS1ZUmhpWU5qWDVma2c5WkpOUlNhM2xrUlNNaVZGTQ"
+   },
+   {
+    "t": "Presidents of Finland, Ukraine discuss Russian cruise missile incident",
+    "d": "",
+    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
+    "src": "Reuters",
+    "pub": "Reuters",
+    "at": 1798454553000,
+    "urgent": false,
+    "sig": [
+     "finland/missile"
+    ],
+    "guid": "Reuters:CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw"
+   }
+  ]
  },
  "TV3": {
   "items": [
