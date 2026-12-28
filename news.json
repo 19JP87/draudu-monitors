@@ -1,6 +1,26 @@
 {
- "updated": 1798459281043,
+ "updated": 1798460147739,
  "items": [
+  {
+   "t": "Estonian foreign minister: US attack on Cuba must comply with international law",
+   "d": "Foreign Minister Margus Tsahkna said Estonia is monitoring developments in Cuba following a U.S. airstrike and stressed that all actions must comply with international law and the UN Charter.",
+   "u": "https://news.err.ee/1610234971/estonian-foreign-minister-us-attack-on-cuba-must-comply-with-international-law",
+   "src": "ERR News",
+   "at": 1798459980000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Brīvdienās konstatēti 25 migrantu mēģinājumi iekļūt Latvijā",
+   "d": "Valsts robežsardze aizvadītajās svētku brīvdienās novērsusi 25 cilvēku mēģinājumus nelikumīgi šķērsot Latvijas un Baltkrievijas valsts robežu no Baltkrievijas.",
+   "u": "https://www.tvnet.lv/8608426/brivdienas-konstateti-25-migrantu-meginajumi-ieklut-latvija",
+   "src": "TVNET",
+   "at": 1798458961000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Latvijas zinātnieki ceļ trauksmi par zinātnes politizāciju",
    "d": "Izglītības un zinātnes ministra Česlava Batņas (AS) ierosinātās izmaiņas zinātnes konkursos ir ceļš uz zinātnes politizāciju, atpalicību un talantu zaudēšanu, teikts Latvijas augstskolu tenūrprofesoru atklātajā vēstulē.",
@@ -439,26 +459,6 @@
    "by": [
     "Meduza"
    ]
-  },
-  {
-   "t": "Christmas gifts in Lithuania a century ago: from work tools to tree stumps",
-   "d": "The gift-giving culture we are familiar with today emerged in Lithuania around a century ago, ethnologist Audronė Daraškevičienė, an educator at the House of Histories museum, tells LRT RADIO in an interview.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3151309/christmas-gifts-in-lithuania-a-century-ago-from-work-tools-to-tree-stumps",
-   "src": "LRT English",
-   "at": 1798178400000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Russia struck critical infrastructure in Ukraine’s Kramatorsk on first day of Christmas truce, cutting power to entire city, local leader says",
-   "d": "Russian forces struck Kramatorsk on the first day of the Christmas ceasefire, according to Oleksandr Honcharenko, the head of the city’s military administration.",
-   "u": "https://meduza.io/en/news/2026/12/24/russia-struck-critical-infrastructure-in-ukraine-s-kramatorsk-on-first-day-of-christmas-truce-cutting-power-to-entire-city-local-leader-says",
-   "src": "Meduza",
-   "at": 1798139354000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
   }
  ],
  "trend": [

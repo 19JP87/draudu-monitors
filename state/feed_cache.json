@@ -99,6 +99,20 @@
  "TVNET": {
   "items": [
    {
+    "t": "Brīvdienās konstatēti 25 migrantu mēģinājumi iekļūt Latvijā",
+    "d": "Valsts robežsardze aizvadītajās svētku brīvdienās novērsusi 25 cilvēku mēģinājumus nelikumīgi šķērsot Latvijas un Baltkrievijas valsts robežu no Baltkrievijas.",
+    "u": "https://www.tvnet.lv/8608426/brivdienas-konstateti-25-migrantu-meginajumi-ieklut-latvija",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798458961000,
+    "urgent": false,
+    "sig": [
+     "belarus/border",
+     "latvia/border"
+    ],
+    "guid": "TVNET:pm#8608426"
+   },
+   {
     "t": "Pēc Krievijas raķetes incidenta Somijā NATO pastiprinās gaisa telpas uzraudzību Ziemeļeiropā",
     "d": "NATO janvārī Eiropas ziemeļos izvietos agrīnās brīdināšanas un kontroles sistēmas (AWACS) lidmašīnu, Somijas raidorganizācijai \"Yle\" paziņoja augsta ranga alianses pārstāvis.",
     "u": "https://www.tvnet.lv/8608339/pec-krievijas-raketes-incidenta-somija-nato-pastiprinas-gaisa-telpas-uzraudzibu-ziemeleiropa",
@@ -249,6 +263,17 @@
  "ERR News": {
   "items": [
    {
+    "t": "Estonian foreign minister: US attack on Cuba must comply with international law",
+    "d": "Foreign Minister Margus Tsahkna said Estonia is monitoring developments in Cuba following a U.S. airstrike and stressed that all actions must comply with international law and the UN Charter.",
+    "u": "https://news.err.ee/1610234971/estonian-foreign-minister-us-attack-on-cuba-must-comply-with-international-law",
+    "src": "ERR News",
+    "pub": "ERR",
+    "at": 1798459980000,
+    "urgent": false,
+    "sig": [],
+    "guid": "ERR News:https://news.err.ee/1610234971"
+   },
+   {
     "t": "MP on US attack on Cuba: What is stopping Russia from pulling something similar?",
     "d": "Riigikogu Foreign Affairs Committee Chair Marko Mihkelson said a U.S. attack on Cuba could also embolden authoritarian countries such as Russia and China to push boundaries.",
     "u": "https://news.err.ee/1610234860/mp-on-us-attack-on-cuba-what-is-stopping-russia-from-pulling-something-similar",
@@ -373,17 +398,6 @@
  "Reuters": {
   "items": [
    {
-    "t": "Ukrainian drone strikes injure 9 in southern Russia, officials say",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR2FUQ1NCOVNVRWNEMEZ5dmNkUTNYYWxoM1RnTk9CVkhjbW5PZkJsQ1k2Z0pVZU91bmpnZ2dZVXNUNzQ4Nzc0VHBSeVo4RW50b3JLSU5TUGlkb1MyOTcwdEppR24zNTQ4WTV5WTVEcml3UlNubEg5TVQxdC1VTzlMN0tDdHR2bVZJZS1ZUmhpWU5qWDVma2c5WkpOUlNhM2xrUlNNaVZGTQ?oc=5",
-    "src": "Reuters",
-    "pub": "Reuters",
-    "at": 1798433709000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Reuters:CBMipwFBVV95cUxPR2FUQ1NCOVNVRWNEMEZ5dmNkUTNYYWxoM1RnTk9CVkhjbW5PZkJsQ1k2Z0pVZU91bmpnZ2dZVXNUNzQ4Nzc0VHBSeVo4RW50b3JLSU5TUGlkb1MyOTcwdEppR24zNTQ4WTV5WTVEcml3UlNubEg5TVQxdC1VTzlMN0tDdHR2bVZJZS1ZUmhpWU5qWDVma2c5WkpOUlNhM2xrUlNNaVZGTQ"
-   },
-   {
     "t": "Presidents of Finland, Ukraine discuss Russian cruise missile incident",
     "d": "",
     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
@@ -395,6 +409,17 @@
      "finland/missile"
     ],
     "guid": "Reuters:CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw"
+   },
+   {
+    "t": "Ukrainian drone strikes injure 9 in southern Russia, officials say",
+    "d": "",
+    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR2FUQ1NCOVNVRWNEMEZ5dmNkUTNYYWxoM1RnTk9CVkhjbW5PZkJsQ1k2Z0pVZU91bmpnZ2dZVXNUNzQ4Nzc0VHBSeVo4RW50b3JLSU5TUGlkb1MyOTcwdEppR24zNTQ4WTV5WTVEcml3UlNubEg5TVQxdC1VTzlMN0tDdHR2bVZJZS1ZUmhpWU5qWDVma2c5WkpOUlNhM2xrUlNNaVZGTQ?oc=5",
+    "src": "Reuters",
+    "pub": "Reuters",
+    "at": 1798433709000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Reuters:CBMipwFBVV95cUxPR2FUQ1NCOVNVRWNEMEZ5dmNkUTNYYWxoM1RnTk9CVkhjbW5PZkJsQ1k2Z0pVZU91bmpnZ2dZVXNUNzQ4Nzc0VHBSeVo4RW50b3JLSU5TUGlkb1MyOTcwdEppR24zNTQ4WTV5WTVEcml3UlNubEg5TVQxdC1VTzlMN0tDdHR2bVZJZS1ZUmhpWU5qWDVma2c5WkpOUlNhM2xrUlNNaVZGTQ"
    }
   ]
  },
