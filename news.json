@@ -1,12 +1,32 @@
 {
- "updated": 1798483560167,
+ "updated": 1798484479547,
  "items": [
+  {
+   "t": "Filmmaker Nikita Mikhalkov told Putin that Russia’s army deserves a saint of its own, just like the navy. A day later, the church canonized 18th-century general Alexander Suvorov.",
+   "d": "The Russian Orthodox Church has canonized military commander Alexander Suvorov as one of the Righteous for veneration throughout the church, according to the Moscow Patriarchate’s website.",
+   "u": "https://meduza.io/en/feature/2026/12/28/filmmaker-nikita-mikhalkov-told-putin-that-russia-s-army-deserves-a-saint-of-its-own-just-like-the-navy-a-day-later-the-church-canonized-18th-century-general-alexander-suvorov",
+   "src": "Meduza",
+   "at": 1798483982000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Zelenskis brīdina par Krievijas plāniem rīkot jaunu vērienīgu raķešu uzbrukumu Ukrainai",
    "d": "Krievija plāno jaunu masveida raķešu triecienu Ukrainai, kurā varētu tikt izmantotas aptuveni 70 dažāda tipa raķetes, par to Ukrainas prezidentam Volodimiram Zelenskim ziņoja Galvenās izlūkošanas pārvaldes vadītājs Olehs Ivaščenko.",
    "u": "https://www.tvnet.lv/8608711/zelenskis-bridina-par-krievijas-planiem-rikot-jaunu-verienigu-rakesu-uzbrukumu-ukrainai",
    "src": "TVNET",
    "at": 1798483114000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Zelenskis: Krievija gatavo jaunu masveida raķešu triecienu Ukrainai",
+   "d": "Krievija plāno jaunu masveida raķešu triecienu Ukrainai, kurā varētu tikt izmantotas aptuveni 70 dažāda tipa raķetes, par to Ukrainas prezidentam Volodimiram Zelenskim ziņoja Galvenās izlūkošanas pārvaldes vadītājs Olehs Ivaščenko.",
+   "u": "https://www.delfi.lv/46713439/arzemes/120148042/zelenskis-krievija-gatavo-jaunu-masveida-rakesu-triecienu-ukrainai",
+   "src": "Delfi",
+   "at": 1798483108000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -40,6 +60,23 @@
    "urgent": false,
    "conf": 1,
    "by": []
+  },
+  {
+   "t": "Russia's Putin admits Finland missile incursion, blames technical fault",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
+   "src": "Reuters",
+   "at": 1798480912000,
+   "urgent": true,
+   "conf": 7,
+   "by": [
+    "LSM",
+    "Delfi",
+    "TVNET",
+    "Meduza",
+    "Yle",
+    "TV3"
+   ]
   },
   {
    "t": "ГЛАВНОЕ ЗА 28 ДЕКАБРЯ ⟩ Парковка в Риге подорожает, изменится налог на недвижимость и США ударили по Кубе",
@@ -134,23 +171,6 @@
     "Meduza",
     "Yle",
     "Reuters"
-   ]
-  },
-  {
-   "t": "Finland says Putin acknowledged missile incursion, blamed technical fault",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
-   "src": "Reuters",
-   "at": 1798474929000,
-   "urgent": true,
-   "conf": 7,
-   "by": [
-    "LSM",
-    "Delfi",
-    "TVNET",
-    "Meduza",
-    "Yle",
-    "TV3"
    ]
   },
   {
@@ -429,16 +449,6 @@
    ]
   },
   {
-   "t": "WSJ: У диверсий на европейских заводах есть одна общая черта Большинство подозрительных взрывов и пожаров на европейских предприятиях происходили глубокой но…",
-   "d": "",
-   "u": "https://t.me/nexta_live/128808",
-   "src": "Telegram: NEXTA Live (nepārbaudīts)",
-   "at": 1798398074000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Medijs: Ar provokācijām Ziemassvētkos Putins var pārbaudīt gatavību paplašināt karu ārpus Ukrainas robežām",
    "d": "Pēdējo dienu laikā vairākās Eiropas valstīs ir reģistrēti gaisa telpas pārkāpumi saistībā ar Krievijas uzbrukumiem Ukrainai. Polijā nogāzās drons, kas, visticamāk, bija krievu izcelsmes, savukārt Somijā ziņots par Krievijas raķetes un mi…",
    "u": "https://www.tvnet.lv/8607997/medijs-ar-provokacijam-ziemassvetkos-putins-var-parbaudit-gatavibu-paplasinat-karu-arpus-ukrainas-robezam",
@@ -483,18 +493,6 @@
    "urgent": false,
    "conf": 1,
    "by": []
-  },
-  {
-   "t": "Neraugoties uz pamieru, Krievija turpinājusi masveida uzbrukumus Ukrainai, apgalvo Zelenskis",
-   "d": "Neraugoties uz 48 stundu ilgo pamieru, Krievija nedēļas garumā turpināja masveida uzbrukumus Ukrainai, paziņoja Ukrainas prezidents Volodimirs Zelenskis.",
-   "u": "https://www.delfi.lv/46713439/arzemes/120147877/neraugoties-uz-pamieru-krievija-turpinajusi-masveida-uzbrukumus-ukrainai-apgalvo-zelenskis",
-   "src": "Delfi",
-   "at": 1798372943000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "TVNET"
-   ]
   }
  ],
  "trend": [
