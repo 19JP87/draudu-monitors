@@ -1,5 +1,5 @@
 {
- "updated": 1798498872609,
+ "updated": 1798500659342,
  "items": [
   {
    "t": "Aiz priekškara: 2026. gada Kremļa militārie zaudējumi un diplomātiskās uzvaras",
@@ -107,7 +107,7 @@
    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
    "src": "Reuters",
    "at": 1798480912000,
-   "urgent": true,
+   "urgent": false,
    "conf": 7,
    "by": [
     "LSM",
@@ -185,7 +185,7 @@
    "u": "https://www.tvnet.lv/8608693/putins-pazino-ka-krievijas-rakete-ielidojusi-somija-tehniskas-klumes-del",
    "src": "TVNET",
    "at": 1798478151000,
-   "urgent": true,
+   "urgent": false,
    "conf": 7,
    "by": [
     "LSM",
@@ -202,7 +202,7 @@
    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ0VDTWRxc1JhZTFSUmtnbmVheEtObHBLeFdaVlVKMzF0VENDSGpjd3BmOXdCcEFtbUo0eTNkazJ2WkpDcHpNRzhBUGdOdFE4M3hmd003eVRLcFN1WGlMaXZBNlNVV1ptcVFZYVpLemIxd2VUcXNKR1I1RTFOOUFiZHo2TndwNUZLeGZyenJBckMwSUJhbDJMM2hRN1lkbWZZRVVDeEszcDEzVEtPcDZ4VnJHVi1ZYTZTazlDMzdzYVFGVkx0MlROUQ?oc=5",
    "src": "TV3",
    "at": 1798477917000,
-   "urgent": true,
+   "urgent": false,
    "conf": 7,
    "by": [
     "LSM",
@@ -219,7 +219,7 @@
    "u": "https://meduza.io/en/news/2026/12/28/putin-called-finnish-president-alexander-stubb-about-a-russian-missile-shot-down-in-finland-and-blamed-the-incident-on-a-technical-malfunction-helsinki-says",
    "src": "Meduza",
    "at": 1798474190000,
-   "urgent": true,
+   "urgent": false,
    "conf": 7,
    "by": [
     "LSM",
@@ -287,7 +287,7 @@
    "u": "https://www.tvnet.lv/8608590/ari-lietuva-aizliegusi-iebrukt-valsti-latvijas-melnaja-saraksta-ieklautajam-leonidam-ragozinam",
    "src": "TVNET",
    "at": 1798467463000,
-   "urgent": true,
+   "urgent": false,
    "conf": 1,
    "by": []
   },
@@ -307,7 +307,7 @@
    "u": "https://yle.fi/a/74-20264215?origin=rss",
    "src": "Yle News",
    "at": 1798463213000,
-   "urgent": true,
+   "urgent": false,
    "conf": 7,
    "by": [
     "LSM",
