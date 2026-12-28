@@ -1,5 +1,5 @@
 {
- "updated": 1798474547751,
+ "updated": 1798476357387,
  "items": [
   {
    "t": "Putin called Finnish President Alexander Stubb about a Russian missile shot down in Finland and blamed the incident on a ‘technical malfunction,’ Helsinki says",
@@ -401,10 +401,9 @@
    "src": "TVNET RUS",
    "at": 1798361131000,
    "urgent": true,
-   "conf": 4,
+   "conf": 3,
    "by": [
     "Delfi",
-    "Reuters",
     "TV3"
    ]
   },
@@ -438,10 +437,9 @@
    "src": "Delfi",
    "at": 1798355207000,
    "urgent": true,
-   "conf": 4,
+   "conf": 3,
    "by": [
     "TVNET",
-    "Reuters",
     "TV3"
    ]
   },
@@ -452,26 +450,21 @@
    "src": "TV3",
    "at": 1798354114000,
    "urgent": true,
-   "conf": 4,
+   "conf": 3,
    "by": [
     "Delfi",
-    "TVNET",
-    "Reuters"
+    "TVNET"
    ]
   },
   {
-   "t": "Poland says Russian drone crashed on its territory",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5",
-   "src": "Reuters",
-   "at": 1798321208000,
-   "urgent": true,
-   "conf": 4,
-   "by": [
-    "Delfi",
-    "TVNET",
-    "TV3"
-   ]
+   "t": "Russia attacks Kyiv immediately after first Christmas ceasefire ends",
+   "d": "The first of three holiday ceasefires between Russia and Ukraine ended overnight on December 26. The two sides had agreed to three separate truces — for New Year’s and for Christmas under both the Gregorian and Julian calendars — coverin…",
+   "u": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends",
+   "src": "Meduza",
+   "at": 1798277870000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
   }
  ],
  "trend": [
