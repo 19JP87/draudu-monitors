@@ -1,5 +1,5 @@
 {
- "updated": 1798425059333,
+ "updated": 1798425942092,
  "items": [
   {
    "t": "WSJ: У диверсий на европейских заводах есть одна общая черта Большинство подозрительных взрывов и пожаров на европейских предприятиях происходили глубокой но…",
@@ -248,28 +248,24 @@
    ]
   },
   {
-   "t": "Pēc okupantu uzbrukumiem bez apkures Kijivā palikuši 3000 daudzdzīvokļu namu",
-   "d": "Krievijas raķešu triecieni atstājuši bez apkures vairāk nekā 3000 daudzdzīvokļu namu Ukrainas galvaspilsētā Kijivā, sestdien paziņoja prezidents Volodimirs Zelenskis.",
-   "u": "https://www.tvnet.lv/8607655/pec-okupantu-uzbrukumiem-bez-apkures-kijiva-palikusi-3000-daudzdzivoklu-namu",
-   "src": "TVNET",
-   "at": 1798295460000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "Delfi"
-   ]
-  },
-  {
    "t": "Krievijas uzbrukumi atstājuši bez apkures vairāk nekā 3000 daudzdzīvokļu namu Kijivā, saka Zelenskis",
    "d": "Krievijas raķešu triecieni atstājuši bez apkures vairāk nekā 3000 daudzdzīvokļu namu Ukrainas galvaspilsētā Kijivā, sestdien paziņoja prezidents Volodimirs Zelenskis.",
    "u": "https://www.delfi.lv/46713439/arzemes/120147832/krievijas-uzbrukumi-atstajusi-bez-apkures-vairak-neka-3000-daudzdzivoklu-namu-kijiva-saka-zelenskis",
    "src": "Delfi",
    "at": 1798293328000,
    "urgent": false,
-   "conf": 2,
-   "by": [
-    "TVNET"
-   ]
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Krievijas provokācija vai nejaušība? Militārie eksperti komentē incidentu Somijas teritorijā",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZWFMWnc0V2IyXy1BdjM2SU0yR2dMaXBXTW1yM1E0UXJvNTRmWHBINDNzYWNHdko2VnZhNG5fSW9PelNBeUg0MHUxM3V4cno5ZUw3bGx3Y3RpREYwM2dPQjNtbVlsN0s4MzRIWk5TQW5McF9QVl9icmd4VUhiLTVLbDRYQ2MwcE1kM1gtcWN4RWxpNjd6V0pqeTEydHlHcFJTelpGVE1WVC1raWo2dVJWdVo3b21YbUZObHdSdFRR?oc=5",
+   "src": "TV3",
+   "at": 1798283271000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
   },
   {
    "t": "Andis Kudors: Ķīnas izlūkošana. \"Medus slazds\" un tehnoloģijas",

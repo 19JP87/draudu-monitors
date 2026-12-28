@@ -138,17 +138,6 @@
      "poland/drone"
     ],
     "guid": "TVNET:pm#8607748"
-   },
-   {
-    "t": "Pēc okupantu uzbrukumiem bez apkures Kijivā palikuši 3000 daudzdzīvokļu namu",
-    "d": "Krievijas raķešu triecieni atstājuši bez apkures vairāk nekā 3000 daudzdzīvokļu namu Ukrainas galvaspilsētā Kijivā, sestdien paziņoja prezidents Volodimirs Zelenskis.",
-    "u": "https://www.tvnet.lv/8607655/pec-okupantu-uzbrukumiem-bez-apkures-kijiva-palikusi-3000-daudzdzivoklu-namu",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798295460000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET:pm#8607655"
    }
   ]
  },
@@ -348,8 +337,7 @@
     "sig": [],
     "guid": "TV3:CBMiuAFBVV95cUxQVmNlMF8teS1weXJkYmJVblloRGhpNWw4TVlvcGZtYWZnUlFCZ3U4Q19xQlozZ3Y4SEhaeVhGRTBwT2otbjl6T05vaTRPV3NTRV9FTmVmRkg1S2Q5eHQzSEUxalpaWkZBVllSOGw4LTRZTHNFZ3BhQlpVVExuVGxEY21veElJbUNZd3VINXRfS1BfRm41SU41cXFrb08yTjQ1bm1BaGNaLWx0OGtyaDZPSmZaWmtkMWlk"
    }
-  ],
-  "fail_since": 1798425059333
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": [
