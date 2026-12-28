@@ -1,5 +1,5 @@
 {
- "updated": 1798441270058,
+ "updated": 1798442144970,
  "items": [
   {
    "t": "Starp svētku pamieriem Krievija turpina uzbrukumus Ukrainai – naktī raidīti 197 droni",
@@ -32,11 +32,11 @@
    "by": []
   },
   {
-   "t": "Ukraina ar pašu ražotām raķetēm uzbrūk mērķiem Krievijā",
-   "d": "Ukrainas armija pirmo reizi devusi triecienu pa mērķi Krievijas teritorijā, izmantojot vienīgi savā valstī ražotās ballistiskās raķetes. Uzbrukums bija vērsts pret rūpnīcu Krievijas Brjanskas apgabalā.",
-   "u": "https://www.lsm.lv/raksts/zinas/arzemes/28.12.2026-ukraina-ar-pasu-razotam-raketem-uzbruk-merkiem-krievija.a677701/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "t": "Ukraina ar pašu ražotām raķetēm uzbrūk militāriem mērķiem Krievijā",
+   "d": "Ukrainas armija pirmo reizi devusi triecienu pa mērķi Krievijas teritorijā, izmantojot vienīgi savā valstī ražotās ballistiskās raķetes. Ukrainas uzbrukumi ar raķetēm un droniem bija vērsti pret vairākiem militārajiem mērķiem Krievijā. T…",
+   "u": "https://www.lsm.lv/raksts/zinas/arzemes/28.12.2026-ukraina-ar-pasu-razotam-raketem-uzbruk-militariem-merkiem-krievija.a677701/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM",
-   "at": 1798434123000,
+   "at": 1798434120000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -281,6 +281,16 @@
    "u": "https://www.delfi.lv/46713439/arzemes/120147832/krievijas-uzbrukumi-atstajusi-bez-apkures-vairak-neka-3000-daudzdzivoklu-namu-kijiva-saka-zelenskis",
    "src": "Delfi",
    "at": 1798293328000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Krievijas provokācija vai nejaušība? Militārie eksperti komentē incidentu Somijas teritorijā",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZWFMWnc0V2IyXy1BdjM2SU0yR2dMaXBXTW1yM1E0UXJvNTRmWHBINDNzYWNHdko2VnZhNG5fSW9PelNBeUg0MHUxM3V4cno5ZUw3bGx3Y3RpREYwM2dPQjNtbVlsN0s4MzRIWk5TQW5McF9QVl9icmd4VUhiLTVLbDRYQ2MwcE1kM1gtcWN4RWxpNjd6V0pqeTEydHlHcFJTelpGVE1WVC1raWo2dVJWdVo3b21YbUZObHdSdFRR?oc=5",
+   "src": "TV3",
+   "at": 1798283271000,
    "urgent": false,
    "conf": 1,
    "by": []

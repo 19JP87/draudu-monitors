@@ -2,12 +2,12 @@
  "LSM": {
   "items": [
    {
-    "t": "Ukraina ar pašu ražotām raķetēm uzbrūk mērķiem Krievijā",
-    "d": "Ukrainas armija pirmo reizi devusi triecienu pa mērķi Krievijas teritorijā, izmantojot vienīgi savā valstī ražotās ballistiskās raķetes. Uzbrukums bija vērsts pret rūpnīcu Krievijas Brjanskas apgabalā.",
-    "u": "https://www.lsm.lv/raksts/zinas/arzemes/28.12.2026-ukraina-ar-pasu-razotam-raketem-uzbruk-merkiem-krievija.a677701/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+    "t": "Ukraina ar pašu ražotām raķetēm uzbrūk militāriem mērķiem Krievijā",
+    "d": "Ukrainas armija pirmo reizi devusi triecienu pa mērķi Krievijas teritorijā, izmantojot vienīgi savā valstī ražotās ballistiskās raķetes. Ukrainas uzbrukumi ar raķetēm un droniem bija vērsti pret vairākiem militārajiem mērķiem Krievijā. T…",
+    "u": "https://www.lsm.lv/raksts/zinas/arzemes/28.12.2026-ukraina-ar-pasu-razotam-raketem-uzbruk-militariem-merkiem-krievija.a677701/?utm_source=rss&utm_campaign=rss&utm_medium=links",
     "src": "LSM",
     "pub": "LSM",
-    "at": 1798434123000,
+    "at": 1798434120000,
     "urgent": false,
     "sig": [],
     "guid": "LSM:677701"
@@ -360,8 +360,7 @@
     "guid": "TV3:CBMigwFBVV95cUxPR09XdzA2ZnBadU4zb1oxa1RDZ0Nld215SjdKWTNfcnNPSXdUUVdRdHp0TElqSVFzbnFSX2hIZnZ5eXYwc21fUjQxMXRsWndROGl6VHBOQ1VGRFBMSVJyLVUwRjJsaVg4ODAwZHYwZllrM0pvUHdSMEhpd0NVMUpvZE9Cdw",
     "region": true
    }
-  ],
-  "fail_since": 1798441270058
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": [
