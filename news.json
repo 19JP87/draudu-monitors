@@ -1,6 +1,26 @@
 {
- "updated": 1798486233620,
+ "updated": 1798488950376,
  "items": [
+  {
+   "t": "Ukrainian military says it struck anti-aircraft facility in southern Russia",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVWlObFhRUWs5dk9aM2FFZmREWFFRbkJaRXVVbi12V19OQVhjQXBrYXcwYVNHalU1aHFLS2ZsczFiTEFOWUdINW1nU0JDT0MwOVBMajRKRHZ6VTJnMFNVYXpKcktzZ0kteU10QlNpM1BodS1Nb19oWUtUZUdrNWx3ZFZkQnlvNV8zbmQ2NU1lbGdiWC1DUVBuc0Z6LXlSNTg2OUR2RUVwTWVsaEhuSFpjRzBFd0RrSmYtdmRjTmhRblFJTEdBNHpFUUdQYUZpOXg0?oc=5",
+   "src": "Reuters",
+   "at": 1798488085000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Kā aizsargāties pret masveida dronu uzbrukumu? Pieredzē dalās Ukrainas karavīrs",
+   "d": "Attālums līdz Baltijas valstu galvaspilsētām Krievijas tāldarbības droniem nebūs šķērslis, uzskata Ukrainas karavīrs ar segvārdu \"Barbers\". Pamatojoties uz kaujās gūto pieredzi, viņš skaidro, ar ko ir bīstami masveida dronu uzbrukumi un …",
+   "u": "https://www.delfi.lv/46713439/arzemes/120147971/ka-aizsargaties-pret-masveida-dronu-uzbrukumu-pieredze-dalas-ukrainas-karavirs",
+   "src": "Delfi",
+   "at": 1798488037000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Zelenskiy says Russia gearing up for new mass attacks on infrastructure",
    "d": "",
@@ -470,29 +490,6 @@
     "Delfi",
     "TV3"
    ]
-  },
-  {
-   "t": "Tuvumā esošajām mājām izsprāga logi. Polijā nokritušais drons bijis aprīkots ar sprāgstvielām",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYWRoN1NRVTI0RkhVX2xTWFBDNXBlSlJsRTRCYW9ILUszV0lPcm9kX0QyVkJIYzIxNW1NOGZhdEtSOEdsQUJWdHFUc05TVjF4N3dMbGxFQUxfaGJzSzlMOHJzTU9KTk9NZG9XMlBzX1lSXzBHYm8zZWp6dGdTa1VwWnFQRmRVU01NZEk3bWFwaE1EUGIydmptNWgzSUZwanNka1R0VDZPbWdVdmNNTENOSG5ROExDVk9ySmdPUVBhdFJPQQ?oc=5",
-   "src": "TV3",
-   "at": 1798392446000,
-   "urgent": true,
-   "conf": 3,
-   "by": [
-    "Delfi",
-    "TVNET"
-   ]
-  },
-  {
-   "t": "Krievijas uzbrukumi nodarījuši postījumus pusei Zaporižjas daudzdzīvokļu ēku",
-   "d": "Krievijas uzbrukumi nodarījuši postījumus 50% daudzdzīvokļu ēku un aptuveni 30% privātmāju Zaporižjas pilsētā, ziņo amatpersonas.",
-   "u": "https://www.tvnet.lv/8607979/krievijas-uzbrukumi-nodarijusi-postijumus-pusei-zaporizjas-daudzdzivoklu-eku",
-   "src": "TVNET",
-   "at": 1798389995000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
   }
  ],
  "trend": [
