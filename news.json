@@ -1,5 +1,5 @@
 {
- "updated": 1798488950376,
+ "updated": 1798495273186,
  "items": [
   {
    "t": "Ukrainian military says it struck anti-aircraft facility in southern Russia",
@@ -485,9 +485,8 @@
    "src": "TVNET",
    "at": 1798395872000,
    "urgent": false,
-   "conf": 3,
+   "conf": 2,
    "by": [
-    "Delfi",
     "TV3"
    ]
   }

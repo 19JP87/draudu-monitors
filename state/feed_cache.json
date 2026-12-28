@@ -127,20 +127,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120147877/neraugoties-uz-pamieru-krievija-turpinajusi-masveida-uzbrukumus-ukrainai-apgalvo-zelenskis"
-   },
-   {
-    "t": "Krievija varēja nejauši palaist raķeti uz Somiju, pieļauj ministrs",
-    "d": "Somijas aizsardzības ministrs Anti Hakanens paziņojis, ka ir pazīmes, kas liecina, ka Krievija kļūdas dēļ palaidusi spārnoto raķeti Somijas gaisa telpā.",
-    "u": "https://www.delfi.lv/46713439/arzemes/120147870/krievija-vareja-nejausi-palaist-raketi-uz-somiju-pielauj-ministrs",
-    "src": "Delfi",
-    "pub": "Delfi",
-    "at": 1798365322000,
-    "urgent": false,
-    "sig": [
-     "finland/airspace",
-     "finland/missile"
-    ],
-    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120147870/krievija-vareja-nejausi-palaist-raketi-uz-somiju-pielauj-ministrs"
    }
   ]
  },
@@ -638,7 +624,8 @@
     "sig": [],
     "guid": "Reuters:CBMipwFBVV95cUxPR2FUQ1NCOVNVRWNEMEZ5dmNkUTNYYWxoM1RnTk9CVkhjbW5PZkJsQ1k2Z0pVZU91bmpnZ2dZVXNUNzQ4Nzc0VHBSeVo4RW50b3JLSU5TUGlkb1MyOTcwdEppR24zNTQ4WTV5WTVEcml3UlNubEg5TVQxdC1VTzlMN0tDdHR2bVZJZS1ZUmhpWU5qWDVma2c5WkpOUlNhM2xrUlNNaVZGTQ"
    }
-  ]
+  ],
+  "fail_since": 1798495273186
  },
  "TV3": {
   "items": [
