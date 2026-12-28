@@ -1,6 +1,16 @@
 {
- "updated": 1798460147739,
+ "updated": 1798461073483,
  "items": [
+  {
+   "t": "Russia’s Father Frost gives military equipment to soldiers on the front lines and visits Russian mercenaries in Africa",
+   "d": "In early December, Russia’s official Ded Moroz (Father Frost) from Veliky Ustyug (yes, Russia really does have one) set off on his first tour of Africa.",
+   "u": "https://meduza.io/en/feature/2026/12/28/russia-s-father-frost-gives-military-equipment-to-soldiers-on-the-front-lines-and-visits-russian-mercenaries-in-africa",
+   "src": "Meduza",
+   "at": 1798460434000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Estonian foreign minister: US attack on Cuba must comply with international law",
    "d": "Foreign Minister Margus Tsahkna said Estonia is monitoring developments in Cuba following a U.S. airstrike and stressed that all actions must comply with international law and the UN Charter.",
@@ -36,7 +46,7 @@
    "d": "",
    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
    "src": "Reuters",
-   "at": 1798454553000,
+   "at": 1798457227000,
    "urgent": false,
    "conf": 3,
    "by": [
@@ -446,18 +456,6 @@
    "conf": 2,
    "by": [
     "Yle"
-   ]
-  },
-  {
-   "t": "Stubb: Object shot down by Finland \"highly likely\" a Russian cruise missile",
-   "d": "While describing the incident as serious and exceptional, the Finnish President emphasised that Finland is not facing any direct military threat.",
-   "u": "https://yle.fi/a/74-20264001?origin=rss",
-   "src": "Yle News",
-   "at": 1798198412000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "Meduza"
    ]
   }
  ],
