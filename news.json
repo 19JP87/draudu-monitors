@@ -1,5 +1,5 @@
 {
- "updated": 1798431356947,
+ "updated": 1798433143856,
  "items": [
   {
    "t": "WSJ: У диверсий на европейских заводах есть одна общая черта Большинство подозрительных взрывов и пожаров на европейских предприятиях происходили глубокой но…",
@@ -236,18 +236,6 @@
    ]
   },
   {
-   "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-   "src": "Reuters",
-   "at": 1798297020000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "ERR"
-   ]
-  },
-  {
    "t": "Krievijas uzbrukumi atstājuši bez apkures vairāk nekā 3000 daudzdzīvokļu namu Kijivā, saka Zelenskis",
    "d": "Krievijas raķešu triecieni atstājuši bez apkures vairāk nekā 3000 daudzdzīvokļu namu Ukrainas galvaspilsētā Kijivā, sestdien paziņoja prezidents Volodimirs Zelenskis.",
    "u": "https://www.delfi.lv/46713439/arzemes/120147832/krievijas-uzbrukumi-atstajusi-bez-apkures-vairak-neka-3000-daudzdzivoklu-namu-kijiva-saka-zelenskis",
@@ -288,18 +276,6 @@
    "by": []
   },
   {
-   "t": "Estonian leaders support Finland after suspected Russian missile shot down",
-   "d": "Estonian leaders have voiced solidarity with Finland after its air force shot down a suspected Russian cruise missile that entered Finnish airspace on December 23.",
-   "u": "https://news.err.ee/1610233942/estonian-leaders-support-finland-after-suspected-russian-missile-shot-down",
-   "src": "ERR News",
-   "at": 1798273260000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "Reuters"
-   ]
-  },
-  {
    "t": "Neilgi pēc Ziemassvētku pamiera beigām Krievija uzbrukusi Kijivai",
    "d": "Krievija naktī uz sestdienu, 26. decembri, veikusi ballistisko raķešu triecienu Kijivai, ievainojot vismaz 11 cilvēkus, vēsta BBC. Uzbrukums noticis neilgi pēc divu dienu Ziemassvētku pamiera beigām.",
    "u": "https://www.delfi.lv/46713439/arzemes/120147810/neilgi-pec-ziemassvetku-pamiera-beigam-krievija-uzbrukusi-kijivai",
@@ -320,19 +296,6 @@
    "urgent": false,
    "conf": 1,
    "by": []
-  },
-  {
-   "t": "Ar virs Somijas notriekto spārnoto raķeti Krievija gadiem ilgi nogalina Ukrainas iedzīvotājus",
-   "d": "Lidojošais objekts, ko Somijas Gaisa spēki 23. decembrī notrieca valsts centrālajā daļā, visticamāk, bija Krievijas spārnotā raķete H-101. Šāda tipa ieročus Krievija regulāri izmanto uzbrukumos Ukrainas pilsētām un infrastruktūrai, radot…",
-   "u": "https://www.delfi.lv/46713439/arzemes/120147797/ar-virs-somijas-notriekto-sparnoto-raketi-krievija-gadiem-ilgi-nogalina-ukrainas-iedzivotajus",
-   "src": "Delfi",
-   "at": 1798222785000,
-   "urgent": false,
-   "conf": 3,
-   "by": [
-    "Meduza",
-    "Yle"
-   ]
   },
   {
    "t": "Putin signs decree to draft 286,000 Russians for mandatory military service in 2027",
@@ -360,10 +323,9 @@
    "u": "https://meduza.io/en/news/2026/12/25/finland-says-it-shot-down-a-russian-missile-the-first-time-it-has-fired-on-a-hostile-target-within-its-borders-since-world-war-ii",
    "src": "Meduza",
    "at": 1798202288000,
-   "urgent": true,
-   "conf": 3,
+   "urgent": false,
+   "conf": 2,
    "by": [
-    "Delfi",
     "Yle"
    ]
   },
@@ -373,10 +335,9 @@
    "u": "https://yle.fi/a/74-20264001?origin=rss",
    "src": "Yle News",
    "at": 1798198412000,
-   "urgent": true,
-   "conf": 3,
+   "urgent": false,
+   "conf": 2,
    "by": [
-    "Delfi",
     "Meduza"
    ]
   },
