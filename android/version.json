@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
+  "versionCode": 16,
+  "versionName": "2.5",
   "apk": "https://raw.githubusercontent.com/19JP87/draudu-monitors/main/android/Draudu-monitors.apk",
-  "sha256": "799bca0d10e553b4c0f57d95523416669135d094aab47099d803dd0595d6462b",
-  "notes": "Iepriekšējo novērtējumu lasīšana (14 dienas) ar nelasīto atzīmēm."
+  "sha256": "4cc0e5ee7a2dce01b7f82049a5c5719d05c70bf9d14913ab9a4acec3ed38f326",
+  "notes": "Katrā atvēršanas reizē pārbauda, vai ir jauna versija. Iepriekšējo novērtējumu lasīšana (14 dienas)."
 }
