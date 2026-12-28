@@ -2,6 +2,17 @@
  "LSM": {
   "items": [
    {
+    "t": "Karš Ukrainā fotogrāfu acīm. 2026. gada 27. decembris",
+    "d": "Krievijas iebrukumu Ukrainā iemūžina starptautisko ziņu aģentūru fotogrāfi. 2026. gada 27. decembra fotogrāfijas.&nbsp;",
+    "u": "https://www.lsm.lv/raksts/skatpunkts/28.12.2026-kars-ukraina-fotografu-acim-2026-gada-27-decembris.a677726/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+    "src": "LSM",
+    "pub": "LSM",
+    "at": 1798443596000,
+    "urgent": false,
+    "sig": [],
+    "guid": "LSM:677726"
+   },
+   {
     "t": "Ukraina ar pašu ražotām raķetēm uzbrūk militāriem mērķiem Krievijā",
     "d": "Ukrainas armija pirmo reizi devusi triecienu pa mērķi Krievijas teritorijā, izmantojot vienīgi savā valstī ražotās ballistiskās raķetes. Ukrainas uzbrukumi ar raķetēm un droniem bija vērsti pret vairākiem militārajiem mērķiem Krievijā. T…",
     "u": "https://www.lsm.lv/raksts/zinas/arzemes/28.12.2026-ukraina-ar-pasu-razotam-raketem-uzbruk-militariem-merkiem-krievija.a677701/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -210,8 +221,7 @@
   ]
  },
  "ERR News": {
-  "items": [],
-  "fail_since": 1798443075918
+  "items": []
  },
  "Postimees": {
   "items": []

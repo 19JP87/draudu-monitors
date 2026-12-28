@@ -1,6 +1,16 @@
 {
- "updated": 1798443075918,
+ "updated": 1798443951477,
  "items": [
+  {
+   "t": "Karš Ukrainā fotogrāfu acīm. 2026. gada 27. decembris",
+   "d": "Krievijas iebrukumu Ukrainā iemūžina starptautisko ziņu aģentūru fotogrāfi. 2026. gada 27. decembra fotogrāfijas.&nbsp;",
+   "u": "https://www.lsm.lv/raksts/skatpunkts/28.12.2026-kars-ukraina-fotografu-acim-2026-gada-27-decembris.a677726/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM",
+   "at": 1798443596000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Starp svētku pamieriem Krievija turpina uzbrukumus Ukrainai – naktī raidīti 197 droni",
    "d": "Naktī uz pirmdienu krievi uz Ukrainu raidījuši 197 uzbrukuma lidrobotus un dronus imitatorus, ziņo Ukrainas Gaisa spēki.",
@@ -270,8 +280,10 @@
    "src": "Reuters",
    "at": 1798297020000,
    "urgent": false,
-   "conf": 1,
-   "by": []
+   "conf": 2,
+   "by": [
+    "ERR"
+   ]
   },
   {
    "t": "Krievijas uzbrukumi atstājuši bez apkures vairāk nekā 3000 daudzdzīvokļu namu Kijivā, saka Zelenskis",
@@ -312,6 +324,18 @@
    "urgent": false,
    "conf": 1,
    "by": []
+  },
+  {
+   "t": "Estonian leaders support Finland after suspected Russian missile shot down",
+   "d": "Estonian leaders have voiced solidarity with Finland after its air force shot down a suspected Russian cruise missile that entered Finnish airspace on December 23.",
+   "u": "https://news.err.ee/1610233942/estonian-leaders-support-finland-after-suspected-russian-missile-shot-down",
+   "src": "ERR News",
+   "at": 1798273260000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "Reuters"
+   ]
   },
   {
    "t": "Neilgi pēc Ziemassvētku pamiera beigām Krievija uzbrukusi Kijivai",
