@@ -1,6 +1,16 @@
 {
- "updated": 1798463745337,
+ "updated": 1798465543697,
  "items": [
+  {
+   "t": "Estonian MP: US liquidating potential threat pockets",
+   "d": "Riigikogu Foreign Affairs Committee Deputy Chair Mart Helme (EKRE) said the U.S. attack on Cuba eliminates a potential threat to American security and that Nicaragua could be next.",
+   "u": "https://news.err.ee/1610235049/estonian-mp-us-liquidating-potential-threat-pockets",
+   "src": "ERR News",
+   "at": 1798465080000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "MPs demand better briefing after Russian missile shot down over Finland",
    "d": "Parliament's defence, foreign affairs and administrative committees are all meeting on Monday.",
@@ -448,18 +458,6 @@
    "urgent": false,
    "conf": 1,
    "by": []
-  },
-  {
-   "t": "Finland says it shot down a Russian missile — the first time it has fired on a hostile target within its borders since World War II",
-   "d": "Finnish President Alexander Stubb said the object shot down over Finnish territory on December 23 was most likely a Russian Kh-101 cruise missile.",
-   "u": "https://meduza.io/en/news/2026/12/25/finland-says-it-shot-down-a-russian-missile-the-first-time-it-has-fired-on-a-hostile-target-within-its-borders-since-world-war-ii",
-   "src": "Meduza",
-   "at": 1798202288000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "Yle"
-   ]
   }
  ],
  "trend": [
