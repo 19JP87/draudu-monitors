@@ -277,6 +277,17 @@
  "ERR News": {
   "items": [
    {
+    "t": "Estonian PM: US attack on Cuba diverting attention from Ukraine war",
+    "d": "Prime Minister Kristen Michal said Estonia would not miss Cuba's communists, but the U.S. attack on Cuba was unwelcome because it diverts attention from Russia's aggression in Ukraine.",
+    "u": "https://news.err.ee/1610235121/estonian-pm-us-attack-on-cuba-diverting-attention-from-ukraine-war",
+    "src": "ERR News",
+    "pub": "ERR",
+    "at": 1798469220000,
+    "urgent": false,
+    "sig": [],
+    "guid": "ERR News:https://news.err.ee/1610235121"
+   },
+   {
     "t": "Estonian MP: US liquidating potential threat pockets",
     "d": "Riigikogu Foreign Affairs Committee Deputy Chair Mart Helme (EKRE) said the U.S. attack on Cuba eliminates a potential threat to American security and that Nicaragua could be next.",
     "u": "https://news.err.ee/1610235049/estonian-mp-us-liquidating-potential-threat-pockets",
@@ -413,7 +424,7 @@
   "items": [
    {
     "t": "MPs demand better briefing after Russian missile shot down over Finland",
-    "d": "Parliament's defence, foreign affairs and administrative committees are all meeting on Monday.",
+    "d": "Parliament's defence, foreign affairs and administrative committees held a meeting on Monday.",
     "u": "https://yle.fi/a/74-20264215?origin=rss",
     "src": "Yle News",
     "pub": "Yle",

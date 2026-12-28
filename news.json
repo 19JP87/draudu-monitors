@@ -1,6 +1,16 @@
 {
- "updated": 1798469144253,
+ "updated": 1798470076913,
  "items": [
+  {
+   "t": "Estonian PM: US attack on Cuba diverting attention from Ukraine war",
+   "d": "Prime Minister Kristen Michal said Estonia would not miss Cuba's communists, but the U.S. attack on Cuba was unwelcome because it diverts attention from Russia's aggression in Ukraine.",
+   "u": "https://news.err.ee/1610235121/estonian-pm-us-attack-on-cuba-diverting-attention-from-ukraine-war",
+   "src": "ERR News",
+   "at": 1798469220000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Arī Lietuva aizliegusi iebrukt valstī Latvijas \"melnajā sarakstā\" iekļautajam Leonīdam Ragozinam",
    "d": "Lietuva noteikusi iebraukšanas aizliegumu Krievijas pilsonim Leonīdam Ragozinam, kurš oktobrī tika iekļauts Latvijas \"melnajā sarakstā\", ziņo portāls \"Meduza\".",
@@ -36,7 +46,7 @@
   },
   {
    "t": "MPs demand better briefing after Russian missile shot down over Finland",
-   "d": "Parliament's defence, foreign affairs and administrative committees are all meeting on Monday.",
+   "d": "Parliament's defence, foreign affairs and administrative committees held a meeting on Monday.",
    "u": "https://yle.fi/a/74-20264215?origin=rss",
    "src": "Yle News",
    "at": 1798463213000,
@@ -406,18 +416,6 @@
    ]
   },
   {
-   "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-   "src": "Reuters",
-   "at": 1798297020000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "ERR"
-   ]
-  },
-  {
    "t": "Russia attacks Kyiv immediately after first Christmas ceasefire ends",
    "d": "The first of three holiday ceasefires between Russia and Ukraine ended overnight on December 26. The two sides had agreed to three separate truces — for New Year’s and for Christmas under both the Gregorian and Julian calendars — coverin…",
    "u": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends",
@@ -434,10 +432,8 @@
    "src": "ERR News",
    "at": 1798273260000,
    "urgent": false,
-   "conf": 2,
-   "by": [
-    "Reuters"
-   ]
+   "conf": 1,
+   "by": []
   },
   {
    "t": "Residents oppose planned drone training centre in southern Lithuania",
