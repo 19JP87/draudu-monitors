@@ -1,5 +1,5 @@
 {
- "updated": 1798496147476,
+ "updated": 1798498872609,
  "items": [
   {
    "t": "Aiz priekškara: 2026. gada Kremļa militārie zaudējumi un diplomātiskās uzvaras",
@@ -408,6 +408,16 @@
    "by": []
   },
   {
+   "t": "Russian drone strikes on Ukraine kill one in Kyiv and six elsewhere",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0?oc=5",
+   "src": "Reuters",
+   "at": 1798448983000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "Ukrainian drone strikes damage homes in southern Russia, injuring nine. Reports say aircraft factory in Smolensk region was also targeted.",
    "d": "Ukrainian drones attacked several Russian regions overnight on December 28.",
    "u": "https://meduza.io/en/news/2026/12/28/ukrainian-drone-strikes-damage-homes-in-southern-russia-injuring-nine-reports-say-aircraft-factory-in-smolensk-region-was-also-targeted",
@@ -475,18 +485,6 @@
    "urgent": false,
    "conf": 1,
    "by": []
-  },
-  {
-   "t": "Ukrainian drone strikes injure 9 in southern Russia, officials say",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR2FUQ1NCOVNVRWNEMEZ5dmNkUTNYYWxoM1RnTk9CVkhjbW5PZkJsQ1k2Z0pVZU91bmpnZ2dZVXNUNzQ4Nzc0VHBSeVo4RW50b3JLSU5TUGlkb1MyOTcwdEppR24zNTQ4WTV5WTVEcml3UlNubEg5TVQxdC1VTzlMN0tDdHR2bVZJZS1ZUmhpWU5qWDVma2c5WkpOUlNhM2xrUlNNaVZGTQ?oc=5",
-   "src": "Reuters",
-   "at": 1798433709000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "Meduza"
-   ]
   }
  ],
  "trend": [
