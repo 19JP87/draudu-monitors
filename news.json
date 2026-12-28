@@ -1,6 +1,19 @@
 {
- "updated": 1798470945506,
+ "updated": 1798471864923,
  "items": [
+  {
+   "t": "Rakešu eksperts, balstoties uz esošajiem pierādījumiem: Krievijas raķete tika mērķtiecīgi vērsta pret Somiju",
+   "d": "Somijā notriektās Krievijas spārnotās raķetes neparastā trajektorija liecina, ka tā drīzāk bija apzināta, nevis nejauša rīcība, apgalvo Norvēģijas Aizsardzības pētījumu institūta vecākais pētnieks un starptautiski atzīts raķešu bruņojuma…",
+   "u": "https://www.tvnet.lv/8608623/rakesu-eksperts-balstoties-uz-esosajiem-pieradijumiem-krievijas-rakete-tika-merktiecigi-versta-pret-somiju",
+   "src": "TVNET",
+   "at": 1798471267000,
+   "urgent": false,
+   "conf": 3,
+   "by": [
+    "Yle",
+    "Reuters"
+   ]
+  },
   {
    "t": "Estonian PM: US attack on Cuba diverting attention from Ukraine war",
    "d": "Prime Minister Kristen Michal said Estonia would not miss Cuba's communists, but the U.S. attack on Cuba was unwelcome because it diverts attention from Russia's aggression in Ukraine.",
@@ -59,7 +72,7 @@
   },
   {
    "t": "Russia’s Father Frost gives military equipment to soldiers on the front lines and visits Russian mercenaries in Africa",
-   "d": "In early December, Russia’s official Ded Moroz (Father Frost) from Veliky Ustyug (yes, Russia really does have one) set off on his first tour of Africa.",
+   "d": "In early December, Russia’s official Ded Moroz, or Father Frost, (yes, Russia really does have one) from Veliky Ustyug set off on his first tour of Africa.",
    "u": "https://meduza.io/en/feature/2026/12/28/russia-s-father-frost-gives-military-equipment-to-soldiers-on-the-front-lines-and-visits-russian-mercenaries-in-africa",
    "src": "Meduza",
    "at": 1798460434000,
@@ -426,31 +439,21 @@
    "by": []
   },
   {
+   "t": "Estonian leaders support Finland after suspected Russian missile shot down",
+   "d": "Estonian leaders have voiced solidarity with Finland after its air force shot down a suspected Russian cruise missile that entered Finnish airspace on December 23.",
+   "u": "https://news.err.ee/1610233942/estonian-leaders-support-finland-after-suspected-russian-missile-shot-down",
+   "src": "ERR News",
+   "at": 1798273260000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "Residents oppose planned drone training centre in southern Lithuania",
    "d": "Plans to establish a drone competence centre in Varėna District in southern Lithuania have sparked opposition from local residents and criticism from municipal authorities over the transparency of the land transfer process.",
    "u": "https://www.lrt.lt/en/news-in-english/19/3151251/residents-oppose-planned-drone-training-centre-in-southern-lithuania",
    "src": "LRT English",
    "at": 1798264800000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Putin signs decree to draft 286,000 Russians for mandatory military service in 2027",
-   "d": "Vladimir Putin has signed a decree on conscription for mandatory military service in Russia in 2027. The document was published on the government’s official legal information portal.",
-   "u": "https://meduza.io/en/news/2026/12/25/putin-signs-decree-to-draft-286-000-russians-for-mandatory-military-service-in-2027",
-   "src": "Meduza",
-   "at": 1798207734000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "‘Why would it be Russia?’: Trump questions Moscow’s involvement in deadly Serbia factory explosions — despite U.S. intelligence pointing to Russian sabotage",
-   "d": "Donald Trump said he knew nothing about Russia’s possible involvement in explosions at the Prva Iskra defense plant near Belgrade, the Associated Press reports.",
-   "u": "https://meduza.io/en/news/2026/12/25/why-would-it-be-russia-trump-questions-moscow-s-involvement-in-deadly-serbia-factory-explosions-despite-u-s-intelligence-pointing-to-russian-sabotage",
-   "src": "Meduza",
-   "at": 1798206666000,
    "urgent": false,
    "conf": 1,
    "by": []

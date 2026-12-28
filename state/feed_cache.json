@@ -99,6 +99,20 @@
  "TVNET": {
   "items": [
    {
+    "t": "Rakešu eksperts, balstoties uz esošajiem pierādījumiem: Krievijas raķete tika mērķtiecīgi vērsta pret Somiju",
+    "d": "Somijā notriektās Krievijas spārnotās raķetes neparastā trajektorija liecina, ka tā drīzāk bija apzināta, nevis nejauša rīcība, apgalvo Norvēģijas Aizsardzības pētījumu institūta vecākais pētnieks un starptautiski atzīts raķešu bruņojuma…",
+    "u": "https://www.tvnet.lv/8608623/rakesu-eksperts-balstoties-uz-esosajiem-pieradijumiem-krievijas-rakete-tika-merktiecigi-versta-pret-somiju",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798471267000,
+    "urgent": false,
+    "sig": [
+     "finland/missile",
+     "finland/shootdown"
+    ],
+    "guid": "TVNET:pm#8608623"
+   },
+   {
     "t": "Arī Lietuva aizliegusi iebrukt valstī Latvijas \"melnajā sarakstā\" iekļautajam Leonīdam Ragozinam",
     "d": "Lietuva noteikusi iebraukšanas aizliegumu Krievijas pilsonim Leonīdam Ragozinam, kurš oktobrī tika iekļauts Latvijas \"melnajā sarakstā\", ziņo portāls \"Meduza\".",
     "u": "https://www.tvnet.lv/8608590/ari-lietuva-aizliegusi-iebrukt-valsti-latvijas-melnaja-saraksta-ieklautajam-leonidam-ragozinam",
@@ -320,8 +334,7 @@
     "sig": [],
     "guid": "ERR News:https://news.err.ee/1610234860"
    }
-  ],
-  "fail_since": 1798470945506
+  ]
  },
  "Postimees": {
   "items": []
@@ -388,7 +401,7 @@
   "items": [
    {
     "t": "Russia’s Father Frost gives military equipment to soldiers on the front lines and visits Russian mercenaries in Africa",
-    "d": "In early December, Russia’s official Ded Moroz (Father Frost) from Veliky Ustyug (yes, Russia really does have one) set off on his first tour of Africa.",
+    "d": "In early December, Russia’s official Ded Moroz, or Father Frost, (yes, Russia really does have one) from Veliky Ustyug set off on his first tour of Africa.",
     "u": "https://meduza.io/en/feature/2026/12/28/russia-s-father-frost-gives-military-equipment-to-soldiers-on-the-front-lines-and-visits-russian-mercenaries-in-africa",
     "src": "Meduza",
     "pub": "Meduza",
