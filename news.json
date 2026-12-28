@@ -1,5 +1,5 @@
 {
- "updated": 1798465543697,
+ "updated": 1798466474244,
  "items": [
   {
    "t": "Estonian MP: US liquidating potential threat pockets",
@@ -10,6 +10,19 @@
    "urgent": false,
    "conf": 1,
    "by": []
+  },
+  {
+   "t": "Finland briefs Ukraine on Russian cruise missile incident",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
+   "src": "Reuters",
+   "at": 1798464429000,
+   "urgent": false,
+   "conf": 3,
+   "by": [
+    "TVNET",
+    "Yle"
+   ]
   },
   {
    "t": "MPs demand better briefing after Russian missile shot down over Finland",
@@ -63,19 +76,6 @@
    "urgent": false,
    "conf": 1,
    "by": []
-  },
-  {
-   "t": "Presidents of Finland, Ukraine discuss Russian cruise missile incident",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
-   "src": "Reuters",
-   "at": 1798457227000,
-   "urgent": false,
-   "conf": 3,
-   "by": [
-    "TVNET",
-    "Yle"
-   ]
   },
   {
    "t": "Pēc Krievijas raķetes incidenta Somijā NATO pastiprinās gaisa telpas uzraudzību Ziemeļeiropā",

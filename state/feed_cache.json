@@ -435,12 +435,12 @@
  "Reuters": {
   "items": [
    {
-    "t": "Presidents of Finland, Ukraine discuss Russian cruise missile incident",
+    "t": "Finland briefs Ukraine on Russian cruise missile incident",
     "d": "",
     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
     "src": "Reuters",
     "pub": "Reuters",
-    "at": 1798457227000,
+    "at": 1798464429000,
     "urgent": false,
     "sig": [
      "finland/missile"
