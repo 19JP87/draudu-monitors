@@ -1,5 +1,5 @@
 {
- "updated": 1798480874572,
+ "updated": 1798481058757,
  "items": [
   {
    "t": "Putins atvainojies par raķetes ielidošanu Somijā, skaidro to ar tehniskām problēmām",
@@ -504,9 +504,10 @@
    "src": "TVNET RUS",
    "at": 1798361131000,
    "urgent": true,
-   "conf": 3,
+   "conf": 4,
    "by": [
     "Delfi",
+    "Reuters",
     "TV3"
    ]
   }
