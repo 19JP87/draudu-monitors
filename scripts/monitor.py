@@ -128,7 +128,7 @@ ASSAIL = re.compile("|".join([
     rf"{_LV} (?:\w+ ){{0,1}}uzbr(?:ūk|uka|ukusi|ukuši) (?:krievija|baltkrievija|krievijas (?:armija|karaspēks|spēki))\b",
     rf"\b(?:sāk|sākas|sācies|sākusi|sākuši|sākusies|sākās|sāka) (?:\w+ ){{0,3}}uzbrukum\w* (?:pret )?{_LV}",
     rf"\b(?:russia|belarus|moscow|russian (?:\w+ )?(?:forces|troops|military|army|navy|jets|warplanes)) (?:has |have |is |are |now |just )*"
-    rf"(?:attack(?:s|ed|ing)?|bomb(?:s|ed|ing)?|shell(?:s|ed|ing)?|strikes|struck) {_G}{{0,1}}{_EN}",
+    rf"(?:attack(?:s|ed|ing)|bomb(?:s|ed|ing)|shell(?:s|ed|ing)|strikes|struck) {_G}{{0,1}}{_EN}",
     rf"{_EN} (?:is |has been |was |are |were |comes? )*(?:under (?:russian |missile |military )?attack|(?:attacked|invaded|bombed|shelled|struck) by (?:russia|belarus))",
     rf"\b(?:launch|beg[ia]n|start)\w* (?:\w+ ){{0,3}}(?:attack|assault|offensive|war) (?:on|against) {_EN}",
     rf"\b(?:россия|беларусь|белоруссия|москва|рф|росія|російськ\w* \w+|российск\w* (?:войск|арми|военн|авиаци)\w*) (?:\w+ ){{0,2}}"
@@ -147,7 +147,7 @@ STRIKE = re.compile("|".join([
 NOT_WAR = re.compile(
     r"(kiber|cyber|кибер|кібер|hibrīd|hybrid|гибрид|гібрид|informatīv|information war|информацион|vārdisk|verbāl|verbal|retorik|rhetoric|риторик|\bANO\b|\bв оон\b|"
     r"propagand|пропаганд|tirdzniecīb|trade war|торгов|sankcij|sanctions|санкци|"
-    r"\bja\b|\bgadījumā\b|^vai\b|^kā\b|^kad\b|\bbūtu\b|\?|\bif\b|\bwould\b|^will\b|^how\b|\bшто если\b|\bчто если\b|\bли\b|\bбудет\b|в случае|"
+    r"\bja\b|\bgadījumā\b|^vai\b|^kā\b|^kad\b|\bbūtu\b|\?|\bif\b|\bwould\b|^(will|should|can)\b|^how\b|\bшто если\b|\bчто если\b|\bли\b|\bбудет\b|в случае|"
     r"\bmācīb|\bexercises?\b|\bdrills?\b|\bучени|gadadien|piemi[ņn]|anniversar|годовщин|notiesā|\bcourt\b|приговор|\b1\d\d\d\b|\b20[01]\d\b|"
     r"film|seriāl|grāmat|romān|spēlē|simulāc|wargam|war game|movie|\bnovel\b|\bbook\b|simulat|fiction|фильм|сериал|книг|роман|симуляц|"
     r"padomju|\bpsrs\b|\bsoviet|советск|радянськ|vēstur|\bhistor|истори|nacist|nazi|нацист|"
