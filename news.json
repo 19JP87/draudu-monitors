@@ -1,6 +1,21 @@
 {
- "updated": 1798477277235,
+ "updated": 1798478144103,
  "items": [
+  {
+   "t": "Putins sazvanījies ar Stubu un atzinis, ka Krievijas raķete ielidojusi Somijā tehniskas kļūmes dēļ",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ0VDTWRxc1JhZTFSUmtnbmVheEtObHBLeFdaVlVKMzF0VENDSGpjd3BmOXdCcEFtbUo0eTNkazJ2WkpDcHpNRzhBUGdOdFE4M3hmd003eVRLcFN1WGlMaXZBNlNVV1ptcVFZYVpLemIxd2VUcXNKR1I1RTFOOUFiZHo2TndwNUZLeGZyenJBckMwSUJhbDJMM2hRN1lkbWZZRVVDeEszcDEzVEtPcDZ4VnJHVi1ZYTZTazlDMzdzYVFGVkx0MlROUQ?oc=5",
+   "src": "TV3",
+   "at": 1798477917000,
+   "urgent": true,
+   "conf": 5,
+   "by": [
+    "TVNET",
+    "Meduza",
+    "Yle",
+    "Reuters"
+   ]
+  },
   {
    "t": "Finland says Putin acknowledged missile incursion, blamed technical fault",
    "d": "",
@@ -8,11 +23,12 @@
    "src": "Reuters",
    "at": 1798474929000,
    "urgent": true,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "TVNET",
     "Meduza",
-    "Yle"
+    "Yle",
+    "TV3"
    ]
   },
   {
@@ -22,11 +38,12 @@
    "src": "Meduza",
    "at": 1798474190000,
    "urgent": true,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "TVNET",
     "Yle",
-    "Reuters"
+    "Reuters",
+    "TV3"
    ]
   },
   {
@@ -60,11 +77,12 @@
    "src": "TVNET",
    "at": 1798471267000,
    "urgent": false,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "Meduza",
     "Yle",
-    "Reuters"
+    "Reuters",
+    "TV3"
    ]
   },
   {
@@ -104,11 +122,12 @@
    "src": "Yle News",
    "at": 1798463213000,
    "urgent": true,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "TVNET",
     "Meduza",
-    "Reuters"
+    "Reuters",
+    "TV3"
    ]
   },
   {
@@ -160,11 +179,12 @@
    "src": "TVNET",
    "at": 1798454261000,
    "urgent": false,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "Meduza",
     "Yle",
-    "Reuters"
+    "Reuters",
+    "TV3"
    ]
   },
   {
@@ -246,11 +266,12 @@
    "src": "Yle News",
    "at": 1798439094000,
    "urgent": false,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "TVNET",
     "Meduza",
-    "Reuters"
+    "Reuters",
+    "TV3"
    ]
   },
   {
@@ -457,20 +478,6 @@
     "Delfi",
     "TVNET",
     "Reuters"
-   ]
-  },
-  {
-   "t": "Poland says Russian drone crashed on its territory",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5",
-   "src": "Reuters",
-   "at": 1798321208000,
-   "urgent": true,
-   "conf": 4,
-   "by": [
-    "Delfi",
-    "TVNET",
-    "TV3"
    ]
   }
  ],
