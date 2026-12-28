@@ -1,6 +1,20 @@
 {
- "updated": 1798473676672,
+ "updated": 1798474547751,
  "items": [
+  {
+   "t": "Putin called Finnish President Alexander Stubb about a Russian missile shot down in Finland and blamed the incident on a ‘technical malfunction,’ Helsinki says",
+   "d": "Finnish President Alexander Stubb spoke by phone with Russian President Vladimir Putin, Stubb’s office said.",
+   "u": "https://meduza.io/en/news/2026/12/28/putin-called-finnish-president-alexander-stubb-about-a-russian-missile-shot-down-in-finland-and-blamed-the-incident-on-a-technical-malfunction-helsinki-says",
+   "src": "Meduza",
+   "at": 1798474190000,
+   "urgent": true,
+   "conf": 4,
+   "by": [
+    "TVNET",
+    "Yle",
+    "Reuters"
+   ]
+  },
   {
    "t": "Mustjõgi river nears 30-year December high close to Latvian border",
    "d": "Water levels in the Mustjõgi river in South Estonia have climbed close to a 30-year December high following a period of unusually mild weather, heavy rain and melting snow.",
@@ -32,8 +46,9 @@
    "src": "TVNET",
    "at": 1798471267000,
    "urgent": false,
-   "conf": 3,
+   "conf": 4,
    "by": [
+    "Meduza",
     "Yle",
     "Reuters"
    ]
@@ -75,9 +90,10 @@
    "src": "Reuters",
    "at": 1798464429000,
    "urgent": false,
-   "conf": 3,
+   "conf": 4,
    "by": [
     "TVNET",
+    "Meduza",
     "Yle"
    ]
   },
@@ -88,9 +104,10 @@
    "src": "Yle News",
    "at": 1798463213000,
    "urgent": true,
-   "conf": 3,
+   "conf": 4,
    "by": [
     "TVNET",
+    "Meduza",
     "Reuters"
    ]
   },
@@ -143,8 +160,9 @@
    "src": "TVNET",
    "at": 1798454261000,
    "urgent": false,
-   "conf": 3,
+   "conf": 4,
    "by": [
+    "Meduza",
     "Yle",
     "Reuters"
    ]
@@ -228,9 +246,10 @@
    "src": "Yle News",
    "at": 1798439094000,
    "urgent": false,
-   "conf": 3,
+   "conf": 4,
    "by": [
     "TVNET",
+    "Meduza",
     "Reuters"
    ]
   },
@@ -453,16 +472,6 @@
     "TVNET",
     "TV3"
    ]
-  },
-  {
-   "t": "Russia attacks Kyiv immediately after first Christmas ceasefire ends",
-   "d": "The first of three holiday ceasefires between Russia and Ukraine ended overnight on December 26. The two sides had agreed to three separate truces — for New Year’s and for Christmas under both the Gregorian and Julian calendars — coverin…",
-   "u": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends",
-   "src": "Meduza",
-   "at": 1798277870000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
   }
  ],
  "trend": [

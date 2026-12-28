@@ -414,6 +414,21 @@
  "Meduza": {
   "items": [
    {
+    "t": "Putin called Finnish President Alexander Stubb about a Russian missile shot down in Finland and blamed the incident on a ‘technical malfunction,’ Helsinki says",
+    "d": "Finnish President Alexander Stubb spoke by phone with Russian President Vladimir Putin, Stubb’s office said.",
+    "u": "https://meduza.io/en/news/2026/12/28/putin-called-finnish-president-alexander-stubb-about-a-russian-missile-shot-down-in-finland-and-blamed-the-incident-on-a-technical-malfunction-helsinki-says",
+    "src": "Meduza",
+    "pub": "Meduza",
+    "at": 1798474190000,
+    "urgent": false,
+    "sig": [
+     "finland/missile",
+     "finland/shootdown"
+    ],
+    "guid": "Meduza:https://meduza.io/en/news/2026/12/28/putin-called-finnish-president-alexander-stubb-about-a-russian-missile-shot-down-in-finland-and-blamed-the-incident-on-a-technical-malfunction-helsinki-says",
+    "region": true
+   },
+   {
     "t": "Russian strikes kill four people in Ukraine as Ukrainian drones injure 15 in southern Russia, officials say",
     "d": "Ukraine regularly strikes targets in Russia with long-range Flamingo missiles. Ukraine used the missiles in its latest attacks on the Crimean Bridge. You can read more about Flamingo missiles here. The photos below show the launch of a F…",
     "u": "https://meduza.io/en/feature/2026/12/28/russian-strikes-kill-four-people-in-ukraine-as-ukrainian-drones-injure-15-in-southern-russia-officials-say",
