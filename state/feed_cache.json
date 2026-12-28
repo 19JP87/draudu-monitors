@@ -2,6 +2,20 @@
  "LSM": {
   "items": [
    {
+    "t": "Putins atvainojies par raķetes ielidošanu Somijā, skaidro to ar tehniskām problēmām",
+    "d": "Krievijas diktators Vladimirs Putins telefonsarunas gaitā atvainojies Somijas prezidentam Aleksandram Stubam par Krievijas raķetes ielidošanu Somijas gaisa telpā 23. decembrī. Šo incidentu viņš skaidrojis ar raķetes tehniskām problēmām, …",
+    "u": "https://www.lsm.lv/raksts/zinas/arzemes/28.12.2026-putins-atvainojies-par-raketes-ielidosanu-somija-skaidro-to-ar-tehniskam-problemam.a677865/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+    "src": "LSM",
+    "pub": "LSM",
+    "at": 1798479780000,
+    "urgent": false,
+    "sig": [
+     "finland/airspace",
+     "finland/missile"
+    ],
+    "guid": "LSM:677865"
+   },
+   {
     "t": "Karš Ukrainā fotogrāfu acīm. 2026. gada 27. decembris",
     "d": "Krievijas iebrukumu Ukrainā iemūžina starptautisko ziņu aģentūru fotogrāfi. 2026. gada 27. decembra fotogrāfijas.&nbsp;",
     "u": "https://www.lsm.lv/raksts/skatpunkts/28.12.2026-kars-ukraina-fotografu-acim-2026-gada-27-decembris.a677726/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -30,6 +44,20 @@
  },
  "Delfi": {
   "items": [
+   {
+    "t": "Tehniskas problēmas – Putins Stubam skaidro raķetes ielidošanu",
+    "d": "Krievijas diktators Vladimirs Putins telefonsarunas gaitā Somijas prezidentam Aleksandram Stubam Krievijas raķetes ielidošanu Somijas gaisa telpā 23. decembrī skaidrojis ar raķetes tehniskām problēmām, pirmdien pavēstīja Somijas preziden…",
+    "u": "https://www.delfi.lv/46713439/arzemes/120148037/tehniskas-problemas-putins-stubam-skaidro-raketes-ielidosanu",
+    "src": "Delfi",
+    "pub": "Delfi",
+    "at": 1798479713000,
+    "urgent": false,
+    "sig": [
+     "finland/airspace",
+     "finland/missile"
+    ],
+    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120148037/tehniskas-problemas-putins-stubam-skaidro-raketes-ielidosanu"
+   },
    {
     "t": "Latvijas zinātnieki ceļ trauksmi par zinātnes politizāciju",
     "d": "Izglītības un zinātnes ministra Česlava Batņas (AS) ierosinātās izmaiņas zinātnes konkursos ir ceļš uz zinātnes politizāciju, atpalicību un talantu zaudēšanu, teikts Latvijas augstskolu tenūrprofesoru atklātajā vēstulē.",
@@ -258,6 +286,20 @@
  },
  "TVNET RUS": {
   "items": [
+   {
+    "t": "Путин заявил, что российская ракета залетела в Финляндию из-за \"технической ошибки\"",
+    "d": "Ракета, которая 23 декабря вошла в воздушное пространство Финляндии, была крылатой ракетой воздушного базирования Х-101. Инцидент якобы не был преднамеренным, поскольку ракета отклонилась от курса из-за \"технической ошибки\". Об этом в те…",
+    "u": "https://rus.tvnet.lv/8608696/putin-zayavil-chto-rossiyskaya-raketa-zaletela-v-finlyandiyu-iz-za-tehnicheskoy-oshibki",
+    "src": "TVNET RUS",
+    "pub": "TVNET",
+    "at": 1798479600000,
+    "urgent": false,
+    "sig": [
+     "finland/airspace",
+     "finland/missile"
+    ],
+    "guid": "TVNET RUS:pm#8608696"
+   },
    {
     "t": "Летевшему из Риги в Вильнюс самолету пришлось ждать разрешения на посадку из-за шаров с контрабандой",
     "d": "В Рождественский сочельник в воздушном пространстве Литвы были зафиксированы четыре объекта, типичных для контрабандистских метеозондов, а полиция обнаружила шесть коробок нелегальных сигарет, сообщил в пятницу Национальный центр управле…",
@@ -554,7 +596,8 @@
     "sig": [],
     "guid": "Reuters:CBMipwFBVV95cUxPR2FUQ1NCOVNVRWNEMEZ5dmNkUTNYYWxoM1RnTk9CVkhjbW5PZkJsQ1k2Z0pVZU91bmpnZ2dZVXNUNzQ4Nzc0VHBSeVo4RW50b3JLSU5TUGlkb1MyOTcwdEppR24zNTQ4WTV5WTVEcml3UlNubEg5TVQxdC1VTzlMN0tDdHR2bVZJZS1ZUmhpWU5qWDVma2c5WkpOUlNhM2xrUlNNaVZGTQ"
    }
-  ]
+  ],
+  "fail_since": 1798480874572
  },
  "TV3": {
   "items": [

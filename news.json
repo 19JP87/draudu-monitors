@@ -1,6 +1,57 @@
 {
- "updated": 1798479063670,
+ "updated": 1798480874572,
  "items": [
+  {
+   "t": "Putins atvainojies par raķetes ielidošanu Somijā, skaidro to ar tehniskām problēmām",
+   "d": "Krievijas diktators Vladimirs Putins telefonsarunas gaitā atvainojies Somijas prezidentam Aleksandram Stubam par Krievijas raķetes ielidošanu Somijas gaisa telpā 23. decembrī. Šo incidentu viņš skaidrojis ar raķetes tehniskām problēmām, …",
+   "u": "https://www.lsm.lv/raksts/zinas/arzemes/28.12.2026-putins-atvainojies-par-raketes-ielidosanu-somija-skaidro-to-ar-tehniskam-problemam.a677865/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM",
+   "at": 1798479780000,
+   "urgent": false,
+   "conf": 7,
+   "by": [
+    "Delfi",
+    "TVNET",
+    "Meduza",
+    "Yle",
+    "Reuters",
+    "TV3"
+   ]
+  },
+  {
+   "t": "Tehniskas problēmas – Putins Stubam skaidro raķetes ielidošanu",
+   "d": "Krievijas diktators Vladimirs Putins telefonsarunas gaitā Somijas prezidentam Aleksandram Stubam Krievijas raķetes ielidošanu Somijas gaisa telpā 23. decembrī skaidrojis ar raķetes tehniskām problēmām, pirmdien pavēstīja Somijas preziden…",
+   "u": "https://www.delfi.lv/46713439/arzemes/120148037/tehniskas-problemas-putins-stubam-skaidro-raketes-ielidosanu",
+   "src": "Delfi",
+   "at": 1798479713000,
+   "urgent": false,
+   "conf": 7,
+   "by": [
+    "LSM",
+    "TVNET",
+    "Meduza",
+    "Yle",
+    "Reuters",
+    "TV3"
+   ]
+  },
+  {
+   "t": "Путин заявил, что российская ракета залетела в Финляндию из-за \"технической ошибки\"",
+   "d": "Ракета, которая 23 декабря вошла в воздушное пространство Финляндии, была крылатой ракетой воздушного базирования Х-101. Инцидент якобы не был преднамеренным, поскольку ракета отклонилась от курса из-за \"технической ошибки\". Об этом в те…",
+   "u": "https://rus.tvnet.lv/8608696/putin-zayavil-chto-rossiyskaya-raketa-zaletela-v-finlyandiyu-iz-za-tehnicheskoy-oshibki",
+   "src": "TVNET RUS",
+   "at": 1798479600000,
+   "urgent": false,
+   "conf": 7,
+   "by": [
+    "LSM",
+    "Delfi",
+    "Meduza",
+    "Yle",
+    "Reuters",
+    "TV3"
+   ]
+  },
   {
    "t": "Putins paziņo, ka Krievijas raķete ielidojusi Somijā “tehniskas kļūmes” dēļ",
    "d": "Raķete, kas 23. decembrī ielidoja Somijas gaisa telpā, bija no gaisa palaižamā spārnotā raķete H-101. Incidents neesot bijis tīšs, jo raķete novirzījusies no kursa “tehniskas kļūmes” dēļ. Tā telefonsarunā ar Somijas prezidentu Aleksandru…",
@@ -8,8 +59,10 @@
    "src": "TVNET",
    "at": 1798478151000,
    "urgent": true,
-   "conf": 5,
+   "conf": 7,
    "by": [
+    "LSM",
+    "Delfi",
     "Meduza",
     "Yle",
     "Reuters",
@@ -23,8 +76,10 @@
    "src": "TV3",
    "at": 1798477917000,
    "urgent": true,
-   "conf": 5,
+   "conf": 7,
    "by": [
+    "LSM",
+    "Delfi",
     "TVNET",
     "Meduza",
     "Yle",
@@ -38,8 +93,10 @@
    "src": "Reuters",
    "at": 1798474929000,
    "urgent": true,
-   "conf": 5,
+   "conf": 7,
    "by": [
+    "LSM",
+    "Delfi",
     "TVNET",
     "Meduza",
     "Yle",
@@ -53,8 +110,10 @@
    "src": "Meduza",
    "at": 1798474190000,
    "urgent": true,
-   "conf": 5,
+   "conf": 7,
    "by": [
+    "LSM",
+    "Delfi",
     "TVNET",
     "Yle",
     "Reuters",
@@ -92,8 +151,10 @@
    "src": "TVNET",
    "at": 1798471267000,
    "urgent": false,
-   "conf": 5,
+   "conf": 7,
    "by": [
+    "LSM",
+    "Delfi",
     "Meduza",
     "Yle",
     "Reuters",
@@ -137,8 +198,10 @@
    "src": "Yle News",
    "at": 1798463213000,
    "urgent": true,
-   "conf": 5,
+   "conf": 7,
    "by": [
+    "LSM",
+    "Delfi",
     "TVNET",
     "Meduza",
     "Reuters",
@@ -194,8 +257,10 @@
    "src": "TVNET",
    "at": 1798454261000,
    "urgent": false,
-   "conf": 5,
+   "conf": 7,
    "by": [
+    "LSM",
+    "Delfi",
     "Meduza",
     "Yle",
     "Reuters",
@@ -281,8 +346,10 @@
    "src": "Yle News",
    "at": 1798439094000,
    "urgent": false,
-   "conf": 5,
+   "conf": 7,
    "by": [
+    "LSM",
+    "Delfi",
     "TVNET",
     "Meduza",
     "Reuters",
@@ -437,47 +504,9 @@
    "src": "TVNET RUS",
    "at": 1798361131000,
    "urgent": true,
-   "conf": 4,
-   "by": [
-    "Delfi",
-    "Reuters",
-    "TV3"
-   ]
-  },
-  {
-   "t": "Somijas aizsardzības ministrs: Krievija kļūdas dēļ palaidusi spārnoto raķeti Somijas gaisa telpā",
-   "d": "Somijas aizsardzības ministrs Anti Hakanens paziņojis, ka ir pazīmes, kas liecina, ka Krievija kļūdas dēļ palaidusi spārnoto raķeti Somijas gaisa telpā.",
-   "u": "https://www.tvnet.lv/8607821/somijas-aizsardzibas-ministrs-krievija-kludas-del-palaidusi-sparnoto-raketi-somijas-gaisa-telpa",
-   "src": "TVNET",
-   "at": 1798360687000,
-   "urgent": false,
    "conf": 3,
    "by": [
     "Delfi",
-    "TV3"
-   ]
-  },
-  {
-   "t": "Krievi naktī uz svētdienu veikuši triecienu Ukrainai ar 229 droniem",
-   "d": "Krievijas karaspēks naktī uz svētdienu veicis triecienu Ukrainai ar 229 droniem, pavēstīja Ukrainas Gaisa spēki.",
-   "u": "https://www.tvnet.lv/8607802/krievi-nakti-uz-svetdienu-veikusi-triecienu-ukrainai-ar-229-droniem",
-   "src": "TVNET",
-   "at": 1798358296000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Polijas gaisa telpā ielidojis Krievijas drons",
-   "d": "Krievijas bezpilota lidaparāts sestdienas vakarā ielidojis Polijas gaisa telpā, taču Polijas armija pieļauj, ka tas bijis neapzināts gaisa telpas pārkāpums.",
-   "u": "https://www.delfi.lv/46713439/arzemes/120147860/polijas-gaisa-telpa-ielidojis-krievijas-drons",
-   "src": "Delfi",
-   "at": 1798355207000,
-   "urgent": true,
-   "conf": 4,
-   "by": [
-    "TVNET",
-    "Reuters",
     "TV3"
    ]
   }
