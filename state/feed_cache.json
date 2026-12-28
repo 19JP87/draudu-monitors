@@ -133,6 +133,17 @@
  "TVNET": {
   "items": [
    {
+    "t": "Aiz priekškara: 2026. gada Kremļa militārie zaudējumi un diplomātiskās uzvaras",
+    "d": "2026. gads Krievijai bija pagalam neveiksmīgs Ukrainas kaujas laukā, taču samērā veiksmīgs diplomātijas jomā, lielā mērā pateicoties ASV prezidentam Donaldam Trampam.",
+    "u": "https://www.tvnet.lv/8608489/aiz-priekskara-2026-gada-kremla-militarie-zaudejumi-un-diplomatiskas-uzvaras",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798495200000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8608489"
+   },
+   {
     "t": "Zelenskis brīdina par Krievijas plāniem rīkot jaunu vērienīgu raķešu uzbrukumu Ukrainai",
     "d": "Krievija plāno jaunu masveida raķešu triecienu Ukrainai, kurā varētu tikt izmantotas aptuveni 70 dažāda tipa raķetes, par to Ukrainas prezidentam Volodimiram Zelenskim ziņoja Galvenās izlūkošanas pārvaldes vadītājs Olehs Ivaščenko.",
     "u": "https://www.tvnet.lv/8608711/zelenskis-bridina-par-krievijas-planiem-rikot-jaunu-verienigu-rakesu-uzbrukumu-ukrainai",
@@ -624,8 +635,7 @@
     "sig": [],
     "guid": "Reuters:CBMipwFBVV95cUxPR2FUQ1NCOVNVRWNEMEZ5dmNkUTNYYWxoM1RnTk9CVkhjbW5PZkJsQ1k2Z0pVZU91bmpnZ2dZVXNUNzQ4Nzc0VHBSeVo4RW50b3JLSU5TUGlkb1MyOTcwdEppR24zNTQ4WTV5WTVEcml3UlNubEg5TVQxdC1VTzlMN0tDdHR2bVZJZS1ZUmhpWU5qWDVma2c5WkpOUlNhM2xrUlNNaVZGTQ"
    }
-  ],
-  "fail_since": 1798495273186
+  ]
  },
  "TV3": {
   "items": [

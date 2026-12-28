@@ -1,6 +1,16 @@
 {
- "updated": 1798495273186,
+ "updated": 1798496147476,
  "items": [
+  {
+   "t": "Aiz priekškara: 2026. gada Kremļa militārie zaudējumi un diplomātiskās uzvaras",
+   "d": "2026. gads Krievijai bija pagalam neveiksmīgs Ukrainas kaujas laukā, taču samērā veiksmīgs diplomātijas jomā, lielā mērā pateicoties ASV prezidentam Donaldam Trampam.",
+   "u": "https://www.tvnet.lv/8608489/aiz-priekskara-2026-gada-kremla-militarie-zaudejumi-un-diplomatiskas-uzvaras",
+   "src": "TVNET",
+   "at": 1798495200000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Ukrainian military says it struck anti-aircraft facility in southern Russia",
    "d": "",
@@ -476,18 +486,6 @@
    "conf": 2,
    "by": [
     "Meduza"
-   ]
-  },
-  {
-   "t": "Medijs: Ar provokācijām Ziemassvētkos Putins var pārbaudīt gatavību paplašināt karu ārpus Ukrainas robežām",
-   "d": "Pēdējo dienu laikā vairākās Eiropas valstīs ir reģistrēti gaisa telpas pārkāpumi saistībā ar Krievijas uzbrukumiem Ukrainai. Polijā nogāzās drons, kas, visticamāk, bija krievu izcelsmes, savukārt Somijā ziņots par Krievijas raķetes un mi…",
-   "u": "https://www.tvnet.lv/8607997/medijs-ar-provokacijam-ziemassvetkos-putins-var-parbaudit-gatavibu-paplasinat-karu-arpus-ukrainas-robezam",
-   "src": "TVNET",
-   "at": 1798395872000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "TV3"
    ]
   }
  ],
