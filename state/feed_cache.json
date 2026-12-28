@@ -31,6 +31,19 @@
  "Delfi": {
   "items": [
    {
+    "t": "Latvijas zinātnieki ceļ trauksmi par zinātnes politizāciju",
+    "d": "Izglītības un zinātnes ministra Česlava Batņas (AS) ierosinātās izmaiņas zinātnes konkursos ir ceļš uz zinātnes politizāciju, atpalicību un talantu zaudēšanu, teikts Latvijas augstskolu tenūrprofesoru atklātajā vēstulē.",
+    "u": "https://www.delfi.lv/193/politics/120147984/latvijas-zinatnieki-cel-trauksmi-par-zinatnes-politizaciju",
+    "src": "Delfi",
+    "pub": "Delfi",
+    "at": 1798458048000,
+    "urgent": false,
+    "sig": [
+     "latvia/alert"
+    ],
+    "guid": "Delfi:https://www.delfi.lv/193/politics/120147984/latvijas-zinatnieki-cel-trauksmi-par-zinatnes-politizaciju"
+   },
+   {
     "t": "Krievija uz Ukrainu šonakt raidījusi 197 lidrobotus",
     "d": "Naktī uz pirmdienu krievi uz Ukrainu raidījuši 197 uzbrukuma lidrobotus un dronus imitatorus, ziņo Ukrainas Gaisa spēki.",
     "u": "https://www.delfi.lv/46713439/arzemes/120147918/sonakt-krievija-uz-ukrainu-raidijusi-197-lidrobotus",
@@ -383,8 +396,7 @@
     ],
     "guid": "Reuters:CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw"
    }
-  ],
-  "fail_since": 1798458358482
+  ]
  },
  "TV3": {
   "items": [
@@ -433,21 +445,7 @@
   ]
  },
  "Telegram: Ateo Breaking": {
-  "items": [
-   {
-    "t": "Польша усилила проверки на границе с Калининградской областью — посольство РФ На пунктах пропуска Мамоново-2 и Багратионовск время ожидания въезда в Россию д…",
-    "d": "",
-    "u": "https://t.me/Ateobreaking/183413",
-    "src": "Telegram: Ateo Breaking (nepārbaudīts)",
-    "pub": "Telegram: Ateo Breaking",
-    "at": 1798372479000,
-    "urgent": false,
-    "sig": [
-     "kaliningrad/border"
-    ],
-    "guid": "tg:Ateobreaking/183413"
-   }
-  ]
+  "items": []
  },
  "Telegram: NEXTA Live": {
   "items": [

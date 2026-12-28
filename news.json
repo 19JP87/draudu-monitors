@@ -1,6 +1,16 @@
 {
- "updated": 1798458358482,
+ "updated": 1798459281043,
  "items": [
+  {
+   "t": "Latvijas zinātnieki ceļ trauksmi par zinātnes politizāciju",
+   "d": "Izglītības un zinātnes ministra Česlava Batņas (AS) ierosinātās izmaiņas zinātnes konkursos ir ceļš uz zinātnes politizāciju, atpalicību un talantu zaudēšanu, teikts Latvijas augstskolu tenūrprofesoru atklātajā vēstulē.",
+   "u": "https://www.delfi.lv/193/politics/120147984/latvijas-zinatnieki-cel-trauksmi-par-zinatnes-politizaciju",
+   "src": "Delfi",
+   "at": 1798458048000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Presidents of Finland, Ukraine discuss Russian cruise missile incident",
    "d": "",
@@ -203,16 +213,6 @@
    ]
   },
   {
-   "t": "Польша усилила проверки на границе с Калининградской областью — посольство РФ На пунктах пропуска Мамоново-2 и Багратионовск время ожидания въезда в Россию д…",
-   "d": "",
-   "u": "https://t.me/Ateobreaking/183413",
-   "src": "Telegram: Ateo Breaking (nepārbaudīts)",
-   "at": 1798372479000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Zelenskis: Neraugoties uz 48 stundu ilgo pamieru, Krievija turpināja masveida uzbrukumus Ukrainai",
    "d": "Neraugoties uz 48 stundu ilgo pamieru, Krievija nedēļas laikā turpinājusi masveida uzbrukumus Ukrainai, paziņojis Ukrainas prezidents Volodimirs Zelenskis.",
    "u": "https://www.tvnet.lv/8607864/zelenskis-neraugoties-uz-48-stundu-ilgo-pamieru-krievija-turpinaja-masveida-uzbrukumus-ukrainai",
@@ -270,9 +270,10 @@
    "src": "TVNET RUS",
    "at": 1798361131000,
    "urgent": true,
-   "conf": 3,
+   "conf": 4,
    "by": [
     "Delfi",
+    "Reuters",
     "TV3"
    ]
   },
@@ -306,9 +307,10 @@
    "src": "Delfi",
    "at": 1798355207000,
    "urgent": true,
-   "conf": 3,
+   "conf": 4,
    "by": [
     "TVNET",
+    "Reuters",
     "TV3"
    ]
   },
@@ -319,10 +321,37 @@
    "src": "TV3",
    "at": 1798354114000,
    "urgent": true,
-   "conf": 3,
+   "conf": 4,
    "by": [
     "Delfi",
-    "TVNET"
+    "TVNET",
+    "Reuters"
+   ]
+  },
+  {
+   "t": "Poland says Russian drone crashed on its territory",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5",
+   "src": "Reuters",
+   "at": 1798321208000,
+   "urgent": true,
+   "conf": 4,
+   "by": [
+    "Delfi",
+    "TVNET",
+    "TV3"
+   ]
+  },
+  {
+   "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+   "src": "Reuters",
+   "at": 1798297020000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "ERR"
    ]
   },
   {
@@ -352,8 +381,10 @@
    "src": "ERR News",
    "at": 1798273260000,
    "urgent": false,
-   "conf": 1,
-   "by": []
+   "conf": 2,
+   "by": [
+    "Reuters"
+   ]
   },
   {
    "t": "Residents oppose planned drone training centre in southern Lithuania",
@@ -425,26 +456,6 @@
    "u": "https://meduza.io/en/news/2026/12/24/russia-struck-critical-infrastructure-in-ukraine-s-kramatorsk-on-first-day-of-christmas-truce-cutting-power-to-entire-city-local-leader-says",
    "src": "Meduza",
    "at": 1798139354000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Baltic Sea states compile damage caused by Russian hybrid attacks",
-   "d": "TALLINN - Ministers and senior officials responsible for internal security from the Nordic and Baltic countries, Germany, and Poland, who gather......",
-   "u": "https://www.baltictimes.com/baltic_sea_states_compile_damage_caused_by_russian_hybrid_attacks/",
-   "src": "Baltic Times",
-   "at": 0,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuanian FM says Russia tried to stage false flag operations from Kaliningrad",
-   "d": "VILNIUS - Russian intelligence services attempted to stage provocations from the Kaliningrad region targeting neighbouring countries and blame U......",
-   "u": "https://www.baltictimes.com/lithuanian_fm_says_russia_tried_to_stage_false_flag_operations_from_kaliningrad/",
-   "src": "Baltic Times",
-   "at": 0,
    "urgent": false,
    "conf": 1,
    "by": []
