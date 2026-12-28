@@ -1,5 +1,5 @@
 {
- "updated": 1798424143734,
+ "updated": 1798425059333,
  "items": [
   {
    "t": "WSJ: У диверсий на европейских заводах есть одна общая черта Большинство подозрительных взрывов и пожаров на европейских предприятиях происходили глубокой но…",
@@ -242,8 +242,10 @@
    "src": "Reuters",
    "at": 1798297020000,
    "urgent": false,
-   "conf": 1,
-   "by": []
+   "conf": 2,
+   "by": [
+    "ERR"
+   ]
   },
   {
    "t": "Pēc okupantu uzbrukumiem bez apkures Kijivā palikuši 3000 daudzdzīvokļu namu",
@@ -270,16 +272,6 @@
    ]
   },
   {
-   "t": "Krievijas provokācija vai nejaušība? Militārie eksperti komentē incidentu Somijas teritorijā",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZWFMWnc0V2IyXy1BdjM2SU0yR2dMaXBXTW1yM1E0UXJvNTRmWHBINDNzYWNHdko2VnZhNG5fSW9PelNBeUg0MHUxM3V4cno5ZUw3bGx3Y3RpREYwM2dPQjNtbVlsN0s4MzRIWk5TQW5McF9QVl9icmd4VUhiLTVLbDRYQ2MwcE1kM1gtcWN4RWxpNjd6V0pqeTEydHlHcFJTelpGVE1WVC1raWo2dVJWdVo3b21YbUZObHdSdFRR?oc=5",
-   "src": "TV3",
-   "at": 1798283271000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Andis Kudors: Ķīnas izlūkošana. \"Medus slazds\" un tehnoloģijas",
    "d": "Kad ASV eksperti Kristofers Volkers (Christopher Walker) un Džesika Ludviga (Jessica Ludwig) 2017. gadā nāca klajā ar priekšlikumu saukt autoritāro un totalitāro valstu maigo varu par aso varu, ASV politologi to attiecināja gan uz Krievi…",
    "u": "https://www.delfi.lv/898102/versijas/120147818/andis-kudors-kinas-izlukosana-medus-slazds-un-tehnologijas",
@@ -298,6 +290,18 @@
    "urgent": false,
    "conf": 1,
    "by": []
+  },
+  {
+   "t": "Estonian leaders support Finland after suspected Russian missile shot down",
+   "d": "Estonian leaders have voiced solidarity with Finland after its air force shot down a suspected Russian cruise missile that entered Finnish airspace on December 23.",
+   "u": "https://news.err.ee/1610233942/estonian-leaders-support-finland-after-suspected-russian-missile-shot-down",
+   "src": "ERR News",
+   "at": 1798273260000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "Reuters"
+   ]
   },
   {
    "t": "Neilgi pēc Ziemassvētku pamiera beigām Krievija uzbrukusi Kijivai",
