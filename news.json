@@ -1,6 +1,36 @@
 {
- "updated": 1798451146679,
+ "updated": 1798452070449,
  "items": [
+  {
+   "t": "Russian Embassy in Cuba urges citizens to stock up on food and water and stay away from military sites",
+   "d": "The Russian Embassy in Cuba has urged Russian citizens on the island to stay away from military and government facilities and to follow official statements and guidance from the embassy and local authorities.",
+   "u": "https://meduza.io/en/news/2026/12/28/russian-embassy-in-cuba-urges-citizens-to-stock-up-on-food-and-water-and-stay-away-from-military-sites",
+   "src": "Meduza",
+   "at": 1798451823000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "MP on US attack on Cuba: What is stopping Russia from pulling something similar?",
+   "d": "Riigikogu Foreign Affairs Committee Chair Marko Mihkelson said a U.S. attack on Cuba could also embolden authoritarian countries such as Russia and China to push boundaries.",
+   "u": "https://news.err.ee/1610234860/mp-on-us-attack-on-cuba-what-is-stopping-russia-from-pulling-something-similar",
+   "src": "ERR News",
+   "at": 1798451640000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Летевшему из Риги в Вильнюс самолету пришлось ждать разрешения на посадку из-за шаров с контрабандой",
+   "d": "В Рождественский сочельник в воздушном пространстве Литвы были зафиксированы четыре объекта, типичных для контрабандистских метеозондов, а полиция обнаружила шесть коробок нелегальных сигарет, сообщил в пятницу Национальный центр управле…",
+   "u": "https://rus.tvnet.lv/8608269/letevshemu-iz-rigi-v-vilnyus-samoletu-prishlos-zhdat-razresheniya-na-posadku-iz-za-sharov-s-kontrabandoy",
+   "src": "TVNET RUS",
+   "at": 1798451194000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Ukrainian drone strikes damage homes in southern Russia, injuring nine. Reports say aircraft factory in Smolensk region was also targeted.",
    "d": "Ukrainian drones attacked several Russian regions overnight on December 28.",
@@ -197,10 +227,9 @@
    "src": "TVNET RUS",
    "at": 1798361131000,
    "urgent": true,
-   "conf": 4,
+   "conf": 3,
    "by": [
     "Delfi",
-    "Reuters",
     "TV3"
    ]
   },
@@ -234,10 +263,9 @@
    "src": "Delfi",
    "at": 1798355207000,
    "urgent": true,
-   "conf": 4,
+   "conf": 3,
    "by": [
     "TVNET",
-    "Reuters",
     "TV3"
    ]
   },
@@ -248,51 +276,10 @@
    "src": "TV3",
    "at": 1798354114000,
    "urgent": true,
-   "conf": 4,
+   "conf": 3,
    "by": [
     "Delfi",
-    "TVNET",
-    "Reuters"
-   ]
-  },
-  {
-   "t": "Polijas gaisa telpā ielidojis Krievijas drons",
-   "d": "Krievijas bezpilota lidaparāts sestdienas vakarā ielidojis Polijas gaisa telpā, taču Polijas armija pieļauj, ka tas bijis neapzināts gaisa telpas pārkāpums.",
-   "u": "https://www.tvnet.lv/8607748/polijas-gaisa-telpa-ielidojis-krievijas-drons",
-   "src": "TVNET",
-   "at": 1798322292000,
-   "urgent": false,
-   "conf": 4,
-   "by": [
-    "Delfi",
-    "Reuters",
-    "TV3"
-   ]
-  },
-  {
-   "t": "Poland says Russian drone crashed on its territory",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5",
-   "src": "Reuters",
-   "at": 1798321208000,
-   "urgent": true,
-   "conf": 4,
-   "by": [
-    "Delfi",
-    "TVNET",
-    "TV3"
-   ]
-  },
-  {
-   "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-   "src": "Reuters",
-   "at": 1798297020000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "ERR"
+    "TVNET"
    ]
   },
   {
@@ -316,16 +303,6 @@
    "by": []
   },
   {
-   "t": "Andis Kudors: Ķīnas izlūkošana. \"Medus slazds\" un tehnoloģijas",
-   "d": "Kad ASV eksperti Kristofers Volkers (Christopher Walker) un Džesika Ludviga (Jessica Ludwig) 2017. gadā nāca klajā ar priekšlikumu saukt autoritāro un totalitāro valstu maigo varu par aso varu, ASV politologi to attiecināja gan uz Krievi…",
-   "u": "https://www.delfi.lv/898102/versijas/120147818/andis-kudors-kinas-izlukosana-medus-slazds-un-tehnologijas",
-   "src": "Delfi",
-   "at": 1798278530000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Russia attacks Kyiv immediately after first Christmas ceasefire ends",
    "d": "The first of three holiday ceasefires between Russia and Ukraine ended overnight on December 26. The two sides had agreed to three separate truces — for New Year’s and for Christmas under both the Gregorian and Julian calendars — coverin…",
    "u": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends",
@@ -342,10 +319,8 @@
    "src": "ERR News",
    "at": 1798273260000,
    "urgent": false,
-   "conf": 2,
-   "by": [
-    "Reuters"
-   ]
+   "conf": 1,
+   "by": []
   },
   {
    "t": "Residents oppose planned drone training centre in southern Lithuania",
