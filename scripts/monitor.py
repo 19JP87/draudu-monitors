@@ -98,6 +98,90 @@ INCIDENT = re.compile(r"(dron|gaisa telp|raķet|sabotāž|diversij|drone|airspac
 ACTOR_RU = re.compile(r"(росси|росій|кремл|путин|беларус|білорус)", I)
 
 
+# ---- War against the Baltic states: Russia (or its troops, missiles, drones) directly bound to a Baltic place. ----
+# Each pattern needs actor or weapon + verb + target next to each other, so "Russia attacks Ukraine, says Latvia" does not match.
+_G = r"(?:(?!ukra|укр|kyiv|kiev|kij|кие|киї|київ|k?hark|харьк|харк|russia|krievij|росси|росій|belarus|baltkriev|беларус|білорус)[\w’'-]+ )"
+_LV = (r"(?:(?:latvij|igaunij|lietuv|rīg|narv|ludz|krāslav|liepāj|jelgav|viļņ|tallin|kauņ|klaipēd|jūrmal)(?:ā|ai|u)|baltij(?:ā|ai|as valst\w*)|"
+       r"(?:latgal|rēzekn|alūksn)(?:ē|ei|i)|(?:daugavpil|ventspil)(?:ī|ij|i)\w*|balv(?:os|iem|us)|(?-i:Valk)(?:ā|ai|u)|"
+       r"(?:latvij|igaunij|lietuv|rīg|baltij|narv|viļņ|tallin)as (?:teritorij|robež|pierobež|lidost|ost|galvaspilsēt|gaisa|pilsēt|bāz)\w*)\b")
+_EN = (r"(?:(?:latvia|estonia|lithuania|the baltics|(?:the )?baltic (?:states|countries|capitals)|riga|tallinn|vilnius|narva|daugavpils|rezekne|latgale|liepaja|"
+       r"ventspils|kaunas|klaipeda|tartu|ida-viru)\b(?!['’]s (?!territory|border|airport|port|capital|airspace))|"
+       r"(?:latvian|estonian|lithuanian) (?:territory|border|soil|capital|city|town|village|airport|port|airspace|base)\b)")
+_RU = (r"(?:латви[июяе]|эстони[июяе]|литв[аеуы]|прибалтик\w*|стран\w* балтии|риг[ауеи]|резекне|даугавпилс\w*|латгал\w*|лудз\w*|краслав\w*|"
+       r"нарв[ауеы]|таллинн?\w*|вильнюс\w*|лиепа\w*|вентспилс\w*|елгав\w*|латві[юїя]|естоні[юїя]|литв[иі]|риг[иі]|ризі|таллінн?\w*|вільнюс\w*)\b")
+INVADE = re.compile("|".join([
+    rf"iebr(?:ūk|uc|uka\b|ukusi|ukuši)\w* {_G}{{0,2}}{_LV}", rf"{_LV} (?:\w+ ){{0,2}}iebr(?:ūk|uc|uka\b|ukusi|ukuši)\w*",
+    rf"втор(?:г|ж)\w* {_G}{{0,2}}{_RU}",
+    rf"(?:krievijas|baltkrievijas|krievu) (?:\w+ ){{0,2}}(?:karaspēk|armij|tank|bruņu|bruņot|karavīr|zaldāt|desant|spēk)\w* (?:\w+ ){{0,2}}"
+    rf"(?:šķērso|ienāk|ienāc|iegāj|ieņem|ieņēm|ielenc)\w* {_G}{{0,2}}{_LV}",
+    rf"(?:krievija|baltkrievija|maskava) (?:\w+ ){{0,2}}(?:piesaka|pieteikusi|pieteica|pasludin\w+|sāk|sākusi|sāka) karu (?:pret )?{_LV}",
+    rf"\b(?:invades?|invaded|invading) {_G}{{0,2}}{_EN}",
+    rf"(?:russian|belarusian) (?:\w+ ){{0,1}}(?:troops|forces|tanks|soldiers|army|paratroopers|columns?) (?:\w+ ){{0,2}}"
+    rf"(?:cross|enter|moved? into|roll\w* into|pour\w* into|seiz|captur|storm)\w* {_G}{{0,3}}{_EN}",
+    rf"declare[sd]? war (?:on|against) {_EN}",
+    rf"(?:российск|белорусск|русск|російськ)\w* (?:\w+ ){{0,2}}(?:войск|арми|танк|военн|солдат|десант|військ)\w* (?:\w+ ){{0,2}}"
+    rf"(?:вошл|вход|зашл|пересек|захват|занял|увійшл)\w* {_G}{{0,3}}{_RU}",
+    rf"объяви\w* войну {_RU}"]), I)
+ASSAIL = re.compile("|".join([
+    rf"\b(?:krievija|baltkrievija|maskava|krievijas (?:\w+ )?(?:armija|karaspēks|spēki|aviācija|flote)) (?:\w+ ){{0,2}}"
+    rf"(?:uzbr(?:ūk|uka|ukusi|ukuši|ukis|ucis)|bombardē\w*|apšaud\w*) {_G}{{0,1}}{_LV}",
+    rf"{_LV} (?:\w+ ){{0,1}}uzbr(?:ūk|uka|ukusi|ukuši) (?:krievija|baltkrievija|krievijas (?:armija|karaspēks|spēki))\b",
+    rf"\b(?:sāk|sākas|sācies|sākusi|sākuši|sākusies|sākās|sāka) (?:\w+ ){{0,3}}uzbrukum\w* (?:pret )?{_LV}",
+    rf"\b(?:russia|belarus|moscow|russian (?:\w+ )?(?:forces|troops|military|army|navy|jets|warplanes)) (?:has |have |is |are |now |just )*"
+    rf"(?:attack(?:s|ed|ing)?|bomb(?:s|ed|ing)?|shell(?:s|ed|ing)?|strikes|struck) {_G}{{0,1}}{_EN}",
+    rf"{_EN} (?:is |has been |was |are |were |comes? )*(?:under (?:russian |missile |military )?attack|(?:attacked|invaded|bombed|shelled|struck) by (?:russia|belarus))",
+    rf"\b(?:launch|beg[ia]n|start)\w* (?:\w+ ){{0,3}}(?:attack|assault|offensive|war) (?:on|against) {_EN}",
+    rf"\b(?:россия|беларусь|белоруссия|москва|рф|росія|російськ\w* \w+|российск\w* (?:войск|арми|военн|авиаци)\w*) (?:\w+ ){{0,2}}"
+    rf"(?:напал|напада|атаковал|атаку|атакув|бомб|обстрел|нан[её]с\w* удар|нанос\w* удар)\w* {_G}{{0,2}}{_RU}"]), I)
+STRIKE = re.compile("|".join([
+    rf"\b(?:raķe|dron|aviāc|gaisa|artilērij|bumb|spārnot)\w* (?:trieci|uzlidojum|uzbrukum|apšaud)\w* {_G}{{0,1}}{_LV}",
+    rf"{_LV} (?:(?:notiek|noticis|noticī\w+|nogrand\w*|pirmais|krievijas|naktī|šorīt|šonakt|šodien|masveida|vēl|viens|jauns) ){{0,3}}(?:raķe|dron|aviāc|gaisa|artilērij)\w* (?:trieci|uzlidojum|uzbrukum|apšaud)\w*",
+    rf"\b(?:raķet|dron|bumb|šāviņ|bezpilota lidaparāt)\w* (?:[\w-]+ ){{0,3}}(?:nokr[iī]t|trāp|iekr[iī]t|eksplod|ietriec|avarē|ielid|notrie[ck])\w* {_G}{{0,2}}{_LV}",
+    rf"{_LV} (?:\w+ ){{0,2}}(?:nokr[iī]t|trāp|iekr[iī]t|eksplod|ietriec|avarē|ielid|notrie[ck])\w* (?:krievijas |vēl |viena |viens |spārnot\w* |ballistisk\w* ){{0,2}}(?:raķet|dron|bumb|šāviņ|bezpilota lidaparāt)\w*",
+    rf"\b(?:missile|rocket|air|drone|artillery|bomb|bombing)[ -]?(?:strikes?|attacks?|barrages?|raids?|hits?) (?:\w+ ){{0,1}}(?:on |in |against |near |over )?{_G}{{0,1}}{_EN}",
+    rf"\b(?:missiles?|rockets?|bombs?|shells|drones?) (?:[\w-]+ ){{0,2}}(?:hits?|strikes?|struck|lands?|landed|falls?|fell|crash\w*|explod\w*|slam\w*) {_G}{{0,3}}{_EN}",
+    rf"\b(?:ракетн|авиа|воздушн|артиллерийск|дронов|бомбов|повітрян)\w*[ -]?(?:удар|атак|обстрел|нал[её]т)\w* {_G}{{0,1}}(?:по|на|в|во) {_G}{{0,1}}{_RU}",
+    rf"\b(?:ракет|бомб|снаряд|дрон|беспилотник)\w* (?:\w+ ){{0,2}}(?:упал|попал|взорвал|прилетел|влетел|залетел|ударил|впал|влучил)\w* {_G}{{0,2}}{_RU}",
+    rf"{_RU} (?:\w+ ){{0,1}}(?:упал|попал|взорвал|впал)\w* (?:\w+ ){{0,2}}(?:ракет|бомб|снаряд)\w*"]), I)
+# Not an attack that is happening: figures of speech, cyber and information "attacks", conditions, fiction, history, denials, threats, and strikes in Russia.
+NOT_WAR = re.compile(
+    r"(kiber|cyber|кибер|кібер|hibrīd|hybrid|гибрид|гібрид|informatīv|information war|информацион|vārdisk|verbāl|verbal|retorik|rhetoric|риторик|\bANO\b|\bв оон\b|"
+    r"propagand|пропаганд|tirdzniecīb|trade war|торгов|sankcij|sanctions|санкци|"
+    r"\bja\b|\bgadījumā\b|^vai\b|^kā\b|^kad\b|\bbūtu\b|\?|\bif\b|\bwould\b|^will\b|^how\b|\bшто если\b|\bчто если\b|\bли\b|\bбудет\b|в случае|"
+    r"\bmācīb|\bexercises?\b|\bdrills?\b|\bучени|gadadien|piemi[ņn]|anniversar|годовщин|notiesā|\bcourt\b|приговор|\b1\d\d\d\b|\b20[01]\d\b|"
+    r"film|seriāl|grāmat|romān|spēlē|simulāc|wargam|war game|movie|\bnovel\b|\bbook\b|simulat|fiction|фильм|сериал|книг|роман|симуляц|"
+    r"padomju|\bpsrs\b|\bsoviet|советск|радянськ|vēstur|\bhistor|истори|nacist|nazi|нацист|"
+    r"nolie(dz|gts)|nepatie|viltus|dezinform|\bmelīg|\bfake\b|\bfalse\b|hoax|disinform|debunk|фейк|ложн|дезинформ|"
+    r"\bdraud (ar|uzbrukt|iebrukt)|piedraud|threatens?\b|threatened|угрожа|грозит|пригрози|"
+    r"(?<!no )(?<!from )(?<!из )(ust-?luga|ustj?luga|primorsk|petersburg|pēterburg|pskov|pleskav|leningrad|ļeņingrad|усть-луг|приморск|петербург|псков|ленинград)|"
+    r"maskav(ā|ai)\b|in moscow|(в|по) москв)", I)
+
+
+def war_kinds(text):
+    """{'invasion','attack','strike'}: which kinds of a direct attack on the Baltic states a headline reports.
+
+    The exceptions are looked for only up to the end of the clause that reports the attack: "if Russia invades Latvia" is not
+    an attack, but "Russia invades Latvia, what to do if ..." is."""
+    kinds = set()
+    for k, r in (("invasion", INVADE), ("attack", ASSAIL), ("strike", STRIKE)):
+        for m in r.finditer(text):
+            rest = re.match(r"[^,:;.!?–—]*[?]?", text[m.end():]).group(0)
+            clause = text[:m.end()] + rest
+            if NOT_WAR.search(clause) or BACKGROUND.search(clause) or (FORECAST.search(clause) and not SOON.search(clause)):
+                continue
+            if k == "invasion" and re.search(r"iebr(ūk|uc|uk)|invad", m.group(0), I) and not WAR_ACTOR.search(clause):
+                continue  # "Zagļi iebrūk dzīvoklī Rīgā"
+            kinds.add(k)
+            break
+    return kinds
+
+
+WAR_ACTOR = re.compile(r"(krievij|krievu|baltkrievij|maskav|karaspēk|armij|tank|ienaidniek|bruņot|russia|belarus|moscow|troops|forces|army|\benemy\b)", I)
+WAR_PLACES = {k: re.compile(v, I) for k, v in {
+    "tallinn": r"tallin|таллин|таллін", "vilnius": r"viļņ|vilnius|вильнюс|вільнюс", "liepaja": r"liepāj|liepaja|лиепа", "ventspils": r"ventspil|вентспилс",
+    "jelgava": r"jelgav|елгав", "kaunas": r"kauņ|kaunas|каунас", "klaipeda": r"klaipēd|klaipeda|клайпед"}.items()}
+
+
 def is_regional(title):
     """A neighbour (Finland, Poland) and an urgent incident in the headline, e.g. 'Finland shoots down flying object'."""
     return bool(NEIGHBOUR.search(title) and (is_urgent(title) or SHOOT.search(title)))
@@ -188,8 +272,10 @@ def signatures(text):
     specific = places - GENERIC
     if abroad and not specific and not HOME.search(text):
         return {f"{p}/{e}" for p in abroad for e in events}
+    war = war_kinds(text)
+    cities = {k for k, r in WAR_PLACES.items() if r.search(text)} if war else set()
     # "detained" alone is too common in local news to identify one event
-    return {f"{p}/{e}" for p in (specific or places) for e in events - {"detained"}}
+    return {f"{p}/{e}" for p in (specific or places) for e in events - {"detained"}} | {f"{p}/{e}" for p in (cities or specific or places) for e in war}
 
 
 COMMON = {"latvi", "kriev", "ukrai", "russi", "putin", "lietu", "igaun", "lithu", "eston", "балти", "росси", "украи", "латви",
@@ -209,15 +295,15 @@ def same_story(a, b):
 
 
 def is_place(text):
-    return bool(PLACE.search(text) or PLACE_RU.search(text))
+    return bool(PLACE.search(text) or PLACE_RU.search(text) or war_kinds(text))
 
 
 def is_threat(text):
-    return bool(THREAT.search(text) or THREAT_RU.search(text))
+    return bool(THREAT.search(text) or THREAT_RU.search(text) or war_kinds(text))
 
 
 def is_urgent(text):
-    return bool(URGENT.search(text) or URGENT_RU.search(text))
+    return bool(URGENT.search(text) or URGENT_RU.search(text) or war_kinds(text))
 
 
 # Explanations, overviews and opinions: they stay in the list, but are neither marked urgent nor notified.
@@ -260,6 +346,8 @@ def is_background(title):
         return True
     if ALARM.search(title):
         return False
+    if war_kinds(title):
+        return False  # its own exceptions have been checked, clause by clause
     if BACKGROUND.search(title) or NO_EVENT.search(title):
         return True
     if EXERCISE.search(title) and not HARD.search(title):
@@ -276,6 +364,8 @@ def is_background(title):
 
 # ---- Events: one event is marked red once, by its first report. Later reports of it stay in the list unmarked. ----
 PARENT = {"rezekne": "latgale", "ludza": "latgale", "daugavpils": "latgale", "kraslava": "latgale", "balvi": "latgale", "aluksne": "latvia",
+          "tallinn": "estonia", "vilnius": "lithuania", "kaunas": "lithuania", "klaipeda": "lithuania",
+          "liepaja": "latvia", "ventspils": "latvia", "jelgava": "latvia",
           "latgale": "latvia", "riga": "latvia", "latvia": "baltic", "narva": "estonia", "estonia": "baltic", "lithuania": "baltic"}
 OBJECTS = {"drone": SIG_EVENTS["drone"], "missile": SIG_EVENTS["missile"],
            "aircraft": re.compile(r"lidmašīn|iznīcinātāj|helikopter|aircraft|warplane|fighter jet|helicopter|самол[её]т|истребител|верто[лл][её]т", re.I)}
@@ -324,7 +414,7 @@ def role_of(item, events, now):
     if best is None:
         return "new", None
     age = (item["at"] - best["at"]) / HOUR
-    if ALARM.search(item["t"]) and age > 3 and not FOLLOW.search(item["t"]):
+    if (ALARM.search(item["t"]) or war_kinds(item["t"])) and age > 3 and not FOLLOW.search(item["t"]):
         return "new", None
     if NOVEL.search(item["t"]) and not FOLLOW.search(item["t"]) and not (best.get("novel") and age < WINDOW[region]):
         return "new", None
@@ -752,7 +842,7 @@ def main():
             continue
         if event and role != "new" and not known and (event["told"] or (role == "follow" and now - event["at"] > 24 * HOUR)):
             continue  # another report of an event the phones already know, or talk about an old one
-        if known and event and role == "new" and (event["novel"] or ALARM.search(item["t"])):
+        if known and event and role == "new" and (event["novel"] or ALARM.search(item["t"]) or war_kinds(item["t"])):
             known = []  # "vēl viens drons", or sirens again: a further event of a kind that was already notified
         if known:
             # same event already notified: only send a confirmation if it was unverified and now has media backing
