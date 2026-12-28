@@ -230,8 +230,135 @@ ALARM = re.compile(r"(šūnu apraid|sirēn|izņēmuma stāvok|state of emergency
                    r"воздушн\w* тревог|повітрян\w* тривог|чрезвычайн\w* положени|надзвичайн\w* стан|сирен)", I)
 
 
+# The security word is there, but nothing is happening: tests and exercises, entry bans for persons, courts,
+# anniversaries, plans. (TVNET once wrote "aizliegusi iebrukt" for "iebraukt": an entry ban, not an invasion.)
+TEST = re.compile(r"((sirēn|šūnu apraid|trauksm)\w*[^.!?]{0,40}(pārbaud|testē|izmēģinā)|(pārbaud|testē|izmēģinā)\w*[^.!?]{0,40}(sirēn|šūnu apraid|trauksm)|"
+                  r"\b(sirens?|alerts?|cell broadcast)\b[^.!?]{0,40}\btest|\btest\w*[^.!?]{0,40}\b(sirens?|alerts?|cell broadcast)\b|"
+                  r"(сирен|оповещени)\w*[^.!?]{0,40}(провер|тест|испыт)|(провер|тест|испыт)\w*[^.!?]{0,40}(сирен|оповещени))", I)
+NO_EVENT = re.compile(
+    r"((aizlie|lieg|atļau|atteik)\w*( \w+)? iebruk|"
+    r"gadadien|piemiņ|anniversar|годовщин|notiesā|piespried|\btiesā\b|sentenced|on trial|\bcourt\b|приговор|осужд|\bсуд\b|"
+    r"(evakuāc|mobilizāc)\w* (plān|kārtīb|likum)|plān\w* (evakuāc|mobilizāc)|(evacuation|mobili[sz]ation) (plan|law|exercise)|план\w* (эвакуац|мобилизац))", I)
+# An exercise is not an event, but a drone that crashes during one is.
+EXERCISE = re.compile(r"(\bmācīb(as|ās|u|ām)\b|\btreniņ|\b(exercises?|drills?)\b|\bучени(я|й|ях|ям)\b)", I)
+# "Russia could invade by 2029" is a forecast; "within days" is a warning and stays urgent.
+FORECAST = re.compile(r"(varētu|spētu|\bja krievija|scenārij|prognoz|\bcould\b|\bmight\b|\bif russia\b|scenario|\bможет\b|\bмогла? бы\b|\bесли\b|сценари)", I)
+SOON = re.compile(r"(tuvākaj\w* (dien|stund|nedēļ)|dažu (dienu|stundu|nedēļu)|(dien|stund|nedēļ)\w* laikā|imminent|within (hours|days|weeks)|ближайш\w* (дн|час|недел))", I)
+ABSTRACT = re.compile(r"(iebruk|invasion|incursion|вторж|вторгн|mobiliz|мобилиз|evaku|evacu|эваку)", I)
+HARD = re.compile(r"(dron|drone|дрон|беспилот|raķet|missile|ракет|gaisa telp|airspace|воздушн|sprādz|explo|взрыв|notrie|shot down|сбит)", I)
+YEAR = re.compile(r"\b(1[89]\d\d|20\d\d)\b")
+# The event is in Ukraine, Russia, Belarus or elsewhere and no Baltic place is where it happens.
+ELSEWHERE = re.compile(r"\b(ukrainā|krievijā|baltkrievijā|moldovā|in (ukraine|russia|belarus|moldova)|(в|на) (украине|россии|беларуси|белоруссии|молдавии|молдове))\b", I)
+INTO_HOME = re.compile(r"\b((latvij|igaunij|lietuv)(ā|as (gaisa|teritorij|pierobež|robež))|baltijā|latgal|rēzekn|daugavpil|rīgā|ludz|krāslav|alūksn|narv|kaļiņingradā|"
+                       r"(in|into|over|enters?|hits?|on) (latvia|estonia|lithuania|riga|narva|kaliningrad|the baltic)|"
+                       r"(в|на|над) (латви|эстони|литв|риг|латгал|резекне|даугавпилс|нарв|калининград)\w*)", I)
+
+
 def is_background(title):
-    return bool(BACKGROUND.search(title) and not ALARM.search(title))
+    """True when the headline does not report something happening now."""
+    if TEST.search(title):
+        return True
+    if ALARM.search(title):
+        return False
+    if BACKGROUND.search(title) or NO_EVENT.search(title):
+        return True
+    if EXERCISE.search(title) and not HARD.search(title):
+        return True
+    if FORECAST.search(title) and ABSTRACT.search(title) and not HARD.search(title) and not SOON.search(title):
+        return True
+    if any(int(y) < time.gmtime(time.time() - 31 * 86400).tm_year for y in YEAR.findall(title)):
+        return True
+    if (ELSEWHERE.search(title) or any(r.search(title) for r in FOREIGN.values())) and not INTO_HOME.search(title) \
+            and not NEIGHBOUR.search(title) and not re.search(r"mobiliz|мобилиз", title, re.I):
+        return True
+    return False
+
+
+# ---- Events: one event is marked red once, by its first report. Later reports of it stay in the list unmarked. ----
+PARENT = {"rezekne": "latgale", "ludza": "latgale", "daugavpils": "latgale", "kraslava": "latgale", "balvi": "latgale", "aluksne": "latvia",
+          "latgale": "latvia", "riga": "latvia", "latvia": "baltic", "narva": "estonia", "estonia": "baltic", "lithuania": "baltic"}
+OBJECTS = {"drone": SIG_EVENTS["drone"], "missile": SIG_EVENTS["missile"],
+           "aircraft": re.compile(r"lidmašīn|iznīcinātāj|helikopter|aircraft|warplane|fighter jet|helicopter|самол[её]т|истребител|верто[лл][её]т", re.I)}
+NOVEL = re.compile(r"(vēl vien|vēl vair|\botr(s|ais|ā|o)\b|\bjauns?\b (dron|incident|gaisa)|atkārtot|\batkal\b|\banother\b|\bsecond\b|\bnew (drone|airspace|incursion|incident)|"
+                   r"\bagain\b|more drones|ещ[её] (один|одн|нескольк)|\bвтор(ой|ая)\b|\bснова\b|\bновы[йе]\b (дрон|инцидент))", re.I)
+FOLLOW = re.compile(
+    r"(sazvan|telefonsarun|atzin(is|a|usi)|atzīst|atvain|tehnisk\w* kļūm|\bpauž\b|nosod|solidarit|pieprasa|\bprasa\b|izmeklē|komitej|deputāt|\bsaeim|parlament|vēstniek|"
+    r"\bpēc (\w+ ){0,2}(dron|raķet|incident|notrie|gaisa telp|ielid)|incident(u|a|am|ā|iem)\b|apspriež|atbalst|"
+    r"\bmps?\b|lawmakers|committee|briefing|ambassador|summon|condemn|solidarity|support|called|phone|admits?|acknowledg|blam(e|ed|es|ing)|apolog|investigat|"
+    r"\bafter (\w+ ){0,3}(drone|missile|incident|airspace|incursion)|reacts? to|"
+    r"позвонил|разговор|признал|извин|осуди|расследов|комитет|депутат|посол|посла|поддерж|\bпосле (\w+ ){0,2}(дрон|ракет|инцидент|паден))", re.I)
+EVENT_KEEP = 7 * 24  # hours an event is remembered
+WINDOW = {False: 12, True: 72}  # hours in which a repeated report counts as the same event (home, region)
+
+
+def facts(item):
+    text = item["t"] + " " + item.get("d", "")[:200]
+    places = {x.split("/")[0] for x in item["sig"]}
+    return places, {k for k, r in OBJECTS.items() if r.search(text)}, {x.split("/")[1] for x in item["sig"]}
+
+
+def up(place):
+    out = {place}
+    while place in PARENT:
+        place = PARENT[place]
+        out.add(place)
+    return out
+
+
+def role_of(item, events, now):
+    """('new'|'repeat'|'follow', event) for an item that the rules would mark urgent."""
+    places, objs, kinds = facts(item)
+    region = bool(item.get("region"))
+    best = None
+    for e in events:
+        if not -12 * HOUR < item["at"] - e["at"] < EVENT_KEEP * HOUR:
+            continue
+        ep, eo, ek = set(e["places"]), set(e["objs"]), set(e["kinds"])
+        known = set().union(*[up(x) for x in ep]) if ep else set()
+        same_place = bool(places) and places <= known  # the same place or a wider one; a more exact place is news
+        if region:
+            same_place = bool(places & ep)
+        same_kind = bool(objs & eo) if objs and eo else bool(kinds & ek)
+        if (same_place and same_kind) or same_story(e["title"], item["t"]):
+            best = e if best is None or e["at"] > best["at"] else best
+    if best is None:
+        return "new", None
+    age = (item["at"] - best["at"]) / HOUR
+    if ALARM.search(item["t"]) and age > 3 and not FOLLOW.search(item["t"]):
+        return "new", None
+    if NOVEL.search(item["t"]) and not FOLLOW.search(item["t"]) and not (best.get("novel") and age < WINDOW[region]):
+        return "new", None
+    if FOLLOW.search(item["t"]):
+        return "follow", best
+    return ("repeat", best) if age < WINDOW[region] else ("new", None)
+
+
+def mark_events(relevant, events, now):
+    """Sets item['urgent'] only on the first report of each event. Decisions are remembered, so they do not flip."""
+    events[:] = [e for e in events if now - e["at"] < EVENT_KEEP * HOUR]
+    for it in sorted((x for x in relevant if x["at"] and (x["urgent"] or x.get("region"))), key=lambda x: x["at"]):
+        mine = next((e for e in events if it["guid"] in e["guids"]), None)
+        if mine:
+            it["role"], it["event"] = ("new" if it["guid"] == mine["lead"] else "repeat"), mine
+        else:
+            it["role"], it["event"] = role_of(it, events, now)
+            if it["event"] is None:
+                places, objs, kinds = facts(it)
+                it["event"] = {"at": it["at"], "title": it["t"], "places": sorted(places), "objs": sorted(objs), "kinds": sorted(kinds),
+                               "guids": [], "lead": it["guid"], "novel": bool(NOVEL.search(it["t"])), "told": ""}
+                events.append(it["event"])
+            e = it["event"]
+            e["guids"] = (e["guids"] + [it["guid"]])[-60:]
+            if it["role"] == "repeat":
+                if not e["objs"]:  # "airspace violation" turns out to be a missile: a later aircraft is another event
+                    e["objs"] = sorted(facts(it)[1])
+                if it["urgent"] and FOLLOW.search(e["title"]):  # the first report was only a reaction: mark the event itself
+                    e["lead"], e["title"] = it["guid"], it["t"]
+    for it in relevant:
+        if "event" in it:
+            it["role"] = "new" if it["guid"] == it["event"]["lead"] else ("repeat" if it["role"] == "new" else it["role"])
+            if it["role"] != "new":
+                it["urgent"] = False
 
 
 def lead_urgent(text):
@@ -587,6 +714,21 @@ def main():
             it["src"] = it["pub"] + " (apstiprina " + ", ".join(media[:2]) + ")"
         if it.get("region") and len(media) >= 2:  # an incident in Finland or Poland that two other media confirm
             it["urgent"] = True
+    for x in relevant:  # items kept in the cache carry the verdict of the day they were read
+        if x["urgent"] and not x["src"].startswith("Telegram") and is_background(x["t"]):
+            x["urgent"] = False
+    was_urgent = {x["guid"] for x in relevant if x["urgent"]}  # what the rules alone say; notifications go by event
+    events_path = os.path.join(STATE, "events.json")
+    events = load(events_path, [])
+    try:
+        mark_events(relevant, events, now)
+    except Exception as ex:  # if this fails, everything stays red as before: better a repeat than silence
+        events = []
+        for x in relevant:
+            x["urgent"] = x["guid"] in was_urgent
+            x.pop("event", None)
+            x.pop("role", None)
+        print("error: events:", ex, file=sys.stderr)
 
     sig_sent = load(os.path.join(STATE, "sig_sent.json"), {})
     sig_sent = {k: v for k, v in sig_sent.items() if now - v.get("at", 0) < SIG_KEEP[bool(v.get("region"))]}
@@ -598,9 +740,20 @@ def main():
         media = [x for x in b if not x.startswith("Telegram")]
         sigs = item["sig"]
         region = bool(item.get("region"))
-        if region and not (item["urgent"] and sigs):  # not confirmed yet, or nothing to recognise repeats by
+        event, role = item.get("event"), item.get("role", "new")
+        if region and not (guid in was_urgent and sigs):  # not confirmed yet, or nothing to recognise repeats by
             continue
         known = [sig_sent[k] for k in sigs if k in sig_sent]
+        if event and not known and role != "new" and event["told"] == "weak" and not unverified:
+            ntfy("Apstiprināts: " + item["t"][:150], "Par šo notikumu ziņo arī: " + ", ".join(([item["pub"]] + media)[:5]) + ".",
+                 item["u"] or PAGE, 4, ["white_check_mark"])
+            event["told"] = "yes"
+            sent += 1
+            continue
+        if event and role != "new" and not known and (event["told"] or (role == "follow" and now - event["at"] > 24 * HOUR)):
+            continue  # another report of an event the phones already know, or talk about an old one
+        if known and event and role == "new" and (event["novel"] or ALARM.search(item["t"])):
+            known = []  # "vēl viens drons", or sirens again: a further event of a kind that was already notified
         if known:
             # same event already notified: only send a confirmation if it was unverified and now has media backing
             if any(k.get("unverified") for k in known) and (media or not unverified) and not any(k.get("confirmed") for k in known):
@@ -610,6 +763,8 @@ def main():
                 for k in sigs:
                     if k in sig_sent:
                         sig_sent[k]["confirmed"] = True
+                if event:
+                    event["told"] = "yes"
                 sent += 1
             continue
         weak = unverified and not media
@@ -627,12 +782,15 @@ def main():
             sig_sent[k] = {"at": now, "unverified": weak, "confirmed": not weak}
             if region:
                 sig_sent[k]["region"] = True
+        if event:
+            event["told"] = "weak" if weak else "yes"
         sent += 1
     save(os.path.join(STATE, "sig_sent.json"), sig_sent)
+    save(events_path, events)
     tg_sent = sum(1 for c in cands if c[2])
 
     relevant.sort(key=lambda x: x["at"], reverse=True)
-    items = [{k: v for k, v in x.items() if k not in ("sig", "pub", "guid", "region")} for x in relevant[:40]]
+    items = [{k: v for k, v in x.items() if k not in ("sig", "pub", "guid", "region", "event", "role")} for x in relevant[:40]]
     news_path = os.path.join(ROOT, "news.json")
     old = load(news_path, {})
     new_items = bool(items) and items != old.get("items")
