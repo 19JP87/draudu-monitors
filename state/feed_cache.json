@@ -843,17 +843,6 @@
     "guid": "Reuters:CBMipAFBVV95cUxNTmRPT3dYWGpVd0o5bElvT0VKZVFORG9FRl91dmN5blBFbGFUMmxuUnh3enNqbmhOZ20zWk4wSG9IZlFBSm9xQ3Q5VmpWTk42TWRya09tc3gwekxPUklHTDdvakVqNnZDN19pb2tPUmhPMUpienJmZUdZNW9fQVNmUEJ4RkY0ZWt2eWZPQTZwYnN2dUdEUmExLXBIMU1LVmprQ3BERA"
    },
    {
-    "t": "Strikes 'significantly reduced' Russian military use of Crimea, Ukraine's drone forces chief says",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ?oc=5",
-    "src": "Reuters",
-    "pub": "Reuters",
-    "at": 1798570746000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Reuters:CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ"
-   },
-   {
     "t": "Zelenskiy says Russia gearing up for new mass attacks on infrastructure",
     "d": "",
     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMGxrYmZYYmpJV2tFNGxKanhDZGt2VVdfX0Q1ZlRxYjN0bFBlNExyTUJvdXQ2ZTlPMzdKeTNURzJjRTJHdU1fdFNCaXJqVzZCSmNHQVNieGxjZVU4cW9FQ1RPclBUbDFiX2JNbWV1QnBiYmpjSTY4WjJjOUU1S2JsczVoOGJZMTFxX2pHYW9EQlJoX0pGQzdpUW1VWWFFMEQzdGVsckJTWTlLZzB1dkJ2SkJqbw?oc=5",
@@ -863,6 +852,17 @@
     "urgent": false,
     "sig": [],
     "guid": "Reuters:CBMiswFBVV95cUxOMGxrYmZYYmpJV2tFNGxKanhDZGt2VVdfX0Q1ZlRxYjN0bFBlNExyTUJvdXQ2ZTlPMzdKeTNURzJjRTJHdU1fdFNCaXJqVzZCSmNHQVNieGxjZVU4cW9FQ1RPclBUbDFiX2JNbWV1QnBiYmpjSTY4WjJjOUU1S2JsczVoOGJZMTFxX2pHYW9EQlJoX0pGQzdpUW1VWWFFMEQzdGVsckJTWTlLZzB1dkJ2SkJqbw"
+   },
+   {
+    "t": "Strikes 'significantly reduced' Russian military use of Crimea, Ukraine's drone forces chief says",
+    "d": "",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ?oc=5",
+    "src": "Reuters",
+    "pub": "Reuters",
+    "at": 1798570746000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Reuters:CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ"
    },
    {
     "t": "Ukrainian military says it struck anti-aircraft facility in southern Russia",
@@ -918,8 +918,7 @@
     "guid": "TV3:CBMiyAFBVV95cUxNZ0VDTWRxc1JhZTFSUmtnbmVheEtObHBLeFdaVlVKMzF0VENDSGpjd3BmOXdCcEFtbUo0eTNkazJ2WkpDcHpNRzhBUGdOdFE4M3hmd003eVRLcFN1WGlMaXZBNlNVV1ptcVFZYVpLemIxd2VUcXNKR1I1RTFOOUFiZHo2TndwNUZLeGZyenJBckMwSUJhbDJMM2hRN1lkbWZZRVVDeEszcDEzVEtPcDZ4VnJHVi1ZYTZTazlDMzdzYVFGVkx0MlROUQ",
     "region": true
    }
-  ],
-  "fail_since": 1798578071657
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": []
@@ -938,6 +937,17 @@
      "kaliningrad/airspace"
     ],
     "guid": "tg:nexta_live/128925"
+   },
+   {
+    "t": "❤️ Туск уличил Путина во лжи, Зеленский предупредил о новом ударе, а Трамп анонсировал крупнейший обмен пленными Коротко — о том, что происходило сегодня, 29…",
+    "d": "",
+    "u": "https://t.me/nexta_live/128933",
+    "src": "Telegram: NEXTA Live (nepārbaudīts)",
+    "pub": "Telegram: NEXTA Live",
+    "at": 1798578036000,
+    "urgent": false,
+    "sig": [],
+    "guid": "tg:nexta_live/128933"
    }
   ]
  }
