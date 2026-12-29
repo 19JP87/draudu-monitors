@@ -1,6 +1,40 @@
 {
- "updated": 1798506071484,
+ "updated": 1798522261118,
  "items": [
+  {
+   "t": "Krievijas uzbrukumā Sumu apgabalam trīs nogalinātie",
+   "d": "Krievijas lidrobotu uzbrukumā Sumu apgabalā Ukrainas ziemeļaustrumos pirmdienas vakarā nogalināti vismaz trīs cilvēki.",
+   "u": "https://www.tvnet.lv/8608780/krievijas-uzbrukuma-sumu-apgabalam-tris-nogalinatie",
+   "src": "TVNET",
+   "at": 1798521762000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Russia's Putin admits Finland missile incursion, blames technical fault",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
+   "src": "Reuters",
+   "at": 1798521592000,
+   "urgent": false,
+   "conf": 4,
+   "by": [
+    "LSM",
+    "Delfi",
+    "TVNET"
+   ]
+  },
+  {
+   "t": "Pasaulē dalās viedokļi par ASV triecienu Kubai; Latvija aicina respektēt tautas gribu",
+   "d": "Starptautiskā sabiedrība ir pārsvarā nosodījusi ASV militāro triecienu Kubai, kas pirmdienas rītā tika veikts pēc prezidenta Donalda Trampa pavēles.",
+   "u": "https://www.delfi.lv/46713439/arzemes/120148052/pasaule-dalas-viedokli-par-asv-triecienu-kubai-eiropa-tukstosiem-cilveku-proteste",
+   "src": "Delfi",
+   "at": 1798520613000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Russian jet-powered drones kill four in Ukraine's Kharkiv region, prosecutors say",
    "d": "",
@@ -112,23 +146,6 @@
    "by": []
   },
   {
-   "t": "Russia's Putin admits Finland missile incursion, blames technical fault",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
-   "src": "Reuters",
-   "at": 1798480912000,
-   "urgent": false,
-   "conf": 7,
-   "by": [
-    "LSM",
-    "Delfi",
-    "TVNET",
-    "Meduza",
-    "Yle",
-    "TV3"
-   ]
-  },
-  {
    "t": "ГЛАВНОЕ ЗА 28 ДЕКАБРЯ ⟩ Парковка в Риге подорожает, изменится налог на недвижимость и США ударили по Кубе",
    "d": "Уходящий день принес сразу несколько важных новостей - стало известно, как может измениться налог на недвижимость, в Риге планируется повысить плату за парковку автомобилей как минимум на треть, а США нанесли удар по Кубе. Об этих и друг…",
    "u": "https://rus.tvnet.lv/8608111/glavnoe-za-28-dekabrya-parkovka-v-rige-podorozhaet-izmenitsya-nalog-na-nedvizhimost-i-ssha-udarili-po-kube",
@@ -196,13 +213,12 @@
    "src": "TVNET",
    "at": 1798478151000,
    "urgent": false,
-   "conf": 7,
+   "conf": 6,
    "by": [
     "LSM",
     "Delfi",
     "Meduza",
     "Yle",
-    "Reuters",
     "TV3"
    ]
   },
@@ -213,14 +229,13 @@
    "src": "TV3",
    "at": 1798477917000,
    "urgent": false,
-   "conf": 7,
+   "conf": 6,
    "by": [
     "LSM",
     "Delfi",
     "TVNET",
     "Meduza",
-    "Yle",
-    "Reuters"
+    "Yle"
    ]
   },
   {
@@ -230,13 +245,12 @@
    "src": "Meduza",
    "at": 1798474190000,
    "urgent": false,
-   "conf": 7,
+   "conf": 6,
    "by": [
     "LSM",
     "Delfi",
     "TVNET",
     "Yle",
-    "Reuters",
     "TV3"
    ]
   },
@@ -271,13 +285,12 @@
    "src": "TVNET",
    "at": 1798471267000,
    "urgent": false,
-   "conf": 7,
+   "conf": 6,
    "by": [
     "LSM",
     "Delfi",
     "Meduza",
     "Yle",
-    "Reuters",
     "TV3"
    ]
   },
@@ -318,13 +331,12 @@
    "src": "Yle News",
    "at": 1798463213000,
    "urgent": false,
-   "conf": 7,
+   "conf": 6,
    "by": [
     "LSM",
     "Delfi",
     "TVNET",
     "Meduza",
-    "Reuters",
     "TV3"
    ]
   },
@@ -377,13 +389,12 @@
    "src": "TVNET",
    "at": 1798454261000,
    "urgent": false,
-   "conf": 7,
+   "conf": 6,
    "by": [
     "LSM",
     "Delfi",
     "Meduza",
     "Yle",
-    "Reuters",
     "TV3"
    ]
   },
@@ -458,33 +469,6 @@
    "urgent": false,
    "conf": 1,
    "by": []
-  },
-  {
-   "t": "Krievija uz Ukrainu šonakt raidījusi 197 lidrobotus",
-   "d": "Naktī uz pirmdienu krievi uz Ukrainu raidījuši 197 uzbrukuma lidrobotus un dronus imitatorus, ziņo Ukrainas Gaisa spēki.",
-   "u": "https://www.delfi.lv/46713439/arzemes/120147918/sonakt-krievija-uz-ukrainu-raidijusi-197-lidrobotus",
-   "src": "Delfi",
-   "at": 1798440119000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Nato plans AWACS air surveillance over Nordics following missile incursions",
-   "d": "Finland intercepted a Russian missile in its airspace last Wednesday.",
-   "u": "https://yle.fi/a/74-20264138?origin=rss",
-   "src": "Yle News",
-   "at": 1798439094000,
-   "urgent": false,
-   "conf": 7,
-   "by": [
-    "LSM",
-    "Delfi",
-    "TVNET",
-    "Meduza",
-    "Reuters",
-    "TV3"
-   ]
   }
  ],
  "trend": [
