@@ -2,6 +2,17 @@
  "LSM": {
   "items": [
    {
+    "t": "Lietuvā izmeklē iespējamu sankciju apiešanas shēmu",
+    "d": "Lietuvā apcietināti trīs Krievijas un divi Lietuvas pilsoņi aizdomās par starptautisko sankciju pārkāpšanu pret Krieviju. Lietuvas amatpersonas norāda, ka apcietinātie, iespējams, organizējuši Rietumvalstīs ražotu iekārtu piegādi Krievij…",
+    "u": "https://www.lsm.lv/raksts/zinas/ekonomika/29.12.2026-lietuva-izmekle-iespejamu-sankciju-apiesanas-shemu.a677998/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+    "src": "LSM",
+    "pub": "LSM",
+    "at": 1798560840000,
+    "urgent": false,
+    "sig": [],
+    "guid": "LSM:677998"
+   },
+   {
     "t": "Par 50 eiro kukuli – sods 7800 eiro. Uz Latvijas robežas aiztur Vācijas pilsoni",
     "d": "Otrajos Ziemassvētkos, 25. decembrī, Terehovas robežkontroles punktā Latvijas robežsargi aizturēja Vācijas pilsoni, kurš mēģināja&nbsp;piekukuļot robežsargu, piedāvājot viņam 50 eiro par robežas šķērsošanu ārpus rindas, informē Valsts ro…",
     "u": "https://www.lsm.lv/raksts/zinas/latvija/29.12.2026-par-50-eiro-kukuli-sods-7800-eiro-uz-latvijas-robezas-aiztur-vacijas-pilsoni.a677955/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -846,6 +857,17 @@
     "guid": "Reuters:CBMiswFBVV95cUxOMGxrYmZYYmpJV2tFNGxKanhDZGt2VVdfX0Q1ZlRxYjN0bFBlNExyTUJvdXQ2ZTlPMzdKeTNURzJjRTJHdU1fdFNCaXJqVzZCSmNHQVNieGxjZVU4cW9FQ1RPclBUbDFiX2JNbWV1QnBiYmpjSTY4WjJjOUU1S2JsczVoOGJZMTFxX2pHYW9EQlJoX0pGQzdpUW1VWWFFMEQzdGVsckJTWTlLZzB1dkJ2SkJqbw"
    },
    {
+    "t": "Ukraine 'significantly reduced' Russian military use of Crimea, Kyiv says",
+    "d": "",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ?oc=5",
+    "src": "Reuters",
+    "pub": "Reuters",
+    "at": 1798557980000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Reuters:CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ"
+   },
+   {
     "t": "Lithuania detains 5 over suspected supplies to Russian military",
     "d": "",
     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTmRPT3dYWGpVd0o5bElvT0VKZVFORG9FRl91dmN5blBFbGFUMmxuUnh3enNqbmhOZ20zWk4wSG9IZlFBSm9xQ3Q5VmpWTk42TWRya09tc3gwekxPUklHTDdvakVqNnZDN19pb2tPUmhPMUpienJmZUdZNW9fQVNmUEJ4RkY0ZWt2eWZPQTZwYnN2dUdEUmExLXBIMU1LVmprQ3BERA?oc=5",
@@ -910,7 +932,8 @@
     "guid": "TV3:CBMiyAFBVV95cUxNZ0VDTWRxc1JhZTFSUmtnbmVheEtObHBLeFdaVlVKMzF0VENDSGpjd3BmOXdCcEFtbUo0eTNkazJ2WkpDcHpNRzhBUGdOdFE4M3hmd003eVRLcFN1WGlMaXZBNlNVV1ptcVFZYVpLemIxd2VUcXNKR1I1RTFOOUFiZHo2TndwNUZLeGZyenJBckMwSUJhbDJMM2hRN1lkbWZZRVVDeEszcDEzVEtPcDZ4VnJHVi1ZYTZTazlDMzdzYVFGVkx0MlROUQ",
     "region": true
    }
-  ]
+  ],
+  "fail_since": 1798561861383
  },
  "Telegram: Ateo Breaking": {
   "items": []
