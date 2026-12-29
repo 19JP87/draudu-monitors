@@ -465,19 +465,6 @@
      "finland/missile"
     ],
     "guid": "TVNET RUS:pm#8608696"
-   },
-   {
-    "t": "Летевшему из Риги в Вильнюс самолету пришлось ждать разрешения на посадку из-за шаров с контрабандой",
-    "d": "В Рождественский сочельник в воздушном пространстве Литвы были зафиксированы четыре объекта, типичных для контрабандистских метеозондов, а полиция обнаружила шесть коробок нелегальных сигарет, сообщил в пятницу Национальный центр управле…",
-    "u": "https://rus.tvnet.lv/8608269/letevshemu-iz-rigi-v-vilnyus-samoletu-prishlos-zhdat-razresheniya-na-posadku-iz-za-sharov-s-kontrabandoy",
-    "src": "TVNET RUS",
-    "pub": "TVNET",
-    "at": 1798451194000,
-    "urgent": false,
-    "sig": [
-     "riga/airspace"
-    ],
-    "guid": "TVNET RUS:pm#8608269"
    }
   ]
  },
@@ -555,17 +542,6 @@
     "urgent": false,
     "sig": [],
     "guid": "ERR News:https://news.err.ee/1610234971"
-   },
-   {
-    "t": "MP on US attack on Cuba: What is stopping Russia from pulling something similar?",
-    "d": "Riigikogu Foreign Affairs Committee Chair Marko Mihkelson said a U.S. attack on Cuba could also embolden authoritarian countries such as Russia and China to push boundaries.",
-    "u": "https://news.err.ee/1610234860/mp-on-us-attack-on-cuba-what-is-stopping-russia-from-pulling-something-similar",
-    "src": "ERR News",
-    "pub": "ERR",
-    "at": 1798451640000,
-    "urgent": false,
-    "sig": [],
-    "guid": "ERR News:https://news.err.ee/1610234860"
    }
   ]
  },
@@ -734,17 +710,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Meduza:https://meduza.io/en/feature/2026/12/28/russia-s-father-frost-gives-military-equipment-to-soldiers-on-the-front-lines-and-visits-russian-mercenaries-in-africa"
-   },
-   {
-    "t": "Russian Embassy in Cuba urges citizens to stock up on food and water and stay away from military sites",
-    "d": "The Russian Embassy in Cuba has urged Russian citizens on the island to stay away from military and government facilities and to follow official statements and guidance from the embassy and local authorities.",
-    "u": "https://meduza.io/en/news/2026/12/28/russian-embassy-in-cuba-urges-citizens-to-stock-up-on-food-and-water-and-stay-away-from-military-sites",
-    "src": "Meduza",
-    "pub": "Meduza",
-    "at": 1798451823000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Meduza:https://meduza.io/en/news/2026/12/28/russian-embassy-in-cuba-urges-citizens-to-stock-up-on-food-and-water-and-stay-away-from-military-sites"
    }
   ]
  },
