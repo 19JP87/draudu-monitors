@@ -1,6 +1,30 @@
 {
- "updated": 1798524942108,
+ "updated": 1798525858712,
  "items": [
+  {
+   "t": "Krievijas uzbrukumā Sumu apgabalam trīs nogalinātie",
+   "d": "Krievijas lidrobotu uzbrukumā Sumu apgabalā Ukrainas ziemeļaustrumos pirmdienas vakarā nogalināti vismaz trīs cilvēki.",
+   "u": "https://www.delfi.lv/46713439/arzemes/120148059/krievijas-uzbrukuma-sumu-apgabalam-tris-nogalinatie",
+   "src": "Delfi",
+   "at": 1798525362000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "TVNET"
+   ]
+  },
+  {
+   "t": "Putin tells Stubb missile entered Finland due to technical fault",
+   "d": "Finnish President Alexander Stubb spoke by phone with Russian President Vladimir Putin on Monday.",
+   "u": "https://yle.fi/a/74-20264274?origin=rss",
+   "src": "Yle News",
+   "at": 1798525172000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "Reuters"
+   ]
+  },
   {
    "t": "Krievijas uzbrukumā Sumu apgabalam trīs nogalinātie",
    "d": "Krievijas lidrobotu uzbrukumā Sumu apgabalā Ukrainas ziemeļaustrumos pirmdienas vakarā nogalināti vismaz trīs cilvēki.",
@@ -8,8 +32,10 @@
    "src": "TVNET",
    "at": 1798521762000,
    "urgent": false,
-   "conf": 1,
-   "by": []
+   "conf": 2,
+   "by": [
+    "Delfi"
+   ]
   },
   {
    "t": "Russia's Putin admits Finland missile incursion, blames technical fault",
@@ -18,11 +44,12 @@
    "src": "Reuters",
    "at": 1798521592000,
    "urgent": false,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "LSM",
     "Delfi",
-    "TVNET"
+    "TVNET",
+    "Yle"
    ]
   },
   {
@@ -446,26 +473,6 @@
    "u": "https://www.lsm.lv/raksts/skatpunkts/28.12.2026-kars-ukraina-fotografu-acim-2026-gada-27-decembris.a677726/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM",
    "at": 1798443540000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Starp svētku pamieriem Krievija turpina uzbrukumus Ukrainai – naktī raidīti 197 droni",
-   "d": "Naktī uz pirmdienu krievi uz Ukrainu raidījuši 197 uzbrukuma lidrobotus un dronus imitatorus, ziņo Ukrainas Gaisa spēki.",
-   "u": "https://www.tvnet.lv/8608106/starp-svetku-pamieriem-krievija-turpina-uzbrukumus-ukrainai-nakti-raiditi-197-droni",
-   "src": "TVNET",
-   "at": 1798440376000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Krievija uz Ukrainu šonakt raidījusi 197 lidrobotus",
-   "d": "Naktī uz pirmdienu krievi uz Ukrainu raidījuši 197 uzbrukuma lidrobotus un dronus imitatorus, ziņo Ukrainas Gaisa spēki.",
-   "u": "https://www.delfi.lv/46713439/arzemes/120147918/sonakt-krievija-uz-ukrainu-raidijusi-197-lidrobotus",
-   "src": "Delfi",
-   "at": 1798440119000,
    "urgent": false,
    "conf": 1,
    "by": []
