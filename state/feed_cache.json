@@ -2,6 +2,17 @@
  "LSM": {
   "items": [
    {
+    "t": "Rīgas lidostā pabeigta jaunā gaisa satiksmes vadības torņa izbūve",
+    "d": "Rīgas lidostā pabeigta jaunā gaisa satiksmes vadības torņa būvniecība. Gandrīz 50 metru augstā būve nomainīs pagājušā gadsimta 70.&nbsp;gados celto torni, kurš vairs neatbilst lidostas attīstībai. Jaunajā kompleksā būs ne tikai mūsdienīg…",
+    "u": "https://www.lsm.lv/raksts/zinas/latvija/29.12.2026-rigas-lidosta-pabeigta-jauna-gaisa-satiksmes-vadibas-torna-izbuve.a677963/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+    "src": "LSM",
+    "pub": "LSM",
+    "at": 1798562400000,
+    "urgent": false,
+    "sig": [],
+    "guid": "LSM:677963"
+   },
+   {
     "t": "Lietuvā izmeklē iespējamu sankciju apiešanas shēmu",
     "d": "Lietuvā apcietināti trīs Krievijas un divi Lietuvas pilsoņi aizdomās par starptautisko sankciju pārkāpšanu pret Krieviju. Lietuvas amatpersonas norāda, ka apcietinātie, iespējams, organizējuši Rietumvalstīs ražotu iekārtu piegādi Krievij…",
     "u": "https://www.lsm.lv/raksts/zinas/ekonomika/29.12.2026-lietuva-izmekle-iespejamu-sankciju-apiesanas-shemu.a677998/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -14,7 +25,7 @@
    },
    {
     "t": "Par 50 eiro kukuli – sods 7800 eiro. Uz Latvijas robežas aiztur Vācijas pilsoni",
-    "d": "Otrajos Ziemassvētkos, 25. decembrī, Terehovas robežkontroles punktā Latvijas robežsargi aizturēja Vācijas pilsoni, kurš mēģināja&nbsp;piekukuļot robežsargu, piedāvājot viņam 50 eiro par robežas šķērsošanu ārpus rindas, informē Valsts ro…",
+    "d": "Pirmajos Ziemassvētkos, 25. decembrī, Terehovas robežkontroles punktā Latvijas robežsargi aizturēja Vācijas pilsoni, kurš mēģināja&nbsp;piekukuļot robežsargu, piedāvājot viņam 50 eiro par robežas šķērsošanu ārpus rindas, informē Valsts r…",
     "u": "https://www.lsm.lv/raksts/zinas/latvija/29.12.2026-par-50-eiro-kukuli-sods-7800-eiro-uz-latvijas-robezas-aiztur-vacijas-pilsoni.a677955/?utm_source=rss&utm_campaign=rss&utm_medium=links",
     "src": "LSM",
     "pub": "LSM",
@@ -932,8 +943,7 @@
     "guid": "TV3:CBMiyAFBVV95cUxNZ0VDTWRxc1JhZTFSUmtnbmVheEtObHBLeFdaVlVKMzF0VENDSGpjd3BmOXdCcEFtbUo0eTNkazJ2WkpDcHpNRzhBUGdOdFE4M3hmd003eVRLcFN1WGlMaXZBNlNVV1ptcVFZYVpLemIxd2VUcXNKR1I1RTFOOUFiZHo2TndwNUZLeGZyenJBckMwSUJhbDJMM2hRN1lkbWZZRVVDeEszcDEzVEtPcDZ4VnJHVi1ZYTZTazlDMzdzYVFGVkx0MlROUQ",
     "region": true
    }
-  ],
-  "fail_since": 1798561861383
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": []
