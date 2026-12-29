@@ -67,6 +67,19 @@
  "Delfi": {
   "items": [
    {
+    "t": "Spēku reizinātājs jeb Baltijas jūrā \"viņi nebāzīsies\": kā jūras droni var spēcināt ūdeņu aizsardzību",
+    "d": "Jūras droni spēj veikt virkni uzdevumu, turklāt tādos apstākļos, kuros mazāki karakuģi ar apkalpi vairs nejūtas komfortabli. Peldošie droni Baltijas jūrā nespēj darboties vienīgi tad, kad jūra ir aizsalusi, ir pārliecināts dronu ražotāja…",
+    "u": "https://www.delfi.lv/46713439/arzemes/120148080/speku-reizinatajs-jeb-baltijas-jura-vini-nebazisies-ka-juras-droni-var-specinat-udenu-aizsardzibu",
+    "src": "Delfi",
+    "pub": "Delfi",
+    "at": 1798535977000,
+    "urgent": false,
+    "sig": [
+     "baltic/drone"
+    ],
+    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120148080/speku-reizinatajs-jeb-baltijas-jura-vini-nebazisies-ka-juras-droni-var-specinat-udenu-aizsardzibu"
+   },
+   {
     "t": "Krievijas uzbrukumā Sumu apgabalam trīs nogalinātie",
     "d": "Krievijas lidrobotu uzbrukumā Sumu apgabalā Ukrainas ziemeļaustrumos pirmdienas vakarā nogalināti vismaz trīs cilvēki.",
     "u": "https://www.delfi.lv/46713439/arzemes/120148059/krievijas-uzbrukuma-sumu-apgabalam-tris-nogalinatie",
@@ -681,7 +694,8 @@
     "sig": [],
     "guid": "Reuters:CBMiswFBVV95cUxOMGxrYmZYYmpJV2tFNGxKanhDZGt2VVdfX0Q1ZlRxYjN0bFBlNExyTUJvdXQ2ZTlPMzdKeTNURzJjRTJHdU1fdFNCaXJqVzZCSmNHQVNieGxjZVU4cW9FQ1RPclBUbDFiX2JNbWV1QnBiYmpjSTY4WjJjOUU1S2JsczVoOGJZMTFxX2pHYW9EQlJoX0pGQzdpUW1VWWFFMEQzdGVsckJTWTlLZzB1dkJ2SkJqbw"
    }
-  ]
+  ],
+  "fail_since": 1798536661689
  },
  "TV3": {
   "items": [

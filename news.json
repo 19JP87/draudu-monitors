@@ -1,6 +1,16 @@
 {
- "updated": 1798534877188,
+ "updated": 1798536661689,
  "items": [
+  {
+   "t": "Spēku reizinātājs jeb Baltijas jūrā \"viņi nebāzīsies\": kā jūras droni var spēcināt ūdeņu aizsardzību",
+   "d": "Jūras droni spēj veikt virkni uzdevumu, turklāt tādos apstākļos, kuros mazāki karakuģi ar apkalpi vairs nejūtas komfortabli. Peldošie droni Baltijas jūrā nespēj darboties vienīgi tad, kad jūra ir aizsalusi, ir pārliecināts dronu ražotāja…",
+   "u": "https://www.delfi.lv/46713439/arzemes/120148080/speku-reizinatajs-jeb-baltijas-jura-vini-nebazisies-ka-juras-droni-var-specinat-udenu-aizsardzibu",
+   "src": "Delfi",
+   "at": 1798535977000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Expert: No reason to trust Putin's words on Finland missile breach",
    "d": "Russian leader Vladimir Putin cannot be trusted on his apology over the missile that entered Finland, International Center for Defense and Security (ICDS) director Kristi Raik says.",
@@ -478,16 +488,6 @@
     "Yle",
     "TV3"
    ]
-  },
-  {
-   "t": "Russian Embassy in Cuba urges citizens to stock up on food and water and stay away from military sites",
-   "d": "The Russian Embassy in Cuba has urged Russian citizens on the island to stay away from military and government facilities and to follow official statements and guidance from the embassy and local authorities.",
-   "u": "https://meduza.io/en/news/2026/12/28/russian-embassy-in-cuba-urges-citizens-to-stock-up-on-food-and-water-and-stay-away-from-military-sites",
-   "src": "Meduza",
-   "at": 1798451823000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
   }
  ],
  "trend": [
