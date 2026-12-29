@@ -1,5 +1,5 @@
 {
- "updated": 1798574471389,
+ "updated": 1798576277045,
  "items": [
   {
    "t": "Išingers brīdina par militārās eskalācijas risku pēc Krievijas raķetes notriekšanas virs Somijas",
@@ -329,22 +329,6 @@
    ]
   },
   {
-   "t": "Russia's Putin admits Finland missile incursion, blames technical fault",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
-   "src": "Reuters",
-   "at": 1798521592000,
-   "urgent": false,
-   "conf": 6,
-   "by": [
-    "LSM",
-    "Delfi",
-    "TVNET",
-    "ERR",
-    "Yle"
-   ]
-  },
-  {
    "t": "Pasaulē dalās viedokļi par ASV triecienu Kubai; Latvija aicina respektēt tautas gribu",
    "d": "Starptautiskā sabiedrība ir pārsvarā nosodījusi ASV militāro triecienu Kubai, kas pirmdienas rītā tika veikts pēc prezidenta Donalda Trampa pavēles.",
    "u": "https://www.delfi.lv/46713439/arzemes/120148052/pasaule-dalas-viedokli-par-asv-triecienu-kubai-eiropa-tukstosiem-cilveku-proteste",
@@ -437,6 +421,16 @@
    "u": "https://www.tvnet.lv/8608711/zelenskis-bridina-par-krievijas-planiem-rikot-jaunu-verienigu-rakesu-uzbrukumu-ukrainai",
    "src": "TVNET",
    "at": 1798483114000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Zelenskis: Krievija gatavo jaunu masveida raķešu triecienu Ukrainai",
+   "d": "Krievija plāno jaunu masveida raķešu triecienu Ukrainai, kurā varētu tikt izmantotas aptuveni 70 dažāda tipa raķetes, par to Ukrainas prezidentam Volodimiram Zelenskim ziņoja Galvenās izlūkošanas pārvaldes vadītājs Olehs Ivaščenko.",
+   "u": "https://www.delfi.lv/46713439/arzemes/120148042/zelenskis-krievija-gatavo-jaunu-masveida-rakesu-triecienu-ukrainai",
+   "src": "Delfi",
+   "at": 1798483108000,
    "urgent": false,
    "conf": 1,
    "by": []
