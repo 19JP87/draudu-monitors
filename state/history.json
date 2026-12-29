@@ -976,5 +976,30 @@
    "dipl": 0,
    "alert": 0
   }
+ },
+ {
+  "at": "2026-12-29T13:27:00Z",
+  "level": 2,
+  "trend": "flat",
+  "index": 32,
+  "headline": "Paaugstināta modrība: 29.12. pēcpusdienā jaunu militāru draudu pazīmju Latvijai nav; Polijas premjerministrs apstiprināja, ka 26.12. Polijā nokritušais drons bija Krievijas, un brīdināja par Krievijas mēģinājumiem šķelt NATO.",
+  "summary": "Kopš 29.12. rīta jaunu militāru vai hibrīdincidentu Latvijā un Baltijas valstīs neatradām, un neviens indikators nav mainījies. Polijas premjerministrs Tusks 29.12. teica, ka Polijas dienesti atkārtoti apstiprinājuši 26.12. nokritušā drona Krievijas izcelsmi, un brīdināja, ka Krievija mēģina šķelt NATO, pret sabiedrotajiem izturoties atšķirīgi (Reuters 29.12.). Latvijas Valsts robežsardze saņems 40,4 miljonus eiro dronu un pretdronu sistēmām (LSM 29.12.). Spēku koncentrācija pie Baltijas robežām nav novērota, Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu, bet hibrīd- un kiberdraudus – kā augstus.",
+  "changes": [],
+  "ind": {
+   "forces": 1,
+   "mob": 1,
+   "ukr": 1,
+   "blr": 1,
+   "lvintel": 1,
+   "allies": 1,
+   "rhet": 2,
+   "blog": 2,
+   "nuke": 1,
+   "hybrid": 2,
+   "sea": 1,
+   "cyber": 2,
+   "dipl": 0,
+   "alert": 0
+  }
  }
 ]

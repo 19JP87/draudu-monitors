@@ -498,8 +498,7 @@
     "sig": [],
     "guid": "ERR News:https://news.err.ee/1610234860"
    }
-  ],
-  "fail_since": 1798550147126
+  ]
  },
  "Postimees": {
   "items": []
@@ -753,15 +752,19 @@
     "region": true
    },
    {
-    "t": "Russian jet-powered drones kill four in Ukraine's Kharkiv region, prosecutors say",
+    "t": "Poland warns of Russian attempts to divide NATO over airspace incursions",
     "d": "",
-    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa0JDOC0wSkR2NDh1d1hrSjNWSXBEMHlUVndRb25TZGxWeWVySFdWaURLT2UtNkZBTnFvNFdTZnNoUE1lWkVXYUdnS2tMOEZPUjlndkpDT3huWWlxZVliQU5DYm4wX2p6alMyNzhsRFJ6d0hPWnRjTTd6anJHekxXUVpRVjVmcUhSdmRlZ1U0R2xKRlRrQmtXOFVDZk5Xb01ZOXV5aDNXTkd1cVRMaFNhUjc0VnJaUW9YUHc?oc=5",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMWlYb1FZVVRQTWlVRGRhRDJQQnRCSE51S2xDQ0lfSExJeXN1emVwUU9MSW1WNUNQNUQ2RXh5eDVZNUhfaXNmTG9yNG5QMFltTGtyMjgzOXVfRXZpRTE2STZhajVrM1JQUWhXbzJncWgxUHRBaGRpejhURm5aNGFVTmFRNDg3akFQRWFEaHM4VUd2TVpBOGxkbHdLaS1HWjJwVk00THVYOFVrbnB6?oc=5",
     "src": "Reuters",
     "pub": "Reuters",
-    "at": 1798505470000,
+    "at": 1798547643000,
     "urgent": false,
-    "sig": [],
-    "guid": "Reuters:CBMiugFBVV95cUxNa0JDOC0wSkR2NDh1d1hrSjNWSXBEMHlUVndRb25TZGxWeWVySFdWaURLT2UtNkZBTnFvNFdTZnNoUE1lWkVXYUdnS2tMOEZPUjlndkpDT3huWWlxZVliQU5DYm4wX2p6alMyNzhsRFJ6d0hPWnRjTTd6anJHekxXUVpRVjVmcUhSdmRlZ1U0R2xKRlRrQmtXOFVDZk5Xb01ZOXV5aDNXTkd1cVRMaFNhUjc0VnJaUW9YUHc"
+    "sig": [
+     "poland/airspace",
+     "poland/invasion"
+    ],
+    "guid": "Reuters:CBMirAFBVV95cUxPMWlYb1FZVVRQTWlVRGRhRDJQQnRCSE51S2xDQ0lfSExJeXN1emVwUU9MSW1WNUNQNUQ2RXh5eDVZNUhfaXNmTG9yNG5QMFltTGtyMjgzOXVfRXZpRTE2STZhajVrM1JQUWhXbzJncWgxUHRBaGRpejhURm5aNGFVTmFRNDg3akFQRWFEaHM4VUd2TVpBOGxkbHdLaS1HWjJwVk00THVYOFVrbnB6",
+    "region": true
    },
    {
     "t": "Ukrainian military says it struck anti-aircraft facility in southern Russia",
@@ -808,19 +811,15 @@
     "guid": "Reuters:CBMipAFBVV95cUxNTmRPT3dYWGpVd0o5bElvT0VKZVFORG9FRl91dmN5blBFbGFUMmxuUnh3enNqbmhOZ20zWk4wSG9IZlFBSm9xQ3Q5VmpWTk42TWRya09tc3gwekxPUklHTDdvakVqNnZDN19pb2tPUmhPMUpienJmZUdZNW9fQVNmUEJ4RkY0ZWt2eWZPQTZwYnN2dUdEUmExLXBIMU1LVmprQ3BERA"
    },
    {
-    "t": "Poland warns of Russian attempts to divide NATO over airspace incursions",
+    "t": "Russian jet-powered drones kill four in Ukraine's Kharkiv region, prosecutors say",
     "d": "",
-    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMWlYb1FZVVRQTWlVRGRhRDJQQnRCSE51S2xDQ0lfSExJeXN1emVwUU9MSW1WNUNQNUQ2RXh5eDVZNUhfaXNmTG9yNG5QMFltTGtyMjgzOXVfRXZpRTE2STZhajVrM1JQUWhXbzJncWgxUHRBaGRpejhURm5aNGFVTmFRNDg3akFQRWFEaHM4VUd2TVpBOGxkbHdLaS1HWjJwVk00THVYOFVrbnB6?oc=5",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa0JDOC0wSkR2NDh1d1hrSjNWSXBEMHlUVndRb25TZGxWeWVySFdWaURLT2UtNkZBTnFvNFdTZnNoUE1lWkVXYUdnS2tMOEZPUjlndkpDT3huWWlxZVliQU5DYm4wX2p6alMyNzhsRFJ6d0hPWnRjTTd6anJHekxXUVpRVjVmcUhSdmRlZ1U0R2xKRlRrQmtXOFVDZk5Xb01ZOXV5aDNXTkd1cVRMaFNhUjc0VnJaUW9YUHc?oc=5",
     "src": "Reuters",
     "pub": "Reuters",
-    "at": 1798547643000,
+    "at": 1798505470000,
     "urgent": false,
-    "sig": [
-     "poland/airspace",
-     "poland/invasion"
-    ],
-    "guid": "Reuters:CBMirAFBVV95cUxPMWlYb1FZVVRQTWlVRGRhRDJQQnRCSE51S2xDQ0lfSExJeXN1emVwUU9MSW1WNUNQNUQ2RXh5eDVZNUhfaXNmTG9yNG5QMFltTGtyMjgzOXVfRXZpRTE2STZhajVrM1JQUWhXbzJncWgxUHRBaGRpejhURm5aNGFVTmFRNDg3akFQRWFEaHM4VUd2TVpBOGxkbHdLaS1HWjJwVk00THVYOFVrbnB6",
-    "region": true
+    "sig": [],
+    "guid": "Reuters:CBMiugFBVV95cUxNa0JDOC0wSkR2NDh1d1hrSjNWSXBEMHlUVndRb25TZGxWeWVySFdWaURLT2UtNkZBTnFvNFdTZnNoUE1lWkVXYUdnS2tMOEZPUjlndkpDT3huWWlxZVliQU5DYm4wX2p6alMyNzhsRFJ6d0hPWnRjTTd6anJHekxXUVpRVjVmcUhSdmRlZ1U0R2xKRlRrQmtXOFVDZk5Xb01ZOXV5aDNXTkd1cVRMaFNhUjc0VnJaUW9YUHc"
    },
    {
     "t": "Putin expresses regret over Russian missile entering Finnish airspace",
