@@ -373,8 +373,7 @@
     "sig": [],
     "guid": "ERR News:https://news.err.ee/1610234860"
    }
-  ],
-  "fail_since": 1798532147683
+  ]
  },
  "Postimees": {
   "items": []
@@ -439,6 +438,17 @@
  },
  "Meduza": {
   "items": [
+   {
+    "t": "Russian police tried to force an 18-year-old woman to sign a military contract and go to war in Ukraine",
+    "d": "Police in a city in Russia’s Kemerovo region detained two women, ages 17 and 18, last week and began pressuring them to sign a contract with the Defense Ministry, a local human rights activist anonymously told the project Slovo Zashchite…",
+    "u": "https://meduza.io/en/news/2026/12/29/russian-police-tried-to-force-an-18-year-old-woman-to-sign-a-military-contract-and-go-to-war-in-ukraine",
+    "src": "Meduza",
+    "pub": "Meduza",
+    "at": 1798532973000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Meduza:https://meduza.io/en/news/2026/12/29/russian-police-tried-to-force-an-18-year-old-woman-to-sign-a-military-contract-and-go-to-war-in-ukraine"
+   },
    {
     "t": "Filmmaker Nikita Mikhalkov told Putin that Russia’s army deserves a saint of its own, just like the navy. A day later, the church canonized 18th-century general Alexander Suvorov.",
     "d": "The Russian Orthodox Church has canonized military commander Alexander Suvorov as one of the Righteous for veneration throughout the church, according to the Moscow Patriarchate’s website.",

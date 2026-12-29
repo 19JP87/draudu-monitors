@@ -1,6 +1,16 @@
 {
- "updated": 1798528544848,
+ "updated": 1798533947637,
  "items": [
+  {
+   "t": "Russian police tried to force an 18-year-old woman to sign a military contract and go to war in Ukraine",
+   "d": "Police in a city in Russia’s Kemerovo region detained two women, ages 17 and 18, last week and began pressuring them to sign a contract with the Defense Ministry, a local human rights activist anonymously told the project Slovo Zashchite…",
+   "u": "https://meduza.io/en/news/2026/12/29/russian-police-tried-to-force-an-18-year-old-woman-to-sign-a-military-contract-and-go-to-war-in-ukraine",
+   "src": "Meduza",
+   "at": 1798532973000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Krievijas uzbrukumā Sumu apgabalam trīs nogalinātie",
    "d": "Krievijas lidrobotu uzbrukumā Sumu apgabalā Ukrainas ziemeļaustrumos pirmdienas vakarā nogalināti vismaz trīs cilvēki.",
@@ -472,18 +482,6 @@
    "urgent": false,
    "conf": 1,
    "by": []
-  },
-  {
-   "t": "Ukrainian drone strikes damage homes in southern Russia, injuring nine. Reports say aircraft factory in Smolensk region was also targeted.",
-   "d": "Ukrainian drones attacked several Russian regions overnight on December 28.",
-   "u": "https://meduza.io/en/news/2026/12/28/ukrainian-drone-strikes-damage-homes-in-southern-russia-injuring-nine-reports-say-aircraft-factory-in-smolensk-region-was-also-targeted",
-   "src": "Meduza",
-   "at": 1798448375000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "Reuters"
-   ]
   }
  ],
  "trend": [
