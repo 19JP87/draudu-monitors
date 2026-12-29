@@ -91,6 +91,19 @@
  "LSM English": {
   "items": [
    {
+    "t": "German citizen fined for attempted bribing of Latvian border guard",
+    "d": "On 25 December, Latvian border guards detained a German citizen at the Terehova border checkpoint who had attempted to bribe a border guard by offering him 50 euros to cross the border without queuing, according to the State Border Guard.",
+    "u": "https://eng.lsm.lv/article/society/crime/29.12.2026-german-citizen-fined-for-attempted-bribing-of-latvian-border-guard.a677971/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+    "src": "LSM English",
+    "pub": "LSM",
+    "at": 1798551699000,
+    "urgent": false,
+    "sig": [
+     "latvia/border"
+    ],
+    "guid": "LSM English:677971"
+   },
+   {
     "t": "Drones and anti-drone systems to be bought for Latvia’s borders",
     "d": "The European Commission has approved the Ministry of the Interior’s (MoI) ‘SkyShield’ project, for the implementation of which the State Border Guard has been allocated 40.4 million euros, the MoI announced on Tuesday.",
     "u": "https://eng.lsm.lv/article/society/defence/29.12.2026-drones-and-anti-drone-systems-to-be-bought-for-latvias-borders.a677949/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -231,6 +244,17 @@
  },
  "TVNET": {
   "items": [
+   {
+    "t": "Krievija turpina postošus uzbrukumus Zaporižjai; otrdien nogalināti trīs cilvēki",
+    "d": "Krievijas armijas triecienos Zaporižjā otrdienas rītā nogalināti trīs cilvēki, pavēstīja Zaporižjas apgabala administrācijas vadītājs Mihailo Semikins.",
+    "u": "https://www.tvnet.lv/8609193/krievija-turpina-postosus-uzbrukumus-zaporizjai-otrdien-nogalinati-tris-cilveki",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798551026000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8609193"
+   },
    {
     "t": "\"Tikai iedvesmos Putinu.\" Ukraina bažījas par ASV triecieniem Kubai",
     "d": "Ukrainas amatpersonas bažījas, ka ASV prezidenta Donalda Trampa militārā operācija pret Kubu iedvesmos Krievijas diktatoru Vladimiru Putinu un novērsīs uzmanību no kara Ukrainā, vēsta tīmekļa medijs \"Politico\", atsaucoties uz avotiem Ukr…",
@@ -564,6 +588,17 @@
  "Meduza": {
   "items": [
    {
+    "t": "Russia fines satirical blogger for posts about Ukrainian drone attacks on Moscow and St. Petersburg — even though one contained no footage of the strikes",
+    "d": "A magistrate judge at Moscow’s court district No. 416 fined Dmitry Purkin, known as the blogger “Ded Arkhimed,” over posts about a Ukrainian drone attack, the press service of the Moscow courts said.",
+    "u": "https://meduza.io/en/news/2026/12/29/russia-fines-satirical-blogger-for-posts-about-ukrainian-drone-attacks-on-moscow-and-st-petersburg-even-though-one-contained-no-footage-of-the-strikes",
+    "src": "Meduza",
+    "pub": "Meduza",
+    "at": 1798551193000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Meduza:https://meduza.io/en/news/2026/12/29/russia-fines-satirical-blogger-for-posts-about-ukrainian-drone-attacks-on-moscow-and-st-petersburg-even-though-one-contained-no-footage-of-the-strikes"
+   },
+   {
     "t": "In 2026, Russia’s war came home. A year of air raid alerts and Ukrainian strikes, from Moscow to Siberia and the Arctic, in photos.",
     "d": "In 2026, Ukraine launched a campaign to “force Russia to make peace.” Kyiv has been striking oil infrastructure, online marketplaces, and data centers. Air raid alerts now sound in regions far from the front lines, places that had never …",
     "u": "https://meduza.io/en/feature/2026/12/29/in-2026-russia-s-war-came-home-a-year-of-air-raid-alerts-and-ukrainian-strikes-from-moscow-to-siberia-and-the-arctic-in-photos",
@@ -835,7 +870,8 @@
     ],
     "guid": "Reuters:CBMiZ0FVX3lxTE12YXZEdGlMTXcyaVFmdVpYamVOR3pHWURyVmFqWC14azdrLWxSU0xQRGNRNlpXMjN0eU15c0VVc3U3RlQ4TExNNmdmRUV6eGxFVFJGMFlXRV9fbnJwNkptRmFFczBpNk0"
    }
-  ]
+  ],
+  "fail_since": 1798551954773
  },
  "TV3": {
   "items": [

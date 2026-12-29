@@ -1,6 +1,36 @@
 {
- "updated": 1798550147126,
+ "updated": 1798551954773,
  "items": [
+  {
+   "t": "German citizen fined for attempted bribing of Latvian border guard",
+   "d": "On 25 December, Latvian border guards detained a German citizen at the Terehova border checkpoint who had attempted to bribe a border guard by offering him 50 euros to cross the border without queuing, according to the State Border Guard.",
+   "u": "https://eng.lsm.lv/article/society/crime/29.12.2026-german-citizen-fined-for-attempted-bribing-of-latvian-border-guard.a677971/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM English",
+   "at": 1798551699000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Russia fines satirical blogger for posts about Ukrainian drone attacks on Moscow and St. Petersburg — even though one contained no footage of the strikes",
+   "d": "A magistrate judge at Moscow’s court district No. 416 fined Dmitry Purkin, known as the blogger “Ded Arkhimed,” over posts about a Ukrainian drone attack, the press service of the Moscow courts said.",
+   "u": "https://meduza.io/en/news/2026/12/29/russia-fines-satirical-blogger-for-posts-about-ukrainian-drone-attacks-on-moscow-and-st-petersburg-even-though-one-contained-no-footage-of-the-strikes",
+   "src": "Meduza",
+   "at": 1798551193000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Krievija turpina postošus uzbrukumus Zaporižjai; otrdien nogalināti trīs cilvēki",
+   "d": "Krievijas armijas triecienos Zaporižjā otrdienas rītā nogalināti trīs cilvēki, pavēstīja Zaporižjas apgabala administrācijas vadītājs Mihailo Semikins.",
+   "u": "https://www.tvnet.lv/8609193/krievija-turpina-postosus-uzbrukumus-zaporizjai-otrdien-nogalinati-tris-cilveki",
+   "src": "TVNET",
+   "at": 1798551026000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Putins baidās no masveida mobilizācijas: talkā nāk piespiešana, draudi un meli, raksta \"Le Monde\"",
    "d": "Kremlis nevēlas riskēt, izsludinot vispārēju mobilizāciju, tāpēc ir pastiprinājis vervēšanu ar visdažādākajām metodēm, lai ik mēnesi piesaistītu 30 000 līdz 35 000 cilvēku – tik daudz nepieciešams, lai papildinātu vienības, kas cieš arvi…",
@@ -420,47 +450,6 @@
     "TVNET",
     "Meduza",
     "Yle",
-    "Reuters"
-   ]
-  },
-  {
-   "t": "Putin called Finnish President Alexander Stubb about a Russian missile shot down in Finland and blamed the incident on a ‘technical malfunction,’ Helsinki says",
-   "d": "Finnish President Alexander Stubb spoke by phone with Russian President Vladimir Putin, Stubb’s office said.",
-   "u": "https://meduza.io/en/news/2026/12/28/putin-called-finnish-president-alexander-stubb-about-a-russian-missile-shot-down-in-finland-and-blamed-the-incident-on-a-technical-malfunction-helsinki-says",
-   "src": "Meduza",
-   "at": 1798474190000,
-   "urgent": false,
-   "conf": 7,
-   "by": [
-    "LSM",
-    "Delfi",
-    "TVNET",
-    "Yle",
-    "Reuters",
-    "TV3"
-   ]
-  },
-  {
-   "t": "Mustjõgi river nears 30-year December high close to Latvian border",
-   "d": "Water levels in the Mustjõgi river in South Estonia have climbed close to a 30-year December high following a period of unusually mild weather, heavy rain and melting snow.",
-   "u": "https://news.err.ee/1610234983/mustjogi-river-nears-30-year-december-high-close-to-latvian-border",
-   "src": "ERR News",
-   "at": 1798472760000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "TVNET"
-   ]
-  },
-  {
-   "t": "Russian strikes kill four people in Ukraine as Ukrainian drones injure 15 in southern Russia, officials say",
-   "d": "Ukraine regularly strikes targets in Russia with long-range Flamingo missiles. Ukraine used the missiles in its latest attacks on the Crimean Bridge. You can read more about Flamingo missiles here. The photos below show the launch of a F…",
-   "u": "https://meduza.io/en/feature/2026/12/28/russian-strikes-kill-four-people-in-ukraine-as-ukrainian-drones-injure-15-in-southern-russia-officials-say",
-   "src": "Meduza",
-   "at": 1798472557000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
     "Reuters"
    ]
   }
