@@ -1,5 +1,5 @@
 {
- "updated": 1798553749509,
+ "updated": 1798555548664,
  "items": [
   {
    "t": "German citizen fined for attempted bribing of Latvian border guard",
@@ -222,6 +222,22 @@
    ]
   },
   {
+   "t": "Russia's Putin admits Finland missile incursion, blames technical fault",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
+   "src": "Reuters",
+   "at": 1798521592000,
+   "urgent": false,
+   "conf": 6,
+   "by": [
+    "LSM",
+    "Delfi",
+    "TVNET",
+    "ERR",
+    "Yle"
+   ]
+  },
+  {
    "t": "Pasaulē dalās viedokļi par ASV triecienu Kubai; Latvija aicina respektēt tautas gribu",
    "d": "Starptautiskā sabiedrība ir pārsvarā nosodījusi ASV militāro triecienu Kubai, kas pirmdienas rītā tika veikts pēc prezidenta Donalda Trampa pavēles.",
    "u": "https://www.delfi.lv/46713439/arzemes/120148052/pasaule-dalas-viedokli-par-asv-triecienu-kubai-eiropa-tukstosiem-cilveku-proteste",
@@ -434,23 +450,6 @@
     "Yle",
     "Reuters",
     "TV3"
-   ]
-  },
-  {
-   "t": "Putins sazvanījies ar Stubu un atzinis, ka Krievijas raķete ielidojusi Somijā tehniskas kļūmes dēļ",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ0VDTWRxc1JhZTFSUmtnbmVheEtObHBLeFdaVlVKMzF0VENDSGpjd3BmOXdCcEFtbUo0eTNkazJ2WkpDcHpNRzhBUGdOdFE4M3hmd003eVRLcFN1WGlMaXZBNlNVV1ptcVFZYVpLemIxd2VUcXNKR1I1RTFOOUFiZHo2TndwNUZLeGZyenJBckMwSUJhbDJMM2hRN1lkbWZZRVVDeEszcDEzVEtPcDZ4VnJHVi1ZYTZTazlDMzdzYVFGVkx0MlROUQ?oc=5",
-   "src": "TV3",
-   "at": 1798477917000,
-   "urgent": false,
-   "conf": 7,
-   "by": [
-    "LSM",
-    "Delfi",
-    "TVNET",
-    "Meduza",
-    "Yle",
-    "Reuters"
    ]
   }
  ],
