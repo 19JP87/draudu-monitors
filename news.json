@@ -1,6 +1,20 @@
 {
- "updated": 1798562763096,
+ "updated": 1798565465070,
  "items": [
+  {
+   "t": "Somijas prezidents Stubs: Putins telefonsarunā atvainojās par raķetes ielidošanu",
+   "d": "Somijas prezidents Aleksandrs Stubs intervijā izdevumam \"Maalehe\" apstiprināja, ka Krievijas prezidents Vladimirs Putins telefonsarunā viņam skaidri atvainojies par Krievijas raķetes ielidošanu Somijas gaisa telpā, vēsta \"Delfi.ee\".",
+   "u": "https://www.delfi.lv/46713439/arzemes/120148171/somijas-prezidents-stubs-putins-telefonsaruna-atvainojas-par-raketes-ielidosanu",
+   "src": "Delfi",
+   "at": 1798564359000,
+   "urgent": false,
+   "conf": 4,
+   "by": [
+    "ERR",
+    "Yle",
+    "Reuters"
+   ]
+  },
   {
    "t": "Rīgas lidostā pabeigta jaunā gaisa satiksmes vadības torņa izbūve",
    "d": "Rīgas lidostā pabeigta jaunā gaisa satiksmes vadības torņa būvniecība. Gandrīz 50 metru augstā būve nomainīs pagājušā gadsimta 70.&nbsp;gados celto torni, kurš vairs neatbilst lidostas attīstībai. Jaunajā kompleksā būs ne tikai mūsdienīg…",
@@ -188,8 +202,10 @@
    "src": "Reuters",
    "at": 1798536343000,
    "urgent": false,
-   "conf": 1,
-   "by": []
+   "conf": 2,
+   "by": [
+    "Delfi"
+   ]
   },
   {
    "t": "Spēku reizinātājs jeb Baltijas jūrā \"viņi nebāzīsies\": kā jūras droni var spēcināt ūdeņu aizsardzību",
@@ -208,8 +224,9 @@
    "src": "ERR News",
    "at": 1798534200000,
    "urgent": false,
-   "conf": 3,
+   "conf": 4,
    "by": [
+    "Delfi",
     "Yle",
     "Reuters"
    ]
@@ -253,8 +270,9 @@
    "src": "Yle News",
    "at": 1798525172000,
    "urgent": false,
-   "conf": 3,
+   "conf": 4,
    "by": [
+    "Delfi",
     "ERR",
     "Reuters"
    ]
@@ -269,22 +287,6 @@
    "conf": 2,
    "by": [
     "Delfi"
-   ]
-  },
-  {
-   "t": "Russia's Putin admits Finland missile incursion, blames technical fault",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
-   "src": "Reuters",
-   "at": 1798521592000,
-   "urgent": false,
-   "conf": 6,
-   "by": [
-    "LSM",
-    "Delfi",
-    "TVNET",
-    "ERR",
-    "Yle"
    ]
   },
   {

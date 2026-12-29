@@ -133,6 +133,20 @@
  "Delfi": {
   "items": [
    {
+    "t": "Somijas prezidents Stubs: Putins telefonsarunā atvainojās par raķetes ielidošanu",
+    "d": "Somijas prezidents Aleksandrs Stubs intervijā izdevumam \"Maalehe\" apstiprināja, ka Krievijas prezidents Vladimirs Putins telefonsarunā viņam skaidri atvainojies par Krievijas raķetes ielidošanu Somijas gaisa telpā, vēsta \"Delfi.ee\".",
+    "u": "https://www.delfi.lv/46713439/arzemes/120148171/somijas-prezidents-stubs-putins-telefonsaruna-atvainojas-par-raketes-ielidosanu",
+    "src": "Delfi",
+    "pub": "Delfi",
+    "at": 1798564359000,
+    "urgent": false,
+    "sig": [
+     "finland/airspace",
+     "finland/missile"
+    ],
+    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120148171/somijas-prezidents-stubs-putins-telefonsaruna-atvainojas-par-raketes-ielidosanu"
+   },
+   {
     "t": "Putins baidās no masveida mobilizācijas: talkā nāk piespiešana, draudi un meli, raksta \"Le Monde\"",
     "d": "Kremlis nevēlas riskēt, izsludinot vispārēju mobilizāciju, tāpēc ir pastiprinājis vervēšanu ar visdažādākajām metodēm, lai ik mēnesi piesaistītu 30 000 līdz 35 000 cilvēku – tik daudz nepieciešams, lai papildinātu vienības, kas cieš arvi…",
     "u": "https://www.delfi.lv/46713439/arzemes/120148147/putins-baidas-no-masveida-mobilizacijas-talka-nak-piespiesana-draudi-un-meli-raksta-le-monde",
@@ -825,7 +839,7 @@
     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
     "src": "Reuters",
     "pub": "Reuters",
-    "at": 1798521592000,
+    "at": 1798454520000,
     "urgent": false,
     "sig": [
      "finland/invasion",
@@ -903,8 +917,7 @@
     "sig": [],
     "guid": "Reuters:CBMiugFBVV95cUxNa0JDOC0wSkR2NDh1d1hrSjNWSXBEMHlUVndRb25TZGxWeWVySFdWaURLT2UtNkZBTnFvNFdTZnNoUE1lWkVXYUdnS2tMOEZPUjlndkpDT3huWWlxZVliQU5DYm4wX2p6alMyNzhsRFJ6d0hPWnRjTTd6anJHekxXUVpRVjVmcUhSdmRlZ1U0R2xKRlRrQmtXOFVDZk5Xb01ZOXV5aDNXTkd1cVRMaFNhUjc0VnJaUW9YUHc"
    }
-  ],
-  "fail_since": 1798564569257
+  ]
  },
  "TV3": {
   "items": [
@@ -922,8 +935,7 @@
     "guid": "TV3:CBMiyAFBVV95cUxNZ0VDTWRxc1JhZTFSUmtnbmVheEtObHBLeFdaVlVKMzF0VENDSGpjd3BmOXdCcEFtbUo0eTNkazJ2WkpDcHpNRzhBUGdOdFE4M3hmd003eVRLcFN1WGlMaXZBNlNVV1ptcVFZYVpLemIxd2VUcXNKR1I1RTFOOUFiZHo2TndwNUZLeGZyenJBckMwSUJhbDJMM2hRN1lkbWZZRVVDeEszcDEzVEtPcDZ4VnJHVi1ZYTZTazlDMzdzYVFGVkx0MlROUQ",
     "region": true
    }
-  ],
-  "fail_since": 1798564569257
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": []
