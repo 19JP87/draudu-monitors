@@ -1,6 +1,16 @@
 {
- "updated": 1798536661689,
+ "updated": 1798537544698,
  "items": [
+  {
+   "t": "Latvijas robežas aizsardzībai par 40 miljoniem eiro pirks dronus un pretdronu sistēmas",
+   "d": "Eiropas Komisija apstiprinājusi Iekšlietu ministrijas (IeM) projektu \"SkyShield\", kura īstenošanai Valsts robežsardzei piešķirti 40,4 miljoni eiro, informēja IeM. Latvijas robežas uzraudzībai un aizsardzībai paredzēts iegādāties jaunus d…",
+   "u": "https://www.lsm.lv/raksts/zinas/latvija/29.12.2026-latvijas-robezas-aizsardzibai-par-40-miljoniem-eiro-pirks-dronus-un-pretdronu-sistemas.a677918/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM",
+   "at": 1798537200000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Spēku reizinātājs jeb Baltijas jūrā \"viņi nebāzīsies\": kā jūras droni var spēcināt ūdeņu aizsardzību",
    "d": "Jūras droni spēj veikt virkni uzdevumu, turklāt tādos apstākļos, kuros mazāki karakuģi ar apkalpi vairs nejūtas komfortabli. Peldošie droni Baltijas jūrā nespēj darboties vienīgi tad, kad jūra ir aizsalusi, ir pārliecināts dronu ražotāja…",
@@ -26,7 +36,7 @@
   },
   {
    "t": "No janvāra jauniešiem atkal būs pieejama valsts apmaksāta digitālā terapija depresijas un trauksmes ārstēšanai",
-   "d": "No 2027. gada 1. janvāra Bērnu un pusaudžu resursu centrā (PRC) pusaudžiem no 14 gadu vecuma un jauniešīem līdz 25 gadu vecumam būs pieejama valsts apmaksāta internetā balstīta kognitīvi biheiviorālā terapija depresijas, ģeneralizētas tr…",
+   "d": "No 2027. gada 1. janvāra Bērnu un pusaudžu resursu centrā (PRC) pusaudžiem no 14 gadu vecuma un jauniešiem līdz 25 gadu vecumam būs pieejama valsts apmaksāta internetā balstīta kognitīvi biheiviorālā terapija depresijas, ģeneralizētas tr…",
    "u": "https://www.lsm.lv/raksts/dzive-stils/veseliba/29.12.2026-no-janvara-jauniesiem-atkal-bus-pieejama-valsts-apmaksata-digitala-terapija-depresijas-un-trauksmes-arstesanai.a677910/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM",
    "at": 1798534080000,
@@ -472,22 +482,6 @@
    "urgent": false,
    "conf": 1,
    "by": []
-  },
-  {
-   "t": "Pēc Krievijas raķetes incidenta Somijā NATO pastiprinās gaisa telpas uzraudzību Ziemeļeiropā",
-   "d": "NATO janvārī Eiropas ziemeļos izvietos agrīnās brīdināšanas un kontroles sistēmas (AWACS) lidmašīnu, Somijas raidorganizācijai \"Yle\" paziņoja augsta ranga alianses pārstāvis.",
-   "u": "https://www.tvnet.lv/8608339/pec-krievijas-raketes-incidenta-somija-nato-pastiprinas-gaisa-telpas-uzraudzibu-ziemeleiropa",
-   "src": "TVNET",
-   "at": 1798454261000,
-   "urgent": false,
-   "conf": 6,
-   "by": [
-    "LSM",
-    "Delfi",
-    "Meduza",
-    "Yle",
-    "TV3"
-   ]
   }
  ],
  "trend": [
