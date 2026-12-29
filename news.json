@@ -1,6 +1,29 @@
 {
- "updated": 1798571747060,
+ "updated": 1798574471389,
  "items": [
+  {
+   "t": "Išingers brīdina par militārās eskalācijas risku pēc Krievijas raķetes notriekšanas virs Somijas",
+   "d": "Minhenes drošības konferences priekšsēdētājs Volfgangs Išingers otrdien brīdināja par militārās eskalācijas risku pēc Krievijas spārnotās raķetes notriekšanas virs Somijas.",
+   "u": "https://www.tvnet.lv/8609351/isingers-bridina-par-militaras-eskalacijas-risku-pec-krievijas-raketes-notrieksanas-virs-somijas",
+   "src": "TVNET",
+   "at": 1798573607000,
+   "urgent": false,
+   "conf": 3,
+   "by": [
+    "Delfi",
+    "ERR"
+   ]
+  },
+  {
+   "t": "Strikes 'significantly reduced' Russian military use of Crimea, Ukraine's drone forces chief says",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ?oc=5",
+   "src": "Reuters",
+   "at": 1798570746000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Pēc gaisa telpas pārkāpumiem Somija stiprinās radaru sistēmu",
    "d": "Pēc vairākiem gadījumiem, kad Krievija pārkāpusi Somijas gaisa telpu, Somija paziņojusi par ievērojamām investīcijām radaru sistēmā, kas paredzēta bezpilota lidaparātu neitralizēšanai.",
@@ -65,16 +88,6 @@
    "u": "https://meduza.io/en/news/2026/12/29/russian-troops-in-armenia-tried-to-abduct-a-soldier-who-fled-russia",
    "src": "Meduza",
    "at": 1798558196000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Ukraine 'significantly reduced' Russian military use of Crimea, Kyiv says",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ?oc=5",
-   "src": "Reuters",
-   "at": 1798557980000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -249,9 +262,10 @@
    "src": "ERR News",
    "at": 1798534200000,
    "urgent": false,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "Delfi",
+    "TVNET",
     "Yle",
     "Reuters"
    ]
@@ -423,16 +437,6 @@
    "u": "https://www.tvnet.lv/8608711/zelenskis-bridina-par-krievijas-planiem-rikot-jaunu-verienigu-rakesu-uzbrukumu-ukrainai",
    "src": "TVNET",
    "at": 1798483114000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Zelenskis: Krievija gatavo jaunu masveida raķešu triecienu Ukrainai",
-   "d": "Krievija plāno jaunu masveida raķešu triecienu Ukrainai, kurā varētu tikt izmantotas aptuveni 70 dažāda tipa raķetes, par to Ukrainas prezidentam Volodimiram Zelenskim ziņoja Galvenās izlūkošanas pārvaldes vadītājs Olehs Ivaščenko.",
-   "u": "https://www.delfi.lv/46713439/arzemes/120148042/zelenskis-krievija-gatavo-jaunu-masveida-rakesu-triecienu-ukrainai",
-   "src": "Delfi",
-   "at": 1798483108000,
    "urgent": false,
    "conf": 1,
    "by": []

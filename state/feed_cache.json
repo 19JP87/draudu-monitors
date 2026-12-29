@@ -248,6 +248,19 @@
  "TVNET": {
   "items": [
    {
+    "t": "Išingers brīdina par militārās eskalācijas risku pēc Krievijas raķetes notriekšanas virs Somijas",
+    "d": "Minhenes drošības konferences priekšsēdētājs Volfgangs Išingers otrdien brīdināja par militārās eskalācijas risku pēc Krievijas spārnotās raķetes notriekšanas virs Somijas.",
+    "u": "https://www.tvnet.lv/8609351/isingers-bridina-par-militaras-eskalacijas-risku-pec-krievijas-raketes-notrieksanas-virs-somijas",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798573607000,
+    "urgent": false,
+    "sig": [
+     "finland/missile"
+    ],
+    "guid": "TVNET:pm#8609351"
+   },
+   {
     "t": "Pēc gaisa telpas pārkāpumiem Somija stiprinās radaru sistēmu",
     "d": "Pēc vairākiem gadījumiem, kad Krievija pārkāpusi Somijas gaisa telpu, Somija paziņojusi par ievērojamām investīcijām radaru sistēmā, kas paredzēta bezpilota lidaparātu neitralizēšanai.",
     "u": "https://www.tvnet.lv/8609340/pec-gaisa-telpas-parkapumiem-somija-stiprinas-radaru-sistemu",
@@ -539,7 +552,8 @@
     "sig": [],
     "guid": "ERR News:https://news.err.ee/1610234860"
    }
-  ]
+  ],
+  "fail_since": 1798574471389
  },
  "Postimees": {
   "items": []
@@ -815,6 +829,17 @@
     "region": true
    },
    {
+    "t": "Strikes 'significantly reduced' Russian military use of Crimea, Ukraine's drone forces chief says",
+    "d": "",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ?oc=5",
+    "src": "Reuters",
+    "pub": "Reuters",
+    "at": 1798570746000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Reuters:CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ"
+   },
+   {
     "t": "Zelenskiy says Russia gearing up for new mass attacks on infrastructure",
     "d": "",
     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMGxrYmZYYmpJV2tFNGxKanhDZGt2VVdfX0Q1ZlRxYjN0bFBlNExyTUJvdXQ2ZTlPMzdKeTNURzJjRTJHdU1fdFNCaXJqVzZCSmNHQVNieGxjZVU4cW9FQ1RPclBUbDFiX2JNbWV1QnBiYmpjSTY4WjJjOUU1S2JsczVoOGJZMTFxX2pHYW9EQlJoX0pGQzdpUW1VWWFFMEQzdGVsckJTWTlLZzB1dkJ2SkJqbw?oc=5",
@@ -846,17 +871,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Reuters:CBMipAFBVV95cUxNTmRPT3dYWGpVd0o5bElvT0VKZVFORG9FRl91dmN5blBFbGFUMmxuUnh3enNqbmhOZ20zWk4wSG9IZlFBSm9xQ3Q5VmpWTk42TWRya09tc3gwekxPUklHTDdvakVqNnZDN19pb2tPUmhPMUpienJmZUdZNW9fQVNmUEJ4RkY0ZWt2eWZPQTZwYnN2dUdEUmExLXBIMU1LVmprQ3BERA"
-   },
-   {
-    "t": "Ukraine 'significantly reduced' Russian military use of Crimea, Kyiv says",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ?oc=5",
-    "src": "Reuters",
-    "pub": "Reuters",
-    "at": 1798557980000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Reuters:CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ"
    },
    {
     "t": "Putin expresses regret over Russian missile entering Finnish airspace",
@@ -901,7 +915,8 @@
     "guid": "TV3:CBMiyAFBVV95cUxNZ0VDTWRxc1JhZTFSUmtnbmVheEtObHBLeFdaVlVKMzF0VENDSGpjd3BmOXdCcEFtbUo0eTNkazJ2WkpDcHpNRzhBUGdOdFE4M3hmd003eVRLcFN1WGlMaXZBNlNVV1ptcVFZYVpLemIxd2VUcXNKR1I1RTFOOUFiZHo2TndwNUZLeGZyenJBckMwSUJhbDJMM2hRN1lkbWZZRVVDeEszcDEzVEtPcDZ4VnJHVi1ZYTZTazlDMzdzYVFGVkx0MlROUQ",
     "region": true
    }
-  ]
+  ],
+  "fail_since": 1798574471389
  },
  "Telegram: Ateo Breaking": {
   "items": []
