@@ -919,5 +919,37 @@
    "dipl": 0,
    "alert": 0
   }
+ },
+ {
+  "at": "2026-12-29T01:28:00Z",
+  "level": 2,
+  "trend": "flat",
+  "index": 32,
+  "headline": "Paaugstināta modrība: naktī uz 29.12. jaunu militāru draudu pazīmju Latvijai nav; sabiedroto brīdinājumu indikators pazemināts, jo nedēļu nav jaunu īstermiņa brīdinājumu.",
+  "summary": "Kopš 28.12. vakara jaunu militāru vai hibrīdincidentu Latvijā neatradām. Indikators \"Sabiedroto izlūkdienestu brīdinājumi\" pazemināts no 2 uz 1, jo kopš 21.12. septiņas dienas nav atrasts neviens jauns dienestu brīdinājums par iespējamu Krievijas rīcību tuvāko mēnešu laikā; tas nav jauns drauds, bet kārtējais 7 dienu noteikuma piemērojums. Somija turpina izmeklēt 23.12. notriekto Krievijas raķeti H-101 pēc Putina 28.12. skaidrojuma par tehnisku kļūmi, un Polija vēl izvērtē atbildi uz 26.12. nokritušo Krievijas dronu. Spēku koncentrācija pie Baltijas robežām nav novērota, Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu, bet hibrīd- un kiberdraudus – kā augstus.",
+  "changes": [
+   {
+    "name": "Sabiedroto izlūkdienestu brīdinājumi",
+    "from": 2,
+    "to": 1,
+    "note": "Statuss 29.12. pazemināts no 2 uz 1: pretrunīgie vērtējumi par iespējamu Krievijas uzbrukumu NATO \"dažu nedēļu laikā\" (Meduza 21.12.) kopš tā laika septiņas dienas nav atkārtoti, un jaunu dienestu brīdinājumu ar tuvu termiņu neatradām. Spēkā paliek ilgtermiņa brīdinājumi: Igaunijas aizsardzības ministrs Herems 28.12. teica, ka Krievija turpina pārbaudīt robežas un situācija kļuvusi kritiskāka (ERR), un Austrijas kanclers 28.12. aicināja gatavoties iespējamam Krievijas un ES militāram konfliktam (LSM), taču, pēc pieejamās informācijas, tuvu termiņu neviens nenosauca."
+   }
+  ],
+  "ind": {
+   "forces": 1,
+   "mob": 1,
+   "ukr": 1,
+   "blr": 1,
+   "lvintel": 1,
+   "allies": 1,
+   "rhet": 2,
+   "blog": 2,
+   "nuke": 1,
+   "hybrid": 2,
+   "sea": 1,
+   "cyber": 2,
+   "dipl": 0,
+   "alert": 0
+  }
  }
 ]
