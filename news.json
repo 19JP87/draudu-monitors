@@ -1,5 +1,5 @@
 {
- "updated": 1798566346789,
+ "updated": 1798568145075,
  "items": [
   {
    "t": "Somijas prezidents Stubs: Putins telefonsarunā atvainojās par raķetes ielidošanu",
@@ -290,6 +290,22 @@
    ]
   },
   {
+   "t": "Russia's Putin admits Finland missile incursion, blames technical fault",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
+   "src": "Reuters",
+   "at": 1798521592000,
+   "urgent": false,
+   "conf": 6,
+   "by": [
+    "LSM",
+    "Delfi",
+    "TVNET",
+    "ERR",
+    "Yle"
+   ]
+  },
+  {
    "t": "Pasaulē dalās viedokļi par ASV triecienu Kubai; Latvija aicina respektēt tautas gribu",
    "d": "Starptautiskā sabiedrība ir pārsvarā nosodījusi ASV militāro triecienu Kubai, kas pirmdienas rītā tika veikts pēc prezidenta Donalda Trampa pavēles.",
    "u": "https://www.delfi.lv/46713439/arzemes/120148052/pasaule-dalas-viedokli-par-asv-triecienu-kubai-eiropa-tukstosiem-cilveku-proteste",
@@ -412,16 +428,6 @@
    "u": "https://rus.tvnet.lv/8608704/prezident-latvii-vyskazalsya-ob-udare-ssha-po-kube",
    "src": "TVNET RUS",
    "at": 1798482000000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "The Wall Street Journal analyzed 43 explosions and fires in Europe that officials link to Russia. More than a third happened in the same 90-minute window before dawn.",
-   "d": "A third of the explosions and arson attacks in Europe in which Russia is suspected of involvement took place between about 3 and 4:30 a.m., The Wall Street Journal reported, citing its own analysis.",
-   "u": "https://meduza.io/en/feature/2026/12/28/the-wall-street-journal-analyzed-43-explosions-and-fires-in-europe-that-officials-link-to-russia-more-than-a-third-happened-in-the-same-90-minute-window-before-dawn",
-   "src": "Meduza",
-   "at": 1798481229000,
    "urgent": false,
    "conf": 1,
    "by": []
