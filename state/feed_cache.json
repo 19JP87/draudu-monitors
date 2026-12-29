@@ -378,7 +378,8 @@
     "sig": [],
     "guid": "ERR News:https://news.err.ee/1610234860"
    }
-  ]
+  ],
+  "fail_since": 1798524072957
  },
  "Postimees": {
   "items": []
