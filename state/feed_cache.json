@@ -240,17 +240,6 @@
      "finland/missile"
     ],
     "guid": "TVNET:pm#8607997"
-   },
-   {
-    "t": "Krievijas uzbrukumi nodarījuši postījumus pusei Zaporižjas daudzdzīvokļu ēku",
-    "d": "Krievijas uzbrukumi nodarījuši postījumus 50% daudzdzīvokļu ēku un aptuveni 30% privātmāju Zaporižjas pilsētā, ziņo amatpersonas.",
-    "u": "https://www.tvnet.lv/8607979/krievijas-uzbrukumi-nodarijusi-postijumus-pusei-zaporizjas-daudzdzivoklu-eku",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798389995000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET:pm#8607979"
    }
   ]
  },
@@ -656,8 +645,7 @@
     "guid": "TV3:CBMiyAFBVV95cUxNZ0VDTWRxc1JhZTFSUmtnbmVheEtObHBLeFdaVlVKMzF0VENDSGpjd3BmOXdCcEFtbUo0eTNkazJ2WkpDcHpNRzhBUGdOdFE4M3hmd003eVRLcFN1WGlMaXZBNlNVV1ptcVFZYVpLemIxd2VUcXNKR1I1RTFOOUFiZHo2TndwNUZLeGZyenJBckMwSUJhbDJMM2hRN1lkbWZZRVVDeEszcDEzVEtPcDZ4VnJHVi1ZYTZTazlDMzdzYVFGVkx0MlROUQ",
     "region": true
    }
-  ],
-  "fail_since": 1798518669842
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": []
