@@ -846,17 +846,6 @@
     "guid": "Reuters:CBMipAFBVV95cUxNTmRPT3dYWGpVd0o5bElvT0VKZVFORG9FRl91dmN5blBFbGFUMmxuUnh3enNqbmhOZ20zWk4wSG9IZlFBSm9xQ3Q5VmpWTk42TWRya09tc3gwekxPUklHTDdvakVqNnZDN19pb2tPUmhPMUpienJmZUdZNW9fQVNmUEJ4RkY0ZWt2eWZPQTZwYnN2dUdEUmExLXBIMU1LVmprQ3BERA"
    },
    {
-    "t": "Russian jet-powered drones kill four in Ukraine's Kharkiv region, prosecutors say",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa0JDOC0wSkR2NDh1d1hrSjNWSXBEMHlUVndRb25TZGxWeWVySFdWaURLT2UtNkZBTnFvNFdTZnNoUE1lWkVXYUdnS2tMOEZPUjlndkpDT3huWWlxZVliQU5DYm4wX2p6alMyNzhsRFJ6d0hPWnRjTTd6anJHekxXUVpRVjVmcUhSdmRlZ1U0R2xKRlRrQmtXOFVDZk5Xb01ZOXV5aDNXTkd1cVRMaFNhUjc0VnJaUW9YUHc?oc=5",
-    "src": "Reuters",
-    "pub": "Reuters",
-    "at": 1798505470000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Reuters:CBMiugFBVV95cUxNa0JDOC0wSkR2NDh1d1hrSjNWSXBEMHlUVndRb25TZGxWeWVySFdWaURLT2UtNkZBTnFvNFdTZnNoUE1lWkVXYUdnS2tMOEZPUjlndkpDT3huWWlxZVliQU5DYm4wX2p6alMyNzhsRFJ6d0hPWnRjTTd6anJHekxXUVpRVjVmcUhSdmRlZ1U0R2xKRlRrQmtXOFVDZk5Xb01ZOXV5aDNXTkd1cVRMaFNhUjc0VnJaUW9YUHc"
-   },
-   {
     "t": "Putin expresses regret over Russian missile entering Finnish airspace",
     "d": "",
     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12YXZEdGlMTXcyaVFmdVpYamVOR3pHWURyVmFqWC14azdrLWxSU0xQRGNRNlpXMjN0eU15c0VVc3U3RlQ4TExNNmdmRUV6eGxFVFJGMFlXRV9fbnJwNkptRmFFczBpNk0?oc=5",
@@ -869,6 +858,17 @@
      "finland/missile"
     ],
     "guid": "Reuters:CBMiZ0FVX3lxTE12YXZEdGlMTXcyaVFmdVpYamVOR3pHWURyVmFqWC14azdrLWxSU0xQRGNRNlpXMjN0eU15c0VVc3U3RlQ4TExNNmdmRUV6eGxFVFJGMFlXRV9fbnJwNkptRmFFczBpNk0"
+   },
+   {
+    "t": "Russian jet-powered drones kill four in Ukraine's Kharkiv region, prosecutors say",
+    "d": "",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa0JDOC0wSkR2NDh1d1hrSjNWSXBEMHlUVndRb25TZGxWeWVySFdWaURLT2UtNkZBTnFvNFdTZnNoUE1lWkVXYUdnS2tMOEZPUjlndkpDT3huWWlxZVliQU5DYm4wX2p6alMyNzhsRFJ6d0hPWnRjTTd6anJHekxXUVpRVjVmcUhSdmRlZ1U0R2xKRlRrQmtXOFVDZk5Xb01ZOXV5aDNXTkd1cVRMaFNhUjc0VnJaUW9YUHc?oc=5",
+    "src": "Reuters",
+    "pub": "Reuters",
+    "at": 1798505470000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Reuters:CBMiugFBVV95cUxNa0JDOC0wSkR2NDh1d1hrSjNWSXBEMHlUVndRb25TZGxWeWVySFdWaURLT2UtNkZBTnFvNFdTZnNoUE1lWkVXYUdnS2tMOEZPUjlndkpDT3huWWlxZVliQU5DYm4wX2p6alMyNzhsRFJ6d0hPWnRjTTd6anJHekxXUVpRVjVmcUhSdmRlZ1U0R2xKRlRrQmtXOFVDZk5Xb01ZOXV5aDNXTkd1cVRMaFNhUjc0VnJaUW9YUHc"
    }
   ]
  },
@@ -888,7 +888,8 @@
     "guid": "TV3:CBMiyAFBVV95cUxNZ0VDTWRxc1JhZTFSUmtnbmVheEtObHBLeFdaVlVKMzF0VENDSGpjd3BmOXdCcEFtbUo0eTNkazJ2WkpDcHpNRzhBUGdOdFE4M3hmd003eVRLcFN1WGlMaXZBNlNVV1ptcVFZYVpLemIxd2VUcXNKR1I1RTFOOUFiZHo2TndwNUZLeGZyenJBckMwSUJhbDJMM2hRN1lkbWZZRVVDeEszcDEzVEtPcDZ4VnJHVi1ZYTZTazlDMzdzYVFGVkx0MlROUQ",
     "region": true
    }
-  ]
+  ],
+  "fail_since": 1798554662786
  },
  "Telegram: Ateo Breaking": {
   "items": []
