@@ -81,6 +81,17 @@
  "Delfi": {
   "items": [
    {
+    "t": "\"Ukraina var pat kļūt par maiņas monētu\": Kijivā bažas, ka ASV triecieni Kubai iedvesmos Putinu",
+    "d": "Ukrainas amatpersonas bažījas, ka ASV prezidenta Donalda Trampa militārā operācija pret Kubu iedvesmos Krievijas diktatoru Vladimiru Putinu un novērsīs uzmanību no kara Ukrainā, vēsta tīmekļa medijs \"Politico\", atsaucoties uz avotiem Ukr…",
+    "u": "https://www.delfi.lv/46713439/arzemes/120148116/ukraina-var-pat-klut-par-mainas-monetu-kijiva-bazas-ka-asv-triecieni-kubai-iedvesmos-putinu",
+    "src": "Delfi",
+    "pub": "Delfi",
+    "at": 1798543147000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120148116/ukraina-var-pat-klut-par-mainas-monetu-kijiva-bazas-ka-asv-triecieni-kubai-iedvesmos-putinu"
+   },
+   {
     "t": "Spēku reizinātājs jeb Baltijas jūrā \"viņi nebāzīsies\": kā jūras droni var spēcināt ūdeņu aizsardzību",
     "d": "Jūras droni spēj veikt virkni uzdevumu, turklāt tādos apstākļos, kuros mazāki karakuģi ar apkalpi vairs nejūtas komfortabli. Peldošie droni Baltijas jūrā nespēj darboties vienīgi tad, kad jūra ir aizsalusi, ir pārliecināts dronu ražotāja…",
     "u": "https://www.delfi.lv/46713439/arzemes/120148080/speku-reizinatajs-jeb-baltijas-jura-vini-nebazisies-ka-juras-droni-var-specinat-udenu-aizsardzibu",
@@ -735,8 +746,7 @@
     ],
     "guid": "Reuters:CBMiZ0FVX3lxTE12YXZEdGlMTXcyaVFmdVpYamVOR3pHWURyVmFqWC14azdrLWxSU0xQRGNRNlpXMjN0eU15c0VVc3U3RlQ4TExNNmdmRUV6eGxFVFJGMFlXRV9fbnJwNkptRmFFczBpNk0"
    }
-  ],
-  "fail_since": 1798542088083
+  ]
  },
  "TV3": {
   "items": [
