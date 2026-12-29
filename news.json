@@ -1,6 +1,16 @@
 {
- "updated": 1798538474324,
+ "updated": 1798539348198,
  "items": [
+  {
+   "t": "\"Tikai iedvesmos Putinu.\" Ukraina bažījas par ASV triecieniem Kubai",
+   "d": "Ukrainas amatpersonas bažījas, ka ASV prezidenta Donalda Trampa militārā operācija pret Kubu iedvesmos Krievijas diktatoru Vladimiru Putinu un novērsīs uzmanību no kara Ukrainā, vēsta tīmekļa medijs \"Politico\", atsaucoties uz avotiem Ukr…",
+   "u": "https://www.tvnet.lv/8609010/tikai-iedvesmos-putinu-ukraina-bazijas-par-asv-triecieniem-kubai",
+   "src": "TVNET",
+   "at": 1798538144000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Latvijas robežas aizsardzībai par 40 miljoniem eiro pirks dronus un pretdronu sistēmas",
    "d": "Eiropas Komisija apstiprinājusi Iekšlietu ministrijas (IeM) projektu \"SkyShield\", kura īstenošanai Valsts robežsardzei piešķirti 40,4 miljoni eiro, informēja IeM. Latvijas robežas uzraudzībai un aizsardzībai paredzēts iegādāties jaunus d…",
@@ -470,18 +480,6 @@
    "urgent": false,
    "conf": 1,
    "by": []
-  },
-  {
-   "t": "Brīvdienās konstatēti 25 migrantu mēģinājumi iekļūt Latvijā",
-   "d": "Valsts robežsardze aizvadītajās svētku brīvdienās novērsusi 25 cilvēku mēģinājumus nelikumīgi šķērsot Latvijas un Baltkrievijas valsts robežu no Baltkrievijas.",
-   "u": "https://www.tvnet.lv/8608426/brivdienas-konstateti-25-migrantu-meginajumi-ieklut-latvija",
-   "src": "TVNET",
-   "at": 1798458961000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "ERR"
-   ]
   }
  ],
  "trend": [
