@@ -44,5 +44,26 @@
   "lead": "TV3:CBMiwgFBVV95cUxQYWRoN1NRVTI0RkhVX2xTWFBDNXBlSlJsRTRCYW9ILUszV0lPcm9kX0QyVkJIYzIxNW1NOGZhdEtSOEdsQUJWdHFUc05TVjF4N3dMbGxFQUxfaGJzSzlMOHJzTU9KTk9NZG9XMlBzX1lSXzBHYm8zZWp6dGdTa1VwWnFQRmRVU01NZEk3bWFwaE1EUGIydmptNWgzSUZwanNka1R0VDZPbWdVdmNNTENOSG5ROExDVk9ySmdPUVBhdFJPQQ",
   "novel": false,
   "told": "yes"
+ },
+ {
+  "at": 1798536343000,
+  "title": "Finland buys $85 million anti-drone radar system after airspace incursions",
+  "places": [
+   "finland"
+  ],
+  "objs": [
+   "drone"
+  ],
+  "kinds": [
+   "airspace",
+   "drone",
+   "invasion"
+  ],
+  "guids": [
+   "Reuters:CBMi0gFBVV95cUxNbFJVTmJzMFhvc0N5WktfN0U2dWZSdnNQRFdVM0ItbVFka180bGs5NlZqcERmZ1hxcUFHT1cxUFRwUEZmbkJqM0lwMndWa3V3UzdHZ0JDN0ZrYjFGMUhyTXl6MlpXaTVyZ1pxaGtoeGc1MHBUUUVHZU1ILTQ4Qnh1TFJ3RjJDRE5SUVlzUFh4ekZOQmFNY3JOY2JBUmMzV01mR1VUczBEMmY2U1dWQThweEtWXzhTVlljWndYNlJzcllSNXkxV1BmSXJLTFhUa0ZaLUE"
+  ],
+  "lead": "Reuters:CBMi0gFBVV95cUxNbFJVTmJzMFhvc0N5WktfN0U2dWZSdnNQRFdVM0ItbVFka180bGs5NlZqcERmZ1hxcUFHT1cxUFRwUEZmbkJqM0lwMndWa3V3UzdHZ0JDN0ZrYjFGMUhyTXl6MlpXaTVyZ1pxaGtoeGc1MHBUUUVHZU1ILTQ4Qnh1TFJ3RjJDRE5SUVlzUFh4ekZOQmFNY3JOY2JBUmMzV01mR1VUczBEMmY2U1dWQThweEtWXzhTVlljWndYNlJzcllSNXkxV1BmSXJLTFhUa0ZaLUE",
+  "novel": false,
+  "told": ""
  }
 ]

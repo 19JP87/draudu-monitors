@@ -1,5 +1,5 @@
 {
- "updated": 1798537544698,
+ "updated": 1798538474324,
  "items": [
   {
    "t": "Latvijas robežas aizsardzībai par 40 miljoniem eiro pirks dronus un pretdronu sistēmas",
@@ -7,6 +7,16 @@
    "u": "https://www.lsm.lv/raksts/zinas/latvija/29.12.2026-latvijas-robezas-aizsardzibai-par-40-miljoniem-eiro-pirks-dronus-un-pretdronu-sistemas.a677918/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM",
    "at": 1798537200000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Finland buys $85 million anti-drone radar system after airspace incursions",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbFJVTmJzMFhvc0N5WktfN0U2dWZSdnNQRFdVM0ItbVFka180bGs5NlZqcERmZ1hxcUFHT1cxUFRwUEZmbkJqM0lwMndWa3V3UzdHZ0JDN0ZrYjFGMUhyTXl6MlpXaTVyZ1pxaGtoeGc1MHBUUUVHZU1ILTQ4Qnh1TFJ3RjJDRE5SUVlzUFh4ekZOQmFNY3JOY2JBUmMzV01mR1VUczBEMmY2U1dWQThweEtWXzhTVlljWndYNlJzcllSNXkxV1BmSXJLTFhUa0ZaLUE?oc=5",
+   "src": "Reuters",
+   "at": 1798536343000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -472,16 +482,6 @@
    "by": [
     "ERR"
    ]
-  },
-  {
-   "t": "Latvijas zinātnieki ceļ trauksmi par zinātnes politizāciju",
-   "d": "Izglītības un zinātnes ministra Česlava Batņas (AS) ierosinātās izmaiņas zinātnes konkursos ir ceļš uz zinātnes politizāciju, atpalicību un talantu zaudēšanu, teikts Latvijas augstskolu tenūrprofesoru atklātajā vēstulē.",
-   "u": "https://www.delfi.lv/193/politics/120147984/latvijas-zinatnieki-cel-trauksmi-par-zinatnes-politizaciju",
-   "src": "Delfi",
-   "at": 1798458048000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
   }
  ],
  "trend": [
