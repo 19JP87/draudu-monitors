@@ -253,17 +253,6 @@
      "latvia/alert"
     ],
     "guid": "Delfi:https://www.delfi.lv/193/politics/120147984/latvijas-zinatnieki-cel-trauksmi-par-zinatnes-politizaciju"
-   },
-   {
-    "t": "Krievija uz Ukrainu šonakt raidījusi 197 lidrobotus",
-    "d": "Naktī uz pirmdienu krievi uz Ukrainu raidījuši 197 uzbrukuma lidrobotus un dronus imitatorus, ziņo Ukrainas Gaisa spēki.",
-    "u": "https://www.delfi.lv/46713439/arzemes/120147918/sonakt-krievija-uz-ukrainu-raidijusi-197-lidrobotus",
-    "src": "Delfi",
-    "pub": "Delfi",
-    "at": 1798440119000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120147918/sonakt-krievija-uz-ukrainu-raidijusi-197-lidrobotus"
    }
   ]
  },
@@ -788,21 +777,6 @@
  "Reuters": {
   "items": [
    {
-    "t": "Poland warns of Russian attempts to divide NATO over airspace incursions",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMWlYb1FZVVRQTWlVRGRhRDJQQnRCSE51S2xDQ0lfSExJeXN1emVwUU9MSW1WNUNQNUQ2RXh5eDVZNUhfaXNmTG9yNG5QMFltTGtyMjgzOXVfRXZpRTE2STZhajVrM1JQUWhXbzJncWgxUHRBaGRpejhURm5aNGFVTmFRNDg3akFQRWFEaHM4VUd2TVpBOGxkbHdLaS1HWjJwVk00THVYOFVrbnB6?oc=5",
-    "src": "Reuters",
-    "pub": "Reuters",
-    "at": 1798547643000,
-    "urgent": false,
-    "sig": [
-     "poland/airspace",
-     "poland/invasion"
-    ],
-    "guid": "Reuters:CBMirAFBVV95cUxPMWlYb1FZVVRQTWlVRGRhRDJQQnRCSE51S2xDQ0lfSExJeXN1emVwUU9MSW1WNUNQNUQ2RXh5eDVZNUhfaXNmTG9yNG5QMFltTGtyMjgzOXVfRXZpRTE2STZhajVrM1JQUWhXbzJncWgxUHRBaGRpejhURm5aNGFVTmFRNDg3akFQRWFEaHM4VUd2TVpBOGxkbHdLaS1HWjJwVk00THVYOFVrbnB6",
-    "region": true
-   },
-   {
     "t": "Finland buys $85 million anti-drone radar system after airspace incursions",
     "d": "",
     "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbFJVTmJzMFhvc0N5WktfN0U2dWZSdnNQRFdVM0ItbVFka180bGs5NlZqcERmZ1hxcUFHT1cxUFRwUEZmbkJqM0lwMndWa3V3UzdHZ0JDN0ZrYjFGMUhyTXl6MlpXaTVyZ1pxaGtoeGc1MHBUUUVHZU1ILTQ4Qnh1TFJ3RjJDRE5SUVlzUFh4ekZOQmFNY3JOY2JBUmMzV01mR1VUczBEMmY2U1dWQThweEtWXzhTVlljWndYNlJzcllSNXkxV1BmSXJLTFhUa0ZaLUE?oc=5",
@@ -816,6 +790,21 @@
      "finland/invasion"
     ],
     "guid": "Reuters:CBMi0gFBVV95cUxNbFJVTmJzMFhvc0N5WktfN0U2dWZSdnNQRFdVM0ItbVFka180bGs5NlZqcERmZ1hxcUFHT1cxUFRwUEZmbkJqM0lwMndWa3V3UzdHZ0JDN0ZrYjFGMUhyTXl6MlpXaTVyZ1pxaGtoeGc1MHBUUUVHZU1ILTQ4Qnh1TFJ3RjJDRE5SUVlzUFh4ekZOQmFNY3JOY2JBUmMzV01mR1VUczBEMmY2U1dWQThweEtWXzhTVlljWndYNlJzcllSNXkxV1BmSXJLTFhUa0ZaLUE",
+    "region": true
+   },
+   {
+    "t": "Poland warns of Russian attempts to divide NATO over airspace incursions",
+    "d": "",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMWlYb1FZVVRQTWlVRGRhRDJQQnRCSE51S2xDQ0lfSExJeXN1emVwUU9MSW1WNUNQNUQ2RXh5eDVZNUhfaXNmTG9yNG5QMFltTGtyMjgzOXVfRXZpRTE2STZhajVrM1JQUWhXbzJncWgxUHRBaGRpejhURm5aNGFVTmFRNDg3akFQRWFEaHM4VUd2TVpBOGxkbHdLaS1HWjJwVk00THVYOFVrbnB6?oc=5",
+    "src": "Reuters",
+    "pub": "Reuters",
+    "at": 1798547643000,
+    "urgent": false,
+    "sig": [
+     "poland/airspace",
+     "poland/invasion"
+    ],
+    "guid": "Reuters:CBMirAFBVV95cUxPMWlYb1FZVVRQTWlVRGRhRDJQQnRCSE51S2xDQ0lfSExJeXN1emVwUU9MSW1WNUNQNUQ2RXh5eDVZNUhfaXNmTG9yNG5QMFltTGtyMjgzOXVfRXZpRTE2STZhajVrM1JQUWhXbzJncWgxUHRBaGRpejhURm5aNGFVTmFRNDg3akFQRWFEaHM4VUd2TVpBOGxkbHdLaS1HWjJwVk00THVYOFVrbnB6",
     "region": true
    },
    {
@@ -920,13 +909,26 @@
     "guid": "TV3:CBMiyAFBVV95cUxNZ0VDTWRxc1JhZTFSUmtnbmVheEtObHBLeFdaVlVKMzF0VENDSGpjd3BmOXdCcEFtbUo0eTNkazJ2WkpDcHpNRzhBUGdOdFE4M3hmd003eVRLcFN1WGlMaXZBNlNVV1ptcVFZYVpLemIxd2VUcXNKR1I1RTFOOUFiZHo2TndwNUZLeGZyenJBckMwSUJhbDJMM2hRN1lkbWZZRVVDeEszcDEzVEtPcDZ4VnJHVi1ZYTZTazlDMzdzYVFGVkx0MlROUQ",
     "region": true
    }
-  ],
-  "fail_since": 1798569070863
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": []
  },
  "Telegram: NEXTA Live": {
-  "items": []
+  "items": [
+   {
+    "t": "👀 Что происходит в Калининграде? Россия ограничила полёты над своим эксклавом Согласно авиационным уведомлениям NOTAM, Москва временно закрыла отдельные учас…",
+    "d": "",
+    "u": "https://t.me/nexta_live/128925",
+    "src": "Telegram: NEXTA Live (nepārbaudīts)",
+    "pub": "Telegram: NEXTA Live",
+    "at": 1798569952000,
+    "urgent": false,
+    "sig": [
+     "kaliningrad/airspace"
+    ],
+    "guid": "tg:nexta_live/128925"
+   }
+  ]
  }
 }
