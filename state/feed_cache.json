@@ -251,17 +251,6 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET:pm#8607979"
-   },
-   {
-    "t": "WSJ: Krievijas iespējamajām sabotāžām Eiropā ir viena vienojoša iezīme",
-    "d": "Lielākā daļa sprādzienu un ugunsgrēku Eiropas uzņēmumos, kuri jau kopš 2022. gada saistīti ar iespējamām Krievijas sabotāžām, notikuši vēlu naktī vai agri no rīta.",
-    "u": "https://www.tvnet.lv/8607949/wsj-krievijas-iespejamajam-sabotazam-eiropa-ir-viena-vienojosa-iezime",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798381929000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET:pm#8607949"
    }
   ]
  },
@@ -378,8 +367,7 @@
     "sig": [],
     "guid": "ERR News:https://news.err.ee/1610234860"
    }
-  ],
-  "fail_since": 1798510541772
+  ]
  },
  "Postimees": {
   "items": []
