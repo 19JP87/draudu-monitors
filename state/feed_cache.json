@@ -745,17 +745,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Meduza:https://meduza.io/en/news/2026/12/28/russian-embassy-in-cuba-urges-citizens-to-stock-up-on-food-and-water-and-stay-away-from-military-sites"
-   },
-   {
-    "t": "Ukrainian drone strikes damage homes in southern Russia, injuring nine. Reports say aircraft factory in Smolensk region was also targeted.",
-    "d": "Ukrainian drones attacked several Russian regions overnight on December 28.",
-    "u": "https://meduza.io/en/news/2026/12/28/ukrainian-drone-strikes-damage-homes-in-southern-russia-injuring-nine-reports-say-aircraft-factory-in-smolensk-region-was-also-targeted",
-    "src": "Meduza",
-    "pub": "Meduza",
-    "at": 1798448375000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Meduza:https://meduza.io/en/news/2026/12/28/ukrainian-drone-strikes-damage-homes-in-southern-russia-injuring-nine-reports-say-aircraft-factory-in-smolensk-region-was-also-targeted"
    }
   ]
  },
@@ -929,7 +918,8 @@
     "guid": "TV3:CBMiyAFBVV95cUxNZ0VDTWRxc1JhZTFSUmtnbmVheEtObHBLeFdaVlVKMzF0VENDSGpjd3BmOXdCcEFtbUo0eTNkazJ2WkpDcHpNRzhBUGdOdFE4M3hmd003eVRLcFN1WGlMaXZBNlNVV1ptcVFZYVpLemIxd2VUcXNKR1I1RTFOOUFiZHo2TndwNUZLeGZyenJBckMwSUJhbDJMM2hRN1lkbWZZRVVDeEszcDEzVEtPcDZ4VnJHVi1ZYTZTazlDMzdzYVFGVkx0MlROUQ",
     "region": true
    }
-  ]
+  ],
+  "fail_since": 1798578071657
  },
  "Telegram: Ateo Breaking": {
   "items": []
