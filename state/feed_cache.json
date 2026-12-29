@@ -373,14 +373,14 @@
     "sig": [],
     "guid": "ERR News:https://news.err.ee/1610234860"
    }
-  ]
+  ],
+  "fail_since": 1798532147683
  },
  "Postimees": {
   "items": []
  },
  "LRT English": {
-  "items": [],
-  "fail_since": 1798531284314
+  "items": []
  },
  "Baltic Times": {
   "dates": {
@@ -665,8 +665,7 @@
     "guid": "TV3:CBMiyAFBVV95cUxNZ0VDTWRxc1JhZTFSUmtnbmVheEtObHBLeFdaVlVKMzF0VENDSGpjd3BmOXdCcEFtbUo0eTNkazJ2WkpDcHpNRzhBUGdOdFE4M3hmd003eVRLcFN1WGlMaXZBNlNVV1ptcVFZYVpLemIxd2VUcXNKR1I1RTFOOUFiZHo2TndwNUZLeGZyenJBckMwSUJhbDJMM2hRN1lkbWZZRVVDeEszcDEzVEtPcDZ4VnJHVi1ZYTZTazlDMzdzYVFGVkx0MlROUQ",
     "region": true
    }
-  ],
-  "fail_since": 1798531284314
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": []
