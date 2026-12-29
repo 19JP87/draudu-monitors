@@ -461,8 +461,7 @@
     "sig": [],
     "guid": "ERR News:https://news.err.ee/1610234860"
    }
-  ],
-  "fail_since": 1798545672733
+  ]
  },
  "Postimees": {
   "items": []
@@ -527,6 +526,17 @@
  },
  "Meduza": {
   "items": [
+   {
+    "t": "In 2026, Russia’s war came home. A year of air raid alerts and Ukrainian strikes, from Moscow to Siberia and the Arctic, in photos.",
+    "d": "In 2026, Ukraine launched a campaign to “force Russia to make peace.” Kyiv has been striking oil infrastructure, online marketplaces, and data centers. Air raid alerts now sound in regions far from the front lines, places that had never …",
+    "u": "https://meduza.io/en/feature/2026/12/29/in-2026-russia-s-war-came-home-a-year-of-air-raid-alerts-and-ukrainian-strikes-from-moscow-to-siberia-and-the-arctic-in-photos",
+    "src": "Meduza",
+    "pub": "Meduza",
+    "at": 1798546370000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Meduza:https://meduza.io/en/feature/2026/12/29/in-2026-russia-s-war-came-home-a-year-of-air-raid-alerts-and-ukrainian-strikes-from-moscow-to-siberia-and-the-arctic-in-photos"
+   },
    {
     "t": "Russian police tried to force an 18-year-old woman to sign a military contract and go to war in Ukraine",
     "d": "Police in a city in Russia’s Kemerovo region detained two women, ages 17 and 18, last week and began pressuring them to sign a contract with the Defense Ministry, a local human rights activist anonymously told the project Slovo Zashchite…",
@@ -780,8 +790,7 @@
     "guid": "TV3:CBMiyAFBVV95cUxNZ0VDTWRxc1JhZTFSUmtnbmVheEtObHBLeFdaVlVKMzF0VENDSGpjd3BmOXdCcEFtbUo0eTNkazJ2WkpDcHpNRzhBUGdOdFE4M3hmd003eVRLcFN1WGlMaXZBNlNVV1ptcVFZYVpLemIxd2VUcXNKR1I1RTFOOUFiZHo2TndwNUZLeGZyenJBckMwSUJhbDJMM2hRN1lkbWZZRVVDeEszcDEzVEtPcDZ4VnJHVi1ZYTZTazlDMzdzYVFGVkx0MlROUQ",
     "region": true
    }
-  ],
-  "fail_since": 1798545672733
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": []

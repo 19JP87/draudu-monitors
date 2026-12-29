@@ -1,6 +1,16 @@
 {
- "updated": 1798545672733,
+ "updated": 1798546546311,
  "items": [
+  {
+   "t": "In 2026, Russia’s war came home. A year of air raid alerts and Ukrainian strikes, from Moscow to Siberia and the Arctic, in photos.",
+   "d": "In 2026, Ukraine launched a campaign to “force Russia to make peace.” Kyiv has been striking oil infrastructure, online marketplaces, and data centers. Air raid alerts now sound in regions far from the front lines, places that had never …",
+   "u": "https://meduza.io/en/feature/2026/12/29/in-2026-russia-s-war-came-home-a-year-of-air-raid-alerts-and-ukrainian-strikes-from-moscow-to-siberia-and-the-arctic-in-photos",
+   "src": "Meduza",
+   "at": 1798546370000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Drones and anti-drone systems to be bought for Latvia’s borders",
    "d": "The European Commission has approved the Ministry of the Interior’s (MoI) ‘SkyShield’ project, for the implementation of which the State Border Guard has been allocated 40.4 million euros, the MoI announced on Tuesday.",
@@ -467,16 +477,6 @@
     "Reuters",
     "TV3"
    ]
-  },
-  {
-   "t": "Russia’s Father Frost gives military equipment to soldiers on the front lines and visits Russian mercenaries in Africa",
-   "d": "In early December, Russia’s official Ded Moroz, or Father Frost, (yes, Russia really does have one) from Veliky Ustyug set off on his first tour of Africa.",
-   "u": "https://meduza.io/en/feature/2026/12/28/russia-s-father-frost-gives-military-equipment-to-soldiers-on-the-front-lines-and-visits-russian-mercenaries-in-africa",
-   "src": "Meduza",
-   "at": 1798460434000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
   }
  ],
  "trend": [
