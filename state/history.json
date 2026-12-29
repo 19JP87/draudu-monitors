@@ -951,5 +951,30 @@
    "dipl": 0,
    "alert": 0
   }
+ },
+ {
+  "at": "2026-12-29T07:27:00Z",
+  "level": 2,
+  "trend": "flat",
+  "index": 32,
+  "headline": "Paaugstināta modrība: 29.12. rītā jaunu militāru draudu pazīmju Latvijai nav; Somijas un Krievijas robežiestādes 29.12. apspriež 23.12. raķetes incidentu.",
+  "summary": "Kopš 29.12. nakts jaunu militāru vai hibrīdincidentu Latvijā un Baltijas valstīs neatradām, un neviens indikators nav mainījies. Somijas un Krievijas robežiestādes 29.12. apspriež 23.12. Somijā notriekto Krievijas raķeti H-101, bet Igaunijas politiķi aicina reaģēt uz Krievijas robežu pārbaudīšanu (ERR 29.12.); Polija joprojām izmeklē 26.12. nokritušo Krievijas dronu. Spēku koncentrācija pie Baltijas robežām nav novērota, Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu, bet hibrīd- un kiberdraudus – kā augstus.",
+  "changes": [],
+  "ind": {
+   "forces": 1,
+   "mob": 1,
+   "ukr": 1,
+   "blr": 1,
+   "lvintel": 1,
+   "allies": 1,
+   "rhet": 2,
+   "blog": 2,
+   "nuke": 1,
+   "hybrid": 2,
+   "sea": 1,
+   "cyber": 2,
+   "dipl": 0,
+   "alert": 0
+  }
  }
 ]
