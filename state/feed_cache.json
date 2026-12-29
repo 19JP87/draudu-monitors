@@ -396,20 +396,6 @@
      "latvia/border"
     ],
     "guid": "TVNET:pm#8608426"
-   },
-   {
-    "t": "Pēc Krievijas raķetes incidenta Somijā NATO pastiprinās gaisa telpas uzraudzību Ziemeļeiropā",
-    "d": "NATO janvārī Eiropas ziemeļos izvietos agrīnās brīdināšanas un kontroles sistēmas (AWACS) lidmašīnu, Somijas raidorganizācijai \"Yle\" paziņoja augsta ranga alianses pārstāvis.",
-    "u": "https://www.tvnet.lv/8608339/pec-krievijas-raketes-incidenta-somija-nato-pastiprinas-gaisa-telpas-uzraudzibu-ziemeleiropa",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798454261000,
-    "urgent": false,
-    "sig": [
-     "finland/airspace",
-     "finland/missile"
-    ],
-    "guid": "TVNET:pm#8608339"
    }
   ]
  },
@@ -790,21 +776,6 @@
      "finland/invasion"
     ],
     "guid": "Reuters:CBMi0gFBVV95cUxNbFJVTmJzMFhvc0N5WktfN0U2dWZSdnNQRFdVM0ItbVFka180bGs5NlZqcERmZ1hxcUFHT1cxUFRwUEZmbkJqM0lwMndWa3V3UzdHZ0JDN0ZrYjFGMUhyTXl6MlpXaTVyZ1pxaGtoeGc1MHBUUUVHZU1ILTQ4Qnh1TFJ3RjJDRE5SUVlzUFh4ekZOQmFNY3JOY2JBUmMzV01mR1VUczBEMmY2U1dWQThweEtWXzhTVlljWndYNlJzcllSNXkxV1BmSXJLTFhUa0ZaLUE",
-    "region": true
-   },
-   {
-    "t": "Russia's Putin admits Finland missile incursion, blames technical fault",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
-    "src": "Reuters",
-    "pub": "Reuters",
-    "at": 1798454520000,
-    "urgent": false,
-    "sig": [
-     "finland/invasion",
-     "finland/missile"
-    ],
-    "guid": "Reuters:CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw",
     "region": true
    },
    {
