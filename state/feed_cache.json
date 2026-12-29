@@ -378,8 +378,7 @@
     "sig": [],
     "guid": "ERR News:https://news.err.ee/1610234860"
    }
-  ],
-  "fail_since": 1798524072957
+  ]
  },
  "Postimees": {
   "items": []
@@ -609,7 +608,7 @@
     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0?oc=5",
     "src": "Reuters",
     "pub": "Reuters",
-    "at": 1798448983000,
+    "at": 1798395600000,
     "urgent": false,
     "sig": [],
     "guid": "Reuters:CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0"
@@ -636,8 +635,7 @@
     "sig": [],
     "guid": "Reuters:CBMiswFBVV95cUxOMGxrYmZYYmpJV2tFNGxKanhDZGt2VVdfX0Q1ZlRxYjN0bFBlNExyTUJvdXQ2ZTlPMzdKeTNURzJjRTJHdU1fdFNCaXJqVzZCSmNHQVNieGxjZVU4cW9FQ1RPclBUbDFiX2JNbWV1QnBiYmpjSTY4WjJjOUU1S2JsczVoOGJZMTFxX2pHYW9EQlJoX0pGQzdpUW1VWWFFMEQzdGVsckJTWTlLZzB1dkJ2SkJqbw"
    }
-  ],
-  "fail_since": 1798523141832
+  ]
  },
  "TV3": {
   "items": [

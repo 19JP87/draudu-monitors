@@ -1,5 +1,5 @@
 {
- "updated": 1798522261118,
+ "updated": 1798524942108,
  "items": [
   {
    "t": "Krievijas uzbrukumā Sumu apgabalam trīs nogalinātie",
@@ -429,16 +429,6 @@
    "by": []
   },
   {
-   "t": "Russian drone strikes on Ukraine kill one in Kyiv and six elsewhere",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0?oc=5",
-   "src": "Reuters",
-   "at": 1798448983000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Ukrainian drone strikes damage homes in southern Russia, injuring nine. Reports say aircraft factory in Smolensk region was also targeted.",
    "d": "Ukrainian drones attacked several Russian regions overnight on December 28.",
    "u": "https://meduza.io/en/news/2026/12/28/ukrainian-drone-strikes-damage-homes-in-southern-russia-injuring-nine-reports-say-aircraft-factory-in-smolensk-region-was-also-targeted",
@@ -466,6 +456,16 @@
    "u": "https://www.tvnet.lv/8608106/starp-svetku-pamieriem-krievija-turpina-uzbrukumus-ukrainai-nakti-raiditi-197-droni",
    "src": "TVNET",
    "at": 1798440376000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Krievija uz Ukrainu šonakt raidījusi 197 lidrobotus",
+   "d": "Naktī uz pirmdienu krievi uz Ukrainu raidījuši 197 uzbrukuma lidrobotus un dronus imitatorus, ziņo Ukrainas Gaisa spēki.",
+   "u": "https://www.delfi.lv/46713439/arzemes/120147918/sonakt-krievija-uz-ukrainu-raidijusi-197-lidrobotus",
+   "src": "Delfi",
+   "at": 1798440119000,
    "urgent": false,
    "conf": 1,
    "by": []
