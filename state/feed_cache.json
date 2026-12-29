@@ -259,6 +259,20 @@
  "TVNET": {
   "items": [
    {
+    "t": "Pēc gaisa telpas pārkāpumiem Somija stiprinās radaru sistēmu",
+    "d": "Pēc vairākiem gadījumiem, kad Krievija pārkāpusi Somijas gaisa telpu, Somija paziņojusi par ievērojamām investīcijām radaru sistēmā, kas paredzēta bezpilota lidaparātu neitralizēšanai.",
+    "u": "https://www.tvnet.lv/8609340/pec-gaisa-telpas-parkapumiem-somija-stiprinas-radaru-sistemu",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798570350000,
+    "urgent": false,
+    "sig": [
+     "finland/airspace"
+    ],
+    "guid": "TVNET:pm#8609340",
+    "region": true
+   },
+   {
     "t": "Krievija turpina postošus uzbrukumus Zaporižjai; otrdien nogalināti trīs cilvēki",
     "d": "Krievijas armijas triecienos Zaporižjā otrdienas rītā nogalināti trīs cilvēki, pavēstīja Zaporižjas apgabala administrācijas vadītājs Mihailo Semikins.",
     "u": "https://www.tvnet.lv/8609193/krievija-turpina-postosus-uzbrukumus-zaporizjai-otrdien-nogalinati-tris-cilveki",

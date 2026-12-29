@@ -16,5 +16,11 @@
   "unverified": false,
   "confirmed": true,
   "region": true
+ },
+ "finland/airspace": {
+  "at": 1798571747060,
+  "unverified": false,
+  "confirmed": true,
+  "region": true
  }
 }
