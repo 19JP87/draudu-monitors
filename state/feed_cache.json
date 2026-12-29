@@ -386,6 +386,17 @@
  "TVNET RUS": {
   "items": [
    {
+    "t": "Эксперт: странам Балтии следует создать \"альянс внутри альянса\" в рамках НАТО",
+    "d": "Для стран Балтии самым надежным выбором в 2027 году станет формирование \"альянса внутри альянса\" в рамках НАТО совместно со странами Северной Европы, Польшей и Великобританией. К такому выводу в свежем аналитическом исследовании приходит…",
+    "u": "https://rus.tvnet.lv/8609224/ekspert-stranam-baltii-sleduet-sozdat-alyans-vnutri-alyansa-v-ramkah-nato",
+    "src": "TVNET RUS",
+    "pub": "TVNET",
+    "at": 1798557000000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET RUS:pm#8609224"
+   },
+   {
     "t": "Президент Латвии высказался об ударе США по Кубе",
     "d": "Латвия призывает к деэскалации напряженности в отношениях между США и Кубой, заявил президент Эдгар Ринкевич.",
     "u": "https://rus.tvnet.lv/8608704/prezident-latvii-vyskazalsya-ob-udare-ssha-po-kube",
@@ -522,8 +533,7 @@
     "sig": [],
     "guid": "ERR News:https://news.err.ee/1610234860"
    }
-  ],
-  "fail_since": 1798557346917
+  ]
  },
  "Postimees": {
   "items": []
@@ -588,6 +598,17 @@
  },
  "Meduza": {
   "items": [
+   {
+    "t": "Russian troops in Armenia tried to abduct a soldier who fled Russia",
+    "d": "Personnel from a Russian military base in Gyumri, Armenia, attempted to abduct a Russian contract soldier who is believed to have deserted, the local branch of the Helsinki Citizens’ Assembly reported.",
+    "u": "https://meduza.io/en/news/2026/12/29/russian-troops-in-armenia-tried-to-abduct-a-soldier-who-fled-russia",
+    "src": "Meduza",
+    "pub": "Meduza",
+    "at": 1798558196000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Meduza:https://meduza.io/en/news/2026/12/29/russian-troops-in-armenia-tried-to-abduct-a-soldier-who-fled-russia"
+   },
    {
     "t": "Russia fines satirical blogger for posts about Ukrainian drone attacks on Moscow and St. Petersburg — even though one contained no footage of the strikes",
     "d": "A magistrate judge at Moscow’s court district No. 416 fined Dmitry Purkin, known as the blogger “Ded Arkhimed,” over posts about a Ukrainian drone attack, the press service of the Moscow courts said.",
@@ -803,17 +824,6 @@
     "region": true
    },
    {
-    "t": "Ukrainian drone strikes injure 9 in southern Russia, officials say",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR2FUQ1NCOVNVRWNEMEZ5dmNkUTNYYWxoM1RnTk9CVkhjbW5PZkJsQ1k2Z0pVZU91bmpnZ2dZVXNUNzQ4Nzc0VHBSeVo4RW50b3JLSU5TUGlkb1MyOTcwdEppR24zNTQ4WTV5WTVEcml3UlNubEg5TVQxdC1VTzlMN0tDdHR2bVZJZS1ZUmhpWU5qWDVma2c5WkpOUlNhM2xrUlNNaVZGTQ?oc=5",
-    "src": "Reuters",
-    "pub": "Reuters",
-    "at": 1798433709000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Reuters:CBMipwFBVV95cUxPR2FUQ1NCOVNVRWNEMEZ5dmNkUTNYYWxoM1RnTk9CVkhjbW5PZkJsQ1k2Z0pVZU91bmpnZ2dZVXNUNzQ4Nzc0VHBSeVo4RW50b3JLSU5TUGlkb1MyOTcwdEppR24zNTQ4WTV5WTVEcml3UlNubEg5TVQxdC1VTzlMN0tDdHR2bVZJZS1ZUmhpWU5qWDVma2c5WkpOUlNhM2xrUlNNaVZGTQ"
-   },
-   {
     "t": "Ukrainian military says it struck anti-aircraft facility in southern Russia",
     "d": "",
     "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVWlObFhRUWs5dk9aM2FFZmREWFFRbkJaRXVVbi12V19OQVhjQXBrYXcwYVNHalU1aHFLS2ZsczFiTEFOWUdINW1nU0JDT0MwOVBMajRKRHZ6VTJnMFNVYXpKcktzZ0kteU10QlNpM1BodS1Nb19oWUtUZUdrNWx3ZFZkQnlvNV8zbmQ2NU1lbGdiWC1DUVBuc0Z6LXlSNTg2OUR2RUVwTWVsaEhuSFpjRzBFd0RrSmYtdmRjTmhRblFJTEdBNHpFUUdQYUZpOXg0?oc=5",
@@ -834,6 +844,17 @@
     "urgent": false,
     "sig": [],
     "guid": "Reuters:CBMiswFBVV95cUxOMGxrYmZYYmpJV2tFNGxKanhDZGt2VVdfX0Q1ZlRxYjN0bFBlNExyTUJvdXQ2ZTlPMzdKeTNURzJjRTJHdU1fdFNCaXJqVzZCSmNHQVNieGxjZVU4cW9FQ1RPclBUbDFiX2JNbWV1QnBiYmpjSTY4WjJjOUU1S2JsczVoOGJZMTFxX2pHYW9EQlJoX0pGQzdpUW1VWWFFMEQzdGVsckJTWTlLZzB1dkJ2SkJqbw"
+   },
+   {
+    "t": "Ukrainian drone strikes injure 9 in southern Russia, officials say",
+    "d": "",
+    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR2FUQ1NCOVNVRWNEMEZ5dmNkUTNYYWxoM1RnTk9CVkhjbW5PZkJsQ1k2Z0pVZU91bmpnZ2dZVXNUNzQ4Nzc0VHBSeVo4RW50b3JLSU5TUGlkb1MyOTcwdEppR24zNTQ4WTV5WTVEcml3UlNubEg5TVQxdC1VTzlMN0tDdHR2bVZJZS1ZUmhpWU5qWDVma2c5WkpOUlNhM2xrUlNNaVZGTQ?oc=5",
+    "src": "Reuters",
+    "pub": "Reuters",
+    "at": 1798433709000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Reuters:CBMipwFBVV95cUxPR2FUQ1NCOVNVRWNEMEZ5dmNkUTNYYWxoM1RnTk9CVkhjbW5PZkJsQ1k2Z0pVZU91bmpnZ2dZVXNUNzQ4Nzc0VHBSeVo4RW50b3JLSU5TUGlkb1MyOTcwdEppR24zNTQ4WTV5WTVEcml3UlNubEg5TVQxdC1VTzlMN0tDdHR2bVZJZS1ZUmhpWU5qWDVma2c5WkpOUlNhM2xrUlNNaVZGTQ"
    },
    {
     "t": "Lithuania detains 5 over suspected supplies to Russian military",
@@ -871,8 +892,7 @@
     "sig": [],
     "guid": "Reuters:CBMiugFBVV95cUxNa0JDOC0wSkR2NDh1d1hrSjNWSXBEMHlUVndRb25TZGxWeWVySFdWaURLT2UtNkZBTnFvNFdTZnNoUE1lWkVXYUdnS2tMOEZPUjlndkpDT3huWWlxZVliQU5DYm4wX2p6alMyNzhsRFJ6d0hPWnRjTTd6anJHekxXUVpRVjVmcUhSdmRlZ1U0R2xKRlRrQmtXOFVDZk5Xb01ZOXV5aDNXTkd1cVRMaFNhUjc0VnJaUW9YUHc"
    }
-  ],
-  "fail_since": 1798557346917
+  ]
  },
  "TV3": {
   "items": [
@@ -890,7 +910,8 @@
     "guid": "TV3:CBMiyAFBVV95cUxNZ0VDTWRxc1JhZTFSUmtnbmVheEtObHBLeFdaVlVKMzF0VENDSGpjd3BmOXdCcEFtbUo0eTNkazJ2WkpDcHpNRzhBUGdOdFE4M3hmd003eVRLcFN1WGlMaXZBNlNVV1ptcVFZYVpLemIxd2VUcXNKR1I1RTFOOUFiZHo2TndwNUZLeGZyenJBckMwSUJhbDJMM2hRN1lkbWZZRVVDeEszcDEzVEtPcDZ4VnJHVi1ZYTZTazlDMzdzYVFGVkx0MlROUQ",
     "region": true
    }
-  ]
+  ],
+  "fail_since": 1798558260037
  },
  "Telegram: Ateo Breaking": {
   "items": []

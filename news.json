@@ -1,6 +1,26 @@
 {
- "updated": 1798555548664,
+ "updated": 1798558260037,
  "items": [
+  {
+   "t": "Russian troops in Armenia tried to abduct a soldier who fled Russia",
+   "d": "Personnel from a Russian military base in Gyumri, Armenia, attempted to abduct a Russian contract soldier who is believed to have deserted, the local branch of the Helsinki Citizens’ Assembly reported.",
+   "u": "https://meduza.io/en/news/2026/12/29/russian-troops-in-armenia-tried-to-abduct-a-soldier-who-fled-russia",
+   "src": "Meduza",
+   "at": 1798558196000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Эксперт: странам Балтии следует создать \"альянс внутри альянса\" в рамках НАТО",
+   "d": "Для стран Балтии самым надежным выбором в 2027 году станет формирование \"альянса внутри альянса\" в рамках НАТО совместно со странами Северной Европы, Польшей и Великобританией. К такому выводу в свежем аналитическом исследовании приходит…",
+   "u": "https://rus.tvnet.lv/8609224/ekspert-stranam-baltii-sleduet-sozdat-alyans-vnutri-alyansa-v-ramkah-nato",
+   "src": "TVNET RUS",
+   "at": 1798557000000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "German citizen fined for attempted bribing of Latvian border guard",
    "d": "On 25 December, Latvian border guards detained a German citizen at the Terehova border checkpoint who had attempted to bribe a border guard by offering him 50 euros to cross the border without queuing, according to the State Border Guard.",
@@ -412,40 +432,6 @@
    "by": [
     "LSM",
     "TVNET",
-    "Meduza",
-    "Yle",
-    "Reuters",
-    "TV3"
-   ]
-  },
-  {
-   "t": "Путин заявил, что российская ракета залетела в Финляндию из-за \"технической ошибки\"",
-   "d": "Ракета, которая 23 декабря вошла в воздушное пространство Финляндии, была крылатой ракетой воздушного базирования Х-101. Инцидент якобы не был преднамеренным, поскольку ракета отклонилась от курса из-за \"технической ошибки\". Об этом в те…",
-   "u": "https://rus.tvnet.lv/8608696/putin-zayavil-chto-rossiyskaya-raketa-zaletela-v-finlyandiyu-iz-za-tehnicheskoy-oshibki",
-   "src": "TVNET RUS",
-   "at": 1798479600000,
-   "urgent": false,
-   "conf": 7,
-   "by": [
-    "LSM",
-    "Delfi",
-    "Meduza",
-    "Yle",
-    "Reuters",
-    "TV3"
-   ]
-  },
-  {
-   "t": "Putins paziņo, ka Krievijas raķete ielidojusi Somijā “tehniskas kļūmes” dēļ",
-   "d": "Raķete, kas 23. decembrī ielidoja Somijas gaisa telpā, bija no gaisa palaižamā spārnotā raķete H-101. Incidents neesot bijis tīšs, jo raķete novirzījusies no kursa “tehniskas kļūmes” dēļ. Tā telefonsarunā ar Somijas prezidentu Aleksandru…",
-   "u": "https://www.tvnet.lv/8608693/putins-pazino-ka-krievijas-rakete-ielidojusi-somija-tehniskas-klumes-del",
-   "src": "TVNET",
-   "at": 1798478151000,
-   "urgent": false,
-   "conf": 7,
-   "by": [
-    "LSM",
-    "Delfi",
     "Meduza",
     "Yle",
     "Reuters",
