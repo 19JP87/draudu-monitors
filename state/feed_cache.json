@@ -2,6 +2,17 @@
  "LSM": {
   "items": [
    {
+    "t": "No janvāra jauniešiem atkal būs pieejama valsts apmaksāta digitālā terapija depresijas un trauksmes ārstēšanai",
+    "d": "No 2027. gada 1. janvāra Bērnu un pusaudžu resursu centrā (PRC) pusaudžiem no 14 gadu vecuma un jauniem pieaugušajiem būs pieejama valsts apmaksāta internetā balstīta kognitīvi biheiviorālā terapija (iKBT) depresijas, ģeneralizētas trauk…",
+    "u": "https://www.lsm.lv/raksts/dzive-stils/veseliba/29.12.2026-no-janvara-jauniesiem-atkal-bus-pieejama-valsts-apmaksata-digitala-terapija-depresijas-un-trauksmes-arstesanai.a677910/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+    "src": "LSM",
+    "pub": "LSM",
+    "at": 1798534080000,
+    "urgent": false,
+    "sig": [],
+    "guid": "LSM:677910"
+   },
+   {
     "t": "Austrijas kanclers: Mums jābūt gataviem iespējamam militāram konfliktam starp Krieviju un ES",
     "d": "Austrijai jāgatavojas iespējamam militāram konfliktam starp Krieviju un Eiropas Savienību (ES), intervijā ziņu aģentūrai APA paziņojis valsts kanclers Kristians Štokers. Viņš uzsvēris, ka Austrija, neraugoties uz savu neitrālo statusu, n…",
     "u": "https://www.lsm.lv/raksts/zinas/arzemes/28.12.2026-austrijas-kanclers-mums-jabut-gataviem-iespejamam-militaram-konfliktam-starp-krieviju-un-es.a677867/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -315,6 +326,19 @@
  },
  "ERR News": {
   "items": [
+   {
+    "t": "Expert: No reason to trust Putin's words on Finland missile breach",
+    "d": "Russian leader Vladimir Putin cannot be trusted on his apology over the missile that entered Finland, International Center for Defense and Security (ICDS) director Kristi Raik says.",
+    "u": "https://news.err.ee/1610235610/expert-no-reason-to-trust-putin-s-words-on-finland-missile-breach",
+    "src": "ERR News",
+    "pub": "ERR",
+    "at": 1798534200000,
+    "urgent": false,
+    "sig": [
+     "finland/missile"
+    ],
+    "guid": "ERR News:https://news.err.ee/1610235610"
+   },
    {
     "t": "Mustjõgi river nears 30-year December high close to Latvian border",
     "d": "Water levels in the Mustjõgi river in South Estonia have climbed close to a 30-year December high following a period of unusually mild weather, heavy rain and melting snow.",
