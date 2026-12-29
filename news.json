@@ -1,5 +1,5 @@
 {
- "updated": 1798525858712,
+ "updated": 1798528544848,
  "items": [
   {
    "t": "Krievijas uzbrukumā Sumu apgabalam trīs nogalinātie",
@@ -61,6 +61,22 @@
    "urgent": false,
    "conf": 1,
    "by": []
+  },
+  {
+   "t": "Putin expresses regret over Russian missile entering Finnish airspace",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12YXZEdGlMTXcyaVFmdVpYamVOR3pHWURyVmFqWC14azdrLWxSU0xQRGNRNlpXMjN0eU15c0VVc3U3RlQ4TExNNmdmRUV6eGxFVFJGMFlXRV9fbnJwNkptRmFFczBpNk0?oc=5",
+   "src": "Reuters",
+   "at": 1798519577000,
+   "urgent": false,
+   "conf": 6,
+   "by": [
+    "LSM",
+    "Delfi",
+    "TVNET",
+    "Yle",
+    "TV3"
+   ]
   },
   {
    "t": "Russian jet-powered drones kill four in Ukraine's Kharkiv region, prosecutors say",
@@ -240,12 +256,13 @@
    "src": "TVNET",
    "at": 1798478151000,
    "urgent": false,
-   "conf": 6,
+   "conf": 7,
    "by": [
     "LSM",
     "Delfi",
     "Meduza",
     "Yle",
+    "Reuters",
     "TV3"
    ]
   },
@@ -256,13 +273,14 @@
    "src": "TV3",
    "at": 1798477917000,
    "urgent": false,
-   "conf": 6,
+   "conf": 7,
    "by": [
     "LSM",
     "Delfi",
     "TVNET",
     "Meduza",
-    "Yle"
+    "Yle",
+    "Reuters"
    ]
   },
   {
@@ -466,16 +484,6 @@
    "by": [
     "Reuters"
    ]
-  },
-  {
-   "t": "Karš Ukrainā fotogrāfu acīm. 2026. gada 27. decembris",
-   "d": "Krievijas iebrukumu Ukrainā iemūžina starptautisko ziņu aģentūru fotogrāfi. 2026. gada 27. decembra fotogrāfijas.&nbsp;",
-   "u": "https://www.lsm.lv/raksts/skatpunkts/28.12.2026-kars-ukraina-fotografu-acim-2026-gada-27-decembris.a677726/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM",
-   "at": 1798443540000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
   }
  ],
  "trend": [
