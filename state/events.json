@@ -84,5 +84,25 @@
   "lead": "Reuters:CBMirAFBVV95cUxPMWlYb1FZVVRQTWlVRGRhRDJQQnRCSE51S2xDQ0lfSExJeXN1emVwUU9MSW1WNUNQNUQ2RXh5eDVZNUhfaXNmTG9yNG5QMFltTGtyMjgzOXVfRXZpRTE2STZhajVrM1JQUWhXbzJncWgxUHRBaGRpejhURm5aNGFVTmFRNDg3akFQRWFEaHM4VUd2TVpBOGxkbHdLaS1HWjJwVk00THVYOFVrbnB6",
   "novel": false,
   "told": ""
+ },
+ {
+  "at": 1798576200000,
+  "title": "Ишингер предупреждает о риске военной эскалации после того, как над Финляндией была сбита российская ракета",
+  "places": [
+   "finland"
+  ],
+  "objs": [
+   "missile"
+  ],
+  "kinds": [
+   "missile",
+   "shootdown"
+  ],
+  "guids": [
+   "TVNET RUS:pm#8609353"
+  ],
+  "lead": "TVNET RUS:pm#8609353",
+  "novel": false,
+  "told": ""
  }
 ]

@@ -1,6 +1,19 @@
 {
- "updated": 1798576277045,
+ "updated": 1798577143602,
  "items": [
+  {
+   "t": "Ишингер предупреждает о риске военной эскалации после того, как над Финляндией была сбита российская ракета",
+   "d": "Председатель Мюнхенской конференции по безопасности Вольфганг Ишингер во вторник предупредил о риске военной эскалации после того, как над Финляндией была сбита российская крылатая ракета. Об этом рассказывает DPA.",
+   "u": "https://rus.tvnet.lv/8609353/ishinger-preduprezhdaet-o-riske-voennoy-eskalacii-posle-togo-kak-nad-finlyandiey-byla-sbita-rossiyskaya-raketa",
+   "src": "TVNET RUS",
+   "at": 1798576200000,
+   "urgent": true,
+   "conf": 3,
+   "by": [
+    "Delfi",
+    "ERR"
+   ]
+  },
   {
    "t": "Išingers brīdina par militārās eskalācijas risku pēc Krievijas raķetes notriekšanas virs Somijas",
    "d": "Minhenes drošības konferences priekšsēdētājs Volfgangs Išingers otrdien brīdināja par militārās eskalācijas risku pēc Krievijas spārnotās raķetes notriekšanas virs Somijas.",
@@ -421,16 +434,6 @@
    "u": "https://www.tvnet.lv/8608711/zelenskis-bridina-par-krievijas-planiem-rikot-jaunu-verienigu-rakesu-uzbrukumu-ukrainai",
    "src": "TVNET",
    "at": 1798483114000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Zelenskis: Krievija gatavo jaunu masveida raķešu triecienu Ukrainai",
-   "d": "Krievija plāno jaunu masveida raķešu triecienu Ukrainai, kurā varētu tikt izmantotas aptuveni 70 dažāda tipa raķetes, par to Ukrainas prezidentam Volodimiram Zelenskim ziņoja Galvenās izlūkošanas pārvaldes vadītājs Olehs Ivaščenko.",
-   "u": "https://www.delfi.lv/46713439/arzemes/120148042/zelenskis-krievija-gatavo-jaunu-masveida-rakesu-triecienu-ukrainai",
-   "src": "Delfi",
-   "at": 1798483108000,
    "urgent": false,
    "conf": 1,
    "by": []

@@ -405,6 +405,21 @@
  "TVNET RUS": {
   "items": [
    {
+    "t": "Ишингер предупреждает о риске военной эскалации после того, как над Финляндией была сбита российская ракета",
+    "d": "Председатель Мюнхенской конференции по безопасности Вольфганг Ишингер во вторник предупредил о риске военной эскалации после того, как над Финляндией была сбита российская крылатая ракета. Об этом рассказывает DPA.",
+    "u": "https://rus.tvnet.lv/8609353/ishinger-preduprezhdaet-o-riske-voennoy-eskalacii-posle-togo-kak-nad-finlyandiey-byla-sbita-rossiyskaya-raketa",
+    "src": "TVNET RUS",
+    "pub": "TVNET",
+    "at": 1798576200000,
+    "urgent": false,
+    "sig": [
+     "finland/missile",
+     "finland/shootdown"
+    ],
+    "guid": "TVNET RUS:pm#8609353",
+    "region": true
+   },
+   {
     "t": "Эксперт: странам Балтии следует создать \"альянс внутри альянса\" в рамках НАТО",
     "d": "Для стран Балтии самым надежным выбором в 2027 году станет формирование \"альянса внутри альянса\" в рамках НАТО совместно со странами Северной Европы, Польшей и Великобританией. К такому выводу в свежем аналитическом исследовании приходит…",
     "u": "https://rus.tvnet.lv/8609224/ekspert-stranam-baltii-sleduet-sozdat-alyans-vnutri-alyansa-v-ramkah-nato",
@@ -914,8 +929,7 @@
     "guid": "TV3:CBMiyAFBVV95cUxNZ0VDTWRxc1JhZTFSUmtnbmVheEtObHBLeFdaVlVKMzF0VENDSGpjd3BmOXdCcEFtbUo0eTNkazJ2WkpDcHpNRzhBUGdOdFE4M3hmd003eVRLcFN1WGlMaXZBNlNVV1ptcVFZYVpLemIxd2VUcXNKR1I1RTFOOUFiZHo2TndwNUZLeGZyenJBckMwSUJhbDJMM2hRN1lkbWZZRVVDeEszcDEzVEtPcDZ4VnJHVi1ZYTZTazlDMzdzYVFGVkx0MlROUQ",
     "region": true
    }
-  ],
-  "fail_since": 1798576277045
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": []
