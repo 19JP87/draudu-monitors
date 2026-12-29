@@ -1,6 +1,16 @@
 {
- "updated": 1798543882843,
+ "updated": 1798545672733,
  "items": [
+  {
+   "t": "Drones and anti-drone systems to be bought for Latvia’s borders",
+   "d": "The European Commission has approved the Ministry of the Interior’s (MoI) ‘SkyShield’ project, for the implementation of which the State Border Guard has been allocated 40.4 million euros, the MoI announced on Tuesday.",
+   "u": "https://eng.lsm.lv/article/society/defence/29.12.2026-drones-and-anti-drone-systems-to-be-bought-for-latvias-borders.a677949/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM English",
+   "at": 1798545213000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "\"Ukraina var pat kļūt par maiņas monētu\": Kijivā bažas, ka ASV triecieni Kubai iedvesmos Putinu",
    "d": "Ukrainas amatpersonas bažījas, ka ASV prezidenta Donalda Trampa militārā operācija pret Kubu iedvesmos Krievijas diktatoru Vladimiru Putinu un novērsīs uzmanību no kara Ukrainā, vēsta tīmekļa medijs \"Politico\", atsaucoties uz avotiem Ukr…",
@@ -119,22 +129,6 @@
    "conf": 2,
    "by": [
     "Delfi"
-   ]
-  },
-  {
-   "t": "Russia's Putin admits Finland missile incursion, blames technical fault",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
-   "src": "Reuters",
-   "at": 1798521592000,
-   "urgent": false,
-   "conf": 6,
-   "by": [
-    "LSM",
-    "Delfi",
-    "TVNET",
-    "ERR",
-    "Yle"
    ]
   },
   {
@@ -376,12 +370,13 @@
    "src": "Meduza",
    "at": 1798474190000,
    "urgent": false,
-   "conf": 6,
+   "conf": 7,
    "by": [
     "LSM",
     "Delfi",
     "TVNET",
     "Yle",
+    "Reuters",
     "TV3"
    ]
   },
@@ -416,12 +411,13 @@
    "src": "TVNET",
    "at": 1798471267000,
    "urgent": false,
-   "conf": 6,
+   "conf": 7,
    "by": [
     "LSM",
     "Delfi",
     "Meduza",
     "Yle",
+    "Reuters",
     "TV3"
    ]
   },
@@ -462,12 +458,13 @@
    "src": "Yle News",
    "at": 1798463213000,
    "urgent": false,
-   "conf": 6,
+   "conf": 7,
    "by": [
     "LSM",
     "Delfi",
     "TVNET",
     "Meduza",
+    "Reuters",
     "TV3"
    ]
   },

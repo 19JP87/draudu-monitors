@@ -76,7 +76,22 @@
   ]
  },
  "LSM English": {
-  "items": []
+  "items": [
+   {
+    "t": "Drones and anti-drone systems to be bought for Latvia’s borders",
+    "d": "The European Commission has approved the Ministry of the Interior’s (MoI) ‘SkyShield’ project, for the implementation of which the State Border Guard has been allocated 40.4 million euros, the MoI announced on Tuesday.",
+    "u": "https://eng.lsm.lv/article/society/defence/29.12.2026-drones-and-anti-drone-systems-to-be-bought-for-latvias-borders.a677949/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+    "src": "LSM English",
+    "pub": "LSM",
+    "at": 1798545213000,
+    "urgent": false,
+    "sig": [
+     "latvia/border",
+     "latvia/drone"
+    ],
+    "guid": "LSM English:677949"
+   }
+  ]
  },
  "Delfi": {
   "items": [
@@ -446,7 +461,8 @@
     "sig": [],
     "guid": "ERR News:https://news.err.ee/1610234860"
    }
-  ]
+  ],
+  "fail_since": 1798545672733
  },
  "Postimees": {
   "items": []
@@ -679,7 +695,7 @@
     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
     "src": "Reuters",
     "pub": "Reuters",
-    "at": 1798521592000,
+    "at": 1798454520000,
     "urgent": false,
     "sig": [
      "finland/invasion",
@@ -764,7 +780,8 @@
     "guid": "TV3:CBMiyAFBVV95cUxNZ0VDTWRxc1JhZTFSUmtnbmVheEtObHBLeFdaVlVKMzF0VENDSGpjd3BmOXdCcEFtbUo0eTNkazJ2WkpDcHpNRzhBUGdOdFE4M3hmd003eVRLcFN1WGlMaXZBNlNVV1ptcVFZYVpLemIxd2VUcXNKR1I1RTFOOUFiZHo2TndwNUZLeGZyenJBckMwSUJhbDJMM2hRN1lkbWZZRVVDeEszcDEzVEtPcDZ4VnJHVi1ZYTZTazlDMzdzYVFGVkx0MlROUQ",
     "region": true
    }
-  ]
+  ],
+  "fail_since": 1798545672733
  },
  "Telegram: Ateo Breaking": {
   "items": []
