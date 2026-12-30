@@ -195,7 +195,7 @@
   "items": [
    {
     "t": "Zelenskis pēc masīvā Krievijas uzbrukuma: Putins nevēlas dot ne mirkli atelpas",
-    "d": "Krievija naktī uz trešdienu un trešdienas rītā notikušajā masīvajā uzbrukumā Ukrainai izmantoja ballistiskās un spārnotās raķetes, kā reaktīvos trieciendronus, pavēstīja Ukrainas prezidents Volodimirs Zelenskis.",
+    "d": "Krievija naktī uz trešdienu un trešdienas rītā notikušajā masīvajā uzbrukumā Ukrainai izmantoja ballistiskās un spārnotās raķetes, kā arī reaktīvos trieciendronus, pavēstīja Ukrainas prezidents Volodimirs Zelenskis.",
     "u": "https://www.tvnet.lv/8609738/zelenskis-pec-masiva-krievijas-uzbrukuma-putins-nevelas-dot-ne-mirkli-atelpas",
     "src": "TVNET",
     "pub": "TVNET",
@@ -715,7 +715,8 @@
   ]
  },
  "TV3": {
-  "items": []
+  "items": [],
+  "fail_since": 1798637463088
  },
  "Telegram: Ateo Breaking": {
   "items": [
