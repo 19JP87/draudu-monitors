@@ -183,6 +183,17 @@
  "TVNET": {
   "items": [
    {
+    "t": "Pārvalde neatklāj, kur sodu izcieš par spiegošanu notiesātais bijušais deputāts Ādamsons",
+    "d": "Ieslodzījuma vietu pārvalde (IeVP) neatklās par spiegošanu Krievijas labā notiesātā bijušā Saeimas deputāta Jāņa Ādamsona soda izciešanas vietu, taču vispārīgi norāda, ka politiķa statuss pats par sevi nav pamats cilvēka izvietošanai ats…",
+    "u": "https://www.tvnet.lv/8609616/parvalde-neatklaj-kur-sodu-izcies-par-spiegosanu-notiesatais-bijusais-deputats-adamsons",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798625005000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8609616"
+   },
+   {
     "t": "Laikraksts: Krievija šogad armijā savervējusi rekordlielu ārzemnieku skaitu",
     "d": "Līdz šī gada oktobrim Krievija armijā iesaukusi vairāk nekā 16 000 ārzemnieku, kas ir rekordliels rādītājs kopš iebrukuma sākuma Ukrainā, ziņo laikraksts \"The Guardian\".",
     "u": "https://www.tvnet.lv/8609527/laikraksts-krievija-sogad-armija-savervejusi-rekordlielu-arzemnieku-skaitu",
@@ -388,6 +399,7 @@
  },
  "Baltic Times": {
   "dates": {
+   "Baltic Times:http://www.baltictimes.com/simple_bedroom_textile_upgrades_are_helping_households_improve_overnight_sleep_quality/": 1798625745736,
    "Baltic Times:http://www.baltictimes.com/merry_christmas_/": 1798111863571,
    "Baltic Times:http://www.baltictimes.com/finnair_expands_its_baltic_network_to_six_destinations/": 1798110946735,
    "Baltic Times:http://www.baltictimes.com/mayor_of_tallinn_to_declare_christmas_peace_on_christmas_eve/": 1798110946735,
@@ -436,8 +448,7 @@
    "Baltic Times:http://www.baltictimes.com/furniture_and_textiles_from_tallink_hotel_find_a_new_life_in_schools__children_s_homes_and_theatre/": 0,
    "Baltic Times:http://www.baltictimes.com/how_personal_injury_law_adapts_to_emerging_mobility_trends_and_urban_traffic_challenges/": 0,
    "Baltic Times:http://www.baltictimes.com/sound_art_festival_symposium/": 0,
-   "Baltic Times:http://www.baltictimes.com/estonian_architects_win_sirin_park_airport_design_competition_in_latvia/": 0,
-   "Baltic Times:http://www.baltictimes.com/eu_foreign_ministers_approve_sanctions_targeting_russian_athletes/": 0
+   "Baltic Times:http://www.baltictimes.com/estonian_architects_win_sirin_park_airport_design_competition_in_latvia/": 0
   },
   "items": []
  },

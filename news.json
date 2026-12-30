@@ -1,6 +1,16 @@
 {
- "updated": 1798624868286,
+ "updated": 1798625745736,
  "items": [
+  {
+   "t": "Pārvalde neatklāj, kur sodu izcieš par spiegošanu notiesātais bijušais deputāts Ādamsons",
+   "d": "Ieslodzījuma vietu pārvalde (IeVP) neatklās par spiegošanu Krievijas labā notiesātā bijušā Saeimas deputāta Jāņa Ādamsona soda izciešanas vietu, taču vispārīgi norāda, ka politiķa statuss pats par sevi nav pamats cilvēka izvietošanai ats…",
+   "u": "https://www.tvnet.lv/8609616/parvalde-neatklaj-kur-sodu-izcies-par-spiegosanu-notiesatais-bijusais-deputats-adamsons",
+   "src": "TVNET",
+   "at": 1798625005000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Russia made it harder than ever to avoid the military draft in 2026. With year-round conscription and electronic summonses blocking travel abroad, is there still a way out in 2027?",
    "d": "In 2026, conscription for mandatory military service in Russia was carried out under new rules for the first time: the familiar spring and fall campaigns are a thing of the past, and draft activities have become year-round. Recruits are …",
@@ -413,20 +423,6 @@
    "conf": 2,
    "by": [
     "TVNET"
-   ]
-  },
-  {
-   "t": "Putin tells Stubb missile entered Finland due to technical fault",
-   "d": "Finnish President Alexander Stubb spoke by phone with Russian President Vladimir Putin on Monday.",
-   "u": "https://yle.fi/a/74-20264274?origin=rss",
-   "src": "Yle News",
-   "at": 1798525172000,
-   "urgent": false,
-   "conf": 4,
-   "by": [
-    "Delfi",
-    "ERR",
-    "Reuters"
    ]
   }
  ],
