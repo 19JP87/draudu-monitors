@@ -194,6 +194,17 @@
  "TVNET": {
   "items": [
    {
+    "t": "Zelenskis pēc masīvā Krievijas uzbrukuma: Putins nevēlas dot ne mirkli atelpas",
+    "d": "Krievija naktī uz trešdienu un trešdienas rītā notikušajā masīvajā uzbrukumā Ukrainai izmantoja ballistiskās un spārnotās raķetes, kā reaktīvos trieciendronus, pavēstīja Ukrainas prezidents Volodimirs Zelenskis.",
+    "u": "https://www.tvnet.lv/8609738/zelenskis-pec-masiva-krievijas-uzbrukuma-putins-nevelas-dot-ne-mirkli-atelpas",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798632256000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8609738"
+   },
+   {
     "t": "Vīnes filharmoniķu koncertu diriģēs Putina apbalvots mākslinieks; LSM koncertu nepārraidīs",
     "d": "Latvijas Sabiedriskais medijs (LSM), paužot solidaritāti karā ierautajai Ukrainai un tās sabiedrībai, šogad nepārraidīs tradicionālo Vīnes filharmoniķu Jaungada koncertu, jo to diriģēs no Krievijas nākušais diriģents Tūgans Sohijevs, kur…",
     "u": "https://sejas.tvnet.lv/8609723/vines-filharmoniku-koncertu-diriges-putina-apbalvots-makslinieks-lsm-koncertu-neparraidis",
@@ -402,6 +413,17 @@
  },
  "LRT English": {
   "items": [
+   {
+    "t": "Lithuanian govt approves plan for €200m defence holding company updates",
+    "d": "Lithuania's government on Wednesday approved in principle a plan to establish a state defence industry holding company that would invest about 200 million euros in military and dual-use production over three years, using state and privat…",
+    "u": "https://www.lrt.lt/en/news-in-english/19/3160237/lithuanian-govt-approves-plan-for-eur200m-defence-holding-company-updates",
+    "src": "LRT English",
+    "pub": "LRT",
+    "at": 1798633200000,
+    "urgent": false,
+    "sig": [],
+    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3160237/lithuanian-govt-approves-plan-for-eur200m-defence-holding-company-updates"
+   },
    {
     "t": "Lithuania plans to buy 10 Magura surface combat drones",
     "d": "Lithuania plans to buy 10 experimental Magura unmanned surface vehicles (USVs) in different configurations to strengthen its maritime defence capabilities.",
@@ -690,7 +712,8 @@
     ],
     "guid": "Reuters:CBMiZ0FVX3lxTE12YXZEdGlMTXcyaVFmdVpYamVOR3pHWURyVmFqWC14azdrLWxSU0xQRGNRNlpXMjN0eU15c0VVc3U3RlQ4TExNNmdmRUV6eGxFVFJGMFlXRV9fbnJwNkptRmFFczBpNk0"
    }
-  ]
+  ],
+  "fail_since": 1798633875964
  },
  "TV3": {
   "items": []

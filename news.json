@@ -1,12 +1,32 @@
 {
- "updated": 1798632963288,
+ "updated": 1798633875964,
  "items": [
+  {
+   "t": "Lithuanian govt approves plan for €200m defence holding company updates",
+   "d": "Lithuania's government on Wednesday approved in principle a plan to establish a state defence industry holding company that would invest about 200 million euros in military and dual-use production over three years, using state and privat…",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3160237/lithuanian-govt-approves-plan-for-eur200m-defence-holding-company-updates",
+   "src": "LRT English",
+   "at": 1798633200000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Lithuania plans to buy 10 Magura surface combat drones",
    "d": "Lithuania plans to buy 10 experimental Magura unmanned surface vehicles (USVs) in different configurations to strengthen its maritime defence capabilities.",
    "u": "https://www.lrt.lt/en/news-in-english/19/3160232/lithuania-plans-to-buy-10-magura-surface-combat-drones",
    "src": "LRT English",
    "at": 1798632840000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Zelenskis pēc masīvā Krievijas uzbrukuma: Putins nevēlas dot ne mirkli atelpas",
+   "d": "Krievija naktī uz trešdienu un trešdienas rītā notikušajā masīvajā uzbrukumā Ukrainai izmantoja ballistiskās un spārnotās raķetes, kā reaktīvos trieciendronus, pavēstīja Ukrainas prezidents Volodimirs Zelenskis.",
+   "u": "https://www.tvnet.lv/8609738/zelenskis-pec-masiva-krievijas-uzbrukuma-putins-nevelas-dot-ne-mirkli-atelpas",
+   "src": "TVNET",
+   "at": 1798632256000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -391,26 +411,6 @@
    "u": "https://eng.lsm.lv/article/society/defence/29.12.2026-drones-and-anti-drone-systems-to-be-bought-for-latvias-borders.a677949/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM English",
    "at": 1798545213000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "\"Ukraina var pat kļūt par maiņas monētu\": Kijivā bažas, ka ASV triecieni Kubai iedvesmos Putinu",
-   "d": "Ukrainas amatpersonas bažījas, ka ASV prezidenta Donalda Trampa militārā operācija pret Kubu iedvesmos Krievijas diktatoru Vladimiru Putinu un novērsīs uzmanību no kara Ukrainā, vēsta tīmekļa medijs \"Politico\", atsaucoties uz avotiem Ukr…",
-   "u": "https://www.delfi.lv/46713439/arzemes/120148116/ukraina-var-pat-klut-par-mainas-monetu-kijiva-bazas-ka-asv-triecieni-kubai-iedvesmos-putinu",
-   "src": "Delfi",
-   "at": 1798543147000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "\"Tikai iedvesmos Putinu.\" Ukraina bažījas par ASV triecieniem Kubai",
-   "d": "Ukrainas amatpersonas bažījas, ka ASV prezidenta Donalda Trampa militārā operācija pret Kubu iedvesmos Krievijas diktatoru Vladimiru Putinu un novērsīs uzmanību no kara Ukrainā, vēsta tīmekļa medijs \"Politico\", atsaucoties uz avotiem Ukr…",
-   "u": "https://www.tvnet.lv/8609010/tikai-iedvesmos-putinu-ukraina-bazijas-par-asv-triecieniem-kubai",
-   "src": "TVNET",
-   "at": 1798538144000,
    "urgent": false,
    "conf": 1,
    "by": []
