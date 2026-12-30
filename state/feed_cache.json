@@ -508,7 +508,8 @@
   "items": []
  },
  "LRT English": {
-  "items": []
+  "items": [],
+  "fail_since": 1798593350554
  },
  "Baltic Times": {
   "dates": {
@@ -675,21 +676,6 @@
      "finland/missile"
     ],
     "guid": "Yle News:https://yle.fi/a/74-20264274"
-   },
-   {
-    "t": "MPs demand better briefing after Russian missile shot down over Finland",
-    "d": "Parliament's defence, foreign affairs and administrative committees held a meeting on Monday.",
-    "u": "https://yle.fi/a/74-20264215?origin=rss",
-    "src": "Yle News",
-    "pub": "Yle",
-    "at": 1798463213000,
-    "urgent": false,
-    "sig": [
-     "finland/missile",
-     "finland/shootdown"
-    ],
-    "guid": "Yle News:https://yle.fi/a/74-20264215",
-    "region": true
    }
   ]
  },
@@ -798,8 +784,7 @@
     ],
     "guid": "Reuters:CBMiZ0FVX3lxTE12YXZEdGlMTXcyaVFmdVpYamVOR3pHWURyVmFqWC14azdrLWxSU0xQRGNRNlpXMjN0eU15c0VVc3U3RlQ4TExNNmdmRUV6eGxFVFJGMFlXRV9fbnJwNkptRmFFczBpNk0"
    }
-  ],
-  "fail_since": 1798592470062
+  ]
  },
  "TV3": {
   "items": [
