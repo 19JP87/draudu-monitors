@@ -183,6 +183,17 @@
  "TVNET": {
   "items": [
    {
+    "t": "WSJ: Kremlis draudējis Maskam iznīcināt “Starlink” satelītus",
+    "d": "Kremlis vasarā draudējis amerikāņu miljardierim, uzņēmuma \"SpaceX\" dibinātājam Īlonam Maskam, ka \"Starlink\" satelīti Krievijai var kļūt par leģitīmiem mērķiem, ja Ukraina turpinās veikt triecienus Krievijas karaspēkam okupētajās teritori…",
+    "u": "https://www.tvnet.lv/8609676/wsj-kremlis-draudejis-maskam-iznicinat-starlink-satelitus",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798629108000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8609676"
+   },
+   {
     "t": "Pārvalde neatklāj, kur sodu izcieš par spiegošanu notiesātais bijušais deputāts Ādamsons",
     "d": "Ieslodzījuma vietu pārvalde (IeVP) neatklās par spiegošanu Krievijas labā notiesātā bijušā Saeimas deputāta Jāņa Ādamsona soda izciešanas vietu, taču vispārīgi norāda, ka politiķa statuss pats par sevi nav pamats cilvēka izvietošanai ats…",
     "u": "https://www.tvnet.lv/8609616/parvalde-neatklaj-kur-sodu-izcies-par-spiegosanu-notiesatais-bijusais-deputats-adamsons",
@@ -362,8 +373,7 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610235610"
    }
-  ],
-  "fail_since": 1798628756377
+  ]
  },
  "Postimees": {
   "items": []

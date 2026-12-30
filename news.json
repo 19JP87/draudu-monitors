@@ -1,6 +1,16 @@
 {
- "updated": 1798628485808,
+ "updated": 1798630258302,
  "items": [
+  {
+   "t": "WSJ: Kremlis draudējis Maskam iznīcināt “Starlink” satelītus",
+   "d": "Kremlis vasarā draudējis amerikāņu miljardierim, uzņēmuma \"SpaceX\" dibinātājam Īlonam Maskam, ka \"Starlink\" satelīti Krievijai var kļūt par leģitīmiem mērķiem, ja Ukraina turpinās veikt triecienus Krievijas karaspēkam okupētajās teritori…",
+   "u": "https://www.tvnet.lv/8609676/wsj-kremlis-draudejis-maskam-iznicinat-starlink-satelitus",
+   "src": "TVNET",
+   "at": 1798629108000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Ukrainian strike on Russia’s Kursk region kills at least 10 people",
    "d": "A Ukrainian military strike on the city of Lgov in Russia’s Kursk region killed 10 people and injured 27 others, Kursk Governor Alexander Khinshtein said.",
@@ -412,16 +422,6 @@
     "Yle",
     "Reuters"
    ]
-  },
-  {
-   "t": "No janvāra jauniešiem atkal būs pieejama valsts apmaksāta digitālā terapija depresijas un trauksmes ārstēšanai",
-   "d": "No 2027. gada 1. janvāra Bērnu un pusaudžu resursu centrā (PRC) pusaudžiem no 14 gadu vecuma un jauniešiem līdz 25 gadu vecumam būs pieejama valsts apmaksāta internetā balstīta kognitīvi biheiviorālā terapija depresijas, ģeneralizētas tr…",
-   "u": "https://www.lsm.lv/raksts/dzive-stils/veseliba/29.12.2026-no-janvara-jauniesiem-atkal-bus-pieejama-valsts-apmaksata-digitala-terapija-depresijas-un-trauksmes-arstesanai.a677910/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM",
-   "at": 1798534080000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
   }
  ],
  "trend": [
