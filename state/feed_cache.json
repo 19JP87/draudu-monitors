@@ -82,20 +82,6 @@
     "urgent": false,
     "sig": [],
     "guid": "LSM:677867"
-   },
-   {
-    "t": "Putins atvainojies par raķetes ielidošanu Somijā, skaidro to ar tehniskām problēmām",
-    "d": "Krievijas diktators Vladimirs Putins telefonsarunas gaitā atvainojies Somijas prezidentam Aleksandram Stubam par Krievijas raķetes ielidošanu Somijas gaisa telpā 23. decembrī. Šo incidentu viņš skaidrojis ar raķetes tehniskām problēmām, …",
-    "u": "https://www.lsm.lv/raksts/zinas/arzemes/28.12.2026-putins-atvainojies-par-raketes-ielidosanu-somija-skaidro-to-ar-tehniskam-problemam.a677865/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-    "src": "LSM",
-    "pub": "LSM",
-    "at": 1798479780000,
-    "urgent": false,
-    "sig": [
-     "finland/airspace",
-     "finland/missile"
-    ],
-    "guid": "LSM:677865"
    }
   ]
  },
@@ -226,20 +212,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120148042/zelenskis-krievija-gatavo-jaunu-masveida-rakesu-triecienu-ukrainai"
-   },
-   {
-    "t": "Tehniskas problēmas – Putins Stubam skaidro raķetes ielidošanu",
-    "d": "Krievijas diktators Vladimirs Putins telefonsarunas gaitā Somijas prezidentam Aleksandram Stubam Krievijas raķetes ielidošanu Somijas gaisa telpā 23. decembrī skaidrojis ar raķetes tehniskām problēmām, pirmdien pavēstīja Somijas preziden…",
-    "u": "https://www.delfi.lv/46713439/arzemes/120148037/tehniskas-problemas-putins-stubam-skaidro-raketes-ielidosanu",
-    "src": "Delfi",
-    "pub": "Delfi",
-    "at": 1798479713000,
-    "urgent": false,
-    "sig": [
-     "finland/airspace",
-     "finland/missile"
-    ],
-    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120148037/tehniskas-problemas-putins-stubam-skaidro-raketes-ielidosanu"
    }
   ]
  },
@@ -389,20 +361,6 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET RUS:pm#8608111"
-   },
-   {
-    "t": "Путин заявил, что российская ракета залетела в Финляндию из-за \"технической ошибки\"",
-    "d": "Ракета, которая 23 декабря вошла в воздушное пространство Финляндии, была крылатой ракетой воздушного базирования Х-101. Инцидент якобы не был преднамеренным, поскольку ракета отклонилась от курса из-за \"технической ошибки\". Об этом в те…",
-    "u": "https://rus.tvnet.lv/8608696/putin-zayavil-chto-rossiyskaya-raketa-zaletela-v-finlyandiyu-iz-za-tehnicheskoy-oshibki",
-    "src": "TVNET RUS",
-    "pub": "TVNET",
-    "at": 1798479600000,
-    "urgent": false,
-    "sig": [
-     "finland/airspace",
-     "finland/missile"
-    ],
-    "guid": "TVNET RUS:pm#8608696"
    }
   ]
  },
