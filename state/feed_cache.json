@@ -150,17 +150,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120148147/putins-baidas-no-masveida-mobilizacijas-talka-nak-piespiesana-draudi-un-meli-raksta-le-monde"
-   },
-   {
-    "t": "\"Ukraina var pat kļūt par maiņas monētu\": Kijivā bažas, ka ASV triecieni Kubai iedvesmos Putinu",
-    "d": "Ukrainas amatpersonas bažījas, ka ASV prezidenta Donalda Trampa militārā operācija pret Kubu iedvesmos Krievijas diktatoru Vladimiru Putinu un novērsīs uzmanību no kara Ukrainā, vēsta tīmekļa medijs \"Politico\", atsaucoties uz avotiem Ukr…",
-    "u": "https://www.delfi.lv/46713439/arzemes/120148116/ukraina-var-pat-klut-par-mainas-monetu-kijiva-bazas-ka-asv-triecieni-kubai-iedvesmos-putinu",
-    "src": "Delfi",
-    "pub": "Delfi",
-    "at": 1798543147000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120148116/ukraina-var-pat-klut-par-mainas-monetu-kijiva-bazas-ka-asv-triecieni-kubai-iedvesmos-putinu"
    }
   ]
  },
@@ -705,7 +694,8 @@
   ]
  },
  "TV3": {
-  "items": []
+  "items": [],
+  "fail_since": 1798673458729
  },
  "Telegram: Ateo Breaking": {
   "items": [
