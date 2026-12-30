@@ -350,17 +350,6 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET RUS:pm#8608704"
-   },
-   {
-    "t": "ГЛАВНОЕ ЗА 28 ДЕКАБРЯ ⟩ Парковка в Риге подорожает, изменится налог на недвижимость и США ударили по Кубе",
-    "d": "Уходящий день принес сразу несколько важных новостей - стало известно, как может измениться налог на недвижимость, в Риге планируется повысить плату за парковку автомобилей как минимум на треть, а США нанесли удар по Кубе. Об этих и друг…",
-    "u": "https://rus.tvnet.lv/8608111/glavnoe-za-28-dekabrya-parkovka-v-rige-podorozhaet-izmenitsya-nalog-na-nedvizhimost-i-ssha-udarili-po-kube",
-    "src": "TVNET RUS",
-    "pub": "TVNET",
-    "at": 1798480734000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET RUS:pm#8608111"
    }
   ]
  },
@@ -392,7 +381,8 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610235610"
    }
-  ]
+  ],
+  "fail_since": 1798610471103
  },
  "Postimees": {
   "items": []
