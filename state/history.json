@@ -1108,5 +1108,30 @@
    "dipl": 0,
    "alert": 0
   }
+ },
+ {
+  "at": "2026-12-30T19:29:00Z",
+  "level": 2,
+  "trend": "down",
+  "index": 30,
+  "headline": "Paaugstināta modrība: 30.12. vakarā jaunu militāru draudu pazīmju Latvijai nav; NATO Starptautiskā militārā štāba vadītājs norāda uz Krievijas plānu Kaļiņingradā papildus izvietot līdz 4000 karavīru, Putins un Tramps 30.12. runāja pa telefonu.",
+  "summary": "Kopš 30.12. pēcpusdienas jaunu militāru vai hibrīdincidentu Latvijā un Baltijas valstīs neatradām. NATO Starptautiskā militārā štāba ģenerāldirektors Baltrēns 30.12. teica, ka Krievija Kaļiņingradas apgabalā papildus izvietos 3000–4000 karavīru līdzās tur esošajiem mazāk nekā 10 000 – tas ir plāns, ne apstiprināta pārvietošana, un viņš to vērtē kā Kremļa stratēģisko komunikāciju. Putins un Tramps 30.12. runāja pa telefonu, Kremlis pieļauj jaunas sarunas Abū Dabī janvārī; 30.12. apmainīti 350 pret 350 gūstekņi, un Jaungada pamiers stāsies spēkā 31.12. pusnaktī pēc Maskavas laika. Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu, bet hibrīd- un kiberdraudus – kā augstus.",
+  "changes": [],
+  "ind": {
+   "forces": 1,
+   "mob": 1,
+   "ukr": 1,
+   "blr": 1,
+   "lvintel": 1,
+   "allies": 1,
+   "rhet": 2,
+   "blog": 0,
+   "nuke": 1,
+   "hybrid": 2,
+   "sea": 1,
+   "cyber": 2,
+   "dipl": 0,
+   "alert": 0
+  }
  }
 ]
