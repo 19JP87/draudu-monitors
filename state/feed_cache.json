@@ -183,6 +183,17 @@
  "TVNET": {
   "items": [
    {
+    "t": "Krievija Karaļaučos izvietošot līdz 4000 karavīru",
+    "d": "Krievija Kēnigsbergas apgabalā papildus izvietos līdz 4000 karavīru, Lietuvas tīmekļa medijam \"15min\" pauda NATO Starptautiskā militārā štāba (IMS) ģenerāldirektors ģenerālis Remiģijus Baltrēns.",
+    "u": "https://www.tvnet.lv/8609985/krievija-karalaucos-izvietosot-lidz-4000-karaviru",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798655484000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8609985"
+   },
+   {
     "t": "Francija izvērtē iespējas pārtvert krievu raķetes virs Ukrainas",
     "d": "Francija izvērtē iespējas pārtvert Krievijas raķetes Ukrainas gaisa telpā, pirms tās šķērsojušas NATO austrumu robežu, intervijā laikrakstam \"Le Figaro\" atzinis Francijas Gaisa un kosmosa spēku štāba priekšnieks ģenerālis Žeroms Belanžē.",
     "u": "https://www.tvnet.lv/8609912/francija-izverte-iespejas-partvert-krievu-raketes-virs-ukrainas",
@@ -523,6 +534,19 @@
  "Meduza": {
   "items": [
    {
+    "t": "Russia and Ukraine swap 350 prisoners each at the Belarusian border, continuing the war’s largest exchange",
+    "d": "Russia and Ukraine each handed over 350 prisoners in the latest round of an exchange the two countries agreed to during trilateral talks.",
+    "u": "https://meduza.io/en/news/2026/12/30/russia-and-ukraine-swap-350-prisoners-each-at-the-belarusian-border-continuing-the-war-s-largest-exchange",
+    "src": "Meduza",
+    "pub": "Meduza",
+    "at": 1798655634000,
+    "urgent": false,
+    "sig": [
+     "belarus/border"
+    ],
+    "guid": "Meduza:https://meduza.io/en/news/2026/12/30/russia-and-ukraine-swap-350-prisoners-each-at-the-belarusian-border-continuing-the-war-s-largest-exchange"
+   },
+   {
     "t": "Ukrainian strike on Russia’s Kursk region kills at least 10 people",
     "d": "A Ukrainian military strike on the city of Lgov in Russia’s Kursk region killed 10 people and injured 27 others, Kursk Governor Alexander Khinshtein said.",
     "u": "https://meduza.io/en/news/2026/12/30/ukrainian-strike-on-russia-s-kursk-region-kills-at-least-10-people",
@@ -663,6 +687,17 @@
     "guid": "Reuters:CBMipAFBVV95cUxNTmRPT3dYWGpVd0o5bElvT0VKZVFORG9FRl91dmN5blBFbGFUMmxuUnh3enNqbmhOZ20zWk4wSG9IZlFBSm9xQ3Q5VmpWTk42TWRya09tc3gwekxPUklHTDdvakVqNnZDN19pb2tPUmhPMUpienJmZUdZNW9fQVNmUEJ4RkY0ZWt2eWZPQTZwYnN2dUdEUmExLXBIMU1LVmprQ3BERA"
    },
    {
+    "t": "Ukrainian drone attack kills 15 in Russia's border Kursk region, governor says",
+    "d": "",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5",
+    "src": "Reuters",
+    "pub": "Reuters",
+    "at": 1798651210000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Reuters:CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw"
+   },
+   {
     "t": "Strikes 'significantly reduced' Russian military use of Crimea, Ukraine's drone forces chief says",
     "d": "",
     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ?oc=5",
@@ -676,8 +711,7 @@
   ]
  },
  "TV3": {
-  "items": [],
-  "fail_since": 1798655464077
+  "items": []
  },
  "Telegram: Ateo Breaking": {
   "items": [

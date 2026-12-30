@@ -1,6 +1,38 @@
 {
- "updated": 1798645547953,
+ "updated": 1798656342726,
  "items": [
+  {
+   "t": "Russia and Ukraine swap 350 prisoners each at the Belarusian border, continuing the war’s largest exchange",
+   "d": "Russia and Ukraine each handed over 350 prisoners in the latest round of an exchange the two countries agreed to during trilateral talks.",
+   "u": "https://meduza.io/en/news/2026/12/30/russia-and-ukraine-swap-350-prisoners-each-at-the-belarusian-border-continuing-the-war-s-largest-exchange",
+   "src": "Meduza",
+   "at": 1798655634000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "TVNET"
+   ]
+  },
+  {
+   "t": "Krievija Karaļaučos izvietošot līdz 4000 karavīru",
+   "d": "Krievija Kēnigsbergas apgabalā papildus izvietos līdz 4000 karavīru, Lietuvas tīmekļa medijam \"15min\" pauda NATO Starptautiskā militārā štāba (IMS) ģenerāldirektors ģenerālis Remiģijus Baltrēns.",
+   "u": "https://www.tvnet.lv/8609985/krievija-karalaucos-izvietosot-lidz-4000-karaviru",
+   "src": "TVNET",
+   "at": 1798655484000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Ukrainian drone attack kills 15 in Russia's border Kursk region, governor says",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5",
+   "src": "Reuters",
+   "at": 1798651210000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Francija izvērtē iespējas pārtvert krievu raķetes virs Ukrainas",
    "d": "Francija izvērtē iespējas pārtvert Krievijas raķetes Ukrainas gaisa telpā, pirms tās šķērsojušas NATO austrumu robežu, intervijā laikrakstam \"Le Figaro\" atzinis Francijas Gaisa un kosmosa spēku štāba priekšnieks ģenerālis Žeroms Belanžē.",
@@ -158,8 +190,10 @@
    "src": "TVNET",
    "at": 1798619680000,
    "urgent": false,
-   "conf": 1,
-   "by": []
+   "conf": 2,
+   "by": [
+    "Meduza"
+   ]
   },
   {
    "t": "Russia recruited more than 16,000 foreigners into its military in 2026 — the highest number since the war against Ukraine began, The Guardian reports",
@@ -381,36 +415,6 @@
    "u": "https://www.delfi.lv/46713439/arzemes/120148147/putins-baidas-no-masveida-mobilizacijas-talka-nak-piespiesana-draudi-un-meli-raksta-le-monde",
    "src": "Delfi",
    "at": 1798549668000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuania detains 5 over suspected supplies to Russian military",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTmRPT3dYWGpVd0o5bElvT0VKZVFORG9FRl91dmN5blBFbGFUMmxuUnh3enNqbmhOZ20zWk4wSG9IZlFBSm9xQ3Q5VmpWTk42TWRya09tc3gwekxPUklHTDdvakVqNnZDN19pb2tPUmhPMUpienJmZUdZNW9fQVNmUEJ4RkY0ZWt2eWZPQTZwYnN2dUdEUmExLXBIMU1LVmprQ3BERA?oc=5",
-   "src": "Reuters",
-   "at": 1798548916000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Estonia hands over 2 locomotives to Ukraine",
-   "d": "Estonia has passed two locomotives to Ukraine to help replace the hundreds damaged by Russian attacks during its full-scale invasion, Prime Minister Kristen Michal (Reform) said on Tuesday.",
-   "u": "https://news.err.ee/1610236297/estonia-hands-over-2-locomotives-to-ukraine",
-   "src": "ERR News",
-   "at": 1798548180000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Poland warns of Russian attempts to divide NATO over airspace incursions",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMWlYb1FZVVRQTWlVRGRhRDJQQnRCSE51S2xDQ0lfSExJeXN1emVwUU9MSW1WNUNQNUQ2RXh5eDVZNUhfaXNmTG9yNG5QMFltTGtyMjgzOXVfRXZpRTE2STZhajVrM1JQUWhXbzJncWgxUHRBaGRpejhURm5aNGFVTmFRNDg3akFQRWFEaHM4VUd2TVpBOGxkbHdLaS1HWjJwVk00THVYOFVrbnB6?oc=5",
-   "src": "Reuters",
-   "at": 1798547643000,
    "urgent": false,
    "conf": 1,
    "by": []
