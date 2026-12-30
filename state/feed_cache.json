@@ -2,6 +2,17 @@
  "LSM": {
   "items": [
    {
+    "t": "Čehi «dāvanā Putinam» saziedo 18,6 miljonus militārajai palīdzībai Ukrainai",
+    "d": "Čehijas pūļa finansēšanas kampaņa ar nosaukumu \"Dāvana Putinam\"&nbsp;šajā gadā ir savākusi rekordlielu summu –&nbsp;458 miljonus kronu (18,6 miljoni eiro) –, ko izmantos bruņojuma iegādei Ukrainai.",
+    "u": "https://www.lsm.lv/raksts/zinas/arzemes/30.12.2026-cehi-davana-putinam-saziedo-186-miljonus-militarajai-palidzibai-ukrainai.a678145/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+    "src": "LSM",
+    "pub": "LSM",
+    "at": 1798658100000,
+    "urgent": false,
+    "sig": [],
+    "guid": "LSM:678145"
+   },
+   {
     "t": "ANO ģenerālsekretārs nosoda ASV uzbrukumu Kubai kā starptautisko tiesību pārkāpumu",
     "d": "Otrdienas, 29.&nbsp;decembra, vakarā notikušajā ANO Drošības padomes sēdē organizācijas ģenerālsekretārs Antoniu Gutērrešs ASV triecienus Kubai nosauca par starptautisko likumu pārkāpumu un bīstamu saasinājumu. Ķīna un Krievija asi kriti…",
     "u": "https://www.lsm.lv/raksts/zinas/arzemes/30.12.2026-ano-generalsekretars-nosoda-asv-uzbrukumu-kubai-ka-starptautisko-tiesibu-parkapumu.a678039/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -118,6 +129,17 @@
  },
  "Delfi": {
   "items": [
+   {
+    "t": "NATO ģenerālis: Krievija Kēnigsbergas apgabalā izvietos 4000 karavīru",
+    "d": "Krievija Kēnigsbergas apgabalā papildus izvietos līdz 4000 karavīru, Lietuvas tīmekļa medijam \"15min\" pauda NATO Starptautiskā militārā štāba (IMS) ģenerāldirektors ģenerālis Remiģijus Baltrēns.",
+    "u": "https://www.delfi.lv/46713439/arzemes/120148306/nato-generalis-krievija-kenigsbergas-apgabala-izvietos-4000-karaviru",
+    "src": "Delfi",
+    "pub": "Delfi",
+    "at": 1798657658000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120148306/nato-generalis-krievija-kenigsbergas-apgabala-izvietos-4000-karaviru"
+   },
    {
     "t": "Kremlis brīdinājis Masku, ka \"Starlink\" satelīti varētu kļūt par Krievijas mērķiem, ziņo WSJ",
     "d": "2026. gada vasaras nogalē augsta ranga Kremļa amatpersonas brīdināja Īlonu Masku, ka gadījumā, ja Ukraina turpinās veikt triecienus, izmantojot \"Starlink\" satelītus, tie varētu kļūt par leģitīmiem Krievijas uzbrukumu mērķiem, atsaucoties…",
@@ -534,6 +556,20 @@
  "Meduza": {
   "items": [
    {
+    "t": "Estonia prepares its border defenses, saying Russia is restoring World War II-era airfields less than 200 kilometers away",
+    "d": "Russia is restoring World War II-era runways less than 200 kilometers (about 125 miles) from the Estonian border, Estonian Defense Minister Martin Herem said in an interview with the Polish news outlet Wirtualna Polska.",
+    "u": "https://meduza.io/en/news/2026/12/30/estonia-prepares-its-border-defenses-saying-russia-is-restoring-world-war-ii-era-airfields-less-than-200-kilometers-away",
+    "src": "Meduza",
+    "pub": "Meduza",
+    "at": 1798658928000,
+    "urgent": false,
+    "sig": [
+     "estonia/border",
+     "poland/border"
+    ],
+    "guid": "Meduza:https://meduza.io/en/news/2026/12/30/estonia-prepares-its-border-defenses-saying-russia-is-restoring-world-war-ii-era-airfields-less-than-200-kilometers-away"
+   },
+   {
     "t": "Russia and Ukraine swap 350 prisoners each at the Belarusian border, continuing the war’s largest exchange",
     "d": "Russia and Ukraine each handed over 350 prisoners in the latest round of an exchange the two countries agreed to during trilateral talks.",
     "u": "https://meduza.io/en/news/2026/12/30/russia-and-ukraine-swap-350-prisoners-each-at-the-belarusian-border-continuing-the-war-s-largest-exchange",
@@ -708,12 +744,10 @@
     "sig": [],
     "guid": "Reuters:CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ"
    }
-  ],
-  "fail_since": 1798658146326
+  ]
  },
  "TV3": {
-  "items": [],
-  "fail_since": 1798657269610
+  "items": []
  },
  "Telegram: Ateo Breaking": {
   "items": [
