@@ -82,17 +82,6 @@
      "latvia/drone"
     ],
     "guid": "LSM:677918"
-   },
-   {
-    "t": "No janvāra jauniešiem atkal būs pieejama valsts apmaksāta digitālā terapija depresijas un trauksmes ārstēšanai",
-    "d": "No 2027. gada 1. janvāra Bērnu un pusaudžu resursu centrā (PRC) pusaudžiem no 14 gadu vecuma un jauniešiem līdz 25 gadu vecumam būs pieejama valsts apmaksāta internetā balstīta kognitīvi biheiviorālā terapija depresijas, ģeneralizētas tr…",
-    "u": "https://www.lsm.lv/raksts/dzive-stils/veseliba/29.12.2026-no-janvara-jauniesiem-atkal-bus-pieejama-valsts-apmaksata-digitala-terapija-depresijas-un-trauksmes-arstesanai.a677910/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-    "src": "LSM",
-    "pub": "LSM",
-    "at": 1798534080000,
-    "urgent": false,
-    "sig": [],
-    "guid": "LSM:677910"
    }
   ]
  },
@@ -450,22 +439,8 @@
      "estonia/invasion"
     ],
     "guid": "ERR News:https://news.err.ee/1610236297"
-   },
-   {
-    "t": "Expert: No reason to trust Putin's words on Finland missile breach",
-    "d": "Russian leader Vladimir Putin cannot be trusted on his apology over the missile that entered Finland, International Center for Defense and Security (ICDS) director Kristi Raik says.",
-    "u": "https://news.err.ee/1610235610/expert-no-reason-to-trust-putin-s-words-on-finland-missile-breach",
-    "src": "ERR News",
-    "pub": "ERR",
-    "at": 1798534200000,
-    "urgent": false,
-    "sig": [
-     "finland/missile"
-    ],
-    "guid": "ERR News:https://news.err.ee/1610235610"
    }
-  ],
-  "fail_since": 1798663544863
+  ]
  },
  "Postimees": {
   "items": []
@@ -773,7 +748,8 @@
   ]
  },
  "TV3": {
-  "items": []
+  "items": [],
+  "fail_since": 1798664470693
  },
  "Telegram: Ateo Breaking": {
   "items": [
@@ -805,18 +781,6 @@
   ]
  },
  "Telegram: NEXTA Live": {
-  "items": [
-   {
-    "t": "❤️ Туск уличил Путина во лжи, Зеленский предупредил о новом ударе, а Трамп анонсировал крупнейший обмен пленными Коротко — о том, что происходило сегодня, 29…",
-    "d": "",
-    "u": "https://t.me/nexta_live/128933",
-    "src": "Telegram: NEXTA Live (nepārbaudīts)",
-    "pub": "Telegram: NEXTA Live",
-    "at": 1798578036000,
-    "urgent": false,
-    "sig": [],
-    "guid": "tg:nexta_live/128933"
-   }
-  ]
+  "items": []
  }
 }

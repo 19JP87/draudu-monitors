@@ -1,5 +1,5 @@
 {
- "updated": 1798661747351,
+ "updated": 1798664470693,
  "items": [
   {
    "t": "Россия восстанавливает военную инфраструктуру у границ Эстонии и Финляндии — министр обороны Эстонии По словам Мартина Херема, заброшенные аэродромы менее че…",
@@ -330,16 +330,6 @@
    "by": []
   },
   {
-   "t": "❤️ Туск уличил Путина во лжи, Зеленский предупредил о новом ударе, а Трамп анонсировал крупнейший обмен пленными Коротко — о том, что происходило сегодня, 29…",
-   "d": "",
-   "u": "https://t.me/nexta_live/128933",
-   "src": "Telegram: NEXTA Live (nepārbaudīts)",
-   "at": 1798578036000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Ишингер предупреждает о риске военной эскалации после того, как над Финляндией была сбита российская ракета",
    "d": "Председатель Мюнхенской конференции по безопасности Вольфганг Ишингер во вторник предупредил о риске военной эскалации после того, как над Финляндией была сбита российская крылатая ракета. Об этом рассказывает DPA.",
    "u": "https://rus.tvnet.lv/8609353/ishinger-preduprezhdaet-o-riske-voennoy-eskalacii-posle-togo-kak-nad-finlyandiey-byla-sbita-rossiyskaya-raketa",
@@ -419,6 +409,16 @@
    "u": "https://www.lsm.lv/raksts/zinas/ekonomika/29.12.2026-lietuva-izmekle-iespejamu-sankciju-apiesanas-shemu.a677998/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM",
    "at": 1798560840000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Russian troops in Armenia tried to abduct a soldier who fled Russia",
+   "d": "Personnel from a Russian military base in Gyumri, Armenia, attempted to abduct a Russian contract soldier who is believed to have deserted, the local branch of the Helsinki Citizens’ Assembly reported.",
+   "u": "https://meduza.io/en/news/2026/12/29/russian-troops-in-armenia-tried-to-abduct-a-soldier-who-fled-russia",
+   "src": "Meduza",
+   "at": 1798558196000,
    "urgent": false,
    "conf": 1,
    "by": []
