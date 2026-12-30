@@ -381,14 +381,27 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610235610"
    }
-  ],
-  "fail_since": 1798610471103
+  ]
  },
  "Postimees": {
   "items": []
  },
  "LRT English": {
-  "items": []
+  "items": [
+   {
+    "t": "Lithuania’s record defence budget fails to deliver on promises",
+    "d": "The year 2026 began with a record defence budget of €4.8bn, almost 50% more than the previous year. However, it has so far failed to deliver an effective anti-drone defence, with stalling procurement and delivery delays.",
+    "u": "https://www.lrt.lt/en/news-in-english/19/3159124/lithuania-s-record-defence-budget-fails-to-deliver-on-promises",
+    "src": "LRT English",
+    "pub": "LRT",
+    "at": 1798610400000,
+    "urgent": false,
+    "sig": [
+     "lithuania/drone"
+    ],
+    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3159124/lithuania-s-record-defence-budget-fails-to-deliver-on-promises"
+   }
+  ]
  },
  "Baltic Times": {
   "dates": {
@@ -501,17 +514,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Meduza:https://meduza.io/en/feature/2026/12/28/filmmaker-nikita-mikhalkov-told-putin-that-russia-s-army-deserves-a-saint-of-its-own-just-like-the-navy-a-day-later-the-church-canonized-18th-century-general-alexander-suvorov"
-   },
-   {
-    "t": "The Wall Street Journal analyzed 43 explosions and fires in Europe that officials link to Russia. More than a third happened in the same 90-minute window before dawn.",
-    "d": "A third of the explosions and arson attacks in Europe in which Russia is suspected of involvement took place between about 3 and 4:30 a.m., The Wall Street Journal reported, citing its own analysis.",
-    "u": "https://meduza.io/en/feature/2026/12/28/the-wall-street-journal-analyzed-43-explosions-and-fires-in-europe-that-officials-link-to-russia-more-than-a-third-happened-in-the-same-90-minute-window-before-dawn",
-    "src": "Meduza",
-    "pub": "Meduza",
-    "at": 1798481229000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Meduza:https://meduza.io/en/feature/2026/12/28/the-wall-street-journal-analyzed-43-explosions-and-fires-in-europe-that-officials-link-to-russia-more-than-a-third-happened-in-the-same-90-minute-window-before-dawn"
    }
   ]
  },

@@ -1,6 +1,16 @@
 {
- "updated": 1798609546392,
+ "updated": 1798611342168,
  "items": [
+  {
+   "t": "Lithuania’s record defence budget fails to deliver on promises",
+   "d": "The year 2026 began with a record defence budget of €4.8bn, almost 50% more than the previous year. However, it has so far failed to deliver an effective anti-drone defence, with stalling procurement and delivery delays.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3159124/lithuania-s-record-defence-budget-fails-to-deliver-on-promises",
+   "src": "LRT English",
+   "at": 1798610400000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "ANO ģenerālsekretārs nosoda ASV uzbrukumu Kubai kā starptautisko tiesību pārkāpumu",
    "d": "Otrdienas, 29.&nbsp;decembra, vakarā notikušajā ANO Drošības padomes sēdē organizācijas ģenerālsekretārs Antoniu Gutērrešs ASV triecienus Kubai nosauca par starptautisko likumu pārkāpumu un bīstamu saasinājumu. Ķīna un Krievija asi kriti…",
@@ -421,16 +431,6 @@
    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVWlObFhRUWs5dk9aM2FFZmREWFFRbkJaRXVVbi12V19OQVhjQXBrYXcwYVNHalU1aHFLS2ZsczFiTEFOWUdINW1nU0JDT0MwOVBMajRKRHZ6VTJnMFNVYXpKcktzZ0kteU10QlNpM1BodS1Nb19oWUtUZUdrNWx3ZFZkQnlvNV8zbmQ2NU1lbGdiWC1DUVBuc0Z6LXlSNTg2OUR2RUVwTWVsaEhuSFpjRzBFd0RrSmYtdmRjTmhRblFJTEdBNHpFUUdQYUZpOXg0?oc=5",
    "src": "Reuters",
    "at": 1798488085000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Kā aizsargāties pret masveida dronu uzbrukumu? Pieredzē dalās Ukrainas karavīrs",
-   "d": "Attālums līdz Baltijas valstu galvaspilsētām Krievijas tāldarbības droniem nebūs šķērslis, uzskata Ukrainas karavīrs ar segvārdu \"Barbers\". Pamatojoties uz kaujās gūto pieredzi, viņš skaidro, ar ko ir bīstami masveida dronu uzbrukumi un …",
-   "u": "https://www.delfi.lv/46713439/arzemes/120147971/ka-aizsargaties-pret-masveida-dronu-uzbrukumu-pieredze-dalas-ukrainas-karavirs",
-   "src": "Delfi",
-   "at": 1798488037000,
    "urgent": false,
    "conf": 1,
    "by": []
