@@ -1,6 +1,26 @@
 {
- "updated": 1798620345004,
+ "updated": 1798621270201,
  "items": [
+  {
+   "t": "Laikraksts: Krievija šogad armijā savervējusi rekordlielu ārzemnieku skaitu",
+   "d": "Līdz šī gada oktobrim Krievija armijā iesaukusi vairāk nekā 16 000 ārzemnieku, kas ir rekordliels rādītājs kopš iebrukuma sākuma Ukrainā, ziņo laikraksts \"The Guardian\".",
+   "u": "https://www.tvnet.lv/8609527/laikraksts-krievija-sogad-armija-savervejusi-rekordlielu-arzemnieku-skaitu",
+   "src": "TVNET",
+   "at": 1798619979000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Otrdien bijuši 12 migrantu mēģinājumi iekļūt Latvijā no Baltkrievijas",
+   "d": "Valsts robežsardze otrdien konstatējusi 12 cilvēku mēģinājumus nelikumīgi šķērsot Latvijas un Baltkrievijas robežu, informēja robežsardzē.",
+   "u": "https://www.tvnet.lv/8609523/otrdien-bijusi-12-migrantu-meginajumi-ieklut-latvija-no-baltkrievijas",
+   "src": "TVNET",
+   "at": 1798619680000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Russia recruited more than 16,000 foreigners into its military in 2026 — the highest number since the war against Ukraine began, The Guardian reports",
    "d": "By October, Russia had recruited more than 16,000 foreign nationals into its military in 2026 alone — a record since the start of its full-scale invasion of Ukraine, The Guardian reported.",
@@ -409,30 +429,6 @@
    "conf": 2,
    "by": [
     "Delfi"
-   ]
-  },
-  {
-   "t": "Pasaulē dalās viedokļi par ASV triecienu Kubai; Latvija aicina respektēt tautas gribu",
-   "d": "Starptautiskā sabiedrība ir pārsvarā nosodījusi ASV militāro triecienu Kubai, kas pirmdienas rītā tika veikts pēc prezidenta Donalda Trampa pavēles.",
-   "u": "https://www.delfi.lv/46713439/arzemes/120148052/pasaule-dalas-viedokli-par-asv-triecienu-kubai-eiropa-tukstosiem-cilveku-proteste",
-   "src": "Delfi",
-   "at": 1798520613000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Putin expresses regret over Russian missile entering Finnish airspace",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12YXZEdGlMTXcyaVFmdVpYamVOR3pHWURyVmFqWC14azdrLWxSU0xQRGNRNlpXMjN0eU15c0VVc3U3RlQ4TExNNmdmRUV6eGxFVFJGMFlXRV9fbnJwNkptRmFFczBpNk0?oc=5",
-   "src": "Reuters",
-   "at": 1798519577000,
-   "urgent": false,
-   "conf": 4,
-   "by": [
-    "ERR",
-    "Yle",
-    "TV3"
    ]
   }
  ],

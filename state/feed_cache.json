@@ -183,6 +183,31 @@
  "TVNET": {
   "items": [
    {
+    "t": "Laikraksts: Krievija šogad armijā savervējusi rekordlielu ārzemnieku skaitu",
+    "d": "Līdz šī gada oktobrim Krievija armijā iesaukusi vairāk nekā 16 000 ārzemnieku, kas ir rekordliels rādītājs kopš iebrukuma sākuma Ukrainā, ziņo laikraksts \"The Guardian\".",
+    "u": "https://www.tvnet.lv/8609527/laikraksts-krievija-sogad-armija-savervejusi-rekordlielu-arzemnieku-skaitu",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798619979000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8609527"
+   },
+   {
+    "t": "Otrdien bijuši 12 migrantu mēģinājumi iekļūt Latvijā no Baltkrievijas",
+    "d": "Valsts robežsardze otrdien konstatējusi 12 cilvēku mēģinājumus nelikumīgi šķērsot Latvijas un Baltkrievijas robežu, informēja robežsardzē.",
+    "u": "https://www.tvnet.lv/8609523/otrdien-bijusi-12-migrantu-meginajumi-ieklut-latvija-no-baltkrievijas",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798619680000,
+    "urgent": false,
+    "sig": [
+     "belarus/border",
+     "latvia/border"
+    ],
+    "guid": "TVNET:pm#8609523"
+   },
+   {
     "t": "\"Visa Jeruzaleme būs mūsu.\" Tiesa vērtē Palestīnas atbalsta protestā Rīgā demonstrētos saukļus",
     "d": "Esplanādes parkā notikušajā Palestīnas piemiņas pasākumā piedalījās kāds Vācijas pilsonis, aptinis ap kaklu arābu tradicionālo lakatu ar mošejas attēlu un uzrakstu arābu valodā. Policija uzrakstu iztulkoja kā \"Visa Jeruzaleme būs mūsu\" u…",
     "u": "https://www.apollo.lv/8609285/visa-jeruzaleme-bus-musu-tiesa-verte-palestinas-atbalsta-protesta-riga-demonstretos-sauklus",
