@@ -194,6 +194,17 @@
  "TVNET": {
   "items": [
    {
+    "t": "Vīnes filharmoniķu koncertu diriģēs Putina apbalvots mākslinieks; LSM koncertu nepārraidīs",
+    "d": "Latvijas Sabiedriskais medijs (LSM), paužot solidaritāti karā ierautajai Ukrainai un tās sabiedrībai, šogad nepārraidīs tradicionālo Vīnes filharmoniķu Jaungada koncertu, jo to diriģēs no Krievijas nākušais diriģents Tūgans Sohijevs, kur…",
+    "u": "https://sejas.tvnet.lv/8609723/vines-filharmoniku-koncertu-diriges-putina-apbalvots-makslinieks-lsm-koncertu-neparraidis",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798631558000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8609723"
+   },
+   {
     "t": "WSJ: Kremlis draudējis Maskam iznīcināt “Starlink” satelītus",
     "d": "Kremlis vasarā draudējis amerikāņu miljardierim, uzņēmuma \"SpaceX\" dibinātājam Īlonam Maskam, ka \"Starlink\" satelīti Krievijai var kļūt par leģitīmiem mērķiem, ja Ukraina turpinās veikt triecienus Krievijas karaspēkam okupētajās teritori…",
     "u": "https://www.tvnet.lv/8609676/wsj-kremlis-draudejis-maskam-iznicinat-starlink-satelitus",
@@ -666,13 +677,27 @@
     ],
     "guid": "Reuters:CBMiZ0FVX3lxTE12YXZEdGlMTXcyaVFmdVpYamVOR3pHWURyVmFqWC14azdrLWxSU0xQRGNRNlpXMjN0eU15c0VVc3U3RlQ4TExNNmdmRUV6eGxFVFJGMFlXRV9fbnJwNkptRmFFczBpNk0"
    }
-  ]
+  ],
+  "fail_since": 1798632072622
  },
  "TV3": {
-  "items": []
+  "items": [],
+  "fail_since": 1798632072622
  },
  "Telegram: Ateo Breaking": {
-  "items": []
+  "items": [
+   {
+    "t": "Страны НАТО не планируют нападать на Россию или захватывать ее территории, заявила президент Эстонии Юлле Мадизе в интервью ERR.",
+    "d": "",
+    "u": "https://t.me/Ateobreaking/183578",
+    "src": "Telegram: Ateo Breaking (nepārbaudīts)",
+    "pub": "Telegram: Ateo Breaking",
+    "at": 1798631260000,
+    "urgent": false,
+    "sig": [],
+    "guid": "tg:Ateobreaking/183578"
+   }
+  ]
  },
  "Telegram: NEXTA Live": {
   "items": [

@@ -1,6 +1,26 @@
 {
- "updated": 1798631143201,
+ "updated": 1798632072622,
  "items": [
+  {
+   "t": "Vīnes filharmoniķu koncertu diriģēs Putina apbalvots mākslinieks; LSM koncertu nepārraidīs",
+   "d": "Latvijas Sabiedriskais medijs (LSM), paužot solidaritāti karā ierautajai Ukrainai un tās sabiedrībai, šogad nepārraidīs tradicionālo Vīnes filharmoniķu Jaungada koncertu, jo to diriģēs no Krievijas nākušais diriģents Tūgans Sohijevs, kur…",
+   "u": "https://sejas.tvnet.lv/8609723/vines-filharmoniku-koncertu-diriges-putina-apbalvots-makslinieks-lsm-koncertu-neparraidis",
+   "src": "TVNET",
+   "at": 1798631558000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Страны НАТО не планируют нападать на Россию или захватывать ее территории, заявила президент Эстонии Юлле Мадизе в интервью ERR.",
+   "d": "",
+   "u": "https://t.me/Ateobreaking/183578",
+   "src": "Telegram: Ateo Breaking (nepārbaudīts)",
+   "at": 1798631260000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Kremlis brīdinājis Masku, ka \"Starlink\" satelīti varētu kļūt par Krievijas mērķiem, ziņo WSJ",
    "d": "2026. gada vasaras nogalē augsta ranga Kremļa amatpersonas brīdināja Īlonu Masku, ka gadījumā, ja Ukraina turpinās veikt triecienus, izmantojot \"Starlink\" satelītus, tie varētu kļūt par leģitīmiem Krievijas uzbrukumu mērķiem, atsaucoties…",
@@ -391,29 +411,6 @@
    "u": "https://www.lsm.lv/raksts/zinas/latvija/29.12.2026-latvijas-robezas-aizsardzibai-par-40-miljoniem-eiro-pirks-dronus-un-pretdronu-sistemas.a677918/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM",
    "at": 1798537200000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Finland buys $85 million anti-drone radar system after airspace incursions",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbFJVTmJzMFhvc0N5WktfN0U2dWZSdnNQRFdVM0ItbVFka180bGs5NlZqcERmZ1hxcUFHT1cxUFRwUEZmbkJqM0lwMndWa3V3UzdHZ0JDN0ZrYjFGMUhyTXl6MlpXaTVyZ1pxaGtoeGc1MHBUUUVHZU1ILTQ4Qnh1TFJ3RjJDRE5SUVlzUFh4ekZOQmFNY3JOY2JBUmMzV01mR1VUczBEMmY2U1dWQThweEtWXzhTVlljWndYNlJzcllSNXkxV1BmSXJLTFhUa0ZaLUE?oc=5",
-   "src": "Reuters",
-   "at": 1798536343000,
-   "urgent": true,
-   "conf": 3,
-   "by": [
-    "Delfi",
-    "TVNET"
-   ]
-  },
-  {
-   "t": "Spēku reizinātājs jeb Baltijas jūrā \"viņi nebāzīsies\": kā jūras droni var spēcināt ūdeņu aizsardzību",
-   "d": "Jūras droni spēj veikt virkni uzdevumu, turklāt tādos apstākļos, kuros mazāki karakuģi ar apkalpi vairs nejūtas komfortabli. Peldošie droni Baltijas jūrā nespēj darboties vienīgi tad, kad jūra ir aizsalusi, ir pārliecināts dronu ražotāja…",
-   "u": "https://www.delfi.lv/46713439/arzemes/120148080/speku-reizinatajs-jeb-baltijas-jura-vini-nebazisies-ka-juras-droni-var-specinat-udenu-aizsardzibu",
-   "src": "Delfi",
-   "at": 1798535977000,
    "urgent": false,
    "conf": 1,
    "by": []
