@@ -502,7 +502,8 @@
     "sig": [],
     "guid": "ERR News:https://news.err.ee/1610235049"
    }
-  ]
+  ],
+  "fail_since": 1798594304221
  },
  "Postimees": {
   "items": []

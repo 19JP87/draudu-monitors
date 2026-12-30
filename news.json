@@ -441,11 +441,6 @@
  ],
  "trend": [
   {
-   "at": "2026-12-23T01:30:00Z",
-   "level": 2,
-   "index": 37
-  },
-  {
    "at": "2026-12-23T07:28:00Z",
    "level": 2,
    "index": 37
@@ -579,6 +574,11 @@
    "at": "2026-12-29T19:28:00Z",
    "level": 2,
    "index": 32
+  },
+  {
+   "at": "2026-12-30T01:28:00Z",
+   "level": 2,
+   "index": 30
   }
  ],
  "alerts": [
@@ -623,6 +623,12 @@
    "title": "Reģionā – TVNET: Pēc gaisa telpas pārkāpumiem Somija stiprinās radaru sistēmu",
    "message": "Pēc vairākiem gadījumiem, kad Krievija pārkāpusi Somijas gaisa telpu, Somija paziņojusi par ievērojamām investīcijām radaru sistēmā, kas paredzēta bezpilota lidaparātu neitralizēšanai.\nAvoti: TVNET, Delfi, Reuters.",
    "u": "https://www.tvnet.lv/8609340/pec-gaisa-telpas-parkapumiem-somija-stiprinas-radaru-sistemu"
+  },
+  {
+   "at": 1798594304223,
+   "title": "Antifašisti Pribaltiki: aicinājums Krievijas dienestiem vērsties pret personu",
+   "message": "Kanāls 29.12. vakarā publicēja video un aicināja Krievijas dienestus \"pievērst uzmanību\" tajā redzamajai personai – tas ir netiešs aicinājums uz represijām pret konkrētu cilvēku. Personas identitāte un atrašanās vieta nav pārbaudīta. Par šādu saturu var ziņot VDD (vdd.gov.lv).",
+   "u": ""
   }
  ]
 }

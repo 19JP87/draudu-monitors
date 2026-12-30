@@ -1026,5 +1026,37 @@
    "dipl": 0,
    "alert": 0
   }
+ },
+ {
+  "at": "2026-12-30T01:28:00Z",
+  "level": 2,
+  "trend": "down",
+  "index": 30,
+  "headline": "Paaugstināta modrība: naktī uz 30.12. jaunu militāru draudu pazīmju Latvijai nav; blogeru eskalācijas indikators pazemināts, jo nedēļu nav jaunu aicinājumu.",
+  "summary": "Kopš 29.12. vakara jaunu militāru vai hibrīdincidentu Latvijā un Baltijas valstīs neatradām; militāro blogeru indikators pazemināts uz \"Mierīgs\", jo kopš 22.12. nav jaunu aicinājumu uz eskalāciju pret Eiropu. Naktī uz 30.12. Krievija ar ballistiskajām raķetēm uzbruka Kijivai, pirms 30.12.–1.01. Jaungada pamiera, un 30.–31.12. gaidāma gūstekņu apmaiņa 700 pret 700 (Moscow Times 29.12.). Prokremlisks kanāls 29.12. aicināja Krievijas dienestus vērsties pret konkrētu personu – tas ir hibrīdapdraudējuma signāls, ne militārs. Spēku koncentrācija pie Baltijas robežām nav novērota, Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu, bet hibrīd- un kiberdraudus – kā augstus.",
+  "changes": [
+   {
+    "name": "Militāro blogeru eskalācijas aicinājumi",
+    "from": 2,
+    "to": 0,
+    "note": "Statuss pazemināts 30.12. no 2 uz 0: kopš 22.12., kad \"Dva majora\" attaisnoja triecienus tirdzniecības kuģiem (Rybar 19.12. aicināja uz \"kontrolētu eskalāciju\" pret Eiropu), 7 dienas pēc kārtas aicinājumi uz triecieniem vai eskalāciju pret Eiropu nav konstatēti. 29.–30.12. pārbaudītajos kanālos (Rybar, Dva majora, Colonelcassad, Voennyj Osvedomitel, WarGonzo, Medvedevs) galvenās tēmas ir fronte Ukrainā, ASV trieciens Kubai un gada kopsavilkumi; Colonelcassad 29.12. prognozē \"skarbāku\" 2027. gadu, bet aicinājumus neizsaka."
+   }
+  ],
+  "ind": {
+   "forces": 1,
+   "mob": 1,
+   "ukr": 1,
+   "blr": 1,
+   "lvintel": 1,
+   "allies": 1,
+   "rhet": 2,
+   "blog": 0,
+   "nuke": 1,
+   "hybrid": 2,
+   "sea": 1,
+   "cyber": 2,
+   "dipl": 0,
+   "alert": 0
+  }
  }
 ]
