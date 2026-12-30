@@ -417,7 +417,8 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610235610"
    }
-  ]
+  ],
+  "fail_since": 1798641944519
  },
  "Postimees": {
   "items": []
@@ -723,8 +724,7 @@
     ],
     "guid": "Reuters:CBMiZ0FVX3lxTE12YXZEdGlMTXcyaVFmdVpYamVOR3pHWURyVmFqWC14azdrLWxSU0xQRGNRNlpXMjN0eU15c0VVc3U3RlQ4TExNNmdmRUV6eGxFVFJGMFlXRV9fbnJwNkptRmFFczBpNk0"
    }
-  ],
-  "fail_since": 1798641068930
+  ]
  },
  "TV3": {
   "items": []
