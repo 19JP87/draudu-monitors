@@ -1,5 +1,5 @@
 {
- "updated": 1798659062549,
+ "updated": 1798659942870,
  "items": [
   {
    "t": "Estonia prepares its border defenses, saying Russia is restoring World War II-era airfields less than 200 kilometers away",
@@ -7,6 +7,16 @@
    "u": "https://meduza.io/en/news/2026/12/30/estonia-prepares-its-border-defenses-saying-russia-is-restoring-world-war-ii-era-airfields-less-than-200-kilometers-away",
    "src": "Meduza",
    "at": 1798658928000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Krieviju un Ķīnu tur aizdomās par Google veiktspējīgāko mākslīgā intelekta modeļu nozagšanu",
+   "d": "ASV Federālais izmeklēšanas birojs (FIB) sācis izmeklēt kiberuzbrukumu korporācijai Google, kura laikā nezināms hakeris nozadzis divu progresīvu mākslīgā intelekta (MI) modeļu Gemini 4 Hydrogen un Gemini 4 Carbon pirmkodu, vēsta Financia…",
+   "u": "https://www.tvnet.lv/8610004/krieviju-un-kinu-tur-aizdomas-par-google-veiktspejigako-maksliga-intelekta-modelu-nozagsanu",
+   "src": "TVNET",
+   "at": 1798658679000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -405,16 +415,6 @@
    "u": "https://eng.lsm.lv/article/society/crime/29.12.2026-german-citizen-fined-for-attempted-bribing-of-latvian-border-guard.a677971/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM English",
    "at": 1798551660000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Russia fines satirical blogger for posts about Ukrainian drone attacks on Moscow and St. Petersburg — even though one contained no footage of the strikes",
-   "d": "A magistrate judge at Moscow’s court district No. 416 fined Dmitry Purkin, known as the blogger “Ded Arkhimed,” over posts about a Ukrainian drone attack, the press service of the Moscow courts said.",
-   "u": "https://meduza.io/en/news/2026/12/29/russia-fines-satirical-blogger-for-posts-about-ukrainian-drone-attacks-on-moscow-and-st-petersburg-even-though-one-contained-no-footage-of-the-strikes",
-   "src": "Meduza",
-   "at": 1798551193000,
    "urgent": false,
    "conf": 1,
    "by": []

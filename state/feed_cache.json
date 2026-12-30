@@ -205,6 +205,17 @@
  "TVNET": {
   "items": [
    {
+    "t": "Krieviju un Ķīnu tur aizdomās par Google veiktspējīgāko mākslīgā intelekta modeļu nozagšanu",
+    "d": "ASV Federālais izmeklēšanas birojs (FIB) sācis izmeklēt kiberuzbrukumu korporācijai Google, kura laikā nezināms hakeris nozadzis divu progresīvu mākslīgā intelekta (MI) modeļu Gemini 4 Hydrogen un Gemini 4 Carbon pirmkodu, vēsta Financia…",
+    "u": "https://www.tvnet.lv/8610004/krieviju-un-kinu-tur-aizdomas-par-google-veiktspejigako-maksliga-intelekta-modelu-nozagsanu",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798658679000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8610004"
+   },
+   {
     "t": "Krievija Karaļaučos papildus izvietošot līdz 4000 karavīru",
     "d": "Krievija Kēnigsbergas apgabalā papildus izvietos līdz 4000 karavīru, Lietuvas tīmekļa medijam \"15min\" pauda NATO Starptautiskā militārā štāba (IMS) ģenerāldirektors ģenerālis Remiģijus Baltrēns.",
     "u": "https://www.tvnet.lv/8609985/krievija-karalaucos-papildus-izvietosot-lidz-4000-karaviru",
@@ -428,8 +439,7 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610235610"
    }
-  ],
-  "fail_since": 1798659132559
+  ]
  },
  "Postimees": {
   "items": []
