@@ -332,17 +332,6 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET:pm#8609010"
-   },
-   {
-    "t": "Krievijas uzbrukumā Sumu apgabalam trīs nogalinātie",
-    "d": "Krievijas lidrobotu uzbrukumā Sumu apgabalā Ukrainas ziemeļaustrumos pirmdienas vakarā nogalināti vismaz trīs cilvēki.",
-    "u": "https://www.tvnet.lv/8608780/krievijas-uzbrukuma-sumu-apgabalam-tris-nogalinatie",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798521762000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET:pm#8608780"
    }
   ]
  },
@@ -713,7 +702,8 @@
   "fail_since": 1798650074926
  },
  "TV3": {
-  "items": []
+  "items": [],
+  "fail_since": 1798651861527
  },
  "Telegram: Ateo Breaking": {
   "items": [
