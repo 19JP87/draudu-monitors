@@ -177,19 +177,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120148052/pasaule-dalas-viedokli-par-asv-triecienu-kubai-eiropa-tukstosiem-cilveku-proteste"
-   },
-   {
-    "t": "Kā aizsargāties pret masveida dronu uzbrukumu? Pieredzē dalās Ukrainas karavīrs",
-    "d": "Attālums līdz Baltijas valstu galvaspilsētām Krievijas tāldarbības droniem nebūs šķērslis, uzskata Ukrainas karavīrs ar segvārdu \"Barbers\". Pamatojoties uz kaujās gūto pieredzi, viņš skaidro, ar ko ir bīstami masveida dronu uzbrukumi un …",
-    "u": "https://www.delfi.lv/46713439/arzemes/120147971/ka-aizsargaties-pret-masveida-dronu-uzbrukumu-pieredze-dalas-ukrainas-karavirs",
-    "src": "Delfi",
-    "pub": "Delfi",
-    "at": 1798488037000,
-    "urgent": false,
-    "sig": [
-     "baltic/drone"
-    ],
-    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120147971/ka-aizsargaties-pret-masveida-dronu-uzbrukumu-pieredze-dalas-ukrainas-karavirs"
    }
   ]
  },
@@ -357,6 +344,19 @@
  },
  "LRT English": {
   "items": [
+   {
+    "t": "To firework or not to firework: Lithuanian cities prepare to welcome 2027",
+    "d": "Lithuanian cities are preparing to welcome the New Year with different celebrations, ranging from professional fireworks displays to drone shows and video projections, while also making contingency plans for potential emergencies.",
+    "u": "https://www.lrt.lt/en/news-in-english/19/3160071/to-firework-or-not-to-firework-lithuanian-cities-prepare-to-welcome-2027",
+    "src": "LRT English",
+    "pub": "LRT",
+    "at": 1798616580000,
+    "urgent": false,
+    "sig": [
+     "lithuania/drone"
+    ],
+    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3160071/to-firework-or-not-to-firework-lithuanian-cities-prepare-to-welcome-2027"
+   },
    {
     "t": "Lithuania’s record defence budget fails to deliver on promises",
     "d": "The year 2026 began with a record defence budget of €4.8bn, almost 50% more than the previous year. However, it has so far failed to deliver an effective anti-drone defence, with stalling procurement and delivery delays.",

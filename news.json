@@ -1,6 +1,16 @@
 {
- "updated": 1798614943050,
+ "updated": 1798617668356,
  "items": [
+  {
+   "t": "To firework or not to firework: Lithuanian cities prepare to welcome 2027",
+   "d": "Lithuanian cities are preparing to welcome the New Year with different celebrations, ranging from professional fireworks displays to drone shows and video projections, while also making contingency plans for potential emergencies.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3160071/to-firework-or-not-to-firework-lithuanian-cities-prepare-to-welcome-2027",
+   "src": "LRT English",
+   "at": 1798616580000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Drone debris continues to wash up on Estonia's beaches",
    "d": "A large amount of suspected drone debris has washed up along the coast in eastern Estonia in recent days, and the parts are thought to be from Ukrainian UAVs used to attack Russia.",
@@ -421,16 +431,6 @@
    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa0JDOC0wSkR2NDh1d1hrSjNWSXBEMHlUVndRb25TZGxWeWVySFdWaURLT2UtNkZBTnFvNFdTZnNoUE1lWkVXYUdnS2tMOEZPUjlndkpDT3huWWlxZVliQU5DYm4wX2p6alMyNzhsRFJ6d0hPWnRjTTd6anJHekxXUVpRVjVmcUhSdmRlZ1U0R2xKRlRrQmtXOFVDZk5Xb01ZOXV5aDNXTkd1cVRMaFNhUjc0VnJaUW9YUHc?oc=5",
    "src": "Reuters",
    "at": 1798505470000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Aiz priekškara: 2026. gada Kremļa militārie zaudējumi un diplomātiskās uzvaras",
-   "d": "2026. gads Krievijai bija pagalam neveiksmīgs Ukrainas kaujas laukā, taču samērā veiksmīgs diplomātijas jomā, lielā mērā pateicoties ASV prezidentam Donaldam Trampam.",
-   "u": "https://www.tvnet.lv/8608489/aiz-priekskara-2026-gada-kremla-militarie-zaudejumi-un-diplomatiskas-uzvaras",
-   "src": "TVNET",
-   "at": 1798495200000,
    "urgent": false,
    "conf": 1,
    "by": []
