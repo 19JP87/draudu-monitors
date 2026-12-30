@@ -597,17 +597,6 @@
     ],
     "guid": "Meduza:https://meduza.io/en/news/2026/12/28/putin-called-finnish-president-alexander-stubb-about-a-russian-missile-shot-down-in-finland-and-blamed-the-incident-on-a-technical-malfunction-helsinki-says",
     "region": true
-   },
-   {
-    "t": "Russian strikes kill four people in Ukraine as Ukrainian drones injure 15 in southern Russia, officials say",
-    "d": "Ukraine regularly strikes targets in Russia with long-range Flamingo missiles. Ukraine used the missiles in its latest attacks on the Crimean Bridge. You can read more about Flamingo missiles here. The photos below show the launch of a F…",
-    "u": "https://meduza.io/en/feature/2026/12/28/russian-strikes-kill-four-people-in-ukraine-as-ukrainian-drones-injure-15-in-southern-russia-officials-say",
-    "src": "Meduza",
-    "pub": "Meduza",
-    "at": 1798472557000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Meduza:https://meduza.io/en/feature/2026/12/28/russian-strikes-kill-four-people-in-ukraine-as-ukrainian-drones-injure-15-in-southern-russia-officials-say"
    }
   ]
  },
@@ -751,8 +740,7 @@
     "guid": "TV3:CBMiyAFBVV95cUxNZ0VDTWRxc1JhZTFSUmtnbmVheEtObHBLeFdaVlVKMzF0VENDSGpjd3BmOXdCcEFtbUo0eTNkazJ2WkpDcHpNRzhBUGdOdFE4M3hmd003eVRLcFN1WGlMaXZBNlNVV1ptcVFZYVpLemIxd2VUcXNKR1I1RTFOOUFiZHo2TndwNUZLeGZyenJBckMwSUJhbDJMM2hRN1lkbWZZRVVDeEszcDEzVEtPcDZ4VnJHVi1ZYTZTazlDMzdzYVFGVkx0MlROUQ",
     "region": true
    }
-  ],
-  "fail_since": 1798601457670
+  ]
  },
  "Telegram: Ateo Breaking": {
   "items": []
