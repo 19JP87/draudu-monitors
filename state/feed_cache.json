@@ -455,6 +455,17 @@
  "Meduza": {
   "items": [
    {
+    "t": "Russia launches major missile and drone attack on Ukraine just before New Year’s ceasefire. Kryvyi Rih and Kharkiv left without power.",
+    "d": "Russia attacked Ukraine again on the eve of a second holiday ceasefire set to take effect at midnight Moscow time on December 30–31.",
+    "u": "https://meduza.io/en/feature/2026/12/30/russia-launches-major-missile-and-drone-attack-on-ukraine-just-before-new-year-s-ceasefire-kryvyi-rih-and-kharkiv-left-without-power",
+    "src": "Meduza",
+    "pub": "Meduza",
+    "at": 1798627290000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Meduza:https://meduza.io/en/feature/2026/12/30/russia-launches-major-missile-and-drone-attack-on-ukraine-just-before-new-year-s-ceasefire-kryvyi-rih-and-kharkiv-left-without-power"
+   },
+   {
     "t": "Russia made it harder than ever to avoid the military draft in 2026. With year-round conscription and electronic summonses blocking travel abroad, is there still a way out in 2027?",
     "d": "In 2026, conscription for mandatory military service in Russia was carried out under new rules for the first time: the familiar spring and fall campaigns are a thing of the past, and draft activities have become year-round. Recruits are …",
     "u": "https://meduza.io/en/feature/2026/12/30/russia-made-it-harder-than-ever-to-avoid-the-military-draft-in-2026-with-year-round-conscription-and-electronic-summonses-blocking-travel-abroad-is-there-still-a-way-out-in-2027",
@@ -625,8 +636,7 @@
   ]
  },
  "TV3": {
-  "items": [],
-  "fail_since": 1798626658507
+  "items": []
  },
  "Telegram: Ateo Breaking": {
   "items": []

@@ -1,6 +1,16 @@
 {
- "updated": 1798625745736,
+ "updated": 1798627548979,
  "items": [
+  {
+   "t": "Russia launches major missile and drone attack on Ukraine just before New Year’s ceasefire. Kryvyi Rih and Kharkiv left without power.",
+   "d": "Russia attacked Ukraine again on the eve of a second holiday ceasefire set to take effect at midnight Moscow time on December 30–31.",
+   "u": "https://meduza.io/en/feature/2026/12/30/russia-launches-major-missile-and-drone-attack-on-ukraine-just-before-new-year-s-ceasefire-kryvyi-rih-and-kharkiv-left-without-power",
+   "src": "Meduza",
+   "at": 1798627290000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Pārvalde neatklāj, kur sodu izcieš par spiegošanu notiesātais bijušais deputāts Ādamsons",
    "d": "Ieslodzījuma vietu pārvalde (IeVP) neatklās par spiegošanu Krievijas labā notiesātā bijušā Saeimas deputāta Jāņa Ādamsona soda izciešanas vietu, taču vispārīgi norāda, ka politiķa statuss pats par sevi nav pamats cilvēka izvietošanai ats…",
@@ -412,18 +422,6 @@
    "urgent": false,
    "conf": 1,
    "by": []
-  },
-  {
-   "t": "Krievijas uzbrukumā Sumu apgabalam trīs nogalinātie",
-   "d": "Krievijas lidrobotu uzbrukumā Sumu apgabalā Ukrainas ziemeļaustrumos pirmdienas vakarā nogalināti vismaz trīs cilvēki.",
-   "u": "https://www.delfi.lv/46713439/arzemes/120148059/krievijas-uzbrukuma-sumu-apgabalam-tris-nogalinatie",
-   "src": "Delfi",
-   "at": 1798525362000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "TVNET"
-   ]
   }
  ],
  "trend": [
