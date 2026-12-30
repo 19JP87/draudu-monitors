@@ -1,6 +1,16 @@
 {
- "updated": 1798659942870,
+ "updated": 1798660867868,
  "items": [
+  {
+   "t": "Россия направит в Калининград до 4000 военнослужащих дополнительно",
+   "d": "Россия дополнительно разместит в Калининградской области до 4 тысяч военнослужащих, сообщил литовскому интернет-изданию 15min генеральный директор Международного военного штаба НАТО генерал Ремигиус Балтренс.",
+   "u": "https://rus.tvnet.lv/8610008/rossiya-napravit-v-kaliningrad-do-4000-voennosluzhashchih-dopolnitelno",
+   "src": "TVNET RUS",
+   "at": 1798659540000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Estonia prepares its border defenses, saying Russia is restoring World War II-era airfields less than 200 kilometers away",
    "d": "Russia is restoring World War II-era runways less than 200 kilometers (about 125 miles) from the Estonian border, Estonian Defense Minister Martin Herem said in an interview with the Polish news outlet Wirtualna Polska.",
@@ -405,16 +415,6 @@
    "u": "https://rus.tvnet.lv/8609224/ekspert-stranam-baltii-sleduet-sozdat-alyans-vnutri-alyansa-v-ramkah-nato",
    "src": "TVNET RUS",
    "at": 1798557000000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "German citizen fined for attempted bribing of Latvian border guard",
-   "d": "On 25 December, Latvian border guards detained a German citizen at the Terehova border checkpoint who had attempted to bribe a border guard by offering him 50 euros to cross the border without queuing, according to the State Border Guard.",
-   "u": "https://eng.lsm.lv/article/society/crime/29.12.2026-german-citizen-fined-for-attempted-bribing-of-latvian-border-guard.a677971/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM English",
-   "at": 1798551660000,
    "urgent": false,
    "conf": 1,
    "by": []
