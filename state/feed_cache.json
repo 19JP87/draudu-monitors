@@ -490,20 +490,8 @@
     "urgent": false,
     "sig": [],
     "guid": "ERR News:https://news.err.ee/1610235121"
-   },
-   {
-    "t": "Estonian MP: US liquidating potential threat pockets",
-    "d": "Riigikogu Foreign Affairs Committee Deputy Chair Mart Helme (EKRE) said the U.S. attack on Cuba eliminates a potential threat to American security and that Nicaragua could be next.",
-    "u": "https://news.err.ee/1610235049/estonian-mp-us-liquidating-potential-threat-pockets",
-    "src": "ERR News",
-    "pub": "ERR",
-    "at": 1798465080000,
-    "urgent": false,
-    "sig": [],
-    "guid": "ERR News:https://news.err.ee/1610235049"
    }
-  ],
-  "fail_since": 1798594304221
+  ]
  },
  "Postimees": {
   "items": []
