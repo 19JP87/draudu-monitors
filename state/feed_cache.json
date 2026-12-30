@@ -428,7 +428,8 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610235610"
    }
-  ]
+  ],
+  "fail_since": 1798647344305
  },
  "Postimees": {
   "items": []
@@ -500,6 +501,8 @@
  },
  "Baltic Times": {
   "dates": {
+   "Baltic Times:http://www.baltictimes.com/after_a_turbulent_2026__the_baltics_brace_for_another_challenging_year_as_russia_tests_europe_s_resolve/": 1798647344305,
+   "Baltic Times:http://www.baltictimes.com/storent_expands_u_s__presence_with_acquisition_of_texas_state_rentals/": 1798647344305,
    "Baltic Times:http://www.baltictimes.com/lux_express_to_continue_services_to_klaipeda_into_the_new_year/": 1798646475491,
    "Baltic Times:http://www.baltictimes.com/tur_announces_a_new_solo_exhibition_by_kristaps_anc_ns/": 1798646475491,
    "Baltic Times:http://www.baltictimes.com/latvijas_banka_will_take_over_the_supervision_of_non-bank_consumer_credit_service_providers_and_the_protection_of_consumer_rights_in_the_financial_area/": 1798644662907,
@@ -547,9 +550,7 @@
    "Baltic Times:http://www.baltictimes.com/krs_ceo_paulius_grigas___we_teach_start-ups_how_to_become_unicorns__but_who_teaches_them_how_not_to_become_pigs__/": 0,
    "Baltic Times:http://www.baltictimes.com/inese_galante_s_christmas_prelude_concert_series_draws_full_houses_and_brings_a_festive_atmosphere_to_riga/": 0,
    "Baltic Times:http://www.baltictimes.com/klaip_da_port_to_introduce_new_infrastructure_charges_and_discounts_for_greener_ships_in_2027/": 0,
-   "Baltic Times:http://www.baltictimes.com/signet_baltic_bond_fund_expands_availability_to_investors_in_lithuania_and_estonia/": 0,
-   "Baltic Times:http://www.baltictimes.com/latvia_launches_its_largest_social_christmas_tree_initiative___the_international_project__mandarine_land_2026_/": 0,
-   "Baltic Times:http://www.baltictimes.com/latvia_s_first_longevity_medicine_clinic__resau__opens_in_j_rmala/": 0
+   "Baltic Times:http://www.baltictimes.com/signet_baltic_bond_fund_expands_availability_to_investors_in_lithuania_and_estonia/": 0
   },
   "items": []
  },
@@ -734,12 +735,10 @@
     ],
     "guid": "Reuters:CBMiZ0FVX3lxTE12YXZEdGlMTXcyaVFmdVpYamVOR3pHWURyVmFqWC14azdrLWxSU0xQRGNRNlpXMjN0eU15c0VVc3U3RlQ4TExNNmdmRUV6eGxFVFJGMFlXRV9fbnJwNkptRmFFczBpNk0"
    }
-  ],
-  "fail_since": 1798646475491
+  ]
  },
  "TV3": {
-  "items": [],
-  "fail_since": 1798646475491
+  "items": []
  },
  "Telegram: Ateo Breaking": {
   "items": [
