@@ -437,20 +437,6 @@
      "finland/missile"
     ],
     "guid": "ERR News:https://news.err.ee/1610235610"
-   },
-   {
-    "t": "Mustjõgi river nears 30-year December high close to Latvian border",
-    "d": "Water levels in the Mustjõgi river in South Estonia have climbed close to a 30-year December high following a period of unusually mild weather, heavy rain and melting snow.",
-    "u": "https://news.err.ee/1610234983/mustjogi-river-nears-30-year-december-high-close-to-latvian-border",
-    "src": "ERR News",
-    "pub": "ERR",
-    "at": 1798472760000,
-    "urgent": false,
-    "sig": [
-     "estonia/border",
-     "latvia/border"
-    ],
-    "guid": "ERR News:https://news.err.ee/1610234983"
    }
   ]
  },
@@ -722,7 +708,8 @@
     ],
     "guid": "Reuters:CBMiZ0FVX3lxTE12YXZEdGlMTXcyaVFmdVpYamVOR3pHWURyVmFqWC14azdrLWxSU0xQRGNRNlpXMjN0eU15c0VVc3U3RlQ4TExNNmdmRUV6eGxFVFJGMFlXRV9fbnJwNkptRmFFczBpNk0"
    }
-  ]
+  ],
+  "fail_since": 1798603268088
  },
  "TV3": {
   "items": [
