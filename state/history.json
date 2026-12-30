@@ -1058,5 +1058,30 @@
    "dipl": 0,
    "alert": 0
   }
+ },
+ {
+  "at": "2026-12-30T07:28:00Z",
+  "level": 2,
+  "trend": "down",
+  "index": 30,
+  "headline": "Paaugstināta modrība: 30.12. rītā jaunu militāru draudu pazīmju Latvijai nav; Krievija pirms Jaungada pamiera naktī veica plašu triecienu Kijivai un apgabalam.",
+  "summary": "Kopš 30.12. nakts jaunu militāru vai hibrīdincidentu Latvijā un Baltijas valstīs neatradām. Naktī uz 30.12. Krievija ar raķetēm un droniem uzbruka Kijivai un apgabalam (viens bojāgājušais Borispilī), pirms Jaungada pamiera no 30.12. vakara līdz 1.01. vakaram; 30.–31.12. gaidāma gūstekņu apmaiņa 700 pret 700. Somijas un Krievijas robežsardzes 29.12. apsprieda 23.12. raķetes incidentu bez secinājumiem, nākamā tikšanās – janvārī. Spēku koncentrācija pie Baltijas robežām nav novērota, Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu, bet hibrīd- un kiberdraudus – kā augstus.",
+  "changes": [],
+  "ind": {
+   "forces": 1,
+   "mob": 1,
+   "ukr": 1,
+   "blr": 1,
+   "lvintel": 1,
+   "allies": 1,
+   "rhet": 2,
+   "blog": 0,
+   "nuke": 1,
+   "hybrid": 2,
+   "sea": 1,
+   "cyber": 2,
+   "dipl": 0,
+   "alert": 0
+  }
  }
 ]
