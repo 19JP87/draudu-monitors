@@ -316,17 +316,6 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET:pm#8609193"
-   },
-   {
-    "t": "\"Tikai iedvesmos Putinu.\" Ukraina bažījas par ASV triecieniem Kubai",
-    "d": "Ukrainas amatpersonas bažījas, ka ASV prezidenta Donalda Trampa militārā operācija pret Kubu iedvesmos Krievijas diktatoru Vladimiru Putinu un novērsīs uzmanību no kara Ukrainā, vēsta tīmekļa medijs \"Politico\", atsaucoties uz avotiem Ukr…",
-    "u": "https://www.tvnet.lv/8609010/tikai-iedvesmos-putinu-ukraina-bazijas-par-asv-triecieniem-kubai",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798538144000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET:pm#8609010"
    }
   ]
  },
@@ -481,7 +470,8 @@
     "sig": [],
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3160237/lithuanian-govt-approves-plan-for-eur200m-defence-holding-company-updates"
    }
-  ]
+  ],
+  "fail_since": 1798668080279
  },
  "Baltic Times": {
   "dates": {
