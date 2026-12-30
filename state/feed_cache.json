@@ -177,17 +177,6 @@
      "baltic/drone"
     ],
     "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120148080/speku-reizinatajs-jeb-baltijas-jura-vini-nebazisies-ka-juras-droni-var-specinat-udenu-aizsardzibu"
-   },
-   {
-    "t": "Krievijas uzbrukumā Sumu apgabalam trīs nogalinātie",
-    "d": "Krievijas lidrobotu uzbrukumā Sumu apgabalā Ukrainas ziemeļaustrumos pirmdienas vakarā nogalināti vismaz trīs cilvēki.",
-    "u": "https://www.delfi.lv/46713439/arzemes/120148059/krievijas-uzbrukuma-sumu-apgabalam-tris-nogalinatie",
-    "src": "Delfi",
-    "pub": "Delfi",
-    "at": 1798525362000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120148059/krievijas-uzbrukuma-sumu-apgabalam-tris-nogalinatie"
    }
   ]
  },
@@ -406,7 +395,8 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610235610"
    }
-  ]
+  ],
+  "fail_since": 1798655248157
  },
  "Postimees": {
   "items": []
@@ -624,21 +614,7 @@
   ]
  },
  "Yle News": {
-  "items": [
-   {
-    "t": "Putin tells Stubb missile entered Finland due to technical fault",
-    "d": "Finnish President Alexander Stubb spoke by phone with Russian President Vladimir Putin on Monday.",
-    "u": "https://yle.fi/a/74-20264274?origin=rss",
-    "src": "Yle News",
-    "pub": "Yle",
-    "at": 1798525172000,
-    "urgent": false,
-    "sig": [
-     "finland/missile"
-    ],
-    "guid": "Yle News:https://yle.fi/a/74-20264274"
-   }
-  ]
+  "items": []
  },
  "Igaunijas Aizsardzības spēki": {
   "items": []
