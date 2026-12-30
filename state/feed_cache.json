@@ -167,6 +167,17 @@
  "TVNET": {
   "items": [
    {
+    "t": "Trampa militārās avantūras, Putina provokācijas un MI ēnas puses. Kāds bija 2026. gads pasaulē",
+    "d": "2026. bija globālā haosa gads. Pieredzējām gan Krievijas nežēlīgā kara pret Ukrainu turpināšanos, gan aizvien pārgalvīgākus uzbrukumus Eiropas valstīm. Gads sākās un beidzās ar negaidītām ASV militārajām operācijām, un par ASV un Izraēla…",
+    "u": "https://www.tvnet.lv/8608085/trampa-militaras-avanturas-putina-provokacijas-un-mi-enas-puses-kads-bija-2026-gads-pasaule",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798668000000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8608085"
+   },
+   {
     "t": "Krieviju un Ķīnu tur aizdomās par Google veiktspējīgāko mākslīgā intelekta modeļu nozagšanu",
     "d": "ASV Federālais izmeklēšanas birojs (FIB) sācis izmeklēt kiberuzbrukumu korporācijai Google, kura laikā nezināms hakeris nozadzis divu progresīvu mākslīgā intelekta (MI) modeļu Gemini 4 Hydrogen un Gemini 4 Carbon pirmkodu, vēsta Financia…",
     "u": "https://www.tvnet.lv/8610004/krieviju-un-kinu-tur-aizdomas-par-google-veiktspejigako-maksliga-intelekta-modelu-nozagsanu",
@@ -402,7 +413,8 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610236297"
    }
-  ]
+  ],
+  "fail_since": 1798668943548
  },
  "Postimees": {
   "items": []
@@ -470,8 +482,7 @@
     "sig": [],
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3160237/lithuanian-govt-approves-plan-for-eur200m-defence-holding-company-updates"
    }
-  ],
-  "fail_since": 1798668080279
+  ]
  },
  "Baltic Times": {
   "dates": {
