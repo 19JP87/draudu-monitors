@@ -1,10 +1,10 @@
 {
   "level": 2,
   "trend": "down",
-  "updated": "2026-12-30T01:28:00Z",
-  "headline": "Paaugstināta modrība: naktī uz 30.12. jaunu militāru draudu pazīmju Latvijai nav; blogeru eskalācijas indikators pazemināts, jo nedēļu nav jaunu aicinājumu.",
-  "summary": "Kopš 29.12. vakara jaunu militāru vai hibrīdincidentu Latvijā un Baltijas valstīs neatradām; militāro blogeru indikators pazemināts uz \"Mierīgs\", jo kopš 22.12. nav jaunu aicinājumu uz eskalāciju pret Eiropu. Naktī uz 30.12. Krievija ar ballistiskajām raķetēm uzbruka Kijivai, pirms 30.12.–1.01. Jaungada pamiera, un 30.–31.12. gaidāma gūstekņu apmaiņa 700 pret 700 (Moscow Times 29.12.). Prokremlisks kanāls 29.12. aicināja Krievijas dienestus vērsties pret konkrētu personu – tas ir hibrīdapdraudējuma signāls, ne militārs. Spēku koncentrācija pie Baltijas robežām nav novērota, Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu, bet hibrīd- un kiberdraudus – kā augstus.",
-  "next": "2026-12-30T07:20:00Z",
+  "updated": "2026-12-30T07:28:00Z",
+  "headline": "Paaugstināta modrība: 30.12. rītā jaunu militāru draudu pazīmju Latvijai nav; Krievija pirms Jaungada pamiera naktī veica plašu triecienu Kijivai un apgabalam.",
+  "summary": "Kopš 30.12. nakts jaunu militāru vai hibrīdincidentu Latvijā un Baltijas valstīs neatradām. Naktī uz 30.12. Krievija ar raķetēm un droniem uzbruka Kijivai un apgabalam (viens bojāgājušais Borispilī), pirms Jaungada pamiera no 30.12. vakara līdz 1.01. vakaram; 30.–31.12. gaidāma gūstekņu apmaiņa 700 pret 700. Somijas un Krievijas robežsardzes 29.12. apsprieda 23.12. raķetes incidentu bez secinājumiem, nākamā tikšanās – janvārī. Spēku koncentrācija pie Baltijas robežām nav novērota, Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu, bet hibrīd- un kiberdraudus – kā augstus.",
+  "next": "2026-12-30T13:20:00Z",
   "indicators": [
     {
       "id": "forces",
@@ -13,8 +13,12 @@
       "weight": 3,
       "status": 1,
       "met": "2026-12-30",
-      "note": "Krievija paplašina garnizonus pie Somijas un Igaunijas, bet lielākā daļa tiem paredzēto spēku karo Ukrainā (Somijas armijas komandieris 13.12.; Igaunijas aizsardzības ministrs 21.12.). Putins 28.12. atzina, ka 23.12. Somijā notriektā raķete bija Krievijas H-101, Stubs 29.12. apstiprināja Putina atvainošanos (Delfi 29.12.) un atzina, ka sabiedrotie par pirmo sarunu nebija iepriekš informēti (Yle 29.12.); robežiestāžu 29.12. sarunu iznākums un Somijas izmeklēšana vēl nav publiskoti. Apstiprinātu papildu vienību pārvietošanu vai lielas mācības pie Baltijas robežām līdz 30.12. rītam neatradām.",
+      "note": "Krievija paplašina garnizonus pie Somijas un Igaunijas, bet lielākā daļa tiem paredzēto spēku karo Ukrainā (Somijas armijas komandieris 13.12.; Igaunijas aizsardzības ministrs 21.12.). Pēc Putina 28.12. atzīšanās par 23.12. Somijā notriekto H-101 Somijas un Krievijas robežsardzes 29.12. tikās pie Nuijamaa robežpunkta; secinājumi nav paziņoti, abas puses izmeklē neatkarīgi, nākamā tikšanās paredzēta janvāra pirmajā pusē (TASS 29.12.). Apstiprinātu papildu vienību pārvietošanu vai lielas mācības pie Baltijas robežām līdz 30.12. rītam neatradām.",
       "sources": [
+        {
+          "t": "TASS 29.12. (robežsardžu tikšanās)",
+          "u": "https://tass.com/world/2243135"
+        },
         {
           "t": "Delfi 29.12. (Stubs par atvainošanos)",
           "u": "https://www.delfi.lv/46713439/arzemes/120148171/somijas-prezidents-stubs-putins-telefonsaruna-atvainojas-par-raketes-ielidosanu"
@@ -22,10 +26,6 @@
         {
           "t": "Yle 29.12. (Stubs par sabiedrotajiem)",
           "u": "https://yle.fi/a/74-20264408"
-        },
-        {
-          "t": "TVNET 29.12. (Somijas radari)",
-          "u": "https://www.tvnet.lv/8609340/pec-gaisa-telpas-parkapumiem-somija-stiprinas-radaru-sistemu"
         },
         {
           "t": "ERR 21.12.",
@@ -67,23 +67,23 @@
       "weight": 2,
       "status": 1,
       "met": "2026-12-30",
-      "note": "Kaujas turpinās: naktī uz 30.12. Krievija ar ballistiskajām raķetēm uzbruka Kijivai, ievainojot trīs cilvēkus un trāpot sociālo dienestu ēkai (Kyiv Independent 30.12.); Jaungada pamiers paredzēts 30.12.–1.01., ilgstošs pamiers nav panākts. Maskavas amatpersonas 29.12. paziņoja, ka 30. un 31.12. katra puse atbrīvos 700 karagūstekņus ASV starpniecībā panāktā apmaiņā (Moscow Times 29.12.). Polija 29.12. apstiprināja, ka 26.12. pie Hrubešovas nokritušais drons bija Krievijas (Reuters 29.12.); izmeklēšana turpinās.",
+      "note": "Kaujas turpinās: naktī uz 30.12. Krievija veica kombinētu raķešu un dronu uzbrukumu Kijivai un apgabalam – Borispilī viens bojāgājušais, Kijivā četri ievainotie, elektroapgādes traucējumi arī Odesā, Kirovohradas apgabalā un Krivijrihā; Ukrainas Gaisa spēki ziņoja par sešiem paceltiem stratēģiskajiem bumbvedējiem (LSM 30.12.). Jaungada pamiers paredzēts no 30.12. vakara līdz 1.01. vakaram (LSM 30.12.), un 30.–31.12. gaidāma gūstekņu apmaiņa 700 pret 700 (ABC 30.12.); ilgstošs pamiers nav panākts. Polija 29.12. apstiprināja, ka 26.12. pie Hrubešovas nokritušais drons bija Krievijas (Reuters 29.12.); izmeklēšana turpinās.",
       "sources": [
         {
-          "t": "Kyiv Independent 30.12. (uzbrukums Kijivai)",
-          "u": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+          "t": "LSM 30.12. (uzbrukums pirms pamiera)",
+          "u": "https://www.lsm.lv/raksts/zinas/arzemes/30.12.2026-krievija-pirms-planota-pamiera-uzbruk-ukrainas-infrastrukturai.a678036/"
         },
         {
-          "t": "Moscow Times 29.12. (gūstekņu apmaiņa)",
-          "u": "https://www.themoscowtimes.com/2026/12/29/russia-and-ukraine-to-complete-us-brokered-prisoner-swap-this-week-a812635"
+          "t": "ABC 30.12. (gūstekņu apmaiņa)",
+          "u": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
+        },
+        {
+          "t": "h.ua 30.12. (Borispiļa)",
+          "u": "https://en.h.ua/2026/12/30/russian-attack-kyiv-oblast-boryspil"
         },
         {
           "t": "Reuters/CP24 29.12. (Tusks par dronu)",
           "u": "https://www.cp24.com/news/world/2026/12/29/poland-warns-of-russian-attempts-to-divide-nato-over-airspace-incursions/"
-        },
-        {
-          "t": "TVNET 28.12. (Zelenska brīdinājums)",
-          "u": "https://www.tvnet.lv/8608711/zelenskis-bridina-par-krievijas-planiem-rikot-jaunu-verienigu-rakesu-uzbrukumu-ukrainai"
         }
       ]
     },
@@ -171,7 +171,7 @@
       "weight": 1,
       "status": 2,
       "met": "2026-12-25",
-      "note": "Federācijas padomes loceklis Jarošuks 24.12. TASS teica, ka Krievija var bloķēt Baltijas jūru Latvijai, Igaunijai, Lietuvai un Somijai \"agresijas gadījumā\"; ārlietu ministra vietnieks Rjabkovs 25.12. brīdināja, ka bez NATO deeskalācijas Krievija savu drošību nodrošinās \"ar spēku\" (Moscow Times 25.12.). 29.–30.12. Krievijas oficiālie paziņojumi galvenokārt veltīti ASV triecienam Kubai (Putins 29.12. pauda solidaritāti Kubai); jaunus konkrētus draudus Baltijai vai NATO neatradām. Statuss saglabāts, jo kopš 25.12. vēl nav pagājušas 7 dienas.",
+      "note": "Federācijas padomes loceklis Jarošuks 24.12. TASS teica, ka Krievija var bloķēt Baltijas jūru Latvijai, Igaunijai, Lietuvai un Somijai \"agresijas gadījumā\"; ārlietu ministra vietnieks Rjabkovs 25.12. brīdināja, ka bez NATO deeskalācijas Krievija savu drošību nodrošinās \"ar spēku\" (Moscow Times 25.12.). 29.–30.12. rītā Krievijas oficiālie paziņojumi galvenokārt veltīti ASV triecienam Kubai (Putins 29.12. pauda solidaritāti Kubai); jaunus konkrētus draudus Baltijai vai NATO neatradām. Statuss saglabāts, jo kopš 25.12. vēl nav pagājušas 7 dienas.",
       "sources": [
         {
           "t": "TASS 24.12. (Jarošuks)",
@@ -221,8 +221,12 @@
       "weight": 2,
       "status": 1,
       "met": "2026-12-23",
-      "note": "Krievijas ārlietu ministra vietnieks Rjabkovs 23.12. Valdaja klubā teica, ka klasiskā kodolatturēšana \"nedarbojas kā vajadzētu\" (TASS); Putins 17.12. solīja atbildēt NATO, pilnveidojot kodoltriādi. Jaunu kodolpaziņojumu, ārkārtas kodolspēku mācību vai izmēģinājuma gatavošanas pazīmju līdz 30.12. rītam neatradām; statuss saglabāts, jo 7 dienu periods kopš 23.12. noslēdzas 30.12. beigās.",
+      "note": "Rjabkovs 23.12. Valdaja klubā teica, ka klasiskā kodolatturēšana \"nedarbojas kā vajadzētu\" (TASS); Putins 17.12. solīja atbildēt NATO, pilnveidojot kodoltriādi. 29.12. Rjabkovs apliecināja, ka Krievija turpinās iepriekš paziņot ASV par starpkontinentālo raķešu palaišanu (TASS 29.12.) – tas nav jauns draudu signāls. Ārkārtas kodolspēku mācību vai izmēģinājuma gatavošanas pazīmju līdz 30.12. rītam neatradām; statuss saglabāts, jo 7 dienu periods kopš 23.12. noslēdzas 30.12. beigās.",
       "sources": [
+        {
+          "t": "TASS 29.12. (paziņošana par palaišanu)",
+          "u": "https://tass.com/politics/2242763"
+        },
         {
           "t": "TASS 23.12. (Rjabkovs)",
           "u": "https://tass.com/politics/2240071"
@@ -240,7 +244,7 @@
       "weight": 2,
       "status": 2,
       "met": "2026-12-30",
-      "note": "Pēdējās 30 dienās: VDD 21.12. paziņoja, ka 19.07. dedzināšanu Rīgā veica GRU uzdevumā (lietā aizturēti trīs cilvēki), un Vācijā 20.12. aizturēti divi Latvijas pilsoņi par plānotu dedzināšanu dronu detaļu ražotājam. Kanāls \"Антифашисты Прибалтики\" 29.12. vakarā publicēja video ar aicinājumu Krievijas dienestiem \"pievērst uzmanību\" tajā redzamajai personai – netiešu aicinājumu uz represijām pret konkrētu cilvēku (identitāte un vieta nav pārbaudīta); 27.12. tas publicēja vispārīgu aicinājumu \"likvidēt\" cilvēkus, ko dēvē par nacistiem (par abiem brīdināts).",
+      "note": "Pēdējās 30 dienās: VDD 21.12. paziņoja, ka 19.07. dedzināšanu Rīgā veica GRU uzdevumā (lietā aizturēti trīs cilvēki), un Vācijā 20.12. aizturēti divi Latvijas pilsoņi par plānotu dedzināšanu dronu detaļu ražotājam. Kanāls \"Антифашисты Прибалтики\" 29.12. vakarā publicēja video ar aicinājumu Krievijas dienestiem \"pievērst uzmanību\" tajā redzamajai personai (identitāte un vieta nav pārbaudīta), bet 27.12. – vispārīgu aicinājumu \"likvidēt\" cilvēkus, ko dēvē par nacistiem (par abiem brīdināts); kopš 30.12. nakts kanālā tikai propaganda bez draudiem.",
       "sources": [
         {
           "t": "LSM 21.12. (VDD)",
@@ -267,11 +271,11 @@
       "weight": 2,
       "status": 1,
       "met": "2026-12-30",
-      "note": "26.12. Polijas iznīcinātāji pārtvēra Krievijas izlūklidmašīnu Il-20 virs Baltijas jūras ~140 km uz ziemeļiem no Lebas (TVN24 26.12.); 23.12. pārtverta Su-24MR, Somija izmeklē 25.12. iespējamo Krievijas lidmašīnas gaisa telpas pārkāpumu pie Porvo (Yle 28.12.), un 24.12. ziņots, ka Somija novērsusi iespējamu kabeļa bojājumu, ko varēja radīt \"ēnu flotes\" tankkuģis (Eurointegration 24.12.). NEXTA 29.12. ziņotos 28.–30.12. gaisa telpas ierobežojumus virs Kaļiņingradas reputabli avoti līdz 30.12. rītam nav apstiprinājuši; apstiprinātu kabeļu bojājumu vai papildu militārā transporta uz Kaļiņingradu nav.",
+      "note": "26.12. Polijas iznīcinātāji pārtvēra Krievijas izlūklidmašīnu Il-20 virs Baltijas jūras (TVN24 26.12.); 23.12. pārtverta Su-24MR, Somija izmeklē 25.12. iespējamo gaisa telpas pārkāpumu pie Porvo (Yle 28.12.), un 24.12. ziņots par Somijas novērstu iespējamu kabeļa bojājumu, ko varēja radīt \"ēnu flotes\" tankkuģis. Igaunijas Ida-Viru krastā pagājušajā nedēļā sprāgstvielu speciālisti savāca, visticamāk, Ukrainas dronu atlūzas no uzbrukumiem Krievijas piekrastes objektiem (ERR 30.12.). NEXTA 29.12. ziņotos gaisa telpas ierobežojumus virs Kaļiņingradas reputabli avoti nav apstiprinājuši; apstiprinātu kabeļu bojājumu vai papildu militārā transporta uz Kaļiņingradu nav.",
       "sources": [
         {
-          "t": "The Insider 28.12. (tankkuģi pie kabeļa)",
-          "u": "https://theins.press/en/news/301160"
+          "t": "ERR 30.12. (dronu atlūzas)",
+          "u": "https://news.err.ee/1610236735/drone-debris-continues-to-wash-up-on-estonia-s-beaches"
         },
         {
           "t": "Eurointegration 24.12. (tankkuģis)",
@@ -336,7 +340,7 @@
       "weight": 3,
       "status": 0,
       "met": "2026-12-30",
-      "note": "Pēdējās 7 dienās vietēju vai valsts mēroga brīdinājumu Latvijā neatradām (pārbaudīts arī 30.12. naktī); pēdējais atrastais vietējais gaisa telpas brīdinājums bija 27.11. (drons Ludzas novadā), plānotā sirēnu un šūnu apraides pārbaude – 25.11.",
+      "note": "Pēdējās 7 dienās vietēju vai valsts mēroga brīdinājumu Latvijā neatradām (pārbaudīts arī 30.12. rītā); pēdējais atrastais vietējais gaisa telpas brīdinājums bija 27.11. (drons Ludzas novadā), plānotā sirēnu un šūnu apraides pārbaude – 25.11.",
       "sources": [
         {
           "t": "NRA 27.11.",
@@ -350,10 +354,10 @@
     }
   ],
   "watch": [
-    "Somijas izmeklēšana par 23.12. raķeti H-101 un 25.12. iespējamo gaisa telpas pārkāpumu pie Porvo, kā arī robežiestāžu 29.12. sarunu iznākums.",
+    "Somijas izmeklēšana par 23.12. raķeti H-101 un 25.12. iespējamo gaisa telpas pārkāpumu pie Porvo; nākamā robežsardžu tikšanās janvāra pirmajā pusē.",
     "Polijas un NATO atbilde uz 26.12. pie Hrubešovas nokritušo Krievijas dronu ar kaujas galviņu.",
-    "Krievijas izlūklidojumi virs Baltijas jūras (Il-20 26.12., Su-24MR 23.12.), \"ēnu flotes\" kuģi pie kabeļiem un neapstiprinātie 28.–30.12. gaisa telpas ierobežojumi virs Kaļiņingradas.",
-    "Vai Jaungada pamiers Ukrainā (30.12.–1.01.) tiek ievērots, un 30.–31.12. gūstekņu apmaiņa 700 pret 700.",
+    "Krievijas izlūklidojumi virs Baltijas jūras (Il-20 26.12., Su-24MR 23.12.), \"ēnu flotes\" kuģi pie kabeļiem un neapstiprinātie gaisa telpas ierobežojumi virs Kaļiņingradas.",
+    "Vai Jaungada pamiers Ukrainā (30.12. vakars–1.01. vakars) tiek ievērots, un 30.–31.12. gūstekņu apmaiņa 700 pret 700.",
     "Kodolsignālu indikators: ja līdz 30.12. beigām jaunu signālu nebūs, to pazeminās; retorikas indikators – ja līdz 1.01. nebūs jaunu draudu.",
     "Prokremlisko kanālu aicinājumi pret konkrētām personām (27.12., 29.12.) un krāpšana ar 27.12. nopludinātajiem ceļojumu aģentūras klientu datiem."
   ]
