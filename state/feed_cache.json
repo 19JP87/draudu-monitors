@@ -2,6 +2,17 @@
  "LSM": {
   "items": [
    {
+    "t": "ANO ģenerālsekretārs nosoda ASV uzbrukumu Kubai kā starptautisko tiesību pārkāpumu",
+    "d": "Otrdienas, 29.&nbsp;decembra, vakarā notikušajā ANO Drošības padomes sēdē organizācijas ģenerālsekretārs Antoniu Gutērrešs ASV triecienus Kubai nosauca par starptautisko likumu pārkāpumu un bīstamu saasinājumu. Ķīna un Krievija asi kriti…",
+    "u": "https://www.lsm.lv/raksts/zinas/arzemes/30.12.2026-ano-generalsekretars-nosoda-asv-uzbrukumu-kubai-ka-starptautisko-tiesibu-parkapumu.a678039/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+    "src": "LSM",
+    "pub": "LSM",
+    "at": 1798607343000,
+    "urgent": false,
+    "sig": [],
+    "guid": "LSM:678039"
+   },
+   {
     "t": "Rīgas lidostā pabeigta jaunā gaisa satiksmes vadības torņa izbūve",
     "d": "Rīgas lidostā pabeigta jaunā gaisa satiksmes vadības torņa būvniecība. Gandrīz 50 metru augstā būve nomainīs pagājušā gadsimta 70.&nbsp;gados celto torni, kurš vairs neatbilst lidostas attīstībai. Jaunajā kompleksā būs ne tikai mūsdienīg…",
     "u": "https://www.lsm.lv/raksts/zinas/latvija/29.12.2026-rigas-lidosta-pabeigta-jauna-gaisa-satiksmes-vadibas-torna-izbuve.a677963/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -326,21 +337,6 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET:pm#8608711"
-   },
-   {
-    "t": "Putins paziņo, ka Krievijas raķete ielidojusi Somijā “tehniskas kļūmes” dēļ",
-    "d": "Raķete, kas 23. decembrī ielidoja Somijas gaisa telpā, bija no gaisa palaižamā spārnotā raķete H-101. Incidents neesot bijis tīšs, jo raķete novirzījusies no kursa “tehniskas kļūmes” dēļ. Tā telefonsarunā ar Somijas prezidentu Aleksandru…",
-    "u": "https://www.tvnet.lv/8608693/putins-pazino-ka-krievijas-rakete-ielidojusi-somija-tehniskas-klumes-del",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798478151000,
-    "urgent": false,
-    "sig": [
-     "finland/airspace",
-     "finland/missile"
-    ],
-    "guid": "TVNET:pm#8608693",
-    "region": true
    }
   ]
  },
@@ -696,22 +692,7 @@
   ]
  },
  "TV3": {
-  "items": [
-   {
-    "t": "Putins sazvanījies ar Stubu un atzinis, ka Krievijas raķete ielidojusi Somijā tehniskas kļūmes dēļ",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ0VDTWRxc1JhZTFSUmtnbmVheEtObHBLeFdaVlVKMzF0VENDSGpjd3BmOXdCcEFtbUo0eTNkazJ2WkpDcHpNRzhBUGdOdFE4M3hmd003eVRLcFN1WGlMaXZBNlNVV1ptcVFZYVpLemIxd2VUcXNKR1I1RTFOOUFiZHo2TndwNUZLeGZyenJBckMwSUJhbDJMM2hRN1lkbWZZRVVDeEszcDEzVEtPcDZ4VnJHVi1ZYTZTazlDMzdzYVFGVkx0MlROUQ?oc=5",
-    "src": "TV3",
-    "pub": "TV3",
-    "at": 1798477917000,
-    "urgent": false,
-    "sig": [
-     "finland/missile"
-    ],
-    "guid": "TV3:CBMiyAFBVV95cUxNZ0VDTWRxc1JhZTFSUmtnbmVheEtObHBLeFdaVlVKMzF0VENDSGpjd3BmOXdCcEFtbUo0eTNkazJ2WkpDcHpNRzhBUGdOdFE4M3hmd003eVRLcFN1WGlMaXZBNlNVV1ptcVFZYVpLemIxd2VUcXNKR1I1RTFOOUFiZHo2TndwNUZLeGZyenJBckMwSUJhbDJMM2hRN1lkbWZZRVVDeEszcDEzVEtPcDZ4VnJHVi1ZYTZTazlDMzdzYVFGVkx0MlROUQ",
-    "region": true
-   }
-  ]
+  "items": []
  },
  "Telegram: Ateo Breaking": {
   "items": []
