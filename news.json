@@ -1,6 +1,16 @@
 {
- "updated": 1798617668356,
+ "updated": 1798619459790,
  "items": [
+  {
+   "t": "Russia recruited more than 16,000 foreigners into its military in 2026 — the highest number since the war against Ukraine began, The Guardian reports",
+   "d": "By October, Russia had recruited more than 16,000 foreign nationals into its military in 2026 alone — a record since the start of its full-scale invasion of Ukraine, The Guardian reported.",
+   "u": "https://meduza.io/en/news/2026/12/30/russia-recruited-more-than-16-000-foreigners-into-its-military-in-2026-the-highest-number-since-the-war-against-ukraine-began-the-guardian-reports",
+   "src": "Meduza",
+   "at": 1798619294000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "To firework or not to firework: Lithuanian cities prepare to welcome 2027",
    "d": "Lithuanian cities are preparing to welcome the New Year with different celebrations, ranging from professional fireworks displays to drone shows and video projections, while also making contingency plans for potential emergencies.",
@@ -418,22 +428,11 @@
    "src": "Reuters",
    "at": 1798519577000,
    "urgent": false,
-   "conf": 4,
+   "conf": 3,
    "by": [
     "ERR",
-    "Yle",
-    "TV3"
+    "Yle"
    ]
-  },
-  {
-   "t": "Russian jet-powered drones kill four in Ukraine's Kharkiv region, prosecutors say",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa0JDOC0wSkR2NDh1d1hrSjNWSXBEMHlUVndRb25TZGxWeWVySFdWaURLT2UtNkZBTnFvNFdTZnNoUE1lWkVXYUdnS2tMOEZPUjlndkpDT3huWWlxZVliQU5DYm4wX2p6alMyNzhsRFJ6d0hPWnRjTTd6anJHekxXUVpRVjVmcUhSdmRlZ1U0R2xKRlRrQmtXOFVDZk5Xb01ZOXV5aDNXTkd1cVRMaFNhUjc0VnJaUW9YUHc?oc=5",
-   "src": "Reuters",
-   "at": 1798505470000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
   }
  ],
  "trend": [
