@@ -205,6 +205,17 @@
  "TVNET": {
   "items": [
    {
+    "t": "Francija izvērtē iespējas pārtvert krievu raķetes virs Ukrainas",
+    "d": "Francija izvērtē iespējas pārtvert Krievijas raķetes Ukrainas gaisa telpā, pirms tās šķērsojušas NATO austrumu robežu, intervijā laikrakstam \"Le Figaro\" atzinis Francijas Gaisa un kosmosa spēku štāba priekšnieks ģenerālis Žeroms Belanžē.",
+    "u": "https://www.tvnet.lv/8609912/francija-izverte-iespejas-partvert-krievu-raketes-virs-ukrainas",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798644769000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8609912"
+   },
+   {
     "t": "Zelenskis pēc masīvā Krievijas uzbrukuma: Putins nevēlas dot ne mirkli atelpas",
     "d": "Krievija naktī uz trešdienu un trešdienas rītā notikušajā masīvajā uzbrukumā Ukrainai izmantoja ballistiskās un spārnotās raķetes, kā arī reaktīvos trieciendronus, pavēstīja Ukrainas prezidents Volodimirs Zelenskis.",
     "u": "https://www.tvnet.lv/8609738/zelenskis-pec-masiva-krievijas-uzbrukuma-putins-nevelas-dot-ne-mirkli-atelpas",
@@ -417,8 +428,7 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610235610"
    }
-  ],
-  "fail_since": 1798644662907
+  ]
  },
  "Postimees": {
   "items": []
@@ -724,12 +734,10 @@
     ],
     "guid": "Reuters:CBMiZ0FVX3lxTE12YXZEdGlMTXcyaVFmdVpYamVOR3pHWURyVmFqWC14azdrLWxSU0xQRGNRNlpXMjN0eU15c0VVc3U3RlQ4TExNNmdmRUV6eGxFVFJGMFlXRV9fbnJwNkptRmFFczBpNk0"
    }
-  ],
-  "fail_since": 1798644662907
+  ]
  },
  "TV3": {
-  "items": [],
-  "fail_since": 1798644662907
+  "items": []
  },
  "Telegram: Ateo Breaking": {
   "items": [
