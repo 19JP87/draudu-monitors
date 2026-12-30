@@ -414,15 +414,15 @@
  "LRT English": {
   "items": [
    {
-    "t": "Lithuanian govt approves plan for €200m defence holding company updates",
+    "t": "Lithuanian govt approves plan for €200m defence holding company",
     "d": "Lithuania's government on Wednesday approved in principle a plan to establish a state defence industry holding company that would invest about 200 million euros in military and dual-use production over three years, using state and privat…",
-    "u": "https://www.lrt.lt/en/news-in-english/19/3160237/lithuanian-govt-approves-plan-for-eur200m-defence-holding-company-updates",
+    "u": "https://www.lrt.lt/en/news-in-english/19/3160237/lithuanian-govt-approves-plan-for-eur200m-defence-holding-company",
     "src": "LRT English",
     "pub": "LRT",
     "at": 1798633200000,
     "urgent": false,
     "sig": [],
-    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3160237/lithuanian-govt-approves-plan-for-eur200m-defence-holding-company-updates"
+    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3160237/lithuanian-govt-approves-plan-for-eur200m-defence-holding-company"
    },
    {
     "t": "Lithuania plans to buy 10 Magura surface combat drones",
@@ -462,6 +462,17 @@
      "lithuania/drone"
     ],
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3159124/lithuania-s-record-defence-budget-fails-to-deliver-on-promises"
+   },
+   {
+    "t": "Lithuanian govt approves plan for €200m defence holding company updates",
+    "d": "Lithuania's government on Wednesday approved in principle a plan to establish a state defence industry holding company that would invest about 200 million euros in military and dual-use production over three years, using state and privat…",
+    "u": "https://www.lrt.lt/en/news-in-english/19/3160237/lithuanian-govt-approves-plan-for-eur200m-defence-holding-company-updates",
+    "src": "LRT English",
+    "pub": "LRT",
+    "at": 1798633200000,
+    "urgent": false,
+    "sig": [],
+    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3160237/lithuanian-govt-approves-plan-for-eur200m-defence-holding-company-updates"
    }
   ]
  },
