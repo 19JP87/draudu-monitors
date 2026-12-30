@@ -478,6 +478,7 @@
  },
  "Baltic Times": {
   "dates": {
+   "Baltic Times:http://www.baltictimes.com/university_of_tartu_invites_tenders_for_the_first_phase_of_the_construction_of_the_new_academic_and_research_building_in_maarjav_lja/": 1798640145774,
    "Baltic Times:http://www.baltictimes.com/how_baltic_e-commerce_businesses_can_keep_customer_contact_details_separate_from_personal_ones/": 1798639269349,
    "Baltic Times:http://www.baltictimes.com/simple_bedroom_textile_upgrades_are_helping_households_improve_overnight_sleep_quality/": 1798625745736,
    "Baltic Times:http://www.baltictimes.com/merry_christmas_/": 1798111863571,
@@ -526,8 +527,7 @@
    "Baltic Times:http://www.baltictimes.com/a_successful_exit_starts_long_before_the_sale/": 0,
    "Baltic Times:http://www.baltictimes.com/lithuanian_bag_manufacturer_earns_international_sustainability_recognition/": 0,
    "Baltic Times:http://www.baltictimes.com/furniture_and_textiles_from_tallink_hotel_find_a_new_life_in_schools__children_s_homes_and_theatre/": 0,
-   "Baltic Times:http://www.baltictimes.com/how_personal_injury_law_adapts_to_emerging_mobility_trends_and_urban_traffic_challenges/": 0,
-   "Baltic Times:http://www.baltictimes.com/sound_art_festival_symposium/": 0
+   "Baltic Times:http://www.baltictimes.com/how_personal_injury_law_adapts_to_emerging_mobility_trends_and_urban_traffic_challenges/": 0
   },
   "items": []
  },
@@ -712,8 +712,7 @@
     ],
     "guid": "Reuters:CBMiZ0FVX3lxTE12YXZEdGlMTXcyaVFmdVpYamVOR3pHWURyVmFqWC14azdrLWxSU0xQRGNRNlpXMjN0eU15c0VVc3U3RlQ4TExNNmdmRUV6eGxFVFJGMFlXRV9fbnJwNkptRmFFczBpNk0"
    }
-  ],
-  "fail_since": 1798639269349
+  ]
  },
  "TV3": {
   "items": []
