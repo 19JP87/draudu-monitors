@@ -1,5 +1,5 @@
 {
- "updated": 1798619459790,
+ "updated": 1798620345004,
  "items": [
   {
    "t": "Russia recruited more than 16,000 foreigners into its military in 2026 — the highest number since the war against Ukraine began, The Guardian reports",
@@ -428,10 +428,11 @@
    "src": "Reuters",
    "at": 1798519577000,
    "urgent": false,
-   "conf": 3,
+   "conf": 4,
    "by": [
     "ERR",
-    "Yle"
+    "Yle",
+    "TV3"
    ]
   }
  ],

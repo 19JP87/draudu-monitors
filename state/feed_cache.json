@@ -345,19 +345,6 @@
  "LRT English": {
   "items": [
    {
-    "t": "Lithuania’s record defence budget fails to deliver on promises",
-    "d": "The year 2026 began with a record defence budget of €4.8bn, almost 50% more than the previous year. However, it has so far failed to deliver an effective anti-drone defence, with stalling procurement and delivery delays.",
-    "u": "https://www.lrt.lt/en/news-in-english/19/3159124/lithuania-s-record-defence-budget-fails-to-deliver-on-promises",
-    "src": "LRT English",
-    "pub": "LRT",
-    "at": 1798610400000,
-    "urgent": false,
-    "sig": [
-     "lithuania/drone"
-    ],
-    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3159124/lithuania-s-record-defence-budget-fails-to-deliver-on-promises"
-   },
-   {
     "t": "To firework or not to firework: Lithuanian cities prepare to welcome 2027",
     "d": "Lithuanian cities are preparing to welcome the New Year with different celebrations, ranging from professional fireworks displays to drone shows and video projections, while also making contingency plans for potential emergencies.",
     "u": "https://www.lrt.lt/en/news-in-english/19/3160071/to-firework-or-not-to-firework-lithuanian-cities-prepare-to-welcome-2027",
@@ -369,6 +356,19 @@
      "lithuania/drone"
     ],
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3160071/to-firework-or-not-to-firework-lithuanian-cities-prepare-to-welcome-2027"
+   },
+   {
+    "t": "Lithuania’s record defence budget fails to deliver on promises",
+    "d": "The year 2026 began with a record defence budget of €4.8bn, almost 50% more than the previous year. However, it has so far failed to deliver an effective anti-drone defence, with stalling procurement and delivery delays.",
+    "u": "https://www.lrt.lt/en/news-in-english/19/3159124/lithuania-s-record-defence-budget-fails-to-deliver-on-promises",
+    "src": "LRT English",
+    "pub": "LRT",
+    "at": 1798610400000,
+    "urgent": false,
+    "sig": [
+     "lithuania/drone"
+    ],
+    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3159124/lithuania-s-record-defence-budget-fails-to-deliver-on-promises"
    }
   ]
  },
@@ -589,8 +589,7 @@
   ]
  },
  "TV3": {
-  "items": [],
-  "fail_since": 1798619459790
+  "items": []
  },
  "Telegram: Ateo Breaking": {
   "items": []
