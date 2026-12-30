@@ -188,17 +188,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120148059/krievijas-uzbrukuma-sumu-apgabalam-tris-nogalinatie"
-   },
-   {
-    "t": "Pasaulē dalās viedokļi par ASV triecienu Kubai; Latvija aicina respektēt tautas gribu",
-    "d": "Starptautiskā sabiedrība ir pārsvarā nosodījusi ASV militāro triecienu Kubai, kas pirmdienas rītā tika veikts pēc prezidenta Donalda Trampa pavēles.",
-    "u": "https://www.delfi.lv/46713439/arzemes/120148052/pasaule-dalas-viedokli-par-asv-triecienu-kubai-eiropa-tukstosiem-cilveku-proteste",
-    "src": "Delfi",
-    "pub": "Delfi",
-    "at": 1798520613000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120148052/pasaule-dalas-viedokli-par-asv-triecienu-kubai-eiropa-tukstosiem-cilveku-proteste"
    }
   ]
  },
@@ -724,8 +713,7 @@
   "fail_since": 1798650074926
  },
  "TV3": {
-  "items": [],
-  "fail_since": 1798650074926
+  "items": []
  },
  "Telegram: Ateo Breaking": {
   "items": [
