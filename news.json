@@ -1,6 +1,16 @@
 {
- "updated": 1798630258302,
+ "updated": 1798631143201,
  "items": [
+  {
+   "t": "Kremlis brīdinājis Masku, ka \"Starlink\" satelīti varētu kļūt par Krievijas mērķiem, ziņo WSJ",
+   "d": "2026. gada vasaras nogalē augsta ranga Kremļa amatpersonas brīdināja Īlonu Masku, ka gadījumā, ja Ukraina turpinās veikt triecienus, izmantojot \"Starlink\" satelītus, tie varētu kļūt par leģitīmiem Krievijas uzbrukumu mērķiem, atsaucoties…",
+   "u": "https://www.delfi.lv/46713439/arzemes/120148258/kremlis-bridinajis-masku-ka-starlink-sateliti-varetu-klut-par-krievijas-merkiem-zino-wsj",
+   "src": "Delfi",
+   "at": 1798629991000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "WSJ: Kremlis draudējis Maskam iznīcināt “Starlink” satelītus",
    "d": "Kremlis vasarā draudējis amerikāņu miljardierim, uzņēmuma \"SpaceX\" dibinātājam Īlonam Maskam, ka \"Starlink\" satelīti Krievijai var kļūt par leģitīmiem mērķiem, ja Ukraina turpinās veikt triecienus Krievijas karaspēkam okupētajās teritori…",
@@ -407,21 +417,6 @@
    "urgent": false,
    "conf": 1,
    "by": []
-  },
-  {
-   "t": "Expert: No reason to trust Putin's words on Finland missile breach",
-   "d": "Russian leader Vladimir Putin cannot be trusted on his apology over the missile that entered Finland, International Center for Defense and Security (ICDS) director Kristi Raik says.",
-   "u": "https://news.err.ee/1610235610/expert-no-reason-to-trust-putin-s-words-on-finland-missile-breach",
-   "src": "ERR News",
-   "at": 1798534200000,
-   "urgent": false,
-   "conf": 5,
-   "by": [
-    "Delfi",
-    "TVNET",
-    "Yle",
-    "Reuters"
-   ]
   }
  ],
  "trend": [
