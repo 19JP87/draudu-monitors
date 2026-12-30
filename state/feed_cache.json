@@ -175,19 +175,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120148116/ukraina-var-pat-klut-par-mainas-monetu-kijiva-bazas-ka-asv-triecieni-kubai-iedvesmos-putinu"
-   },
-   {
-    "t": "Spēku reizinātājs jeb Baltijas jūrā \"viņi nebāzīsies\": kā jūras droni var spēcināt ūdeņu aizsardzību",
-    "d": "Jūras droni spēj veikt virkni uzdevumu, turklāt tādos apstākļos, kuros mazāki karakuģi ar apkalpi vairs nejūtas komfortabli. Peldošie droni Baltijas jūrā nespēj darboties vienīgi tad, kad jūra ir aizsalusi, ir pārliecināts dronu ražotāja…",
-    "u": "https://www.delfi.lv/46713439/arzemes/120148080/speku-reizinatajs-jeb-baltijas-jura-vini-nebazisies-ka-juras-droni-var-specinat-udenu-aizsardzibu",
-    "src": "Delfi",
-    "pub": "Delfi",
-    "at": 1798535977000,
-    "urgent": false,
-    "sig": [
-     "baltic/drone"
-    ],
-    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120148080/speku-reizinatajs-jeb-baltijas-jura-vini-nebazisies-ka-juras-droni-var-specinat-udenu-aizsardzibu"
    }
   ]
  },
@@ -681,22 +668,6 @@
  },
  "Reuters": {
   "items": [
-   {
-    "t": "Finland buys $85 million anti-drone radar system after airspace incursions",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbFJVTmJzMFhvc0N5WktfN0U2dWZSdnNQRFdVM0ItbVFka180bGs5NlZqcERmZ1hxcUFHT1cxUFRwUEZmbkJqM0lwMndWa3V3UzdHZ0JDN0ZrYjFGMUhyTXl6MlpXaTVyZ1pxaGtoeGc1MHBUUUVHZU1ILTQ4Qnh1TFJ3RjJDRE5SUVlzUFh4ekZOQmFNY3JOY2JBUmMzV01mR1VUczBEMmY2U1dWQThweEtWXzhTVlljWndYNlJzcllSNXkxV1BmSXJLTFhUa0ZaLUE?oc=5",
-    "src": "Reuters",
-    "pub": "Reuters",
-    "at": 1798536343000,
-    "urgent": false,
-    "sig": [
-     "finland/airspace",
-     "finland/drone",
-     "finland/invasion"
-    ],
-    "guid": "Reuters:CBMi0gFBVV95cUxNbFJVTmJzMFhvc0N5WktfN0U2dWZSdnNQRFdVM0ItbVFka180bGs5NlZqcERmZ1hxcUFHT1cxUFRwUEZmbkJqM0lwMndWa3V3UzdHZ0JDN0ZrYjFGMUhyTXl6MlpXaTVyZ1pxaGtoeGc1MHBUUUVHZU1ILTQ4Qnh1TFJ3RjJDRE5SUVlzUFh4ekZOQmFNY3JOY2JBUmMzV01mR1VUczBEMmY2U1dWQThweEtWXzhTVlljWndYNlJzcllSNXkxV1BmSXJLTFhUa0ZaLUE",
-    "region": true
-   },
    {
     "t": "Poland warns of Russian attempts to divide NATO over airspace incursions",
     "d": "",
