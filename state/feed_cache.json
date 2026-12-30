@@ -455,6 +455,17 @@
  "Meduza": {
   "items": [
    {
+    "t": "Ukrainian strike on Russia’s Kursk region kills at least 10 people",
+    "d": "A Ukrainian military strike on the city of Lgov in Russia’s Kursk region killed 10 people and injured 27 others, Kursk Governor Alexander Khinshtein said.",
+    "u": "https://meduza.io/en/news/2026/12/30/ukrainian-strike-on-russia-s-kursk-region-kills-at-least-10-people",
+    "src": "Meduza",
+    "pub": "Meduza",
+    "at": 1798628274000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Meduza:https://meduza.io/en/news/2026/12/30/ukrainian-strike-on-russia-s-kursk-region-kills-at-least-10-people"
+   },
+   {
     "t": "Russia launches major missile and drone attack on Ukraine just before New Year’s ceasefire. Kryvyi Rih and Kharkiv left without power.",
     "d": "Russia attacked Ukraine again on the eve of a second holiday ceasefire set to take effect at midnight Moscow time on December 30–31.",
     "u": "https://meduza.io/en/feature/2026/12/30/russia-launches-major-missile-and-drone-attack-on-ukraine-just-before-new-year-s-ceasefire-kryvyi-rih-and-kharkiv-left-without-power",
@@ -633,10 +644,12 @@
     ],
     "guid": "Reuters:CBMiZ0FVX3lxTE12YXZEdGlMTXcyaVFmdVpYamVOR3pHWURyVmFqWC14azdrLWxSU0xQRGNRNlpXMjN0eU15c0VVc3U3RlQ4TExNNmdmRUV6eGxFVFJGMFlXRV9fbnJwNkptRmFFczBpNk0"
    }
-  ]
+  ],
+  "fail_since": 1798628485808
  },
  "TV3": {
-  "items": []
+  "items": [],
+  "fail_since": 1798628485808
  },
  "Telegram: Ateo Breaking": {
   "items": []

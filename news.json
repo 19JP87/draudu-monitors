@@ -1,6 +1,16 @@
 {
- "updated": 1798627548979,
+ "updated": 1798628485808,
  "items": [
+  {
+   "t": "Ukrainian strike on Russia’s Kursk region kills at least 10 people",
+   "d": "A Ukrainian military strike on the city of Lgov in Russia’s Kursk region killed 10 people and injured 27 others, Kursk Governor Alexander Khinshtein said.",
+   "u": "https://meduza.io/en/news/2026/12/30/ukrainian-strike-on-russia-s-kursk-region-kills-at-least-10-people",
+   "src": "Meduza",
+   "at": 1798628274000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Russia launches major missile and drone attack on Ukraine just before New Year’s ceasefire. Kryvyi Rih and Kharkiv left without power.",
    "d": "Russia attacked Ukraine again on the eve of a second holiday ceasefire set to take effect at midnight Moscow time on December 30–31.",
@@ -409,16 +419,6 @@
    "u": "https://www.lsm.lv/raksts/dzive-stils/veseliba/29.12.2026-no-janvara-jauniesiem-atkal-bus-pieejama-valsts-apmaksata-digitala-terapija-depresijas-un-trauksmes-arstesanai.a677910/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM",
    "at": 1798534080000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Russian police tried to force an 18-year-old woman to sign a military contract and go to war in Ukraine",
-   "d": "Police in a city in Russia’s Kemerovo region detained two women, ages 17 and 18, last week and began pressuring them to sign a contract with the Defense Ministry, a local human rights activist anonymously told the project Slovo Zashchite…",
-   "u": "https://meduza.io/en/news/2026/12/29/russian-police-tried-to-force-an-18-year-old-woman-to-sign-a-military-contract-and-go-to-war-in-ukraine",
-   "src": "Meduza",
-   "at": 1798532973000,
    "urgent": false,
    "conf": 1,
    "by": []
