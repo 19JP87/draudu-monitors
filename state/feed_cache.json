@@ -183,9 +183,9 @@
  "TVNET": {
   "items": [
    {
-    "t": "Krievija Karaļaučos izvietošot līdz 4000 karavīru",
+    "t": "Krievija Karaļaučos papildus izvietošot līdz 4000 karavīru",
     "d": "Krievija Kēnigsbergas apgabalā papildus izvietos līdz 4000 karavīru, Lietuvas tīmekļa medijam \"15min\" pauda NATO Starptautiskā militārā štāba (IMS) ģenerāldirektors ģenerālis Remiģijus Baltrēns.",
-    "u": "https://www.tvnet.lv/8609985/krievija-karalaucos-izvietosot-lidz-4000-karaviru",
+    "u": "https://www.tvnet.lv/8609985/krievija-karalaucos-papildus-izvietosot-lidz-4000-karaviru",
     "src": "TVNET",
     "pub": "TVNET",
     "at": 1798655484000,
@@ -711,7 +711,8 @@
   ]
  },
  "TV3": {
-  "items": []
+  "items": [],
+  "fail_since": 1798657269610
  },
  "Telegram: Ateo Breaking": {
   "items": [
@@ -740,19 +741,6 @@
     "urgent": false,
     "sig": [],
     "guid": "tg:nexta_live/128933"
-   },
-   {
-    "t": "👀 Что происходит в Калининграде? Россия ограничила полёты над своим эксклавом Согласно авиационным уведомлениям NOTAM, Москва временно закрыла отдельные учас…",
-    "d": "",
-    "u": "https://t.me/nexta_live/128925",
-    "src": "Telegram: NEXTA Live (nepārbaudīts)",
-    "pub": "Telegram: NEXTA Live",
-    "at": 1798569952000,
-    "urgent": false,
-    "sig": [
-     "kaliningrad/airspace"
-    ],
-    "guid": "tg:nexta_live/128925"
    }
   ]
  }
