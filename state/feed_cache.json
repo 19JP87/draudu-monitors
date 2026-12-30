@@ -190,17 +190,6 @@
      "baltic/drone"
     ],
     "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120147971/ka-aizsargaties-pret-masveida-dronu-uzbrukumu-pieredze-dalas-ukrainas-karavirs"
-   },
-   {
-    "t": "Zelenskis: Krievija gatavo jaunu masveida raķešu triecienu Ukrainai",
-    "d": "Krievija plāno jaunu masveida raķešu triecienu Ukrainai, kurā varētu tikt izmantotas aptuveni 70 dažāda tipa raķetes, par to Ukrainas prezidentam Volodimiram Zelenskim ziņoja Galvenās izlūkošanas pārvaldes vadītājs Olehs Ivaščenko.",
-    "u": "https://www.delfi.lv/46713439/arzemes/120148042/zelenskis-krievija-gatavo-jaunu-masveida-rakesu-triecienu-ukrainai",
-    "src": "Delfi",
-    "pub": "Delfi",
-    "at": 1798483108000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120148042/zelenskis-krievija-gatavo-jaunu-masveida-rakesu-triecienu-ukrainai"
    }
   ]
  },
@@ -287,17 +276,6 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET:pm#8608489"
-   },
-   {
-    "t": "Zelenskis brīdina par Krievijas plāniem rīkot jaunu vērienīgu raķešu uzbrukumu Ukrainai",
-    "d": "Krievija plāno jaunu masveida raķešu triecienu Ukrainai, kurā varētu tikt izmantotas aptuveni 70 dažāda tipa raķetes, par to Ukrainas prezidentam Volodimiram Zelenskim ziņoja Galvenās izlūkošanas pārvaldes vadītājs Olehs Ivaščenko.",
-    "u": "https://www.tvnet.lv/8608711/zelenskis-bridina-par-krievijas-planiem-rikot-jaunu-verienigu-rakesu-uzbrukumu-ukrainai",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798483114000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET:pm#8608711"
    }
   ]
  },
@@ -617,12 +595,10 @@
     ],
     "guid": "Reuters:CBMiZ0FVX3lxTE12YXZEdGlMTXcyaVFmdVpYamVOR3pHWURyVmFqWC14azdrLWxSU0xQRGNRNlpXMjN0eU15c0VVc3U3RlQ4TExNNmdmRUV6eGxFVFJGMFlXRV9fbnJwNkptRmFFczBpNk0"
    }
-  ],
-  "fail_since": 1798612277206
+  ]
  },
  "TV3": {
-  "items": [],
-  "fail_since": 1798612277206
+  "items": []
  },
  "Telegram: Ateo Breaking": {
   "items": []
