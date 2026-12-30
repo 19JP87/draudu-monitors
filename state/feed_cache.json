@@ -568,21 +568,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Meduza:https://meduza.io/en/feature/2026/12/28/the-wall-street-journal-analyzed-43-explosions-and-fires-in-europe-that-officials-link-to-russia-more-than-a-third-happened-in-the-same-90-minute-window-before-dawn"
-   },
-   {
-    "t": "Putin called Finnish President Alexander Stubb about a Russian missile shot down in Finland and blamed the incident on a ‘technical malfunction,’ Helsinki says",
-    "d": "Finnish President Alexander Stubb spoke by phone with Russian President Vladimir Putin, Stubb’s office said.",
-    "u": "https://meduza.io/en/news/2026/12/28/putin-called-finnish-president-alexander-stubb-about-a-russian-missile-shot-down-in-finland-and-blamed-the-incident-on-a-technical-malfunction-helsinki-says",
-    "src": "Meduza",
-    "pub": "Meduza",
-    "at": 1798474190000,
-    "urgent": false,
-    "sig": [
-     "finland/missile",
-     "finland/shootdown"
-    ],
-    "guid": "Meduza:https://meduza.io/en/news/2026/12/28/putin-called-finnish-president-alexander-stubb-about-a-russian-missile-shot-down-in-finland-and-blamed-the-incident-on-a-technical-malfunction-helsinki-says",
-    "region": true
    }
   ]
  },
@@ -708,8 +693,7 @@
     ],
     "guid": "Reuters:CBMiZ0FVX3lxTE12YXZEdGlMTXcyaVFmdVpYamVOR3pHWURyVmFqWC14azdrLWxSU0xQRGNRNlpXMjN0eU15c0VVc3U3RlQ4TExNNmdmRUV6eGxFVFJGMFlXRV9fbnJwNkptRmFFczBpNk0"
    }
-  ],
-  "fail_since": 1798603268088
+  ]
  },
  "TV3": {
   "items": [
