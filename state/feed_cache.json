@@ -403,6 +403,19 @@
  "LRT English": {
   "items": [
    {
+    "t": "Lithuania plans to buy 10 Magura surface combat drones",
+    "d": "Lithuania plans to buy 10 experimental Magura unmanned surface vehicles (USVs) in different configurations to strengthen its maritime defence capabilities.",
+    "u": "https://www.lrt.lt/en/news-in-english/19/3160232/lithuania-plans-to-buy-10-magura-surface-combat-drones",
+    "src": "LRT English",
+    "pub": "LRT",
+    "at": 1798632840000,
+    "urgent": false,
+    "sig": [
+     "lithuania/drone"
+    ],
+    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3160232/lithuania-plans-to-buy-10-magura-surface-combat-drones"
+   },
+   {
     "t": "To firework or not to firework: Lithuanian cities prepare to welcome 2027",
     "d": "Lithuanian cities are preparing to welcome the New Year with different celebrations, ranging from professional fireworks displays to drone shows and video projections, while also making contingency plans for potential emergencies.",
     "u": "https://www.lrt.lt/en/news-in-english/19/3160071/to-firework-or-not-to-firework-lithuanian-cities-prepare-to-welcome-2027",
@@ -677,12 +690,10 @@
     ],
     "guid": "Reuters:CBMiZ0FVX3lxTE12YXZEdGlMTXcyaVFmdVpYamVOR3pHWURyVmFqWC14azdrLWxSU0xQRGNRNlpXMjN0eU15c0VVc3U3RlQ4TExNNmdmRUV6eGxFVFJGMFlXRV9fbnJwNkptRmFFczBpNk0"
    }
-  ],
-  "fail_since": 1798632072622
+  ]
  },
  "TV3": {
-  "items": [],
-  "fail_since": 1798632072622
+  "items": []
  },
  "Telegram: Ateo Breaking": {
   "items": [
