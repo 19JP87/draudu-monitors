@@ -277,17 +277,6 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET:pm#8608780"
-   },
-   {
-    "t": "Aiz priekškara: 2026. gada Kremļa militārie zaudējumi un diplomātiskās uzvaras",
-    "d": "2026. gads Krievijai bija pagalam neveiksmīgs Ukrainas kaujas laukā, taču samērā veiksmīgs diplomātijas jomā, lielā mērā pateicoties ASV prezidentam Donaldam Trampam.",
-    "u": "https://www.tvnet.lv/8608489/aiz-priekskara-2026-gada-kremla-militarie-zaudejumi-un-diplomatiskas-uzvaras",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798495200000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET:pm#8608489"
    }
   ]
  },
@@ -454,6 +443,17 @@
  },
  "Meduza": {
   "items": [
+   {
+    "t": "Russia made it harder than ever to avoid the military draft in 2026. With year-round conscription and electronic summonses blocking travel abroad, is there still a way out in 2027?",
+    "d": "In 2026, conscription for mandatory military service in Russia was carried out under new rules for the first time: the familiar spring and fall campaigns are a thing of the past, and draft activities have become year-round. Recruits are …",
+    "u": "https://meduza.io/en/feature/2026/12/30/russia-made-it-harder-than-ever-to-avoid-the-military-draft-in-2026-with-year-round-conscription-and-electronic-summonses-blocking-travel-abroad-is-there-still-a-way-out-in-2027",
+    "src": "Meduza",
+    "pub": "Meduza",
+    "at": 1798623993000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Meduza:https://meduza.io/en/feature/2026/12/30/russia-made-it-harder-than-ever-to-avoid-the-military-draft-in-2026-with-year-round-conscription-and-electronic-summonses-blocking-travel-abroad-is-there-still-a-way-out-in-2027"
+   },
    {
     "t": "Russia recruited more than 16,000 foreigners into its military in 2026 — the highest number since the war against Ukraine began, The Guardian reports",
     "d": "By October, Russia had recruited more than 16,000 foreign nationals into its military in 2026 alone — a record since the start of its full-scale invasion of Ukraine, The Guardian reported.",

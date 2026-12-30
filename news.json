@@ -1,6 +1,16 @@
 {
- "updated": 1798621270201,
+ "updated": 1798624868286,
  "items": [
+  {
+   "t": "Russia made it harder than ever to avoid the military draft in 2026. With year-round conscription and electronic summonses blocking travel abroad, is there still a way out in 2027?",
+   "d": "In 2026, conscription for mandatory military service in Russia was carried out under new rules for the first time: the familiar spring and fall campaigns are a thing of the past, and draft activities have become year-round. Recruits are …",
+   "u": "https://meduza.io/en/feature/2026/12/30/russia-made-it-harder-than-ever-to-avoid-the-military-draft-in-2026-with-year-round-conscription-and-electronic-summonses-blocking-travel-abroad-is-there-still-a-way-out-in-2027",
+   "src": "Meduza",
+   "at": 1798623993000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Laikraksts: Krievija šogad armijā savervējusi rekordlielu ārzemnieku skaitu",
    "d": "Līdz šī gada oktobrim Krievija armijā iesaukusi vairāk nekā 16 000 ārzemnieku, kas ir rekordliels rādītājs kopš iebrukuma sākuma Ukrainā, ziņo laikraksts \"The Guardian\".",
@@ -417,18 +427,6 @@
     "Delfi",
     "ERR",
     "Reuters"
-   ]
-  },
-  {
-   "t": "Krievijas uzbrukumā Sumu apgabalam trīs nogalinātie",
-   "d": "Krievijas lidrobotu uzbrukumā Sumu apgabalā Ukrainas ziemeļaustrumos pirmdienas vakarā nogalināti vismaz trīs cilvēki.",
-   "u": "https://www.tvnet.lv/8608780/krievijas-uzbrukuma-sumu-apgabalam-tris-nogalinatie",
-   "src": "TVNET",
-   "at": 1798521762000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "Delfi"
    ]
   }
  ],
