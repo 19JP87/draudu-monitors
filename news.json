@@ -1,6 +1,28 @@
 {
- "updated": 1798660867868,
+ "updated": 1798661747351,
  "items": [
+  {
+   "t": "Россия восстанавливает военную инфраструктуру у границ Эстонии и Финляндии — министр обороны Эстонии По словам Мартина Херема, заброшенные аэродромы менее че…",
+   "d": "",
+   "u": "https://t.me/Ateobreaking/183603",
+   "src": "Telegram: Ateo Breaking (nepārbaudīts)",
+   "at": 1798661570000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Россия восстанавливает аэродромы времен Второй мировой войны вблизи эстонской границы",
+   "d": "Менее чем в 200 километрах от эстонской границы Россия восстанавливает взлетно-посадочные полосы времен Второй мировой войны, заявил министр обороны Эстонии Мартин Херем в интервью польскому интернет-изданию Wirtualna Polska.",
+   "u": "https://rus.tvnet.lv/8610021/rossiya-vosstanavlivaet-aerodromy-vremen-vtoroy-mirovoy-voyny-vblizi-estonskoy-granicy",
+   "src": "TVNET RUS",
+   "at": 1798660712000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "Meduza"
+   ]
+  },
   {
    "t": "Россия направит в Калининград до 4000 военнослужащих дополнительно",
    "d": "Россия дополнительно разместит в Калининградской области до 4 тысяч военнослужащих, сообщил литовскому интернет-изданию 15min генеральный директор Международного военного штаба НАТО генерал Ремигиус Балтренс.",
@@ -18,8 +40,10 @@
    "src": "Meduza",
    "at": 1798658928000,
    "urgent": false,
-   "conf": 1,
-   "by": []
+   "conf": 2,
+   "by": [
+    "TVNET"
+   ]
   },
   {
    "t": "Krieviju un Ķīnu tur aizdomās par Google veiktspējīgāko mākslīgā intelekta modeļu nozagšanu",
@@ -395,26 +419,6 @@
    "u": "https://www.lsm.lv/raksts/zinas/ekonomika/29.12.2026-lietuva-izmekle-iespejamu-sankciju-apiesanas-shemu.a677998/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM",
    "at": 1798560840000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Russian troops in Armenia tried to abduct a soldier who fled Russia",
-   "d": "Personnel from a Russian military base in Gyumri, Armenia, attempted to abduct a Russian contract soldier who is believed to have deserted, the local branch of the Helsinki Citizens’ Assembly reported.",
-   "u": "https://meduza.io/en/news/2026/12/29/russian-troops-in-armenia-tried-to-abduct-a-soldier-who-fled-russia",
-   "src": "Meduza",
-   "at": 1798558196000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Эксперт: странам Балтии следует создать \"альянс внутри альянса\" в рамках НАТО",
-   "d": "Для стран Балтии самым надежным выбором в 2027 году станет формирование \"альянса внутри альянса\" в рамках НАТО совместно со странами Северной Европы, Польшей и Великобританией. К такому выводу в свежем аналитическом исследовании приходит…",
-   "u": "https://rus.tvnet.lv/8609224/ekspert-stranam-baltii-sleduet-sozdat-alyans-vnutri-alyansa-v-ramkah-nato",
-   "src": "TVNET RUS",
-   "at": 1798557000000,
    "urgent": false,
    "conf": 1,
    "by": []
