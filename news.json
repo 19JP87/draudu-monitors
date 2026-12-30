@@ -1,6 +1,16 @@
 {
- "updated": 1798613140451,
+ "updated": 1798614943050,
  "items": [
+  {
+   "t": "Drone debris continues to wash up on Estonia's beaches",
+   "d": "A large amount of suspected drone debris has washed up along the coast in eastern Estonia in recent days, and the parts are thought to be from Ukrainian UAVs used to attack Russia.",
+   "u": "https://news.err.ee/1610236735/drone-debris-continues-to-wash-up-on-estonia-s-beaches",
+   "src": "ERR News",
+   "at": 1798614240000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Lithuania’s record defence budget fails to deliver on promises",
    "d": "The year 2026 began with a record defence budget of €4.8bn, almost 50% more than the previous year. However, it has so far failed to deliver an effective anti-drone defence, with stalling procurement and delivery delays.",
@@ -421,16 +431,6 @@
    "u": "https://www.tvnet.lv/8608489/aiz-priekskara-2026-gada-kremla-militarie-zaudejumi-un-diplomatiskas-uzvaras",
    "src": "TVNET",
    "at": 1798495200000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Ukrainian military says it struck anti-aircraft facility in southern Russia",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVWlObFhRUWs5dk9aM2FFZmREWFFRbkJaRXVVbi12V19OQVhjQXBrYXcwYVNHalU1aHFLS2ZsczFiTEFOWUdINW1nU0JDT0MwOVBMajRKRHZ6VTJnMFNVYXpKcktzZ0kteU10QlNpM1BodS1Nb19oWUtUZUdrNWx3ZFZkQnlvNV8zbmQ2NU1lbGdiWC1DUVBuc0Z6LXlSNTg2OUR2RUVwTWVsaEhuSFpjRzBFd0RrSmYtdmRjTmhRblFJTEdBNHpFUUdQYUZpOXg0?oc=5",
-   "src": "Reuters",
-   "at": 1798488085000,
    "urgent": false,
    "conf": 1,
    "by": []
