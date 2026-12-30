@@ -341,20 +341,6 @@
     ],
     "guid": "TVNET:pm#8608693",
     "region": true
-   },
-   {
-    "t": "Raķešu eksperts, balstoties uz esošajiem pierādījumiem: Krievijas raķete tika mērķtiecīgi vērsta pret Somiju",
-    "d": "Somijā notriektās Krievijas spārnotās raķetes neparastā trajektorija liecina, ka tā drīzāk bija apzināta, nevis nejauša rīcība, apgalvo Norvēģijas Aizsardzības pētījumu institūta vecākais pētnieks un starptautiski atzīts raķešu bruņojuma…",
-    "u": "https://www.tvnet.lv/8608623/rakesu-eksperts-balstoties-uz-esosajiem-pieradijumiem-krievijas-rakete-tika-merktiecigi-versta-pret-somiju",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798471267000,
-    "urgent": false,
-    "sig": [
-     "finland/missile",
-     "finland/shootdown"
-    ],
-    "guid": "TVNET:pm#8608623"
    }
   ]
  },
@@ -765,7 +751,8 @@
     "guid": "TV3:CBMiyAFBVV95cUxNZ0VDTWRxc1JhZTFSUmtnbmVheEtObHBLeFdaVlVKMzF0VENDSGpjd3BmOXdCcEFtbUo0eTNkazJ2WkpDcHpNRzhBUGdOdFE4M3hmd003eVRLcFN1WGlMaXZBNlNVV1ptcVFZYVpLemIxd2VUcXNKR1I1RTFOOUFiZHo2TndwNUZLeGZyenJBckMwSUJhbDJMM2hRN1lkbWZZRVVDeEszcDEzVEtPcDZ4VnJHVi1ZYTZTazlDMzdzYVFGVkx0MlROUQ",
     "region": true
    }
-  ]
+  ],
+  "fail_since": 1798601457670
  },
  "Telegram: Ateo Breaking": {
   "items": []
