@@ -239,8 +239,7 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610236735"
    }
-  ],
-  "fail_since": 1798716657465
+  ]
  },
  "Postimees": {
   "items": []
@@ -308,7 +307,8 @@
     "sig": [],
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3160237/lithuanian-govt-approves-plan-for-eur200m-defence-holding-company-updates"
    }
-  ]
+  ],
+  "fail_since": 1798717557933
  },
  "Baltic Times": {
   "dates": {

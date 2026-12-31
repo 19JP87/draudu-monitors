@@ -1,5 +1,5 @@
 {
- "updated": 1798716657465,
+ "updated": 1798717557933,
  "items": [
   {
    "t": "Russia and Ukraine complete final stage of largest prisoner exchange of the war, swapping 350 troops each on New Year’s Eve",
@@ -370,6 +370,16 @@
    "by": []
   },
   {
+   "t": "Estonia hands over 2 locomotives to Ukraine",
+   "d": "Estonia has passed two locomotives to Ukraine to help replace the hundreds damaged by Russian attacks during its full-scale invasion, Prime Minister Kristen Michal (Reform) said on Tuesday.",
+   "u": "https://news.err.ee/1610236297/estonia-hands-over-2-locomotives-to-ukraine",
+   "src": "ERR News",
+   "at": 1798548180000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "Drones and anti-drone systems to be bought for Latvia’s borders",
    "d": "The European Commission has approved the Ministry of the Interior’s (MoI) ‘SkyShield’ project, for the implementation of which the State Border Guard has been allocated 40.4 million euros, the MoI announced on Tuesday.",
    "u": "https://eng.lsm.lv/article/society/defence/29.12.2026-drones-and-anti-drone-systems-to-be-bought-for-latvias-borders.a677949/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -395,16 +405,6 @@
    "u": "https://yle.fi/a/74-20264215?origin=rss",
    "src": "Yle News",
    "at": 1798463213000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Nato plans AWACS air surveillance over Nordics following missile incursions",
-   "d": "Finland intercepted a Russian missile in its airspace last Wednesday.",
-   "u": "https://yle.fi/a/74-20264138?origin=rss",
-   "src": "Yle News",
-   "at": 1798439094000,
    "urgent": false,
    "conf": 1,
    "by": []
