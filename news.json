@@ -1,5 +1,5 @@
 {
- "updated": 1798749943811,
+ "updated": 1798754470288,
  "items": [
   {
    "t": "Spiegošanā Krievijas labā apsūdzētais elektriķis pārsūdzējis viņam piespriesto cietumsodu",
@@ -380,16 +380,6 @@
    "by": []
   },
   {
-   "t": "Russia made it harder than ever to avoid the military draft in 2026. With year-round conscription and electronic summonses blocking travel abroad, is there still a way out in 2027?",
-   "d": "In 2026, conscription for mandatory military service in Russia was carried out under new rules for the first time: the familiar spring and fall campaigns are a thing of the past, and draft activities have become year-round. Recruits are …",
-   "u": "https://meduza.io/en/feature/2026/12/30/russia-made-it-harder-than-ever-to-avoid-the-military-draft-in-2026-with-year-round-conscription-and-electronic-summonses-blocking-travel-abroad-is-there-still-a-way-out-in-2027",
-   "src": "Meduza",
-   "at": 1798623993000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "To firework or not to firework: Lithuanian cities prepare to welcome 2027",
    "d": "Lithuanian cities are preparing to welcome the New Year with different celebrations, ranging from professional fireworks displays to drone shows and video projections, while also making contingency plans for potential emergencies.",
    "u": "https://www.lrt.lt/en/news-in-english/19/3160071/to-firework-or-not-to-firework-lithuanian-cities-prepare-to-welcome-2027",
@@ -405,6 +395,16 @@
    "u": "https://news.err.ee/1610236735/drone-debris-continues-to-wash-up-on-estonia-s-beaches",
    "src": "ERR News",
    "at": 1798614240000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuania’s record defence budget fails to deliver on promises",
+   "d": "The year 2026 began with a record defence budget of €4.8bn, almost 50% more than the previous year. However, it has so far failed to deliver an effective anti-drone defence, with stalling procurement and delivery delays.",
+   "u": "https://www.lrt.lt/en/news-in-english/19/3159124/lithuania-s-record-defence-budget-fails-to-deliver-on-promises",
+   "src": "LRT English",
+   "at": 1798610400000,
    "urgent": false,
    "conf": 1,
    "by": []
