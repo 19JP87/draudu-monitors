@@ -1215,5 +1215,43 @@
    "dipl": 0,
    "alert": 0
   }
+ },
+ {
+  "at": "2026-12-31T19:37:00Z",
+  "level": 2,
+  "trend": "down",
+  "index": 31,
+  "headline": "Paaugstināta modrība: 31.12. vakarā jaunu militāru draudu pazīmju Latvijai nav; kodolsignālu un blogeru indikatori paaugstināti līdz \"vērojams\" pēc NATO ģenerālsekretāra 30.12. vārdiem par iespējamu Krievijas kodolieroci orbītā un Rybar 31.12. aicinājuma pēc eskalācijas pret Eiropu.",
+  "summary": "Kopš 31.12. pēcpusdienas jaunu militāru vai hibrīdincidentu Latvijā un Baltijas valstīs neatradām. NATO ģenerālsekretārs Rite 30.12. teica, ka alianse gatavojas iespējai, ka Krievija izvieto kodolieroci orbītā, bet ticamu pierādījumu par izvietošanu nav; prokremliskais kanāls Rybar 31.12. aicināja uz \"praktiskiem ietekmes pasākumiem\" pret Eiropu, citi lielie kanāli tam nepievienojās. Ukrainā turpinās Jaungada pamiers (līdz 2.01. plkst. 00.01 pēc Maskavas laika), Putins Jaungada uzrunā solīja \"uzvaru\", konkrētu draudu Baltijai nebija. Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu, bet hibrīd- un kiberdraudus – kā augstus.",
+  "changes": [
+   {
+    "name": "Militāro blogeru eskalācijas aicinājumi",
+    "from": 0,
+    "to": 1,
+    "note": "Statuss paaugstināts 31.12. no 0 uz 1: Rybar 31.12. ierakstā \"Eskalācija deeskalācijas labad\" aicināja Krieviju pēc publiskās retorikas veikt \"praktiskus ietekmes pasākumus\" pret Eiropu, minot tālas darbības dronus un spārnotās raķetes. Dva majora, Colonelcassad, Voennyj Osvedomitel un WarGonzo 31.12. vakarā publicēja galvenokārt Jaungada apsveikumus un ziņas par pamieru bez līdzīgiem aicinājumiem, tāpēc tas ir atsevišķs aicinājums."
+   },
+   {
+    "name": "Kodolsignāli",
+    "from": 0,
+    "to": 1,
+    "note": "Statuss paaugstināts 31.12. no 0 uz 1: NATO ģenerālsekretārs Rite 30.12. intervijā dpa teica, ka NATO gatavojas iespējai, ka Krievija izvieto kodolieroci orbītā (bluewin/dpa 30.12., The Insider 31.12.); Rietumu izlūkdienesti novembrī brīdināja, ka kodolsatelītu \"Sputnik-S\" var palaist 60 dienu laikā, taču ticamu publisku pierādījumu par tā palaišanu nav, un Maskava apgalvojumus noraida. Ārkārtas kodolspēku mācību vai kodolizmēģinājuma gatavošanas pazīmju līdz 31.12. vakaram neatradām."
+   }
+  ],
+  "ind": {
+   "forces": 1,
+   "mob": 1,
+   "ukr": 1,
+   "blr": 1,
+   "lvintel": 1,
+   "allies": 1,
+   "rhet": 2,
+   "blog": 1,
+   "nuke": 1,
+   "hybrid": 2,
+   "sea": 1,
+   "cyber": 2,
+   "dipl": 0,
+   "alert": 0
+  }
  }
 ]
