@@ -1,6 +1,16 @@
 {
- "updated": 1798713943831,
+ "updated": 1798714871898,
  "items": [
+  {
+   "t": "Russia and Ukraine complete final stage of largest prisoner exchange of the war, swapping 350 troops each on New Year’s Eve",
+   "d": "Belarus hosted the final stage of the largest prisoner exchange between Russia and Ukraine, with Moscow and Kyiv each handing over 350 people.",
+   "u": "https://meduza.io/en/news/2026/12/31/russia-and-ukraine-complete-final-stage-of-largest-prisoner-exchange-of-the-war-swapping-350-troops-each-on-new-year-s-eve",
+   "src": "Meduza",
+   "at": 1798714355000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Russia began 2026 advancing on the battlefield and expecting a peace deal to hand it Donbas. Ukraine ended the year counterattacking and bringing the war deeper into Russia.",
    "d": "After redeploying troops from the border of the Kursk and Sumy regions, Russia continues two major offensives: toward northern Donbas (the Kramatorsk–Sloviansk agglomeration) and in eastern Zaporizhzhia. The “spirit of Anchorage” implies…",
@@ -395,16 +405,6 @@
    "u": "https://eng.lsm.lv/article/society/defence/29.12.2026-drones-and-anti-drone-systems-to-be-bought-for-latvias-borders.a677949/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM English",
    "at": 1798545213000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Putin tells Stubb missile entered Finland due to technical fault",
-   "d": "Finnish President Alexander Stubb spoke by phone with Russian President Vladimir Putin on Monday.",
-   "u": "https://yle.fi/a/74-20264274?origin=rss",
-   "src": "Yle News",
-   "at": 1798525172000,
    "urgent": false,
    "conf": 1,
    "by": []
