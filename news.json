@@ -1,6 +1,16 @@
 {
- "updated": 1798704062667,
+ "updated": 1798705874745,
  "items": [
+  {
+   "t": "Russia began 2026 advancing on the battlefield and expecting a peace deal to hand it Donbas. Ukraine ended the year counterattacking and bringing the war deeper into Russia.",
+   "d": "After redeploying troops from the border of the Kursk and Sumy regions, Russia continues two major offensives: toward northern Donbas (the Kramatorsk–Sloviansk agglomeration) and in eastern Zaporizhzhia. The “spirit of Anchorage” implies…",
+   "u": "https://meduza.io/en/feature/2026/12/31/russia-began-2026-advancing-on-the-battlefield-and-expecting-a-peace-deal-to-hand-it-donbas-ukraine-ended-the-year-counterattacking-and-bringing-the-war-deeper-into-russia",
+   "src": "Meduza",
+   "at": 1798705394000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Criminals access Holm Bank customer data in cyber-attack",
    "d": "Estonian lender Holm Bank has suffered a cyber-attack that leaked some customer data and led to unauthorized credit card transactions, the bank said Wednesday.",
@@ -350,28 +360,14 @@
    "by": []
   },
   {
-   "t": "Ишингер предупреждает о риске военной эскалации после того, как над Финляндией была сбита российская ракета",
-   "d": "Председатель Мюнхенской конференции по безопасности Вольфганг Ишингер во вторник предупредил о риске военной эскалации после того, как над Финляндией была сбита российская крылатая ракета. Об этом рассказывает DPA.",
-   "u": "https://rus.tvnet.lv/8609353/ishinger-preduprezhdaet-o-riske-voennoy-eskalacii-posle-togo-kak-nad-finlyandiey-byla-sbita-rossiyskaya-raketa",
-   "src": "TVNET RUS",
-   "at": 1798576200000,
-   "urgent": true,
-   "conf": 3,
-   "by": [
-    "Delfi",
-    "ERR"
-   ]
-  },
-  {
    "t": "Somijas prezidents Stubs: Putins telefonsarunā atvainojās par raķetes ielidošanu",
    "d": "Somijas prezidents Aleksandrs Stubs intervijā izdevumam \"Maalehe\" apstiprināja, ka Krievijas prezidents Vladimirs Putins telefonsarunā viņam skaidri atvainojies par Krievijas raķetes ielidošanu Somijas gaisa telpā, vēsta \"Delfi.ee\".",
    "u": "https://www.delfi.lv/46713439/arzemes/120148171/somijas-prezidents-stubs-putins-telefonsaruna-atvainojas-par-raketes-ielidosanu",
    "src": "Delfi",
    "at": 1798564359000,
    "urgent": false,
-   "conf": 5,
+   "conf": 4,
    "by": [
-    "TVNET",
     "ERR",
     "Yle",
     "Reuters"

@@ -219,21 +219,6 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET RUS:pm#8610008"
-   },
-   {
-    "t": "Ишингер предупреждает о риске военной эскалации после того, как над Финляндией была сбита российская ракета",
-    "d": "Председатель Мюнхенской конференции по безопасности Вольфганг Ишингер во вторник предупредил о риске военной эскалации после того, как над Финляндией была сбита российская крылатая ракета. Об этом рассказывает DPA.",
-    "u": "https://rus.tvnet.lv/8609353/ishinger-preduprezhdaet-o-riske-voennoy-eskalacii-posle-togo-kak-nad-finlyandiey-byla-sbita-rossiyskaya-raketa",
-    "src": "TVNET RUS",
-    "pub": "TVNET",
-    "at": 1798576200000,
-    "urgent": false,
-    "sig": [
-     "finland/missile",
-     "finland/shootdown"
-    ],
-    "guid": "TVNET RUS:pm#8609353",
-    "region": true
    }
   ]
  },
@@ -392,6 +377,17 @@
  },
  "Meduza": {
   "items": [
+   {
+    "t": "Russia began 2026 advancing on the battlefield and expecting a peace deal to hand it Donbas. Ukraine ended the year counterattacking and bringing the war deeper into Russia.",
+    "d": "After redeploying troops from the border of the Kursk and Sumy regions, Russia continues two major offensives: toward northern Donbas (the Kramatorsk–Sloviansk agglomeration) and in eastern Zaporizhzhia. The “spirit of Anchorage” implies…",
+    "u": "https://meduza.io/en/feature/2026/12/31/russia-began-2026-advancing-on-the-battlefield-and-expecting-a-peace-deal-to-hand-it-donbas-ukraine-ended-the-year-counterattacking-and-bringing-the-war-deeper-into-russia",
+    "src": "Meduza",
+    "pub": "Meduza",
+    "at": 1798705394000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Meduza:https://meduza.io/en/feature/2026/12/31/russia-began-2026-advancing-on-the-battlefield-and-expecting-a-peace-deal-to-hand-it-donbas-ukraine-ended-the-year-counterattacking-and-bringing-the-war-deeper-into-russia"
+   },
    {
     "t": "Estonia prepares its border defenses, saying Russia is restoring World War II-era airfields less than 200 kilometers away",
     "d": "Russia is restoring World War II-era runways less than 200 kilometers (about 125 miles) from the Estonian border, Estonian Defense Minister Martin Herem said in an interview with the Polish news outlet Wirtualna Polska.",
