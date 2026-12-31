@@ -293,19 +293,6 @@
      "estonia/cyber"
     ],
     "guid": "ERR News:https://news.err.ee/1610237677"
-   },
-   {
-    "t": "Drone debris continues to wash up on Estonia's beaches",
-    "d": "A large amount of suspected drone debris has washed up along the coast in eastern Estonia in recent days, and the parts are thought to be from Ukrainian UAVs used to attack Russia.",
-    "u": "https://news.err.ee/1610236735/drone-debris-continues-to-wash-up-on-estonia-s-beaches",
-    "src": "ERR News",
-    "pub": "ERR",
-    "at": 1798614240000,
-    "urgent": false,
-    "sig": [
-     "estonia/drone"
-    ],
-    "guid": "ERR News:https://news.err.ee/1610236735"
    }
   ]
  },
