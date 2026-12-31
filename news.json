@@ -1,6 +1,16 @@
 {
- "updated": 1798734668745,
+ "updated": 1798738255975,
  "items": [
+  {
+   "t": "Spiegošanā apsūdzētais elektriķis pārsūdzējis viņam piespriesto cietumsodu",
+   "d": "Spiegošanā Krievijas militārā izlūkdienesta (GRU) interesēs apsūdzētais elektriķis pārsūdzējis Rīgas pilsētas tiesas spriedumu, ar kuru viņam piespriesta brīvības atņemšana uz pieciem ar pusi gadiem, aģentūra LETA noskaidroja tiesā.",
+   "u": "https://www.tvnet.lv/8610444/spiegosana-apsudzetais-elektrikis-parsudzejis-vinam-piespriesto-cietumsodu",
+   "src": "TVNET",
+   "at": 1798736968000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Ukrainian troops fought alongside Sudanese rebels accused of mass killings, WSJ reports",
    "d": "Ukrainian soldiers fought in Sudan alongside the Rapid Support Forces, a rebel group fighting Sudan’s Russian-backed government, The Wall Street Journal reported, citing Sudanese rebels and Ukrainian troops.",
@@ -398,16 +408,6 @@
    "by": [
     "Meduza"
    ]
-  },
-  {
-   "t": "Russia recruited more than 16,000 foreigners into its military in 2026 — the highest number since the war against Ukraine began, The Guardian reports",
-   "d": "By October, Russia had recruited more than 16,000 foreign nationals into its military in 2026 alone — a record since the start of its full-scale invasion of Ukraine, The Guardian reported.",
-   "u": "https://meduza.io/en/news/2026/12/30/russia-recruited-more-than-16-000-foreigners-into-its-military-in-2026-the-highest-number-since-the-war-against-ukraine-began-the-guardian-reports",
-   "src": "Meduza",
-   "at": 1798619294000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
   }
  ],
  "trend": [

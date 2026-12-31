@@ -81,6 +81,17 @@
  "TVNET": {
   "items": [
    {
+    "t": "Spiegošanā apsūdzētais elektriķis pārsūdzējis viņam piespriesto cietumsodu",
+    "d": "Spiegošanā Krievijas militārā izlūkdienesta (GRU) interesēs apsūdzētais elektriķis pārsūdzējis Rīgas pilsētas tiesas spriedumu, ar kuru viņam piespriesta brīvības atņemšana uz pieciem ar pusi gadiem, aģentūra LETA noskaidroja tiesā.",
+    "u": "https://www.tvnet.lv/8610444/spiegosana-apsudzetais-elektrikis-parsudzejis-vinam-piespriesto-cietumsodu",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798736968000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8610444"
+   },
+   {
     "t": "Kara noziedznieks Jaungada uzrunā aicina Krievijas iedzīvotājus laist pasaulē vairāk bērnu",
     "d": "Krievijas diktators Vladimirs Putins tradicionālajā Jaungada uzrunā iedzīvotājiem, kuru pirmie varēja noskatīties Kamčatkas un Čukotkas iedzīvotāji, atkal pievērsies karam pret Ukrainu. Viņš pateicās Krievijas iedzīvotājiem par “visas ta…",
     "u": "https://www.tvnet.lv/8610394/kara-noziedznieks-jaungada-uzruna-aicina-krievijas-iedzivotajus-laist-pasaule-vairak-bernu",
@@ -592,7 +603,8 @@
   ]
  },
  "TV3": {
-  "items": []
+  "items": [],
+  "fail_since": 1798738255975
  },
  "Telegram: Ateo Breaking": {
   "items": [
