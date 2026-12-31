@@ -1,5 +1,5 @@
 {
- "updated": 1798695059253,
+ "updated": 1798696873282,
  "items": [
   {
    "t": "Trampa militārās avantūras, Putina provokācijas un MI ēnas puses. Kāds bija 2026. gads pasaulē",
@@ -382,10 +382,9 @@
    "src": "TVNET",
    "at": 1798570350000,
    "urgent": false,
-   "conf": 3,
+   "conf": 2,
    "by": [
-    "Delfi",
-    "Reuters"
+    "Delfi"
    ]
   },
   {
@@ -395,12 +394,11 @@
    "src": "Delfi",
    "at": 1798564359000,
    "urgent": false,
-   "conf": 5,
+   "conf": 4,
    "by": [
     "TVNET",
     "ERR",
-    "Yle",
-    "Reuters"
+    "Yle"
    ]
   },
   {
