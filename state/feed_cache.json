@@ -44,17 +44,6 @@
     "urgent": false,
     "sig": [],
     "guid": "LSM:677963"
-   },
-   {
-    "t": "Lietuvā izmeklē iespējamu sankciju apiešanas shēmu",
-    "d": "Lietuvā apcietināti trīs Krievijas un divi Lietuvas pilsoņi aizdomās par starptautisko sankciju pārkāpšanu pret Krieviju. Lietuvas amatpersonas norāda, ka apcietinātie, iespējams, organizējuši rietumvalstīs ražotu iekārtu piegādi Krievij…",
-    "u": "https://www.lsm.lv/raksts/zinas/ekonomika/29.12.2026-lietuva-izmekle-iespejamu-sankciju-apiesanas-shemu.a677998/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-    "src": "LSM",
-    "pub": "LSM",
-    "at": 1798560840000,
-    "urgent": false,
-    "sig": [],
-    "guid": "LSM:677998"
    }
   ]
  },
@@ -548,8 +537,7 @@
   ]
  },
  "TV3": {
-  "items": [],
-  "fail_since": 1798689673597
+  "items": []
  },
  "Telegram: Ateo Breaking": {
   "items": [
