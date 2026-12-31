@@ -307,8 +307,7 @@
     "sig": [],
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3160237/lithuanian-govt-approves-plan-for-eur200m-defence-holding-company-updates"
    }
-  ],
-  "fail_since": 1798717557933
+  ]
  },
  "Baltic Times": {
   "dates": {
@@ -481,8 +480,7 @@
     "sig": [],
     "guid": "Reuters:CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw"
    }
-  ],
-  "fail_since": 1798716657465
+  ]
  },
  "TV3": {
   "items": []
@@ -502,17 +500,6 @@
      "finland/drone"
     ],
     "guid": "tg:Ateobreaking/183603"
-   },
-   {
-    "t": "Страны НАТО не планируют нападать на Россию или захватывать ее территории, заявила президент Эстонии Юлле Мадизе в интервью ERR.",
-    "d": "",
-    "u": "https://t.me/Ateobreaking/183578",
-    "src": "Telegram: Ateo Breaking (nepārbaudīts)",
-    "pub": "Telegram: Ateo Breaking",
-    "at": 1798631260000,
-    "urgent": false,
-    "sig": [],
-    "guid": "tg:Ateobreaking/183578"
    }
   ]
  },

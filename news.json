@@ -1,5 +1,5 @@
 {
- "updated": 1798717557933,
+ "updated": 1798718464462,
  "items": [
   {
    "t": "Russia and Ukraine complete final stage of largest prisoner exchange of the war, swapping 350 troops each on New Year’s Eve",
@@ -218,16 +218,6 @@
    "by": []
   },
   {
-   "t": "Страны НАТО не планируют нападать на Россию или захватывать ее территории, заявила президент Эстонии Юлле Мадизе в интервью ERR.",
-   "d": "",
-   "u": "https://t.me/Ateobreaking/183578",
-   "src": "Telegram: Ateo Breaking (nepārbaudīts)",
-   "at": 1798631260000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Kremlis brīdinājis Masku, ka \"Starlink\" satelīti varētu kļūt par Krievijas mērķiem, ziņo WSJ",
    "d": "2026. gada vasaras nogalē augsta ranga Kremļa amatpersonas brīdināja Īlonu Masku, ka gadījumā, ja Ukraina turpinās veikt triecienus, izmantojot \"Starlink\" satelītus, tie varētu kļūt par leģitīmiem Krievijas uzbrukumu mērķiem, atsaucoties…",
    "u": "https://www.delfi.lv/46713439/arzemes/120148258/kremlis-bridinajis-masku-ka-starlink-sateliti-varetu-klut-par-krievijas-merkiem-zino-wsj",
@@ -370,11 +360,31 @@
    "by": []
   },
   {
+   "t": "Lithuania detains 5 over suspected supplies to Russian military",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTmRPT3dYWGpVd0o5bElvT0VKZVFORG9FRl91dmN5blBFbGFUMmxuUnh3enNqbmhOZ20zWk4wSG9IZlFBSm9xQ3Q5VmpWTk42TWRya09tc3gwekxPUklHTDdvakVqNnZDN19pb2tPUmhPMUpienJmZUdZNW9fQVNmUEJ4RkY0ZWt2eWZPQTZwYnN2dUdEUmExLXBIMU1LVmprQ3BERA?oc=5",
+   "src": "Reuters",
+   "at": 1798548916000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "Estonia hands over 2 locomotives to Ukraine",
    "d": "Estonia has passed two locomotives to Ukraine to help replace the hundreds damaged by Russian attacks during its full-scale invasion, Prime Minister Kristen Michal (Reform) said on Tuesday.",
    "u": "https://news.err.ee/1610236297/estonia-hands-over-2-locomotives-to-ukraine",
    "src": "ERR News",
    "at": 1798548180000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Poland warns of Russian attempts to divide NATO over airspace incursions",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMWlYb1FZVVRQTWlVRGRhRDJQQnRCSE51S2xDQ0lfSExJeXN1emVwUU9MSW1WNUNQNUQ2RXh5eDVZNUhfaXNmTG9yNG5QMFltTGtyMjgzOXVfRXZpRTE2STZhajVrM1JQUWhXbzJncWgxUHRBaGRpejhURm5aNGFVTmFRNDg3akFQRWFEaHM4VUd2TVpBOGxkbHdLaS1HWjJwVk00THVYOFVrbnB6?oc=5",
+   "src": "Reuters",
+   "at": 1798547643000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -395,16 +405,6 @@
    "u": "https://yle.fi/a/74-20264274?origin=rss",
    "src": "Yle News",
    "at": 1798525172000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "MPs demand better briefing after Russian missile shot down over Finland",
-   "d": "Parliament's defence, foreign affairs and administrative committees held a meeting on Monday.",
-   "u": "https://yle.fi/a/74-20264215?origin=rss",
-   "src": "Yle News",
-   "at": 1798463213000,
    "urgent": false,
    "conf": 1,
    "by": []
