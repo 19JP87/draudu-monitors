@@ -1165,5 +1165,30 @@
    "dipl": 0,
    "alert": 0
   }
+ },
+ {
+  "at": "2026-12-31T07:27:00Z",
+  "level": 2,
+  "trend": "down",
+  "index": 28,
+  "headline": "Paaugstināta modrība: 31.12. rītā jaunu militāru draudu pazīmju Latvijai nav; Ukrainā turpinās Jaungada pamiers, Igaunijā kiberuzbrukumā skarta \"Holm Bank\".",
+  "summary": "Kopš 31.12. nakts jaunu militāru vai hibrīdincidentu Latvijā un Baltijas valstīs neatradām. Ukrainā 31.12. plkst. 00.01 pēc Maskavas laika stājies spēkā Jaungada pamiers, kas ilgs līdz 2.01. plkst. 00.01. Igaunijas \"Holm Bank\" 30.12. ziņoja par kiberuzbrukumu, kurā noziedznieki piekļuvuši daļai klientu datu; saikne ar valsti nav minēta. Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu, bet hibrīd- un kiberdraudus – kā augstus.",
+  "changes": [],
+  "ind": {
+   "forces": 1,
+   "mob": 1,
+   "ukr": 1,
+   "blr": 1,
+   "lvintel": 1,
+   "allies": 1,
+   "rhet": 2,
+   "blog": 0,
+   "nuke": 0,
+   "hybrid": 2,
+   "sea": 1,
+   "cyber": 2,
+   "dipl": 0,
+   "alert": 0
+  }
  }
 ]
