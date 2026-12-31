@@ -1190,5 +1190,30 @@
    "dipl": 0,
    "alert": 0
   }
+ },
+ {
+  "at": "2026-12-31T13:28:00Z",
+  "level": 2,
+  "trend": "down",
+  "index": 28,
+  "headline": "Paaugstināta modrība: 31.12. pēcpusdienā jaunu militāru draudu pazīmju Latvijai nav; Ukrainā turpinās Jaungada pamiers, Lietuvā kiberincidentā skarti \"Sodra\" klientu konti.",
+  "summary": "Kopš 31.12. rīta jaunu militāru vai hibrīdincidentu Latvijā un Baltijas valstīs neatradām. Ukrainā turpinās Jaungada pamiers (līdz 2.01. plkst. 00.01 pēc Maskavas laika), puses apmainījās ar 350 gūstekņiem un viena otru apsūdz pārkāpumos. Lietuvas \"Sodra\" 31.12. un Igaunijas \"Holm Bank\" 30.12. ziņoja par kiberincidentiem ar klientu datu noplūdi; saikne ar valsti nav minēta. Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu, bet hibrīd- un kiberdraudus – kā augstus.",
+  "changes": [],
+  "ind": {
+   "forces": 1,
+   "mob": 1,
+   "ukr": 1,
+   "blr": 1,
+   "lvintel": 1,
+   "allies": 1,
+   "rhet": 2,
+   "blog": 0,
+   "nuke": 0,
+   "hybrid": 2,
+   "sea": 1,
+   "cyber": 2,
+   "dipl": 0,
+   "alert": 0
+  }
  }
 ]
