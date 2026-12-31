@@ -1,6 +1,26 @@
 {
- "updated": 1798724745835,
+ "updated": 1798728359953,
  "items": [
+  {
+   "t": "Aimar Ventsel: What do they think about Estonia in Russia?",
+   "d": "Russian state propaganda has convinced much of the country's population that Estonia poses a direct threat to Russia, making it a legitimate target for military attacks in the eyes of many Russians, Aimar Ventsel argues.",
+   "u": "https://news.err.ee/1610237977/aimar-ventsel-what-do-they-think-about-estonia-in-russia",
+   "src": "ERR News",
+   "at": 1798728000000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Kara noziedznieks Jaungada uzrunā aicina Krievijas iedzīvotājus laist pasaulē vairāk bērnu",
+   "d": "Krievijas diktators Vladimirs Putins tradicionālajā Jaungada uzrunā iedzīvotājiem, kuru pirmie varēja noskatīties Kamčatkas un Čukotkas iedzīvotāji, atkal pievērsies karam pret Ukrainu. Viņš pateicās Krievijas iedzīvotājiem par “visas ta…",
+   "u": "https://www.tvnet.lv/8610394/kara-noziedznieks-jaungada-uzruna-aicina-krievijas-iedzivotajus-laist-pasaule-vairak-bernu",
+   "src": "TVNET",
+   "at": 1798727329000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Взрыв газа на улице Баускас: 16 квартир проданы, что ждет остальных собственников?",
    "d": "После нескольких лет стагнации в сегменте страхования общей собственности многоквартирных домов число выданных страховой компанией Balta таких полисов в этом году выросло на 17%, сообщили агентству LETA в компании. Вопрос о важности тако…",
@@ -385,26 +405,6 @@
    "u": "https://news.err.ee/1610236735/drone-debris-continues-to-wash-up-on-estonia-s-beaches",
    "src": "ERR News",
    "at": 1798614240000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuania’s record defence budget fails to deliver on promises",
-   "d": "The year 2026 began with a record defence budget of €4.8bn, almost 50% more than the previous year. However, it has so far failed to deliver an effective anti-drone defence, with stalling procurement and delivery delays.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3159124/lithuania-s-record-defence-budget-fails-to-deliver-on-promises",
-   "src": "LRT English",
-   "at": 1798610400000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "ANO ģenerālsekretārs nosoda ASV uzbrukumu Kubai kā starptautisko tiesību pārkāpumu",
-   "d": "Otrdienas, 29.&nbsp;decembra, vakarā notikušajā ANO Drošības padomes sēdē organizācijas ģenerālsekretārs Antoniu Gutērrešs ASV triecienus Kubai nosauca par starptautisko likumu pārkāpumu un bīstamu saasinājumu. Ķīna un Krievija asi kriti…",
-   "u": "https://www.lsm.lv/raksts/zinas/arzemes/30.12.2026-ano-generalsekretars-nosoda-asv-uzbrukumu-kubai-ka-starptautisko-tiesibu-parkapumu.a678039/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM",
-   "at": 1798607340000,
    "urgent": false,
    "conf": 1,
    "by": []

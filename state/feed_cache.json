@@ -92,6 +92,17 @@
  "TVNET": {
   "items": [
    {
+    "t": "Kara noziedznieks Jaungada uzrunā aicina Krievijas iedzīvotājus laist pasaulē vairāk bērnu",
+    "d": "Krievijas diktators Vladimirs Putins tradicionālajā Jaungada uzrunā iedzīvotājiem, kuru pirmie varēja noskatīties Kamčatkas un Čukotkas iedzīvotāji, atkal pievērsies karam pret Ukrainu. Viņš pateicās Krievijas iedzīvotājiem par “visas ta…",
+    "u": "https://www.tvnet.lv/8610394/kara-noziedznieks-jaungada-uzruna-aicina-krievijas-iedzivotajus-laist-pasaule-vairak-bernu",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798727329000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8610394"
+   },
+   {
     "t": "Trampa militārās avantūras, Putina provokācijas un MI ēnas puses. Kāds bija 2026. gads pasaulē",
     "d": "2026. bija globālā haosa gads. Pieredzējām gan Krievijas nežēlīgā kara pret Ukrainu turpināšanos, gan aizvien pārgalvīgākus uzbrukumus Eiropas valstīm. Gads sākās un beidzās ar negaidītām ASV militārajām operācijām, un par ASV un Izraēla…",
     "u": "https://www.tvnet.lv/8608085/trampa-militaras-avanturas-putina-provokacijas-un-mi-enas-puses-kads-bija-2026-gads-pasaule",
@@ -248,6 +259,17 @@
  },
  "ERR News": {
   "items": [
+   {
+    "t": "Aimar Ventsel: What do they think about Estonia in Russia?",
+    "d": "Russian state propaganda has convinced much of the country's population that Estonia poses a direct threat to Russia, making it a legitimate target for military attacks in the eyes of many Russians, Aimar Ventsel argues.",
+    "u": "https://news.err.ee/1610237977/aimar-ventsel-what-do-they-think-about-estonia-in-russia",
+    "src": "ERR News",
+    "pub": "ERR",
+    "at": 1798728000000,
+    "urgent": false,
+    "sig": [],
+    "guid": "ERR News:https://news.err.ee/1610237977"
+   },
    {
     "t": "Criminals access Holm Bank customer data in cyberattack",
     "d": "Estonian lender Holm Bank has suffered a cyberattack that leaked some customer data and led to unauthorized credit card transactions, the bank said Wednesday.",
@@ -556,8 +578,7 @@
     "sig": [],
     "guid": "Reuters:CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw"
    }
-  ],
-  "fail_since": 1798727460287
+  ]
  },
  "TV3": {
   "items": []
