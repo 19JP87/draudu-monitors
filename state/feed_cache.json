@@ -179,17 +179,6 @@
      "latvia/border"
     ],
     "guid": "TVNET:pm#8609523"
-   },
-   {
-    "t": "\"Visa Jeruzaleme būs mūsu.\" Tiesa vērtē Palestīnas atbalsta protestā Rīgā demonstrētos saukļus",
-    "d": "Esplanādes parkā notikušajā Palestīnas piemiņas pasākumā piedalījās kāds Vācijas pilsonis, aptinis ap kaklu arābu tradicionālo lakatu ar mošejas attēlu un uzrakstu arābu valodā. Policija uzrakstu iztulkoja kā \"Visa Jeruzaleme būs mūsu\" u…",
-    "u": "https://www.apollo.lv/8609285/visa-jeruzaleme-bus-musu-tiesa-verte-palestinas-atbalsta-protesta-riga-demonstretos-sauklus",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798581660000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET:pm#8609285"
    }
   ]
  },
@@ -483,8 +472,7 @@
   ]
  },
  "TV3": {
-  "items": [],
-  "fail_since": 1798710354836
+  "items": []
  },
  "Telegram: Ateo Breaking": {
   "items": [
