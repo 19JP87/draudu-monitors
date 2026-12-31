@@ -1,5 +1,5 @@
 {
- "updated": 1798711264007,
+ "updated": 1798713943831,
  "items": [
   {
    "t": "Russia began 2026 advancing on the battlefield and expecting a peace deal to hand it Donbas. Ukraine ended the year counterattacking and bringing the war deeper into Russia.",
@@ -350,18 +350,6 @@
    "by": []
   },
   {
-   "t": "Somijas prezidents Stubs: Putins telefonsarunā atvainojās par raķetes ielidošanu",
-   "d": "Somijas prezidents Aleksandrs Stubs intervijā izdevumam \"Maalehe\" apstiprināja, ka Krievijas prezidents Vladimirs Putins telefonsarunā viņam skaidri atvainojies par Krievijas raķetes ielidošanu Somijas gaisa telpā, vēsta \"Delfi.ee\".",
-   "u": "https://www.delfi.lv/46713439/arzemes/120148171/somijas-prezidents-stubs-putins-telefonsaruna-atvainojas-par-raketes-ielidosanu",
-   "src": "Delfi",
-   "at": 1798564359000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "Yle"
-   ]
-  },
-  {
    "t": "German citizen fined for attempted bribing of Latvian border guard",
    "d": "On 25 December, Latvian border guards detained a German citizen at the Terehova border checkpoint who had attempted to bribe a border guard by offering him 50 euros to cross the border without queuing, according to the State Border Guard.",
    "u": "https://eng.lsm.lv/article/society/crime/29.12.2026-german-citizen-fined-for-attempted-bribing-of-latvian-border-guard.a677971/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -407,6 +395,16 @@
    "u": "https://eng.lsm.lv/article/society/defence/29.12.2026-drones-and-anti-drone-systems-to-be-bought-for-latvias-borders.a677949/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM English",
    "at": 1798545213000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Putin tells Stubb missile entered Finland due to technical fault",
+   "d": "Finnish President Alexander Stubb spoke by phone with Russian President Vladimir Putin on Monday.",
+   "u": "https://yle.fi/a/74-20264274?origin=rss",
+   "src": "Yle News",
+   "at": 1798525172000,
    "urgent": false,
    "conf": 1,
    "by": []
