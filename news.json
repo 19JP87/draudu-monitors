@@ -1,5 +1,5 @@
 {
- "updated": 1798757137957,
+ "updated": 1798758066955,
  "items": [
   {
    "t": "Литва: Добиваемся принятия 23-го пакета санкций против РФ к 24 февраля",
@@ -360,16 +360,6 @@
    "by": []
   },
   {
-   "t": "Ukrainian strike on Russia’s Kursk region kills at least 10 people",
-   "d": "A Ukrainian military strike on the city of Lgov in Russia’s Kursk region killed 10 people and injured 27 others, Kursk Governor Alexander Khinshtein said.",
-   "u": "https://meduza.io/en/news/2026/12/30/ukrainian-strike-on-russia-s-kursk-region-kills-at-least-10-people",
-   "src": "Meduza",
-   "at": 1798628274000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "To firework or not to firework: Lithuanian cities prepare to welcome 2027",
    "d": "Lithuanian cities are preparing to welcome the New Year with different celebrations, ranging from professional fireworks displays to drone shows and video projections, while also making contingency plans for potential emergencies.",
    "u": "https://www.lrt.lt/en/news-in-english/19/3160071/to-firework-or-not-to-firework-lithuanian-cities-prepare-to-welcome-2027",
@@ -405,6 +395,16 @@
    "u": "https://eng.lsm.lv/article/society/crime/29.12.2026-german-citizen-fined-for-attempted-bribing-of-latvian-border-guard.a677971/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM English",
    "at": 1798551660000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Drones and anti-drone systems to be bought for Latvia’s borders",
+   "d": "The European Commission has approved the Ministry of the Interior’s (MoI) ‘SkyShield’ project, for the implementation of which the State Border Guard has been allocated 40.4 million euros, the MoI announced on Tuesday.",
+   "u": "https://eng.lsm.lv/article/society/defence/29.12.2026-drones-and-anti-drone-systems-to-be-bought-for-latvias-borders.a677949/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM English",
+   "at": 1798545213000,
    "urgent": false,
    "conf": 1,
    "by": []

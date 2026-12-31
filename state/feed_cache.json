@@ -468,17 +468,6 @@
      "belarus/border"
     ],
     "guid": "Meduza:https://meduza.io/en/news/2026/12/30/russia-and-ukraine-swap-350-prisoners-each-at-the-belarusian-border-continuing-the-war-s-largest-exchange"
-   },
-   {
-    "t": "Ukrainian strike on Russia’s Kursk region kills at least 10 people",
-    "d": "A Ukrainian military strike on the city of Lgov in Russia’s Kursk region killed 10 people and injured 27 others, Kursk Governor Alexander Khinshtein said.",
-    "u": "https://meduza.io/en/news/2026/12/30/ukrainian-strike-on-russia-s-kursk-region-kills-at-least-10-people",
-    "src": "Meduza",
-    "pub": "Meduza",
-    "at": 1798628274000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Meduza:https://meduza.io/en/news/2026/12/30/ukrainian-strike-on-russia-s-kursk-region-kills-at-least-10-people"
    }
   ]
  },
@@ -519,7 +508,8 @@
   ]
  },
  "TV3": {
-  "items": []
+  "items": [],
+  "fail_since": 1798758066955
  },
  "Telegram: Ateo Breaking": {
   "items": []
