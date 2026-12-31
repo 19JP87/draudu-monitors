@@ -44,6 +44,17 @@
  "Delfi": {
   "items": [
    {
+    "t": "Spiegošanā Krievijas labā apsūdzētais elektriķis pārsūdzējis viņam piespriesto cietumsodu",
+    "d": "Spiegošanā Krievijas militārā izlūkdienesta (GRU) interesēs apsūdzētais elektriķis pārsūdzējis Rīgas pilsētas tiesas spriedumu, ar kuru viņam piespriesta brīvības atņemšana uz pieciem ar pusi gadiem, aģentūra LETA noskaidroja tiesā.",
+    "u": "https://www.delfi.lv/161/criminal/120148359/spiegosana-krievijas-laba-apsudzetais-elektrikis-parsudzejis-vinam-piespriesto-cietumsodu",
+    "src": "Delfi",
+    "pub": "Delfi",
+    "at": 1798740849000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Delfi:https://www.delfi.lv/161/criminal/120148359/spiegosana-krievijas-laba-apsudzetais-elektrikis-parsudzejis-vinam-piespriesto-cietumsodu"
+   },
+   {
     "t": "Ukrainā un Krievijā sācies Jaungada pamiers",
     "d": "Ukrainā un Krievijā stājies spēkā otrais no trim svētku laikā paredzētajiem 48 stundu pamieriem. Aizvadītā nakts Kijivā un citviet Ukrainā pagājusi mierīgi, bez gaisa trauksmes signāliem un ziņām par sadursmēm frontē, vēsta BBC.",
     "u": "https://www.delfi.lv/46713439/arzemes/120148337/ukraina-un-krievija-sacies-jaungada-pamiers",
@@ -590,7 +601,8 @@
   ]
  },
  "TV3": {
-  "items": []
+  "items": [],
+  "fail_since": 1798741870616
  },
  "Telegram: Ateo Breaking": {
   "items": [

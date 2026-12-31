@@ -1,6 +1,18 @@
 {
- "updated": 1798738255975,
+ "updated": 1798741870616,
  "items": [
+  {
+   "t": "Spiegošanā Krievijas labā apsūdzētais elektriķis pārsūdzējis viņam piespriesto cietumsodu",
+   "d": "Spiegošanā Krievijas militārā izlūkdienesta (GRU) interesēs apsūdzētais elektriķis pārsūdzējis Rīgas pilsētas tiesas spriedumu, ar kuru viņam piespriesta brīvības atņemšana uz pieciem ar pusi gadiem, aģentūra LETA noskaidroja tiesā.",
+   "u": "https://www.delfi.lv/161/criminal/120148359/spiegosana-krievijas-laba-apsudzetais-elektrikis-parsudzejis-vinam-piespriesto-cietumsodu",
+   "src": "Delfi",
+   "at": 1798740849000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "TVNET"
+   ]
+  },
   {
    "t": "Spiegošanā apsūdzētais elektriķis pārsūdzējis viņam piespriesto cietumsodu",
    "d": "Spiegošanā Krievijas militārā izlūkdienesta (GRU) interesēs apsūdzētais elektriķis pārsūdzējis Rīgas pilsētas tiesas spriedumu, ar kuru viņam piespriesta brīvības atņemšana uz pieciem ar pusi gadiem, aģentūra LETA noskaidroja tiesā.",
@@ -8,8 +20,10 @@
    "src": "TVNET",
    "at": 1798736968000,
    "urgent": false,
-   "conf": 1,
-   "by": []
+   "conf": 2,
+   "by": [
+    "Delfi"
+   ]
   },
   {
    "t": "Ukrainian troops fought alongside Sudanese rebels accused of mass killings, WSJ reports",
@@ -396,18 +410,6 @@
    "urgent": false,
    "conf": 1,
    "by": []
-  },
-  {
-   "t": "Otrdien bijuši 12 migrantu mēģinājumi iekļūt Latvijā no Baltkrievijas",
-   "d": "Valsts robežsardze otrdien konstatējusi 12 cilvēku mēģinājumus nelikumīgi šķērsot Latvijas un Baltkrievijas robežu, informēja robežsardzē.",
-   "u": "https://www.tvnet.lv/8609523/otrdien-bijusi-12-migrantu-meginajumi-ieklut-latvija-no-baltkrievijas",
-   "src": "TVNET",
-   "at": 1798619680000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "Meduza"
-   ]
   }
  ],
  "trend": [
