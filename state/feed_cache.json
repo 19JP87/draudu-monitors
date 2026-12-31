@@ -190,19 +190,6 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET:pm#8609285"
-   },
-   {
-    "t": "Išingers brīdina par militārās eskalācijas risku pēc Krievijas raķetes notriekšanas virs Somijas",
-    "d": "Minhenes drošības konferences priekšsēdētājs Volfgangs Išingers otrdien brīdināja par militārās eskalācijas risku pēc Krievijas spārnotās raķetes notriekšanas virs Somijas.",
-    "u": "https://www.tvnet.lv/8609351/isingers-bridina-par-militaras-eskalacijas-risku-pec-krievijas-raketes-notrieksanas-virs-somijas",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798573607000,
-    "urgent": false,
-    "sig": [
-     "finland/missile"
-    ],
-    "guid": "TVNET:pm#8609351"
    }
   ]
  },
@@ -278,8 +265,7 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610236735"
    }
-  ],
-  "fail_since": 1798703147459
+  ]
  },
  "Postimees": {
   "items": []
@@ -501,7 +487,8 @@
   ]
  },
  "TV3": {
-  "items": []
+  "items": [],
+  "fail_since": 1798704062667
  },
  "Telegram: Ateo Breaking": {
   "items": [

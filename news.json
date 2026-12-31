@@ -1,5 +1,5 @@
 {
- "updated": 1798703147459,
+ "updated": 1798704062667,
  "items": [
   {
    "t": "Criminals access Holm Bank customer data in cyber-attack",
@@ -355,22 +355,11 @@
    "u": "https://rus.tvnet.lv/8609353/ishinger-preduprezhdaet-o-riske-voennoy-eskalacii-posle-togo-kak-nad-finlyandiey-byla-sbita-rossiyskaya-raketa",
    "src": "TVNET RUS",
    "at": 1798576200000,
-   "urgent": false,
-   "conf": 2,
+   "urgent": true,
+   "conf": 3,
    "by": [
-    "Delfi"
-   ]
-  },
-  {
-   "t": "Išingers brīdina par militārās eskalācijas risku pēc Krievijas raķetes notriekšanas virs Somijas",
-   "d": "Minhenes drošības konferences priekšsēdētājs Volfgangs Išingers otrdien brīdināja par militārās eskalācijas risku pēc Krievijas spārnotās raķetes notriekšanas virs Somijas.",
-   "u": "https://www.tvnet.lv/8609351/isingers-bridina-par-militaras-eskalacijas-risku-pec-krievijas-raketes-notrieksanas-virs-somijas",
-   "src": "TVNET",
-   "at": 1798573607000,
-   "urgent": false,
-   "conf": 2,
-   "by": [
-    "Delfi"
+    "Delfi",
+    "ERR"
    ]
   },
   {
@@ -380,9 +369,10 @@
    "src": "Delfi",
    "at": 1798564359000,
    "urgent": false,
-   "conf": 4,
+   "conf": 5,
    "by": [
     "TVNET",
+    "ERR",
     "Yle",
     "Reuters"
    ]
@@ -403,6 +393,16 @@
    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTmRPT3dYWGpVd0o5bElvT0VKZVFORG9FRl91dmN5blBFbGFUMmxuUnh3enNqbmhOZ20zWk4wSG9IZlFBSm9xQ3Q5VmpWTk42TWRya09tc3gwekxPUklHTDdvakVqNnZDN19pb2tPUmhPMUpienJmZUdZNW9fQVNmUEJ4RkY0ZWt2eWZPQTZwYnN2dUdEUmExLXBIMU1LVmprQ3BERA?oc=5",
    "src": "Reuters",
    "at": 1798548916000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Estonia hands over 2 locomotives to Ukraine",
+   "d": "Estonia has passed two locomotives to Ukraine to help replace the hundreds damaged by Russian attacks during its full-scale invasion, Prime Minister Kristen Michal (Reform) said on Tuesday.",
+   "u": "https://news.err.ee/1610236297/estonia-hands-over-2-locomotives-to-ukraine",
+   "src": "ERR News",
+   "at": 1798548180000,
    "urgent": false,
    "conf": 1,
    "by": []
