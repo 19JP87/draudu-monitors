@@ -572,30 +572,13 @@
     "sig": [],
     "guid": "Reuters:CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw"
    }
-  ],
-  "fail_since": 1798747265989
+  ]
  },
  "TV3": {
-  "items": [],
-  "fail_since": 1798747265989
+  "items": []
  },
  "Telegram: Ateo Breaking": {
-  "items": [
-   {
-    "t": "Россия восстанавливает военную инфраструктуру у границ Эстонии и Финляндии — министр обороны Эстонии По словам Мартина Херема, заброшенные аэродромы менее че…",
-    "d": "",
-    "u": "https://t.me/Ateobreaking/183603",
-    "src": "Telegram: Ateo Breaking (nepārbaudīts)",
-    "pub": "Telegram: Ateo Breaking",
-    "at": 1798661570000,
-    "urgent": false,
-    "sig": [
-     "finland/border",
-     "finland/drone"
-    ],
-    "guid": "tg:Ateobreaking/183603"
-   }
-  ]
+  "items": []
  },
  "Telegram: NEXTA Live": {
   "items": []

@@ -1,5 +1,5 @@
 {
- "updated": 1798741870616,
+ "updated": 1798748144287,
  "items": [
   {
    "t": "Spiegošanā Krievijas labā apsūdzētais elektriķis pārsūdzējis viņam piespriesto cietumsodu",
@@ -161,16 +161,6 @@
    "u": "https://www.tvnet.lv/8608085/trampa-militaras-avanturas-putina-provokacijas-un-mi-enas-puses-kads-bija-2026-gads-pasaule",
    "src": "TVNET",
    "at": 1798668000000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Россия восстанавливает военную инфраструктуру у границ Эстонии и Финляндии — министр обороны Эстонии По словам Мартина Херема, заброшенные аэродромы менее че…",
-   "d": "",
-   "u": "https://t.me/Ateobreaking/183603",
-   "src": "Telegram: Ateo Breaking (nepārbaudīts)",
-   "at": 1798661570000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -410,6 +400,18 @@
    "urgent": false,
    "conf": 1,
    "by": []
+  },
+  {
+   "t": "Otrdien bijuši 12 migrantu mēģinājumi iekļūt Latvijā no Baltkrievijas",
+   "d": "Valsts robežsardze otrdien konstatējusi 12 cilvēku mēģinājumus nelikumīgi šķērsot Latvijas un Baltkrievijas robežu, informēja robežsardzē.",
+   "u": "https://www.tvnet.lv/8609523/otrdien-bijusi-12-migrantu-meginajumi-ieklut-latvija-no-baltkrievijas",
+   "src": "TVNET",
+   "at": 1798619680000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "Meduza"
+   ]
   }
  ],
  "trend": [
