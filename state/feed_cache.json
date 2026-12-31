@@ -203,20 +203,6 @@
      "finland/missile"
     ],
     "guid": "TVNET:pm#8609351"
-   },
-   {
-    "t": "Pēc gaisa telpas pārkāpumiem Somija stiprinās radaru sistēmu",
-    "d": "Pēc vairākiem gadījumiem, kad Krievija pārkāpusi Somijas gaisa telpu, Somija paziņojusi par ievērojamām investīcijām radaru sistēmā, kas paredzēta bezpilota lidaparātu neitralizēšanai.",
-    "u": "https://www.tvnet.lv/8609340/pec-gaisa-telpas-parkapumiem-somija-stiprinas-radaru-sistemu",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798570350000,
-    "urgent": false,
-    "sig": [
-     "finland/airspace"
-    ],
-    "guid": "TVNET:pm#8609340",
-    "region": true
    }
   ]
  },
@@ -266,6 +252,19 @@
  },
  "ERR News": {
   "items": [
+   {
+    "t": "Criminals access Holm Bank customer data in cyber-attack",
+    "d": "Estonian lender Holm Bank has suffered a cyber-attack that leaked some customer data and led to unauthorized credit card transactions, the bank said Wednesday.",
+    "u": "https://news.err.ee/1610237677/criminals-access-holm-bank-customer-data-in-cyber-attack",
+    "src": "ERR News",
+    "pub": "ERR",
+    "at": 1798699980000,
+    "urgent": false,
+    "sig": [
+     "estonia/cyber"
+    ],
+    "guid": "ERR News:https://news.err.ee/1610237677"
+   },
    {
     "t": "Drone debris continues to wash up on Estonia's beaches",
     "d": "A large amount of suspected drone debris has washed up along the coast in eastern Estonia in recent days, and the parts are thought to be from Ukrainian UAVs used to attack Russia.",
@@ -497,17 +496,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Reuters:CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw"
-   },
-   {
-    "t": "Strikes 'significantly reduced' Russian military use of Crimea, Ukraine's drone forces chief says",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ?oc=5",
-    "src": "Reuters",
-    "pub": "Reuters",
-    "at": 1798570746000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Reuters:CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ"
    }
   ]
  },

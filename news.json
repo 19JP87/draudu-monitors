@@ -1,6 +1,16 @@
 {
- "updated": 1798699546459,
+ "updated": 1798700483334,
  "items": [
+  {
+   "t": "Criminals access Holm Bank customer data in cyber-attack",
+   "d": "Estonian lender Holm Bank has suffered a cyber-attack that leaked some customer data and led to unauthorized credit card transactions, the bank said Wednesday.",
+   "u": "https://news.err.ee/1610237677/criminals-access-holm-bank-customer-data-in-cyber-attack",
+   "src": "ERR News",
+   "at": 1798699980000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Trampa militārās avantūras, Putina provokācijas un MI ēnas puses. Kāds bija 2026. gads pasaulē",
    "d": "2026. bija globālā haosa gads. Pieredzējām gan Krievijas nežēlīgā kara pret Ukrainu turpināšanos, gan aizvien pārgalvīgākus uzbrukumus Eiropas valstīm. Gads sākās un beidzās ar negaidītām ASV militārajām operācijām, un par ASV un Izraēla…",
@@ -366,29 +376,6 @@
    ]
   },
   {
-   "t": "Strikes 'significantly reduced' Russian military use of Crimea, Ukraine's drone forces chief says",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ?oc=5",
-   "src": "Reuters",
-   "at": 1798570746000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Pēc gaisa telpas pārkāpumiem Somija stiprinās radaru sistēmu",
-   "d": "Pēc vairākiem gadījumiem, kad Krievija pārkāpusi Somijas gaisa telpu, Somija paziņojusi par ievērojamām investīcijām radaru sistēmā, kas paredzēta bezpilota lidaparātu neitralizēšanai.",
-   "u": "https://www.tvnet.lv/8609340/pec-gaisa-telpas-parkapumiem-somija-stiprinas-radaru-sistemu",
-   "src": "TVNET",
-   "at": 1798570350000,
-   "urgent": false,
-   "conf": 3,
-   "by": [
-    "Delfi",
-    "Reuters"
-   ]
-  },
-  {
    "t": "Somijas prezidents Stubs: Putins telefonsarunā atvainojās par raķetes ielidošanu",
    "d": "Somijas prezidents Aleksandrs Stubs intervijā izdevumam \"Maalehe\" apstiprināja, ka Krievijas prezidents Vladimirs Putins telefonsarunā viņam skaidri atvainojies par Krievijas raķetes ielidošanu Somijas gaisa telpā, vēsta \"Delfi.ee\".",
    "u": "https://www.delfi.lv/46713439/arzemes/120148171/somijas-prezidents-stubs-putins-telefonsaruna-atvainojas-par-raketes-ielidosanu",
@@ -419,6 +406,16 @@
    "u": "https://www.delfi.lv/46713439/arzemes/120148147/putins-baidas-no-masveida-mobilizacijas-talka-nak-piespiesana-draudi-un-meli-raksta-le-monde",
    "src": "Delfi",
    "at": 1798549668000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuania detains 5 over suspected supplies to Russian military",
+   "d": "",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTmRPT3dYWGpVd0o5bElvT0VKZVFORG9FRl91dmN5blBFbGFUMmxuUnh3enNqbmhOZ20zWk4wSG9IZlFBSm9xQ3Q5VmpWTk42TWRya09tc3gwekxPUklHTDdvakVqNnZDN19pb2tPUmhPMUpienJmZUdZNW9fQVNmUEJ4RkY0ZWt2eWZPQTZwYnN2dUdEUmExLXBIMU1LVmprQ3BERA?oc=5",
+   "src": "Reuters",
+   "at": 1798548916000,
    "urgent": false,
    "conf": 1,
    "by": []
