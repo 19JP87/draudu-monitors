@@ -361,19 +361,6 @@
      "estonia/drone"
     ],
     "guid": "ERR News:https://news.err.ee/1610236735"
-   },
-   {
-    "t": "Estonia hands over 2 locomotives to Ukraine",
-    "d": "Estonia has passed two locomotives to Ukraine to help replace the hundreds damaged by Russian attacks during its full-scale invasion, Prime Minister Kristen Michal (Reform) said on Tuesday.",
-    "u": "https://news.err.ee/1610236297/estonia-hands-over-2-locomotives-to-ukraine",
-    "src": "ERR News",
-    "pub": "ERR",
-    "at": 1798548180000,
-    "urgent": false,
-    "sig": [
-     "estonia/invasion"
-    ],
-    "guid": "ERR News:https://news.err.ee/1610236297"
    }
   ]
  },
@@ -605,21 +592,6 @@
  },
  "Reuters": {
   "items": [
-   {
-    "t": "Poland warns of Russian attempts to divide NATO over airspace incursions",
-    "d": "",
-    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMWlYb1FZVVRQTWlVRGRhRDJQQnRCSE51S2xDQ0lfSExJeXN1emVwUU9MSW1WNUNQNUQ2RXh5eDVZNUhfaXNmTG9yNG5QMFltTGtyMjgzOXVfRXZpRTE2STZhajVrM1JQUWhXbzJncWgxUHRBaGRpejhURm5aNGFVTmFRNDg3akFQRWFEaHM4VUd2TVpBOGxkbHdLaS1HWjJwVk00THVYOFVrbnB6?oc=5",
-    "src": "Reuters",
-    "pub": "Reuters",
-    "at": 1798547643000,
-    "urgent": false,
-    "sig": [
-     "poland/airspace",
-     "poland/invasion"
-    ],
-    "guid": "Reuters:CBMirAFBVV95cUxPMWlYb1FZVVRQTWlVRGRhRDJQQnRCSE51S2xDQ0lfSExJeXN1emVwUU9MSW1WNUNQNUQ2RXh5eDVZNUhfaXNmTG9yNG5QMFltTGtyMjgzOXVfRXZpRTE2STZhajVrM1JQUWhXbzJncWgxUHRBaGRpejhURm5aNGFVTmFRNDg3akFQRWFEaHM4VUd2TVpBOGxkbHdLaS1HWjJwVk00THVYOFVrbnB6",
-    "region": true
-   },
    {
     "t": "Lithuania detains 5 over suspected supplies to Russian military",
     "d": "",
