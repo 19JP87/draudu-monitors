@@ -524,17 +524,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Meduza:https://meduza.io/en/feature/2026/12/30/russia-made-it-harder-than-ever-to-avoid-the-military-draft-in-2026-with-year-round-conscription-and-electronic-summonses-blocking-travel-abroad-is-there-still-a-way-out-in-2027"
-   },
-   {
-    "t": "Russia recruited more than 16,000 foreigners into its military in 2026 — the highest number since the war against Ukraine began, The Guardian reports",
-    "d": "By October, Russia had recruited more than 16,000 foreign nationals into its military in 2026 alone — a record since the start of its full-scale invasion of Ukraine, The Guardian reported.",
-    "u": "https://meduza.io/en/news/2026/12/30/russia-recruited-more-than-16-000-foreigners-into-its-military-in-2026-the-highest-number-since-the-war-against-ukraine-began-the-guardian-reports",
-    "src": "Meduza",
-    "pub": "Meduza",
-    "at": 1798619294000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Meduza:https://meduza.io/en/news/2026/12/30/russia-recruited-more-than-16-000-foreigners-into-its-military-in-2026-the-highest-number-since-the-war-against-ukraine-began-the-guardian-reports"
    }
   ]
  },
@@ -575,7 +564,8 @@
   ]
  },
  "TV3": {
-  "items": []
+  "items": [],
+  "fail_since": 1798749059265
  },
  "Telegram: Ateo Breaking": {
   "items": []
