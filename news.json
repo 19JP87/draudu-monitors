@@ -1,5 +1,5 @@
 {
- "updated": 1798676144384,
+ "updated": 1798680669753,
  "items": [
   {
    "t": "Trampa militārās avantūras, Putina provokācijas un MI ēnas puses. Kāds bija 2026. gads pasaulē",
@@ -345,11 +345,10 @@
    "u": "https://rus.tvnet.lv/8609353/ishinger-preduprezhdaet-o-riske-voennoy-eskalacii-posle-togo-kak-nad-finlyandiey-byla-sbita-rossiyskaya-raketa",
    "src": "TVNET RUS",
    "at": 1798576200000,
-   "urgent": true,
-   "conf": 3,
+   "urgent": false,
+   "conf": 2,
    "by": [
-    "Delfi",
-    "ERR"
+    "Delfi"
    ]
   },
   {
@@ -359,10 +358,9 @@
    "src": "TVNET",
    "at": 1798573607000,
    "urgent": false,
-   "conf": 3,
+   "conf": 2,
    "by": [
-    "Delfi",
-    "ERR"
+    "Delfi"
    ]
   },
   {
@@ -395,10 +393,9 @@
    "src": "Delfi",
    "at": 1798564359000,
    "urgent": false,
-   "conf": 5,
+   "conf": 4,
    "by": [
     "TVNET",
-    "ERR",
     "Yle",
     "Reuters"
    ]
