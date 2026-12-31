@@ -367,19 +367,6 @@
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3160071/to-firework-or-not-to-firework-lithuanian-cities-prepare-to-welcome-2027"
    },
    {
-    "t": "Lithuania’s record defence budget fails to deliver on promises",
-    "d": "The year 2026 began with a record defence budget of €4.8bn, almost 50% more than the previous year. However, it has so far failed to deliver an effective anti-drone defence, with stalling procurement and delivery delays.",
-    "u": "https://www.lrt.lt/en/news-in-english/19/3159124/lithuania-s-record-defence-budget-fails-to-deliver-on-promises",
-    "src": "LRT English",
-    "pub": "LRT",
-    "at": 1798610400000,
-    "urgent": false,
-    "sig": [
-     "lithuania/drone"
-    ],
-    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3159124/lithuania-s-record-defence-budget-fails-to-deliver-on-promises"
-   },
-   {
     "t": "Lithuanian govt approves plan for €200m defence holding company updates",
     "d": "Lithuania's government on Wednesday approved in principle a plan to establish a state defence industry holding company that would invest about 200 million euros in military and dual-use production over three years, using state and privat…",
     "u": "https://www.lrt.lt/en/news-in-english/19/3160237/lithuanian-govt-approves-plan-for-eur200m-defence-holding-company-updates",
@@ -603,7 +590,8 @@
   ]
  },
  "TV3": {
-  "items": []
+  "items": [],
+  "fail_since": 1798740063275
  },
  "Telegram: Ateo Breaking": {
   "items": [
