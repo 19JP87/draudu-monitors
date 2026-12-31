@@ -1,5 +1,5 @@
 {
- "updated": 1798690546486,
+ "updated": 1798692344174,
  "items": [
   {
    "t": "Trampa militārās avantūras, Putina provokācijas un MI ēnas puses. Kāds bija 2026. gads pasaulē",
@@ -404,21 +404,21 @@
    ]
   },
   {
-   "t": "Rīgas lidostā pabeigta jaunā gaisa satiksmes vadības torņa izbūve",
-   "d": "Rīgas lidostā pabeigta jaunā gaisa satiksmes vadības torņa būvniecība. Gandrīz 50 metru augstā būve nomainīs pagājušā gadsimta 70.&nbsp;gados celto torni, kurš vairs neatbilst lidostas attīstībai. Jaunajā kompleksā būs ne tikai mūsdienīg…",
-   "u": "https://www.lsm.lv/raksts/zinas/latvija/29.12.2026-rigas-lidosta-pabeigta-jauna-gaisa-satiksmes-vadibas-torna-izbuve.a677963/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "src": "LSM",
-   "at": 1798562400000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "German citizen fined for attempted bribing of Latvian border guard",
    "d": "On 25 December, Latvian border guards detained a German citizen at the Terehova border checkpoint who had attempted to bribe a border guard by offering him 50 euros to cross the border without queuing, according to the State Border Guard.",
    "u": "https://eng.lsm.lv/article/society/crime/29.12.2026-german-citizen-fined-for-attempted-bribing-of-latvian-border-guard.a677971/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM English",
    "at": 1798551660000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Putins baidās no masveida mobilizācijas: talkā nāk piespiešana, draudi un meli, raksta \"Le Monde\"",
+   "d": "Kremlis nevēlas riskēt, izsludinot vispārēju mobilizāciju, tāpēc ir pastiprinājis vervēšanu ar visdažādākajām metodēm, lai ik mēnesi piesaistītu 30 000 līdz 35 000 cilvēku – tik daudz nepieciešams, lai papildinātu vienības, kas cieš arvi…",
+   "u": "https://www.delfi.lv/46713439/arzemes/120148147/putins-baidas-no-masveida-mobilizacijas-talka-nak-piespiesana-draudi-un-meli-raksta-le-monde",
+   "src": "Delfi",
+   "at": 1798549668000,
    "urgent": false,
    "conf": 1,
    "by": []
