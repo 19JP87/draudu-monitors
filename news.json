@@ -1,5 +1,5 @@
 {
- "updated": 1798758066955,
+ "updated": 1798758942405,
  "items": [
   {
    "t": "Литва: Добиваемся принятия 23-го пакета санкций против РФ к 24 февраля",
@@ -350,31 +350,11 @@
    "by": []
   },
   {
-   "t": "WSJ: Kremlis draudējis Maskam iznīcināt “Starlink” satelītus",
-   "d": "Kremlis vasarā draudējis amerikāņu miljardierim, uzņēmuma \"SpaceX\" dibinātājam Īlonam Maskam, ka \"Starlink\" satelīti Krievijai var kļūt par leģitīmiem mērķiem, ja Ukraina turpinās veikt triecienus Krievijas karaspēkam okupētajās teritori…",
-   "u": "https://www.tvnet.lv/8609676/wsj-kremlis-draudejis-maskam-iznicinat-starlink-satelitus",
-   "src": "TVNET",
-   "at": 1798629108000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "To firework or not to firework: Lithuanian cities prepare to welcome 2027",
    "d": "Lithuanian cities are preparing to welcome the New Year with different celebrations, ranging from professional fireworks displays to drone shows and video projections, while also making contingency plans for potential emergencies.",
    "u": "https://www.lrt.lt/en/news-in-english/19/3160071/to-firework-or-not-to-firework-lithuanian-cities-prepare-to-welcome-2027",
    "src": "LRT English",
    "at": 1798616580000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Drone debris continues to wash up on Estonia's beaches",
-   "d": "A large amount of suspected drone debris has washed up along the coast in eastern Estonia in recent days, and the parts are thought to be from Ukrainian UAVs used to attack Russia.",
-   "u": "https://news.err.ee/1610236735/drone-debris-continues-to-wash-up-on-estonia-s-beaches",
-   "src": "ERR News",
-   "at": 1798614240000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -405,6 +385,26 @@
    "u": "https://eng.lsm.lv/article/society/defence/29.12.2026-drones-and-anti-drone-systems-to-be-bought-for-latvias-borders.a677949/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM English",
    "at": 1798545213000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Putin tells Stubb missile entered Finland due to technical fault",
+   "d": "Finnish President Alexander Stubb spoke by phone with Russian President Vladimir Putin on Monday.",
+   "u": "https://yle.fi/a/74-20264274?origin=rss",
+   "src": "Yle News",
+   "at": 1798525172000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "MPs demand better briefing after Russian missile shot down over Finland",
+   "d": "Parliament's defence, foreign affairs and administrative committees held a meeting on Monday.",
+   "u": "https://yle.fi/a/74-20264215?origin=rss",
+   "src": "Yle News",
+   "at": 1798463213000,
    "urgent": false,
    "conf": 1,
    "by": []

@@ -178,17 +178,6 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET:pm#8609723"
-   },
-   {
-    "t": "WSJ: Kremlis draudējis Maskam iznīcināt “Starlink” satelītus",
-    "d": "Kremlis vasarā draudējis amerikāņu miljardierim, uzņēmuma \"SpaceX\" dibinātājam Īlonam Maskam, ka \"Starlink\" satelīti Krievijai var kļūt par leģitīmiem mērķiem, ja Ukraina turpinās veikt triecienus Krievijas karaspēkam okupētajās teritori…",
-    "u": "https://www.tvnet.lv/8609676/wsj-kremlis-draudejis-maskam-iznicinat-starlink-satelitus",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798629108000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET:pm#8609676"
    }
   ]
  },
@@ -271,7 +260,8 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610237677"
    }
-  ]
+  ],
+  "fail_since": 1798758942405
  },
  "Postimees": {
   "items": []
@@ -508,8 +498,7 @@
   ]
  },
  "TV3": {
-  "items": [],
-  "fail_since": 1798758066955
+  "items": []
  },
  "Telegram: Ateo Breaking": {
   "items": []
