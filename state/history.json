@@ -1133,5 +1133,37 @@
    "dipl": 0,
    "alert": 0
   }
+ },
+ {
+  "at": "2026-12-31T01:28:00Z",
+  "level": 2,
+  "trend": "down",
+  "index": 28,
+  "headline": "Paaugstināta modrība: naktī uz 31.12. jaunu militāru draudu pazīmju Latvijai nav; Ukrainā sācies Jaungada pamiers, kodolsignālu indikators pazemināts, jo nedēļu nav jaunu signālu.",
+  "summary": "Kopš 30.12. vakara jaunu militāru vai hibrīdincidentu Latvijā un Baltijas valstīs neatradām. Ukrainā 31.12. plkst. 00.01 pēc Maskavas laika sācies Jaungada pamiers, kas ilgs līdz 2.01. plkst. 00.01; Igaunijas aizsardzības ministrs Herems 30.12. norādīja, ka Krievija atjauno pamestus lidlaukus mazāk nekā 200 km no Igaunijas robežas – tā ir ilgtermiņa infrastruktūras paplašināšana, ne apstiprināta karaspēka pārvietošana. NATO ģenerālis Baltrēns 30.12. vērtēja, ka plānotie 3000–4000 papildu karavīri Kaļiņingradā spēku samēru reģionā būtiski nemainīs. Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu, bet hibrīd- un kiberdraudus – kā augstus.",
+  "changes": [
+   {
+    "name": "Kodolsignāli",
+    "from": 1,
+    "to": 0,
+    "note": "Statuss pazemināts 31.12. no 1 uz 0, jo kopš Rjabkova 23.12. izteikuma, ka klasiskā kodolatturēšana \"nedarbojas kā vajadzētu\" (TASS), 7 dienas pēc kārtas nav bijis jaunu kodolsignālu. 29.12. Rjabkovs apliecināja, ka Krievija turpinās iepriekš paziņot ASV par starpkontinentālo raķešu palaišanu (TASS) – tas nav draudu signāls; ārkārtas kodolspēku mācību vai izmēģinājuma gatavošanas pazīmju līdz 31.12. naktij neatradām."
+   }
+  ],
+  "ind": {
+   "forces": 1,
+   "mob": 1,
+   "ukr": 1,
+   "blr": 1,
+   "lvintel": 1,
+   "allies": 1,
+   "rhet": 2,
+   "blog": 0,
+   "nuke": 0,
+   "hybrid": 2,
+   "sea": 1,
+   "cyber": 2,
+   "dipl": 0,
+   "alert": 0
+  }
  }
 ]
