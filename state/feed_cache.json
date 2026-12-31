@@ -296,7 +296,8 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610236735"
    }
-  ]
+  ],
+  "fail_since": 1798731942428
  },
  "Postimees": {
   "items": []
@@ -449,6 +450,17 @@
  },
  "Meduza": {
   "items": [
+   {
+    "t": "Putin tells Russian troops ‘together we will win’ in New Year’s address",
+    "d": "Russian President Vladimir Putin delivered a New Year’s address to Russians from the Kremlin ahead of 2027. Russian television channels aired it in the country’s Far East on the afternoon of December 31, Moscow time. Residents of Kamchat…",
+    "u": "https://meduza.io/en/news/2026/12/31/putin-tells-russian-troops-together-we-will-win-in-new-year-s-address",
+    "src": "Meduza",
+    "pub": "Meduza",
+    "at": 1798731673000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Meduza:https://meduza.io/en/news/2026/12/31/putin-tells-russian-troops-together-we-will-win-in-new-year-s-address"
+   },
    {
     "t": "Russia and Ukraine complete final stage of largest prisoner exchange of the war, swapping 350 troops each on New Year’s Eve",
     "d": "Belarus hosted the final stage of the largest prisoner exchange between Russia and Ukraine, with Moscow and Kyiv each handing over 350 people.",
