@@ -1,5 +1,5 @@
 {
- "updated": 1798705874745,
+ "updated": 1798707669297,
  "items": [
   {
    "t": "Russia began 2026 advancing on the battlefield and expecting a peace deal to hand it Donbas. Ukraine ended the year counterattacking and bringing the war deeper into Russia.",
@@ -366,11 +366,9 @@
    "src": "Delfi",
    "at": 1798564359000,
    "urgent": false,
-   "conf": 4,
+   "conf": 2,
    "by": [
-    "ERR",
-    "Yle",
-    "Reuters"
+    "Yle"
    ]
   },
   {
@@ -379,16 +377,6 @@
    "u": "https://eng.lsm.lv/article/society/crime/29.12.2026-german-citizen-fined-for-attempted-bribing-of-latvian-border-guard.a677971/?utm_source=rss&utm_campaign=rss&utm_medium=links",
    "src": "LSM English",
    "at": 1798551660000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuania detains 5 over suspected supplies to Russian military",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTmRPT3dYWGpVd0o5bElvT0VKZVFORG9FRl91dmN5blBFbGFUMmxuUnh3enNqbmhOZ20zWk4wSG9IZlFBSm9xQ3Q5VmpWTk42TWRya09tc3gwekxPUklHTDdvakVqNnZDN19pb2tPUmhPMUpienJmZUdZNW9fQVNmUEJ4RkY0ZWt2eWZPQTZwYnN2dUdEUmExLXBIMU1LVmprQ3BERA?oc=5",
-   "src": "Reuters",
-   "at": 1798548916000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -404,14 +392,26 @@
    "by": []
   },
   {
-   "t": "Poland warns of Russian attempts to divide NATO over airspace incursions",
-   "d": "",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMWlYb1FZVVRQTWlVRGRhRDJQQnRCSE51S2xDQ0lfSExJeXN1emVwUU9MSW1WNUNQNUQ2RXh5eDVZNUhfaXNmTG9yNG5QMFltTGtyMjgzOXVfRXZpRTE2STZhajVrM1JQUWhXbzJncWgxUHRBaGRpejhURm5aNGFVTmFRNDg3akFQRWFEaHM4VUd2TVpBOGxkbHdLaS1HWjJwVk00THVYOFVrbnB6?oc=5",
-   "src": "Reuters",
-   "at": 1798547643000,
+   "t": "Drones and anti-drone systems to be bought for Latvia’s borders",
+   "d": "The European Commission has approved the Ministry of the Interior’s (MoI) ‘SkyShield’ project, for the implementation of which the State Border Guard has been allocated 40.4 million euros, the MoI announced on Tuesday.",
+   "u": "https://eng.lsm.lv/article/society/defence/29.12.2026-drones-and-anti-drone-systems-to-be-bought-for-latvias-borders.a677949/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM English",
+   "at": 1798545213000,
    "urgent": false,
    "conf": 1,
    "by": []
+  },
+  {
+   "t": "Putin tells Stubb missile entered Finland due to technical fault",
+   "d": "Finnish President Alexander Stubb spoke by phone with Russian President Vladimir Putin on Monday.",
+   "u": "https://yle.fi/a/74-20264274?origin=rss",
+   "src": "Yle News",
+   "at": 1798525172000,
+   "urgent": false,
+   "conf": 2,
+   "by": [
+    "Delfi"
+   ]
   }
  ],
  "trend": [
