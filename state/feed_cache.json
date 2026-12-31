@@ -189,22 +189,24 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET:pm#8609676"
-   },
-   {
-    "t": "Pārvalde neatklāj, kur sodu izcieš par spiegošanu notiesātais bijušais deputāts Ādamsons",
-    "d": "Ieslodzījuma vietu pārvalde (IeVP) neatklās par spiegošanu Krievijas labā notiesātā bijušā Saeimas deputāta Jāņa Ādamsona soda izciešanas vietu, taču vispārīgi norāda, ka politiķa statuss pats par sevi nav pamats cilvēka izvietošanai ats…",
-    "u": "https://www.tvnet.lv/8609616/parvalde-neatklaj-kur-sodu-izcies-par-spiegosanu-notiesatais-bijusais-deputats-adamsons",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798625005000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET:pm#8609616"
    }
   ]
  },
  "TVNET RUS": {
   "items": [
+   {
+    "t": "Литва: Добиваемся принятия 23-го пакета санкций против РФ к 24 февраля",
+    "d": "Литва намерена добиться принятия \"по-настоящему жесткого\" пакета санкций против России к пятой годовщине полномасштабного вторжения РФ в Украину. В числе приоритетов - новые ограничения в энергетике.",
+    "u": "https://rus.tvnet.lv/8610500/litva-dobivaemsya-prinyatiya-23-go-paketa-sankciy-protiv-rf-k-24-fevralya",
+    "src": "TVNET RUS",
+    "pub": "TVNET",
+    "at": 1798754400000,
+    "urgent": false,
+    "sig": [
+     "lithuania/invasion"
+    ],
+    "guid": "TVNET RUS:pm#8610500"
+   },
    {
     "t": "Взрыв газа на улице Баускас: 16 квартир проданы, что ждет остальных собственников?",
     "d": "После нескольких лет стагнации в сегменте страхования общей собственности многоквартирных домов число выданных страховой компанией Balta таких полисов в этом году выросло на 17%, сообщили агентству LETA в компании. Вопрос о важности тако…",
@@ -525,8 +527,7 @@
     "sig": [],
     "guid": "Reuters:CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw"
    }
-  ],
-  "fail_since": 1798754470288
+  ]
  },
  "TV3": {
   "items": []
