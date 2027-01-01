@@ -79,17 +79,6 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET:pm#8610394"
-   },
-   {
-    "t": "Trampa militārās avantūras, Putina provokācijas un MI ēnas puses. Kāds bija 2026. gads pasaulē",
-    "d": "2026. bija globālā haosa gads. Pieredzējām gan Krievijas nežēlīgā kara pret Ukrainu turpināšanos, gan aizvien pārgalvīgākus uzbrukumus Eiropas valstīm. Gads sākās un beidzās ar negaidītām ASV militārajām operācijām, un par ASV un Izraēla…",
-    "u": "https://www.tvnet.lv/8608085/trampa-militaras-avanturas-putina-provokacijas-un-mi-enas-puses-kads-bija-2026-gads-pasaule",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798668000000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET:pm#8608085"
    }
   ]
  },
@@ -310,7 +299,8 @@
   "items": []
  },
  "TV3": {
-  "items": []
+  "items": [],
+  "fail_since": 1798797659392
  },
  "Telegram: Ateo Breaking": {
   "items": []
