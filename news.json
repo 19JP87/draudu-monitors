@@ -1,5 +1,5 @@
 {
- "updated": 1798759853573,
+ "updated": 1798761671453,
  "items": [
   {
    "t": "Литва: Добиваемся принятия 23-го пакета санкций против РФ к 24 февраля",
@@ -330,16 +330,6 @@
    "by": []
   },
   {
-   "t": "Vīnes filharmoniķu koncertu diriģēs Putina apbalvots mākslinieks; LSM koncertu nepārraidīs",
-   "d": "Latvijas Sabiedriskais medijs (LSM), paužot solidaritāti karā ierautajai Ukrainai un tās sabiedrībai, šogad nepārraidīs tradicionālo Vīnes filharmoniķu Jaungada koncertu, jo to diriģēs no Krievijas nākušais diriģents Tūgans Sohijevs, kur…",
-   "u": "https://sejas.tvnet.lv/8609723/vines-filharmoniku-koncertu-diriges-putina-apbalvots-makslinieks-lsm-koncertu-neparraidis",
-   "src": "TVNET",
-   "at": 1798631558000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "To firework or not to firework: Lithuanian cities prepare to welcome 2027",
    "d": "Lithuanian cities are preparing to welcome the New Year with different celebrations, ranging from professional fireworks displays to drone shows and video projections, while also making contingency plans for potential emergencies.",
    "u": "https://www.lrt.lt/en/news-in-english/19/3160071/to-firework-or-not-to-firework-lithuanian-cities-prepare-to-welcome-2027",
@@ -405,6 +395,16 @@
    "u": "https://yle.fi/a/74-20264215?origin=rss",
    "src": "Yle News",
    "at": 1798463213000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Baltic Sea states compile damage caused by Russian hybrid attacks",
+   "d": "TALLINN - Ministers and senior officials responsible for internal security from the Nordic and Baltic countries, Germany, and Poland, who gather......",
+   "u": "https://www.baltictimes.com/baltic_sea_states_compile_damage_caused_by_russian_hybrid_attacks/",
+   "src": "Baltic Times",
+   "at": 0,
    "urgent": false,
    "conf": 1,
    "by": []
