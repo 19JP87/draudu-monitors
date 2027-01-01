@@ -256,6 +256,17 @@
  "Meduza": {
   "items": [
    {
+    "t": "The U.S. military has recorded no long-range strikes during Russia and Ukraine’s New Year’s truce, but Kyiv says Russian attacks have still killed six civilians",
+    "d": "A New Year’s truce between Russia and Ukraine remains in effect. As during the Christmas truce, each side is accusing the other of numerous violations, but there have been no reports of large-scale long-range strikes.",
+    "u": "https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians",
+    "src": "Meduza",
+    "pub": "Meduza",
+    "at": 1798819622000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Meduza:https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians"
+   },
+   {
     "t": "Ukrainian troops fought alongside Sudanese rebels accused of mass killings, WSJ reports",
     "d": "Ukrainian soldiers fought in Sudan alongside the Rapid Support Forces, a rebel group fighting Sudan’s Russian-backed government, The Wall Street Journal reported, citing Sudanese rebels and Ukrainian troops.",
     "u": "https://meduza.io/en/news/2026/12/31/ukrainian-troops-fought-alongside-sudanese-rebels-accused-of-mass-killings-wsj-reports",
@@ -323,12 +334,10 @@
   "items": []
  },
  "Reuters": {
-  "items": [],
-  "fail_since": 1798819282460
+  "items": []
  },
  "TV3": {
-  "items": [],
-  "fail_since": 1798819282460
+  "items": []
  },
  "Telegram: Ateo Breaking": {
   "items": []
