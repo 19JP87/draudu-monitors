@@ -172,7 +172,8 @@
     "sig": [],
     "guid": "ERR News:https://news.err.ee/1610237977"
    }
-  ]
+  ],
+  "fail_since": 1798831856477
  },
  "Postimees": {
   "items": []
@@ -340,7 +341,8 @@
   ]
  },
  "Igaunijas Aizsardzības spēki": {
-  "items": []
+  "items": [],
+  "fail_since": 1798831856477
  },
  "Reuters": {
   "items": []
