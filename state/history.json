@@ -1335,5 +1335,30 @@
    "dipl": 0,
    "alert": 0
   }
+ },
+ {
+  "at": "2027-01-01T19:24:00Z",
+  "level": 2,
+  "trend": "down",
+  "index": 30,
+  "headline": "Paaugstināta modrība: 1.01. vakarā jaunu militāru draudu pazīmju Latvijai nav; Ukrainā Jaungada pamiers beidzas 1.01. plkst. 23.01 pēc Latvijas laika, ASV novērotāji tālas darbības triecienus pamiera laikā nav fiksējuši.",
+  "summary": "Kopš 1.01. pēcpusdienas jaunu militāru vai hibrīdincidentu Latvijā un Baltijas valstīs neatradām; reģiona mediji ziņo galvenokārt par mierīgu Jaungada dienu un gada pārmaiņām. Ukrainā Jaungada pamiers beidzas 1.01. plkst. 23.01 pēc Latvijas laika; Kijiva ziņo par tūkstošiem Krievijas pārkāpumu un sešiem bojā gājušiem civiliedzīvotājiem, bet ASV novērotāji tālas darbības triecienus nav fiksējuši. Prokremliskajos kanālos jaunu draudīgu aicinājumu neatradām. Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu, bet hibrīd- un kiberdraudus – kā augstus.",
+  "changes": [],
+  "ind": {
+   "forces": 1,
+   "mob": 1,
+   "ukr": 1,
+   "blr": 1,
+   "lvintel": 1,
+   "allies": 1,
+   "rhet": 1,
+   "blog": 1,
+   "nuke": 1,
+   "hybrid": 2,
+   "sea": 1,
+   "cyber": 2,
+   "dipl": 0,
+   "alert": 0
+  }
  }
 ]
