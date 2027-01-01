@@ -205,7 +205,8 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610237677"
    }
-  ]
+  ],
+  "fail_since": 1798784137599
  },
  "Postimees": {
   "items": []
@@ -392,8 +393,7 @@
   "items": []
  },
  "Reuters": {
-  "items": [],
-  "fail_since": 1798783264914
+  "items": []
  },
  "TV3": {
   "items": []

@@ -1,5 +1,5 @@
 {
- "updated": 1798782340463,
+ "updated": 1798784137599,
  "items": [
   {
    "t": "Литва: Добиваемся принятия 23-го пакета санкций против РФ к 24 февраля",
@@ -285,16 +285,6 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3160071/to-firework-or-not-to-firework-lithuanian-cities-prepare-to-welcome-2027",
    "src": "LRT English",
    "at": 1798616580000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Drone debris continues to wash up on Estonia's beaches",
-   "d": "A large amount of suspected drone debris has washed up along the coast in eastern Estonia in recent days, and the parts are thought to be from Ukrainian UAVs used to attack Russia.",
-   "u": "https://news.err.ee/1610236735/drone-debris-continues-to-wash-up-on-estonia-s-beaches",
-   "src": "ERR News",
-   "at": 1798614240000,
    "urgent": false,
    "conf": 1,
    "by": []
