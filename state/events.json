@@ -1,32 +1,5 @@
 [
  {
-  "at": 1798198412000,
-  "title": "Stubb: Object shot down by Finland \"highly likely\" a Russian cruise missile",
-  "places": [
-   "finland"
-  ],
-  "objs": [
-   "missile"
-  ],
-  "kinds": [
-   "missile",
-   "shootdown"
-  ],
-  "guids": [
-   "Yle News:https://yle.fi/a/74-20264001",
-   "Meduza:https://meduza.io/en/news/2026/12/25/finland-says-it-shot-down-a-russian-missile-the-first-time-it-has-fired-on-a-hostile-target-within-its-borders-since-world-war-ii",
-   "ERR News:https://news.err.ee/1610233942",
-   "Yle News:https://yle.fi/a/74-20264215",
-   "Meduza:https://meduza.io/en/news/2026/12/28/putin-called-finnish-president-alexander-stubb-about-a-russian-missile-shot-down-in-finland-and-blamed-the-incident-on-a-technical-malfunction-helsinki-says",
-   "TV3:CBMiyAFBVV95cUxNZ0VDTWRxc1JhZTFSUmtnbmVheEtObHBLeFdaVlVKMzF0VENDSGpjd3BmOXdCcEFtbUo0eTNkazJ2WkpDcHpNRzhBUGdOdFE4M3hmd003eVRLcFN1WGlMaXZBNlNVV1ptcVFZYVpLemIxd2VUcXNKR1I1RTFOOUFiZHo2TndwNUZLeGZyenJBckMwSUJhbDJMM2hRN1lkbWZZRVVDeEszcDEzVEtPcDZ4VnJHVi1ZYTZTazlDMzdzYVFGVkx0MlROUQ",
-   "TVNET:pm#8608693",
-   "Reuters:CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw"
-  ],
-  "lead": "Yle News:https://yle.fi/a/74-20264001",
-  "novel": false,
-  "told": "yes"
- },
- {
   "at": 1798392446000,
   "title": "Tuvumā esošajām mājām izsprāga logi. Polijā nokritušais drons bijis aprīkots ar sprāgstvielām",
   "places": [
@@ -102,6 +75,26 @@
    "TVNET RUS:pm#8609353"
   ],
   "lead": "TVNET RUS:pm#8609353",
+  "novel": false,
+  "told": ""
+ },
+ {
+  "at": 1798463213000,
+  "title": "MPs demand better briefing after Russian missile shot down over Finland",
+  "places": [
+   "finland"
+  ],
+  "objs": [
+   "missile"
+  ],
+  "kinds": [
+   "missile",
+   "shootdown"
+  ],
+  "guids": [
+   "Yle News:https://yle.fi/a/74-20264215"
+  ],
+  "lead": "Yle News:https://yle.fi/a/74-20264215",
   "novel": false,
   "told": ""
  }
