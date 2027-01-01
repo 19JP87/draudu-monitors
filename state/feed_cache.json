@@ -59,6 +59,19 @@
  "TVNET": {
   "items": [
    {
+    "t": "Kiberuzbrukumā Lietuvas valsts pakalpojumu portālam nozagti 2,9 miljonu lietotāju dati",
+    "d": "Kiberuzbrukumā Lietuvas valsts pakalpojumu portālam nozagti 2,9 miljonu lietotāju - fizisko un juridisko personu - dati, piektdien paziņoja Lietuvas Valsts digitālo risinājumu aģentūra.",
+    "u": "https://www.tvnet.lv/8610856/kiberuzbrukuma-lietuvas-valsts-pakalpojumu-portalam-nozagti-2-9-miljonu-lietotaju-dati",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798841636000,
+    "urgent": false,
+    "sig": [
+     "lithuania/cyber"
+    ],
+    "guid": "TVNET:pm#8610856"
+   },
+   {
     "t": "Kara beigas Ukrainā apšaubāmas: nosaukti desmit galvenie draudi mieram 2027. gadā",
     "d": "2027. gadā Krievijas karš pret Ukrainu turpināsies, un iespējamība, ka tas izplatīsies uz kaimiņvalstīm Eiropā, ir lielāka par nulli. Par to raksta Polijas militāri analītiskais izdevums \"Defence24\".",
     "u": "https://www.tvnet.lv/8610804/kara-beigas-ukraina-apsaubamas-nosaukti-desmit-galvenie-draudi-mieram-2027-gada",
@@ -172,8 +185,7 @@
     "sig": [],
     "guid": "ERR News:https://news.err.ee/1610237977"
    }
-  ],
-  "fail_since": 1798841741833
+  ]
  },
  "Postimees": {
   "items": []
