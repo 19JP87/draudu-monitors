@@ -121,17 +121,6 @@
      "poland/border"
     ],
     "guid": "TVNET RUS:pm#8610021"
-   },
-   {
-    "t": "Россия направит в Калининград до 4000 военнослужащих дополнительно",
-    "d": "Россия дополнительно разместит в Калининградской области до 4 тысяч военнослужащих, сообщил литовскому интернет-изданию 15min генеральный директор Международного военного штаба НАТО генерал Ремигиус Балтренс.",
-    "u": "https://rus.tvnet.lv/8610008/rossiya-napravit-v-kaliningrad-do-4000-voennosluzhashchih-dopolnitelno",
-    "src": "TVNET RUS",
-    "pub": "TVNET",
-    "at": 1798659540000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET RUS:pm#8610008"
    }
   ]
  },
@@ -161,7 +150,8 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610237677"
    }
-  ]
+  ],
+  "fail_since": 1798789538519
  },
  "Postimees": {
   "items": []
@@ -321,12 +311,10 @@
   "items": []
  },
  "Reuters": {
-  "items": [],
-  "fail_since": 1798788652535
+  "items": []
  },
  "TV3": {
-  "items": [],
-  "fail_since": 1798788652535
+  "items": []
  },
  "Telegram: Ateo Breaking": {
   "items": []
