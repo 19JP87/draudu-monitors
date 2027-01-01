@@ -207,7 +207,8 @@
     ],
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3161265/cyberattack-on-lithuania-s-sodra-exposes-data-from-several-thousand-personal-accounts"
    }
-  ]
+  ],
+  "fail_since": 1798823314744
  },
  "Baltic Times": {
   "dates": {
@@ -348,8 +349,7 @@
   "items": []
  },
  "TV3": {
-  "items": [],
-  "fail_since": 1798822869332
+  "items": []
  },
  "Telegram: Ateo Breaking": {
   "items": []
