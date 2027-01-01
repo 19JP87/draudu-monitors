@@ -123,17 +123,6 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET:pm#8609985"
-   },
-   {
-    "t": "Francija izvērtē iespējas pārtvert krievu raķetes virs Ukrainas",
-    "d": "Francija izvērtē iespējas pārtvert Krievijas raķetes Ukrainas gaisa telpā, pirms tās šķērsojušas NATO austrumu robežu, intervijā laikrakstam \"Le Figaro\" atzinis Francijas Gaisa un kosmosa spēku štāba priekšnieks ģenerālis Žeroms Belanžē.",
-    "u": "https://www.tvnet.lv/8609912/francija-izverte-iespejas-partvert-krievu-raketes-virs-ukrainas",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798644769000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET:pm#8609912"
    }
   ]
  },
@@ -415,8 +404,7 @@
     "sig": [],
     "guid": "Reuters:CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw"
    }
-  ],
-  "fail_since": 1798774251517
+  ]
  },
  "TV3": {
   "items": []
