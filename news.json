@@ -1,5 +1,5 @@
 {
- "updated": 1798761671453,
+ "updated": 1798762539868,
  "items": [
   {
    "t": "Литва: Добиваемся принятия 23-го пакета санкций против РФ к 24 февраля",
@@ -320,31 +320,11 @@
    "by": []
   },
   {
-   "t": "Zelenskis pēc masīvā Krievijas uzbrukuma: Putins nevēlas dot ne mirkli atelpas",
-   "d": "Krievija naktī uz trešdienu un trešdienas rītā notikušajā masīvajā uzbrukumā Ukrainai izmantoja ballistiskās un spārnotās raķetes, kā arī reaktīvos trieciendronus, pavēstīja Ukrainas prezidents Volodimirs Zelenskis.",
-   "u": "https://www.tvnet.lv/8609738/zelenskis-pec-masiva-krievijas-uzbrukuma-putins-nevelas-dot-ne-mirkli-atelpas",
-   "src": "TVNET",
-   "at": 1798632256000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "To firework or not to firework: Lithuanian cities prepare to welcome 2027",
    "d": "Lithuanian cities are preparing to welcome the New Year with different celebrations, ranging from professional fireworks displays to drone shows and video projections, while also making contingency plans for potential emergencies.",
    "u": "https://www.lrt.lt/en/news-in-english/19/3160071/to-firework-or-not-to-firework-lithuanian-cities-prepare-to-welcome-2027",
    "src": "LRT English",
    "at": 1798616580000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Drone debris continues to wash up on Estonia's beaches",
-   "d": "A large amount of suspected drone debris has washed up along the coast in eastern Estonia in recent days, and the parts are thought to be from Ukrainian UAVs used to attack Russia.",
-   "u": "https://news.err.ee/1610236735/drone-debris-continues-to-wash-up-on-estonia-s-beaches",
-   "src": "ERR News",
-   "at": 1798614240000,
    "urgent": false,
    "conf": 1,
    "by": []
@@ -403,6 +383,26 @@
    "t": "Baltic Sea states compile damage caused by Russian hybrid attacks",
    "d": "TALLINN - Ministers and senior officials responsible for internal security from the Nordic and Baltic countries, Germany, and Poland, who gather......",
    "u": "https://www.baltictimes.com/baltic_sea_states_compile_damage_caused_by_russian_hybrid_attacks/",
+   "src": "Baltic Times",
+   "at": 0,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Lithuanian FM says Russia tried to stage false flag operations from Kaliningrad",
+   "d": "VILNIUS - Russian intelligence services attempted to stage provocations from the Kaliningrad region targeting neighbouring countries and blame U......",
+   "u": "https://www.baltictimes.com/lithuanian_fm_says_russia_tried_to_stage_false_flag_operations_from_kaliningrad/",
+   "src": "Baltic Times",
+   "at": 0,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Security guard sentenced to nearly 9 years in prison for gathering intelligence for Russia",
+   "d": "RIGA - The Riga City Court has found security guard Igors Andrejevs guilty of gathering intelligence in Latvia and passing it on to Russian spec......",
+   "u": "https://www.baltictimes.com/security_guard_sentenced_to_nearly_9_years_in_prison_for_gathering_intelligence_for_russia/",
    "src": "Baltic Times",
    "at": 0,
    "urgent": false,

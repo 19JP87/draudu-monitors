@@ -145,17 +145,6 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET:pm#8609912"
-   },
-   {
-    "t": "Zelenskis pēc masīvā Krievijas uzbrukuma: Putins nevēlas dot ne mirkli atelpas",
-    "d": "Krievija naktī uz trešdienu un trešdienas rītā notikušajā masīvajā uzbrukumā Ukrainai izmantoja ballistiskās un spārnotās raķetes, kā arī reaktīvos trieciendronus, pavēstīja Ukrainas prezidents Volodimirs Zelenskis.",
-    "u": "https://www.tvnet.lv/8609738/zelenskis-pec-masiva-krievijas-uzbrukuma-putins-nevelas-dot-ne-mirkli-atelpas",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798632256000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET:pm#8609738"
    }
   ]
  },
@@ -238,7 +227,8 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610237677"
    }
-  ]
+  ],
+  "fail_since": 1798762539868
  },
  "Postimees": {
   "items": []
@@ -281,19 +271,6 @@
     "urgent": false,
     "sig": [],
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3160237/lithuanian-govt-approves-plan-for-eur200m-defence-holding-company"
-   },
-   {
-    "t": "Lithuania plans to buy 10 Magura surface combat drones",
-    "d": "Lithuania plans to buy 10 experimental Magura unmanned surface vehicles (USVs) in different configurations to strengthen its maritime defence capabilities.",
-    "u": "https://www.lrt.lt/en/news-in-english/19/3160232/lithuania-plans-to-buy-10-magura-surface-combat-drones",
-    "src": "LRT English",
-    "pub": "LRT",
-    "at": 1798632840000,
-    "urgent": false,
-    "sig": [
-     "lithuania/drone"
-    ],
-    "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3160232/lithuania-plans-to-buy-10-magura-surface-combat-drones"
    },
    {
     "t": "Lithuanian govt approves plan for €200m defence holding company updates",
