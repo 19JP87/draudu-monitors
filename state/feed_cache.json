@@ -334,7 +334,8 @@
   "items": []
  },
  "Reuters": {
-  "items": []
+  "items": [],
+  "fail_since": 1798846252817
  },
  "TV3": {
   "items": []
