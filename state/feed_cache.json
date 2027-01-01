@@ -107,20 +107,6 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET RUS:pm#8610358"
-   },
-   {
-    "t": "Россия восстанавливает аэродромы времен Второй мировой войны вблизи эстонской границы",
-    "d": "Менее чем в 200 километрах от эстонской границы Россия восстанавливает взлетно-посадочные полосы времен Второй мировой войны, заявил министр обороны Эстонии Мартин Херем в интервью польскому интернет-изданию Wirtualna Polska.",
-    "u": "https://rus.tvnet.lv/8610021/rossiya-vosstanavlivaet-aerodromy-vremen-vtoroy-mirovoy-voyny-vblizi-estonskoy-granicy",
-    "src": "TVNET RUS",
-    "pub": "TVNET",
-    "at": 1798660712000,
-    "urgent": false,
-    "sig": [
-     "estonia/border",
-     "poland/border"
-    ],
-    "guid": "TVNET RUS:pm#8610021"
    }
   ]
  },
@@ -150,8 +136,7 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610237677"
    }
-  ],
-  "fail_since": 1798789538519
+  ]
  },
  "Postimees": {
   "items": []
