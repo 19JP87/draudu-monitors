@@ -1,6 +1,16 @@
 {
- "updated": 1798794938860,
+ "updated": 1798795852232,
  "items": [
+  {
+   "t": "Krievijas dzīvā spēka zaudējumi Ukrainā sasniedz 1 715 836",
+   "d": "Krievijas karaspēka dzīvā spēka zaudējumi Ukrainā līdz piektdienas rītam sasnieguši1 715 836 karavīrus, ziņo Ukrainas armijas ģenerālštābs.",
+   "u": "https://www.tvnet.lv/8610630/krievijas-dziva-speka-zaudejumi-ukraina-sasniedz-1-715-836",
+   "src": "TVNET",
+   "at": 1798795131000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Литва: Добиваемся принятия 23-го пакета санкций против РФ к 24 февраля",
    "d": "Литва намерена добиться принятия \"по-настоящему жесткого\" пакета санкций против России к пятой годовщине полномасштабного вторжения РФ в Украину. В числе приоритетов - новые ограничения в энергетике.",
@@ -231,6 +241,16 @@
    "u": "https://www.lrt.lt/en/news-in-english/19/3160071/to-firework-or-not-to-firework-lithuanian-cities-prepare-to-welcome-2027",
    "src": "LRT English",
    "at": 1798616580000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Drone debris continues to wash up on Estonia's beaches",
+   "d": "A large amount of suspected drone debris has washed up along the coast in eastern Estonia in recent days, and the parts are thought to be from Ukrainian UAVs used to attack Russia.",
+   "u": "https://news.err.ee/1610236735/drone-debris-continues-to-wash-up-on-estonia-s-beaches",
+   "src": "ERR News",
+   "at": 1798614240000,
    "urgent": false,
    "conf": 1,
    "by": []

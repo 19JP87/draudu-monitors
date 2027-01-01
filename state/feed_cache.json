@@ -48,6 +48,17 @@
  "TVNET": {
   "items": [
    {
+    "t": "Krievijas dzīvā spēka zaudējumi Ukrainā sasniedz 1 715 836",
+    "d": "Krievijas karaspēka dzīvā spēka zaudējumi Ukrainā līdz piektdienas rītam sasnieguši1 715 836 karavīrus, ziņo Ukrainas armijas ģenerālštābs.",
+    "u": "https://www.tvnet.lv/8610630/krievijas-dziva-speka-zaudejumi-ukraina-sasniedz-1-715-836",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798795131000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8610630"
+   },
+   {
     "t": "Spiegošanā apsūdzētais elektriķis pārsūdzējis viņam piespriesto cietumsodu",
     "d": "Spiegošanā Krievijas militārā izlūkdienesta (GRU) interesēs apsūdzētais elektriķis pārsūdzējis Rīgas pilsētas tiesas spriedumu, ar kuru viņam piespriesta brīvības atņemšana uz pieciem ar pusi gadiem, aģentūra LETA noskaidroja tiesā.",
     "u": "https://www.tvnet.lv/8610444/spiegosana-apsudzetais-elektrikis-parsudzejis-vinam-piespriesto-cietumsodu",
@@ -136,8 +147,7 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610237677"
    }
-  ],
-  "fail_since": 1798794938860
+  ]
  },
  "Postimees": {
   "items": []
