@@ -79,17 +79,6 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET:pm#8608085"
-   },
-   {
-    "t": "Krieviju un Ķīnu tur aizdomās par Google veiktspējīgāko mākslīgā intelekta modeļu nozagšanu",
-    "d": "ASV Federālais izmeklēšanas birojs (FIB) sācis izmeklēt kiberuzbrukumu korporācijai Google, kura laikā nezināms hakeris nozadzis divu progresīvu mākslīgā intelekta (MI) modeļu Gemini 4 Hydrogen un Gemini 4 Carbon pirmkodu, vēsta Financia…",
-    "u": "https://www.tvnet.lv/8610004/krieviju-un-kinu-tur-aizdomas-par-google-veiktspejigako-maksliga-intelekta-modelu-nozagsanu",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798658679000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET:pm#8610004"
    }
   ]
  },
@@ -307,20 +296,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Meduza:https://meduza.io/en/feature/2026/12/31/russia-began-2026-advancing-on-the-battlefield-and-expecting-a-peace-deal-to-hand-it-donbas-ukraine-ended-the-year-counterattacking-and-bringing-the-war-deeper-into-russia"
-   },
-   {
-    "t": "Estonia prepares its border defenses, saying Russia is restoring World War II-era airfields less than 200 kilometers away",
-    "d": "Russia is restoring World War II-era runways less than 200 kilometers (about 125 miles) from the Estonian border, Estonian Defense Minister Martin Herem said in an interview with the Polish news outlet Wirtualna Polska.",
-    "u": "https://meduza.io/en/news/2026/12/30/estonia-prepares-its-border-defenses-saying-russia-is-restoring-world-war-ii-era-airfields-less-than-200-kilometers-away",
-    "src": "Meduza",
-    "pub": "Meduza",
-    "at": 1798658928000,
-    "urgent": false,
-    "sig": [
-     "estonia/border",
-     "poland/border"
-    ],
-    "guid": "Meduza:https://meduza.io/en/news/2026/12/30/estonia-prepares-its-border-defenses-saying-russia-is-restoring-world-war-ii-era-airfields-less-than-200-kilometers-away"
    }
   ]
  },
@@ -346,10 +321,12 @@
   "items": []
  },
  "Reuters": {
-  "items": []
+  "items": [],
+  "fail_since": 1798788652535
  },
  "TV3": {
-  "items": []
+  "items": [],
+  "fail_since": 1798788652535
  },
  "Telegram: Ateo Breaking": {
   "items": []
