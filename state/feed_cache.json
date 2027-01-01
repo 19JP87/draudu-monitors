@@ -172,8 +172,7 @@
     "sig": [],
     "guid": "ERR News:https://news.err.ee/1610237977"
    }
-  ],
-  "fail_since": 1798830070008
+  ]
  },
  "Postimees": {
   "items": []
@@ -347,8 +346,7 @@
   "items": []
  },
  "TV3": {
-  "items": [],
-  "fail_since": 1798830070008
+  "items": []
  },
  "Telegram: Ateo Breaking": {
   "items": []
