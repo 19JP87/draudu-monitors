@@ -48,6 +48,17 @@
  "TVNET": {
   "items": [
    {
+    "t": "Kara beigas Ukrainā apšaubāmas: nosaukti desmit galvenie draudi mieram 2027. gadā",
+    "d": "2027. gadā Krievijas karš pret Ukrainu turpināsies, un iespējamība, ka tas izplatīsies uz kaimiņvalstīm Eiropā, ir lielāka par nulli. Par to raksta Polijas militāri analītiskais izdevums \"Defence24\".",
+    "u": "https://www.tvnet.lv/8610804/kara-beigas-ukraina-apsaubamas-nosaukti-desmit-galvenie-draudi-mieram-2027-gada",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798821290000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8610804"
+   },
+   {
     "t": "Baltijas valstis un Ukraina boikotē Vīnes filharmoniķu Jaungada koncertu Krievijas diriģenta vadībā",
     "d": "Baltijas valstu un Ukrainas sabiedriskās raidorganizācijas nepārraida piektdien notiekošo Vīnes filharmoniķu tradicionālo Jaungada koncertu Krievijas diriģenta Tugana Sohijeva vadībā, jo viņš nav nepārprotami nosodījis Krievijas iebrukum…",
     "u": "https://sejas.tvnet.lv/8610673/baltijas-valstis-un-ukraina-boikote-vines-filharmoniku-jaungada-koncertu-krievijas-dirigenta-vadiba",
@@ -337,7 +348,8 @@
   "items": []
  },
  "TV3": {
-  "items": []
+  "items": [],
+  "fail_since": 1798822869332
  },
  "Telegram: Ateo Breaking": {
   "items": []
