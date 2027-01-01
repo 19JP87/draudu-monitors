@@ -1253,5 +1253,37 @@
    "dipl": 0,
    "alert": 0
   }
+ },
+ {
+  "at": "2027-01-01T01:22:00Z",
+  "level": 2,
+  "trend": "down",
+  "index": 30,
+  "headline": "Paaugstināta modrība: Jaungada naktī jaunu militāru draudu pazīmju Latvijai nav; retorikas indikators pazemināts, jo kopš 25.12. nav bijuši jauni konkrēti Krievijas draudi Baltijai vai NATO.",
+  "summary": "Kopš 31.12. vakara jaunu militāru vai hibrīdincidentu Latvijā un Baltijas valstīs neatradām; prokremliskie kanāli Jaungada naktī publicēja galvenokārt apsveikumus. Krievijas oficiālās retorikas indikators pazemināts līdz \"vērojams\", jo kopš 25.12. konkrētu draudu Baltijai vai NATO nav bijis, lai gan skarbi paziņojumi turpinās. Ukrainā Jaungada pamiers ilgst līdz 2.01. plkst. 00.01 pēc Maskavas laika, un Kremlis pieļauj sarunas Abū Dabī janvārī. Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu, bet hibrīd- un kiberdraudus – kā augstus.",
+  "changes": [
+   {
+    "name": "Krievijas oficiālā retorika pret NATO",
+    "from": 2,
+    "to": 1,
+    "note": "Statuss pazemināts 1.01. no 2 uz 1: kopš 25.12. (Rjabkova brīdinājums par drošības nodrošināšanu \"ar spēku\", Jarošuka 24.12. vārdi par Baltijas jūras bloķēšanu) 7 dienas nav bijuši jauni konkrēti draudi Baltijai vai NATO. Saglabājas skarbi paziņojumi bez konkrētiem draudiem: Medvedevs 30.12. novēlēja \"Eiropas zoodārzam\", arī Lietuvas prezidentam, \"sadegt līdz pelniem\", Putins 31.12. Jaungada uzrunā solīja \"uzvaru\" Ukrainā (Meduza 31.12.)."
+   }
+  ],
+  "ind": {
+   "forces": 1,
+   "mob": 1,
+   "ukr": 1,
+   "blr": 1,
+   "lvintel": 1,
+   "allies": 1,
+   "rhet": 1,
+   "blog": 1,
+   "nuke": 1,
+   "hybrid": 2,
+   "sea": 1,
+   "cyber": 2,
+   "dipl": 0,
+   "alert": 0
+  }
  }
 ]
