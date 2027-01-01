@@ -24,17 +24,6 @@
     "urgent": false,
     "sig": [],
     "guid": "LSM:678145"
-   },
-   {
-    "t": "Ukraina un Krievija gatavojas šī gada pēdējai gūstekņu apmaiņai",
-    "d": "Baltkrievijā šodien sāksies trešā un noslēdzošā kārta šī gada&nbsp;lielākajai karagūstekņu apmaiņai starp Ukrainu un Krieviju.&nbsp;Baltkrievijas pilsētā Gomeļā jau ir ieradušās divas militārās lidmašīnas ar Krievijas sagūstītajiem cilvē…",
-    "u": "https://www.lsm.lv/raksts/zinas/arzemes/30.12.2026-ukraina-un-krievija-gatavojas-si-gada-pedejai-gusteknu-apmainai.a678129/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-    "src": "LSM",
-    "pub": "LSM",
-    "at": 1798640100000,
-    "urgent": false,
-    "sig": [],
-    "guid": "LSM:678129"
    }
   ]
  },
@@ -429,7 +418,8 @@
   ]
  },
  "TV3": {
-  "items": []
+  "items": [],
+  "fail_since": 1798769760385
  },
  "Telegram: Ateo Breaking": {
   "items": []
