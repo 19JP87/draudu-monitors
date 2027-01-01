@@ -48,6 +48,19 @@
  "TVNET": {
   "items": [
    {
+    "t": "Baltijas valstis un Ukraina boikotē Vīnes filharmoniķu Jaungada koncertu Krievijas diriģenta vadībā",
+    "d": "Baltijas valstu un Ukrainas sabiedriskās raidorganizācijas nepārraida piektdien notiekošo Vīnes filharmoniķu tradicionālo Jaungada koncertu Krievijas diriģenta Tugana Sohijeva vadībā, jo viņš nav nepārprotami nosodījis Krievijas iebrukum…",
+    "u": "https://sejas.tvnet.lv/8610673/baltijas-valstis-un-ukraina-boikote-vines-filharmoniku-jaungada-koncertu-krievijas-dirigenta-vadiba",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798801156000,
+    "urgent": false,
+    "sig": [
+     "baltic/invasion"
+    ],
+    "guid": "TVNET:pm#8610673"
+   },
+   {
     "t": "Krievijas dzīvā spēka zaudējumi Ukrainā sasniedz 1 715 836",
     "d": "Krievijas karaspēka dzīvā spēka zaudējumi Ukrainā līdz piektdienas rītam sasnieguši1 715 836 karavīrus, ziņo Ukrainas armijas ģenerālštābs.",
     "u": "https://www.tvnet.lv/8610630/krievijas-dziva-speka-zaudejumi-ukraina-sasniedz-1-715-836",
@@ -296,12 +309,10 @@
   "items": []
  },
  "Reuters": {
-  "items": [],
-  "fail_since": 1798801282666
+  "items": []
  },
  "TV3": {
-  "items": [],
-  "fail_since": 1798801282666
+  "items": []
  },
  "Telegram: Ateo Breaking": {
   "items": []
