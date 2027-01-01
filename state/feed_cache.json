@@ -126,6 +126,20 @@
  "ERR News": {
   "items": [
    {
+    "t": "Estonia and Latvia extend funding for two cross-border bus routes",
+    "d": "Two bus routes linking border regions in Estonia and Latvia will receive joint funding in 2027, continuing service following an 18-month pilot program.",
+    "u": "https://news.err.ee/1610238277/estonia-and-latvia-extend-funding-for-two-cross-border-bus-routes",
+    "src": "ERR News",
+    "pub": "ERR",
+    "at": 1798804200000,
+    "urgent": false,
+    "sig": [
+     "estonia/border",
+     "latvia/border"
+    ],
+    "guid": "ERR News:https://news.err.ee/1610238277"
+   },
+   {
     "t": "Aimar Ventsel: What do they think about Estonia in Russia?",
     "d": "Russian state propaganda has convinced much of the country's population that Estonia poses a direct threat to Russia, making it a legitimate target for military attacks in the eyes of many Russians, Aimar Ventsel argues.",
     "u": "https://news.err.ee/1610237977/aimar-ventsel-what-do-they-think-about-estonia-in-russia",

@@ -1,6 +1,16 @@
 {
- "updated": 1798802139598,
+ "updated": 1798804864549,
  "items": [
+  {
+   "t": "Estonia and Latvia extend funding for two cross-border bus routes",
+   "d": "Two bus routes linking border regions in Estonia and Latvia will receive joint funding in 2027, continuing service following an 18-month pilot program.",
+   "u": "https://news.err.ee/1610238277/estonia-and-latvia-extend-funding-for-two-cross-border-bus-routes",
+   "src": "ERR News",
+   "at": 1798804200000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Baltijas valstis un Ukraina boikotē Vīnes filharmoniķu Jaungada koncertu Krievijas diriģenta vadībā",
    "d": "Baltijas valstu un Ukrainas sabiedriskās raidorganizācijas nepārraida piektdien notiekošo Vīnes filharmoniķu tradicionālo Jaungada koncertu Krievijas diriģenta Tugana Sohijeva vadībā, jo viņš nav nepārprotami nosodījis Krievijas iebrukum…",
@@ -469,12 +479,6 @@
   }
  ],
  "alerts": [
-  {
-   "at": 1798199152369,
-   "title": "TVNET: Ziemeļvalstu un Baltijas valstu līderi pauž solidaritāti ar Somiju pēc trešdien notikušā gaisa telpas pārkāpuma",
-   "message": "Ziemeļvalstu un Baltijas valstu līderi pauž pilnīgu solidaritāti ar Somiju pēc 23. decembrī notikušā gaisa telpas pārkāpuma, kurā, visticamāk, bija iesaistīta Krievijas spārnotā raķete, paziņojumā pauž Latvijas Valsts prezidents Edgars R…\nAvoti: TVNET, Yle.",
-   "u": "https://www.tvnet.lv/8607323/ziemelvalstu-un-baltijas-valstu-lideri-pauz-solidaritati-ar-somiju-pec-tresdien-notikusa-gaisa-telpas-parkapuma"
-  },
   {
    "at": 1798393552637,
    "title": "Reģionā – TV3: Tuvumā esošajām mājām izsprāga logi. Polijā nokritušais drons bijis aprīkots ar sprāgstvielām",
