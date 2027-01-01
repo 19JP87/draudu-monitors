@@ -13,17 +13,6 @@
      "latvia/alert"
     ],
     "guid": "LSM:678200"
-   },
-   {
-    "t": "Čehi «dāvanā Putinam» saziedo 18,6 miljonus militārajai palīdzībai Ukrainai",
-    "d": "Čehijas pūļa finansēšanas kampaņa ar nosaukumu \"Dāvana Putinam\"&nbsp;šajā gadā ir savākusi rekordlielu summu –&nbsp;458 miljonus kronu (18,6 miljoni eiro) –, ko izmantos bruņojuma iegādei Ukrainai.",
-    "u": "https://www.lsm.lv/raksts/zinas/arzemes/30.12.2026-cehi-davana-putinam-saziedo-186-miljonus-militarajai-palidzibai-ukrainai.a678145/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-    "src": "LSM",
-    "pub": "LSM",
-    "at": 1798658100000,
-    "urgent": false,
-    "sig": [],
-    "guid": "LSM:678145"
    }
   ]
  },
@@ -53,17 +42,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120148337/ukraina-un-krievija-sacies-jaungada-pamiers"
-   },
-   {
-    "t": "NATO ģenerālis: Krievija Kēnigsbergas apgabalā izvietos 4000 karavīru",
-    "d": "Krievija Kēnigsbergas apgabalā papildus izvietos līdz 4000 karavīru, Lietuvas tīmekļa medijam \"15min\" pauda NATO Starptautiskā militārā štāba (IMS) ģenerāldirektors ģenerālis Remiģijus Baltrēns.",
-    "u": "https://www.delfi.lv/46713439/arzemes/120148306/nato-generalis-krievija-kenigsbergas-apgabala-izvietos-4000-karaviru",
-    "src": "Delfi",
-    "pub": "Delfi",
-    "at": 1798657658000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120148306/nato-generalis-krievija-kenigsbergas-apgabala-izvietos-4000-karaviru"
    }
   ]
  },
@@ -227,7 +205,8 @@
     ],
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3161265/cyberattack-on-lithuania-s-sodra-exposes-data-from-several-thousand-personal-accounts"
    }
-  ]
+  ],
+  "fail_since": 1798787750431
  },
  "Baltic Times": {
   "dates": {
