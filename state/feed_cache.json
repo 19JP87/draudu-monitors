@@ -112,17 +112,6 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET:pm#8610004"
-   },
-   {
-    "t": "Krievija Karaļaučos papildus izvietošot līdz 4000 karavīru",
-    "d": "Krievija Kēnigsbergas apgabalā papildus izvietos līdz 4000 karavīru, Lietuvas tīmekļa medijam \"15min\" pauda NATO Starptautiskā militārā štāba (IMS) ģenerāldirektors ģenerālis Remiģijus Baltrēns.",
-    "u": "https://www.tvnet.lv/8609985/krievija-karalaucos-papildus-izvietosot-lidz-4000-karaviru",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798655484000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET:pm#8609985"
    }
   ]
  },
@@ -238,7 +227,8 @@
     ],
     "guid": "LRT English:https://www.lrt.lt/en/news-in-english/19/3161265/cyberattack-on-lithuania-s-sodra-exposes-data-from-several-thousand-personal-accounts"
    }
-  ]
+  ],
+  "fail_since": 1798785961032
  },
  "Baltic Times": {
   "dates": {
@@ -354,19 +344,6 @@
      "poland/border"
     ],
     "guid": "Meduza:https://meduza.io/en/news/2026/12/30/estonia-prepares-its-border-defenses-saying-russia-is-restoring-world-war-ii-era-airfields-less-than-200-kilometers-away"
-   },
-   {
-    "t": "Russia and Ukraine swap 350 prisoners each at the Belarusian border, continuing the war’s largest exchange",
-    "d": "Russia and Ukraine each handed over 350 prisoners in the latest round of an exchange the two countries agreed to during trilateral talks.",
-    "u": "https://meduza.io/en/news/2026/12/30/russia-and-ukraine-swap-350-prisoners-each-at-the-belarusian-border-continuing-the-war-s-largest-exchange",
-    "src": "Meduza",
-    "pub": "Meduza",
-    "at": 1798655634000,
-    "urgent": false,
-    "sig": [
-     "belarus/border"
-    ],
-    "guid": "Meduza:https://meduza.io/en/news/2026/12/30/russia-and-ukraine-swap-350-prisoners-each-at-the-belarusian-border-continuing-the-war-s-largest-exchange"
    }
   ]
  },
@@ -395,8 +372,7 @@
   "items": []
  },
  "TV3": {
-  "items": [],
-  "fail_since": 1798785055302
+  "items": []
  },
  "Telegram: Ateo Breaking": {
   "items": []
