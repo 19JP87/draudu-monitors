@@ -1,6 +1,16 @@
 {
- "updated": 1798868736889,
+ "updated": 1798869663357,
  "items": [
+  {
+   "t": "Igaunija drošības apdraudējuma dēļ pērn no valsts izraidīja 14 cilvēku, pārsvarā Krievijas pilsoņus",
+   "d": "Pagājušajā gadā no Igaunijas drošības apdraudējuma dēļ tika izraidīti 14 cilvēki. Lielākā daļa jeb&nbsp;astoņi&nbsp;bija Krievijas pilsoņi.",
+   "u": "https://www.lsm.lv/raksts/zinas/arzemes/02.01.2027-igaunija-drosibas-apdraudejuma-del-pern-no-valsts-izraidija-14-cilveku-parsvara-krievijas-pilsonus.a678252/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM",
+   "at": 1798869120000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Kiberuzbrukumā Lietuvas valsts pakalpojumu portālam nozagti 2,9 miljonu lietotāju dati",
    "d": "Kiberuzbrukumā Lietuvas valsts pakalpojumu portālam nozagti 2,9 miljonu lietotāju –&nbsp;fizisko un juridisko personu –&nbsp;dati, piektdien paziņoja Lietuvas Valsts digitālo risinājumu aģentūra.",
@@ -24,6 +34,16 @@
    "by": [
     "LSM"
    ]
+  },
+  {
+   "t": "Martins Laviņš pastāsta par attiecībām ar tēvu – Latvijas izlases leģendu",
+   "d": "Otro pasaules čempionātu pēc kārtas Latvijas hokeja izlases uzbrukumu veidoja Martins Rodrigo Laviņš. Tobrīd 22 gadus vecais hokejists piedalījās visās septiņās grupu turnīra spēlēs. Čempionāta beigu nogrieznī TVNET+ nedaudz plašāk parun…",
+   "u": "https://www.apollo.lv/8252103/martins-lavins-pastasta-par-attiecibam-ar-tevu-latvijas-izlases-legendu",
+   "src": "TVNET",
+   "at": 1798840860000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
   },
   {
    "t": "ISW: Putins, visticamāk, neiesaistīsies sarunās par mieru Ukrainā līdz 2027. gada pavasarim",
@@ -126,16 +146,6 @@
    "by": []
   },
   {
-   "t": "Aimar Ventsel: What do they think about Estonia in Russia?",
-   "d": "Russian state propaganda has convinced much of the country's population that Estonia poses a direct threat to Russia, making it a legitimate target for military attacks in the eyes of many Russians, Aimar Ventsel argues.",
-   "u": "https://news.err.ee/1610237977/aimar-ventsel-what-do-they-think-about-estonia-in-russia",
-   "src": "ERR News",
-   "at": 1798728000000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Finnish police release new photos of downed Russian missile wreckage",
    "d": "After being shot down by the Finnish Air Force, the missile and debris fell to the ground in a remote area of Pyhäjärvi, in the southern part of North Ostrobothnia.",
    "u": "https://yle.fi/a/74-20264669?origin=rss",
@@ -191,16 +201,6 @@
    "u": "https://meduza.io/en/feature/2026/12/31/russia-began-2026-advancing-on-the-battlefield-and-expecting-a-peace-deal-to-hand-it-donbas-ukraine-ended-the-year-counterattacking-and-bringing-the-war-deeper-into-russia",
    "src": "Meduza",
    "at": 1798705394000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Criminals access Holm Bank customer data in cyberattack",
-   "d": "Estonian lender Holm Bank has suffered a cyberattack that leaked some customer data and led to unauthorized credit card transactions, the bank said Wednesday.",
-   "u": "https://news.err.ee/1610237677/criminals-access-holm-bank-customer-data-in-cyberattack",
-   "src": "ERR News",
-   "at": 1798699980000,
    "urgent": false,
    "conf": 1,
    "by": []

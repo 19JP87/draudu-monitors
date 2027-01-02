@@ -2,6 +2,17 @@
  "LSM": {
   "items": [
    {
+    "t": "Igaunija drošības apdraudējuma dēļ pērn no valsts izraidīja 14 cilvēku, pārsvarā Krievijas pilsoņus",
+    "d": "Pagājušajā gadā no Igaunijas drošības apdraudējuma dēļ tika izraidīti 14 cilvēki. Lielākā daļa jeb&nbsp;astoņi&nbsp;bija Krievijas pilsoņi.",
+    "u": "https://www.lsm.lv/raksts/zinas/arzemes/02.01.2027-igaunija-drosibas-apdraudejuma-del-pern-no-valsts-izraidija-14-cilveku-parsvara-krievijas-pilsonus.a678252/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+    "src": "LSM",
+    "pub": "LSM",
+    "at": 1798869120000,
+    "urgent": false,
+    "sig": [],
+    "guid": "LSM:678252"
+   },
+   {
     "t": "Kiberuzbrukumā Lietuvas valsts pakalpojumu portālam nozagti 2,9 miljonu lietotāju dati",
     "d": "Kiberuzbrukumā Lietuvas valsts pakalpojumu portālam nozagti 2,9 miljonu lietotāju –&nbsp;fizisko un juridisko personu –&nbsp;dati, piektdien paziņoja Lietuvas Valsts digitālo risinājumu aģentūra.",
     "u": "https://www.lsm.lv/raksts/zinas/arzemes/02.01.2027-kiberuzbrukuma-lietuvas-valsts-pakalpojumu-portalam-nozagti-29-miljonu-lietotaju-dati.a678257/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -59,6 +70,17 @@
      "lithuania/cyber"
     ],
     "guid": "TVNET:pm#8610856"
+   },
+   {
+    "t": "Martins Laviņš pastāsta par attiecībām ar tēvu – Latvijas izlases leģendu",
+    "d": "Otro pasaules čempionātu pēc kārtas Latvijas hokeja izlases uzbrukumu veidoja Martins Rodrigo Laviņš. Tobrīd 22 gadus vecais hokejists piedalījās visās septiņās grupu turnīra spēlēs. Čempionāta beigu nogrieznī TVNET+ nedaudz plašāk parun…",
+    "u": "https://www.apollo.lv/8252103/martins-lavins-pastasta-par-attiecibam-ar-tevu-latvijas-izlases-legendu",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798840860000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8252103"
    },
    {
     "t": "Kara beigas Ukrainā apšaubāmas: nosaukti desmit galvenie draudi mieram 2027. gadā",
@@ -130,7 +152,8 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610238277"
    }
-  ]
+  ],
+  "fail_since": 1798869663357
  },
  "Postimees": {
   "items": []
@@ -218,7 +241,8 @@
   "items": []
  },
  "TV3": {
-  "items": []
+  "items": [],
+  "fail_since": 1798869663357
  },
  "Telegram: Ateo Breaking": {
   "items": []
