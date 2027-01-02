@@ -334,11 +334,11 @@
   "items": []
  },
  "Reuters": {
-  "items": []
+  "items": [],
+  "fail_since": 1798848089430
  },
  "TV3": {
-  "items": [],
-  "fail_since": 1798847146795
+  "items": []
  },
  "Telegram: Ateo Breaking": {
   "items": []
