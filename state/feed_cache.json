@@ -2,6 +2,19 @@
  "LSM": {
   "items": [
    {
+    "t": "Kiberuzbrukumā Lietuvas valsts pakalpojumu portālam nozagti 2,9 miljonu lietotāju dati",
+    "d": "Kiberuzbrukumā Lietuvas valsts pakalpojumu portālam nozagti 2,9 miljonu lietotāju –&nbsp;fizisko un juridisko personu –&nbsp;dati, piektdien paziņoja Lietuvas Valsts digitālo risinājumu aģentūra.",
+    "u": "https://www.lsm.lv/raksts/zinas/arzemes/02.01.2027-kiberuzbrukuma-lietuvas-valsts-pakalpojumu-portalam-nozagti-29-miljonu-lietotaju-dati.a678257/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+    "src": "LSM",
+    "pub": "LSM",
+    "at": 1798850183000,
+    "urgent": false,
+    "sig": [
+     "lithuania/cyber"
+    ],
+    "guid": "LSM:678257"
+   },
+   {
     "t": "Aizvadīts trauksmains gads: saruna ar Latvijas skeletona izlases galveno treneri Ivo Šteinbergu",
     "d": "2026.gadā Latvijas skeletona vēstures grāmatā tika aizsākta jauna lappuse – pirmo reizi valsts vēsturē ziemas olimpiskajās spēlēs mūsu valsti šajā sporta veidā nepārstāvēja neviens no brāļiem Dukuriem. Jauno skeletonistu paaudzi jau no v…",
     "u": "https://www.lsm.lv/raksts/sports/ziemas-sports/31.12.2026-aizvadits-trauksmains-gads-saruna-ar-latvijas-skeletona-izlases-galveno-treneri-ivo-steinbergu.a678200/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -42,17 +55,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Delfi:https://www.delfi.lv/161/criminal/120148359/spiegosana-krievijas-laba-apsudzetais-elektrikis-parsudzejis-vinam-piespriesto-cietumsodu"
-   },
-   {
-    "t": "Ukrainā un Krievijā sācies Jaungada pamiers",
-    "d": "Ukrainā un Krievijā stājies spēkā otrais no trim svētku laikā paredzētajiem 48 stundu pamieriem. Aizvadītā nakts Kijivā un citviet Ukrainā pagājusi mierīgi, bez gaisa trauksmes signāliem un ziņām par sadursmēm frontē, vēsta BBC.",
-    "u": "https://www.delfi.lv/46713439/arzemes/120148337/ukraina-un-krievija-sacies-jaungada-pamiers",
-    "src": "Delfi",
-    "pub": "Delfi",
-    "at": 1798720707000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120148337/ukraina-un-krievija-sacies-jaungada-pamiers"
    }
   ]
  },
@@ -185,8 +187,7 @@
     "sig": [],
     "guid": "ERR News:https://news.err.ee/1610237977"
    }
-  ],
-  "fail_since": 1798849851245
+  ]
  },
  "Postimees": {
   "items": []
