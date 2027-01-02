@@ -46,6 +46,17 @@
  "Delfi": {
   "items": [
    {
+    "t": "Misija Kanādā. Karavīrs Mareks Dombrovskis militārās mācības Toronto savieno ar latviešu sabiedrisko dzīvi",
+    "d": "Mareka Dombrovska savulaik izveidotajai \"Izdzīvošanas skolai\" pagājušogad palika desmit gadu. Bet viņš pats šobrīd iziet dzīves skolu Kanādā. Militārajā koledžā Toronto iegūst zināšanas, ko tālāk nodos Latvijas armijai, vienlaikus iepazī…",
+    "u": "https://www.delfi.lv/193/politics/120148393/misija-kanada-karavirs-mareks-dombrovskis-militaras-macibas-toronto-savieno-ar-latviesu-sabiedrisko-dzivi",
+    "src": "Delfi",
+    "pub": "Delfi",
+    "at": 1798884040000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Delfi:https://www.delfi.lv/193/politics/120148393/misija-kanada-karavirs-mareks-dombrovskis-militaras-macibas-toronto-savieno-ar-latviesu-sabiedrisko-dzivi"
+   },
+   {
     "t": "Gadumijas pamiers noslēdzies; Ukraina ziņo par 16 nogalinātiem civiliedzīvotājiem",
     "d": "Krievijas-Ukrainas karā piektdienas vakarā noslēdzās gadumijas pamiers, kas ilga 48 stundas, un vēl īsi pirms tā noslēguma Kijivā bija dzirdamas gaisa trauksmes sirēnas.",
     "u": "https://www.delfi.lv/46713439/arzemes/120148427/gadumijas-pamiers-nosledzies-ukraina-zino-par-16-nogalinatiem-civiliedzivotajiem",
@@ -186,7 +197,8 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610238277"
    }
-  ]
+  ],
+  "fail_since": 1798884940673
  },
  "Postimees": {
   "items": []
@@ -274,8 +286,7 @@
   "items": []
  },
  "TV3": {
-  "items": [],
-  "fail_since": 1798884061991
+  "items": []
  },
  "Telegram: Ateo Breaking": {
   "items": []
