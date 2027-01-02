@@ -1,19 +1,12 @@
 {
-  "level": 2,
-  "trend": "down",
-  "updated": "2027-01-01T19:24:00Z",
-  "headline": "Paaugstināta modrība: 1.01. vakarā jaunu militāru draudu pazīmju Latvijai nav; Ukrainā Jaungada pamiers beidzas 1.01. plkst. 23.01 pēc Latvijas laika, ASV novērotāji tālas darbības triecienus pamiera laikā nav fiksējuši.",
-  "summary": "Kopš 1.01. pēcpusdienas jaunu militāru vai hibrīdincidentu Latvijā un Baltijas valstīs neatradām; reģiona mediji ziņo galvenokārt par mierīgu Jaungada dienu un gada pārmaiņām. Ukrainā Jaungada pamiers beidzas 1.01. plkst. 23.01 pēc Latvijas laika; Kijiva ziņo par tūkstošiem Krievijas pārkāpumu un sešiem bojā gājušiem civiliedzīvotājiem, bet ASV novērotāji tālas darbības triecienus nav fiksējuši. Prokremliskajos kanālos jaunu draudīgu aicinājumu neatradām. Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu, bet hibrīd- un kiberdraudus – kā augstus.",
-  "next": "2027-01-02T01:20:00Z",
+  "headline": "Paaugstināta modrība: naktī uz 2.01. jaunu militāru draudu pazīmju Latvijai nav; Lietuvā kiberuzbrukumā valsts e-pakalpojumu portālam nozagti ap 2,9 miljoniem lietotāju dati, pēc pamiera beigām Krievija atsāka uzbrukumus Ukrainai.",
   "indicators": [
     {
-      "id": "forces",
       "group": "Militārie",
+      "id": "forces",
+      "met": "2027-01-02",
       "name": "Spēki pie Baltijas un Somijas robežām",
-      "weight": 3,
-      "status": 1,
-      "met": "2027-01-01",
-      "note": "Krievija paplašina garnizonus pie Somijas un Igaunijas, bet lielākā daļa tiem paredzēto spēku karo Ukrainā (Somijas armijas komandieris 13.12.; Igaunijas aizsardzības ministrs 21.12.); Herems 30.12. teica, ka Krievija atjauno Otrā pasaules kara laika lidlaukus mazāk nekā 200 km no Igaunijas robežas (Meduza 30.12.). NATO ģenerālis R. Baltrēns 30.12. norādīja uz plānu Kaļiņingradā papildus izvietot 3000–4000 karavīru līdzās tur esošajiem mazāk nekā 10 000, vērtējot, ka tas spēku samēru būtiski nemainīs (The Baltic Sentinel, TVNET 30.12.). Apstiprinātu papildu vienību pārvietošanu vai lielas mācības pie Baltijas robežām līdz 1.01. vakaram neatradām.",
+      "note": "Krievija paplašina garnizonus pie Somijas un Igaunijas, bet lielākā daļa tiem paredzēto spēku karo Ukrainā (Somijas armijas komandieris 13.12.; Igaunijas aizsardzības ministrs 21.12.); Herems 30.12. teica, ka Krievija atjauno Otrā pasaules kara laika lidlaukus mazāk nekā 200 km no Igaunijas robežas (Meduza 30.12.). NATO ģenerālis R. Baltrēns 30.12. norādīja uz plānu Kaļiņingradā papildus izvietot 3000–4000 karavīru līdzās tur esošajiem mazāk nekā 10 000, vērtējot, ka tas spēku samēru būtiski nemainīs (The Baltic Sentinel, TVNET 30.12.). Apstiprinātu papildu vienību pārvietošanu vai lielas mācības pie Baltijas robežām līdz 2.01. naktij neatradām.",
       "sources": [
         {
           "t": "Meduza 30.12. (Herems par lidlaukiem)",
@@ -31,16 +24,16 @@
           "t": "Yle 31.12. (raķetes atlūzas)",
           "u": "https://yle.fi/a/74-20264669?origin=rss"
         }
-      ]
+      ],
+      "status": 1,
+      "weight": 3
     },
     {
-      "id": "mob",
       "group": "Militārie",
+      "id": "mob",
+      "met": "2027-01-02",
       "name": "Mobilizācija un armijas palielināšana",
-      "weight": 3,
-      "status": 1,
-      "met": "2027-01-01",
-      "note": "Putins 25.12. parakstīja dekrētu par 286 000 vīriešu iesaukšanu obligātajā dienestā 2027. gadā – par 25 000 vairāk nekā 2026. gadā (Moscow Times 25.12.); 18.12. viņš piekto reizi šogad palielināja bruņoto spēku štatu (Meduza), un 2026. gadā armijā savervēti vairāk nekā 16 000 ārzemnieku (Meduza 30.12.). Tā ir lielāka kārtējā iesaukšana un vervēšana, nevis jauna daļēja mobilizācija; līdz 1.01. vakaram jaunu ziņu neatradām.",
+      "note": "Putins 25.12. parakstīja dekrētu par 286 000 vīriešu iesaukšanu obligātajā dienestā 2027. gadā – par 25 000 vairāk nekā 2026. gadā (Moscow Times 25.12.); 18.12. viņš piekto reizi šogad palielināja bruņoto spēku štatu (Meduza), un 2026. gadā armijā savervēti vairāk nekā 16 000 ārzemnieku (Meduza 30.12.). Tā ir lielāka kārtējā iesaukšana un vervēšana, nevis jauna daļēja mobilizācija; līdz 2.01. naktij jaunu ziņu neatradām.",
       "sources": [
         {
           "t": "Meduza 30.12. (ārzemnieku vervēšana)",
@@ -54,47 +47,47 @@
           "t": "Meduza 18.12.",
           "u": "https://meduza.io/en/news/2026/12/18/putin-expands-russia-s-military-for-the-fifth-time-this-year-saying-more-troops-are-needed-because-new-nato-members-have-appeared"
         }
-      ]
+      ],
+      "status": 1,
+      "weight": 3
     },
     {
-      "id": "ukr",
       "group": "Militārie",
-      "name": "Karš Ukrainā un spēku atbrīvošanās",
-      "weight": 2,
-      "status": 1,
+      "id": "ukr",
       "met": "2027-01-01",
-      "note": "Jaungada pamiers ilgst līdz 2.01. plkst. 00.01 pēc Maskavas laika (1.01. plkst. 23.01 pēc Latvijas laika); Ukrainas ģenerālštābs 1.01. saskaitīja vairāk nekā 5700 Krievijas pārkāpumu, galvenokārt dronu uzbrukumus, un sešus bojā gājušus civiliedzīvotājus, bet ASV militārie novērotāji tālas darbības triecienus pamiera laikā nav fiksējuši (LSM, Meduza 1.01.); prokremliskos kanālos 1.01. vakarā izskanējušas ziņas par raķetes triecienu Ļvivas apgabalā nav apstiprinātas. Kremlis pieļauj sarunas Abū Dabī janvārī (Moscow Times 30.12.), bet ISW 1.01. vērtē, ka Putins jēgpilnās miera sarunās, visticamāk, neiesaistīsies vismaz līdz pavasarim (Delfi 1.01.).",
+      "name": "Karš Ukrainā un spēku atbrīvošanās",
+      "note": "Jaungada pamiers beidzās 1.01. plkst. 23.01 pēc Latvijas laika; dažas minūtes pēc tam Ukrainā izsludināja raķešu trauksmi, virs Čerņihivas tika ziņots par ballistisko raķeti, bet uz Zaporižju un Kijivas apgabalu lidoja reaktīvie droni, par postījumiem pirmajās stundās nav ziņots (The Defense Post, Al Jazeera 1.01.). Pamiera laikā Ukraina ziņoja par sešiem bojā gājušiem civiliedzīvotājiem, ASV novērotāji lielus tālas darbības triecienus nefiksēja (Al Jazeera 1.01.). Kremlis pieļauj sarunas Abū Dabī janvārī (Moscow Times 30.12.), bet ISW 1.01. vērtē, ka Putins jēgpilnās miera sarunās, visticamāk, neiesaistīsies vismaz līdz pavasarim (Delfi 1.01.).",
       "sources": [
         {
-          "t": "Meduza 1.01. (ASV novērotāji par pamieru)",
-          "u": "https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians"
+          "t": "The Defense Post 1.01. (pēc pamiera beigām)",
+          "u": "https://thedefensepost.com/2027/01/01/ukraine-reports-ballistic-missile-drones-as-new-year-truce-with-russia-expires/"
         },
         {
-          "t": "LSM 1.01. (pamiera pārkāpumi)",
-          "u": "https://www.lsm.lv/raksts/zinas/arzemes/01.01.2027-ukrainas-armija-krievija-jaungada-pamieru-parkapusi-vairak-neka-5700-reizu.a678231/"
+          "t": "Al Jazeera 1.01. (raķešu trauksme)",
+          "u": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends"
         },
         {
           "t": "Delfi 1.01. (ISW par sarunām)",
           "u": "https://www.delfi.lv/46713439/arzemes/120148408/isw-putins-visticamak-neiesaistisies-sarunas-par-mieru-ukraina-lidz-2027-gada-pavasarim"
         },
         {
-          "t": "Delfi 1.01. (pamiera pārkāpumi)",
-          "u": "https://www.delfi.lv/46713439/arzemes/120148384/krievija-pamiera-laika-nogalinajusi-sesus-civiliedzivotajus-zino-ukrainas-puse"
+          "t": "Meduza 1.01. (ASV novērotāji par pamieru)",
+          "u": "https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians"
         },
         {
           "t": "Moscow Times 30.12. (Putina un Trampa saruna)",
           "u": "https://www.themoscowtimes.com/2026/12/30/trump-and-putin-discuss-ukraine-war-in-phone-call-as-pow-exchange-continues-a812644"
         }
-      ]
+      ],
+      "status": 1,
+      "weight": 2
     },
     {
-      "id": "blr",
       "group": "Militārie",
+      "id": "blr",
+      "met": "2027-01-02",
       "name": "Baltkrievija",
-      "weight": 2,
-      "status": 1,
-      "met": "2027-01-01",
-      "note": "Valdība 22.12. pagarināja pastiprinātas robežapsardzības režīmu Baltkrievijas pierobežas novados līdz 2027. gada 30. jūnijam (LSM); Valsts robežsardze 29.12. novērsa 12 cilvēku mēģinājumus nelikumīgi šķērsot robežu no Baltkrievijas (TVNET 30.12.), un 29.12. EK apstiprināja 40,4 miljonus eiro robežsardzes dronu un pretdronu projektam \"SkyShield\" (LSM 29.12.). Papildu Krievijas spēku, lielu kopīgu mācību vai nopietna robežincidenta līdz 1.01. vakaram neatradām.",
+      "note": "Valdība 22.12. pagarināja pastiprinātas robežapsardzības režīmu Baltkrievijas pierobežas novados līdz 2027. gada 30. jūnijam (LSM); Valsts robežsardze 29.12. novērsa 12 cilvēku mēģinājumus nelikumīgi šķērsot robežu no Baltkrievijas (TVNET 30.12.), un 29.12. EK apstiprināja 40,4 miljonus eiro robežsardzes dronu un pretdronu projektam \"SkyShield\" (LSM 29.12.). Papildu Krievijas spēku, lielu kopīgu mācību vai nopietna robežincidenta līdz 2.01. naktij neatradām.",
       "sources": [
         {
           "t": "TVNET 30.12. (robežsardze)",
@@ -108,17 +101,21 @@
           "t": "LSM 22.12.",
           "u": "https://www.lsm.lv/raksts/zinas/latvija/22.12.2026-baltkrievijas-pierobeza-pagarinas-pastiprinatu-robezapsardzibas-rezimu.a677243/"
         }
-      ]
+      ],
+      "status": 1,
+      "weight": 2
     },
     {
-      "id": "lvintel",
       "group": "Oficiālie vērtējumi",
+      "id": "lvintel",
+      "met": "2027-01-02",
       "name": "Latvijas drošības dienestu vērtējums",
-      "weight": 3,
-      "status": 1,
-      "met": "2027-01-01",
-      "note": "SAB 16.12.: hibrīduzbrukumu skaits un mērogs 2027. gadā pieaugs, bet konvencionāla uzbrukuma iespēja Baltijai zema; VDD 22.12. iesaka svētkos nebraukt uz Krieviju un Baltkrieviju. Jauna vai konkrētāka militāra apdraudējuma brīdinājuma līdz 1.01. vakaram nav.",
+      "note": "SAB 16.12.: hibrīduzbrukumu skaits un mērogs 2027. gadā pieaugs, bet konvencionāla uzbrukuma iespēja Baltijai zema; VDD 22.12. iesaka svētkos nebraukt uz Krieviju un Baltkrieviju. Aizsardzības ministrs R. Melnis 1.01. intervijā Sargs.lv teica, ka tieši Krievijas un NATO militāru sadursmi 2027. gadā neparedz atturēšanas dēļ, bet sagaida turpmākas hibrīdoperācijas – sabotāžu, kiberuzbrukumus, informācijas operācijas un dronu ielidojumus (press.lv 1.01.). Jauna vai konkrētāka militāra apdraudējuma brīdinājuma līdz 2.01. naktij nav.",
       "sources": [
+        {
+          "t": "press.lv 1.01. (Melnis Sargs.lv intervijā)",
+          "u": "https://press.lv/lat/post/vai-sogad-kara-nebus-latvijas-aizsardzibas-ministrs-novertejis-krievijas-iespejas"
+        },
         {
           "t": "LSM 16.12.",
           "u": "https://eng.lsm.lv/article/society/defence/16.12.2026-latvian-security-service-chief-the-number-and-scale-of-russias-hybrid-attacks-will-increase.a676427/"
@@ -126,20 +123,16 @@
         {
           "t": "LSM 22.12. (VDD)",
           "u": "https://eng.lsm.lv/article/economy/transport/22.12.2026-do-not-go-to-russia-or-belarus-over-holidays-vdd-urges-public.a677216/"
-        },
-        {
-          "t": "LSM 23.12. (ĀM ieteikums)",
-          "u": "https://www.lsm.lv/raksts/zinas/latvija/23.12.2026-ministrija-par-ieteikumu-necelot-uz-krieviju-un-baltkrieviju-lielakais-risks-tikt-apcietinatam-agresorvalsti.a677369/"
         }
-      ]
+      ],
+      "status": 1,
+      "weight": 3
     },
     {
-      "id": "allies",
       "group": "Oficiālie vērtējumi",
-      "name": "Sabiedroto izlūkdienestu brīdinājumi",
-      "weight": 2,
-      "status": 1,
+      "id": "allies",
       "met": "2027-01-01",
+      "name": "Sabiedroto izlūkdienestu brīdinājumi",
       "note": "Spēkā ilgtermiņa brīdinājumi: Igaunijas aizsardzības ministrs Herems 28.12. un 30.12. teica, ka Krievija turpina pārbaudīt robežas un atjauno militāro infrastruktūru pie Igaunijas (ERR, Meduza), Polijas premjerministrs Tusks 29.12. brīdināja, ka Krievija mēģina šķelt NATO (Reuters), NATO ģenerālis Baltrēns 30.12. teica, ka nākamie divi gadi būs izšķiroši austrumu flanga aizsardzībai (The Baltic Sentinel). Somijas prezidents Stubs 1.01. Jaungada uzrunā teica, ka Krievija paliek galvenais drauds Somijas drošībai; tuvu uzbrukuma termiņu neviens nenosauca.",
       "sources": [
         {
@@ -162,16 +155,16 @@
           "t": "ERR 28.12. (Herems)",
           "u": "https://news.err.ee/1610234725/defense-minister-russia-keeps-pushing-boundaries-to-sow-confusion"
         }
-      ]
+      ],
+      "status": 1,
+      "weight": 2
     },
     {
-      "id": "rhet",
       "group": "Retorika",
-      "name": "Krievijas oficiālā retorika pret NATO",
-      "weight": 1,
-      "status": 1,
+      "id": "rhet",
       "met": "2026-12-30",
-      "note": "Statuss pazemināts 1.01. no 2 uz 1: kopš 25.12. (Rjabkova brīdinājums par drošības nodrošināšanu \"ar spēku\", Jarošuka 24.12. vārdi par Baltijas jūras bloķēšanu) 7 dienas nav bijuši jauni konkrēti draudi Baltijai vai NATO. Saglabājas skarbi paziņojumi bez konkrētiem draudiem: Medvedevs 30.12. novēlēja \"Eiropas zoodārzam\", arī Lietuvas prezidentam, \"sadegt līdz pelniem\", Putins 31.12. Jaungada uzrunā solīja \"uzvaru\" Ukrainā (Meduza 31.12.); 1.01. jaunu oficiālu paziņojumu pret NATO neatradām.",
+      "name": "Krievijas oficiālā retorika pret NATO",
+      "note": "Statuss pazemināts 1.01. no 2 uz 1: kopš 25.12. (Rjabkova brīdinājums par drošības nodrošināšanu \"ar spēku\", Jarošuka 24.12. vārdi par Baltijas jūras bloķēšanu) 7 dienas nav bijuši jauni konkrēti draudi Baltijai vai NATO. Saglabājas skarbi paziņojumi bez konkrētiem draudiem: Medvedevs 30.12. novēlēja \"Eiropas zoodārzam\", arī Lietuvas prezidentam, \"sadegt līdz pelniem\", Putins 31.12. Jaungada uzrunā solīja \"uzvaru\" Ukrainā (Meduza 31.12.); līdz 2.01. naktij jaunu oficiālu paziņojumu pret NATO neatradām.",
       "sources": [
         {
           "t": "Meduza 31.12. (Putina uzruna)",
@@ -189,16 +182,16 @@
           "t": "Moscow Times 25.12. (Rjabkovs)",
           "u": "https://ru.themoscowtimes.com/2026/12/25/v-mid-obvinili-nato-v-agressii-protiv-rossii-i-prigrozili-silovym-vozdeystviem-a814998"
         }
-      ]
+      ],
+      "status": 1,
+      "weight": 1
     },
     {
-      "id": "blog",
       "group": "Retorika",
-      "name": "Militāro blogeru eskalācijas aicinājumi",
-      "weight": 1,
-      "status": 1,
+      "id": "blog",
       "met": "2026-12-31",
-      "note": "Statuss paaugstināts 31.12. no 0 uz 1: Rybar 31.12. ierakstā \"Eskalācija deeskalācijas labad\" aicināja Krieviju pēc publiskās retorikas veikt \"praktiskus ietekmes pasākumus\" pret Eiropu, minot tālas darbības dronus un spārnotās raķetes. Citi lielie kanāli (Dva majora, Colonelcassad, Voennyj Osvedomitel, WarGonzo) līdz 1.01. vakaram publicēja galvenokārt ziņas no frontes, par Tuvajiem Austrumiem un gada kopsavilkumus bez līdzīgiem aicinājumiem, tāpēc tas joprojām ir atsevišķs aicinājums.",
+      "name": "Militāro blogeru eskalācijas aicinājumi",
+      "note": "Statuss paaugstināts 31.12. no 0 uz 1: Rybar 31.12. ierakstā \"Eskalācija deeskalācijas labad\" aicināja Krieviju pēc publiskās retorikas veikt \"praktiskus ietekmes pasākumus\" pret Eiropu, minot tālas darbības dronus un spārnotās raķetes. Citi lielie kanāli (Dva majora, Colonelcassad, Voennyj Osvedomitel, WarGonzo) līdz 2.01. naktij rakstīja galvenokārt par fronti, pamiera beigām un ASV un Izraēlas triecieniem Irānai, bez līdzīgiem aicinājumiem pret Eiropu, tāpēc tas joprojām ir atsevišķs aicinājums.",
       "sources": [
         {
           "t": "Rybar 31.12. (eskalācijas ieraksts)",
@@ -216,16 +209,16 @@
           "t": "WarGonzo 31.12.",
           "u": "https://t.me/wargonzo/39434"
         }
-      ]
+      ],
+      "status": 1,
+      "weight": 1
     },
     {
-      "id": "nuke",
       "group": "Retorika",
-      "name": "Kodolsignāli",
-      "weight": 2,
-      "status": 1,
+      "id": "nuke",
       "met": "2026-12-30",
-      "note": "Statuss paaugstināts 31.12. no 0 uz 1: NATO ģenerālsekretārs Rite 30.12. intervijā dpa teica, ka NATO gatavojas iespējai, ka Krievija izvieto kodolieroci orbītā (bluewin/dpa 30.12., The Insider 31.12.); ticamu publisku pierādījumu par šāda satelīta palaišanu nav, un Maskava apgalvojumus noraida. Ārkārtas kodolspēku mācību vai kodolizmēģinājuma gatavošanas pazīmju līdz 1.01. vakaram neatradām.",
+      "name": "Kodolsignāli",
+      "note": "Statuss paaugstināts 31.12. no 0 uz 1: NATO ģenerālsekretārs Rite 30.12. intervijā dpa teica, ka NATO gatavojas iespējai, ka Krievija izvieto kodolieroci orbītā (bluewin/dpa 30.12., The Insider 31.12.); ticamu publisku pierādījumu par šāda satelīta palaišanu nav, un Maskava apgalvojumus noraida. Ārkārtas kodolspēku mācību vai kodolizmēģinājuma gatavošanas pazīmju līdz 2.01. naktij neatradām.",
       "sources": [
         {
           "t": "bluewin/dpa 30.12. (Rite)",
@@ -239,16 +232,16 @@
           "t": "TASS 29.12. (paziņošana par palaišanu)",
           "u": "https://tass.com/politics/2242763"
         }
-      ]
+      ],
+      "status": 1,
+      "weight": 2
     },
     {
-      "id": "hybrid",
       "group": "Hibrīddraudi",
+      "id": "hybrid",
+      "met": "2027-01-02",
       "name": "Hibrīdincidenti Latvijā",
-      "weight": 2,
-      "status": 2,
-      "met": "2027-01-01",
-      "note": "Pēdējās 30 dienās: VDD 21.12. paziņoja, ka 19.07. dedzināšanu Rīgā veica GRU uzdevumā (lietā aizturēti trīs cilvēki), un Vācijā 20.12. aizturēti divi Latvijas pilsoņi par plānotu dedzināšanu dronu detaļu ražotājam; 31.12. ziņots, ka GRU labā spiegošanā notiesātais elektriķis pārsūdzējis 5,5 gadu cietumsodu (Delfi/LETA 31.12.). Kanāls \"Антифашисты Прибалтики\" 29.12. publicēja video ar aicinājumu Krievijas dienestiem \"pievērst uzmanību\" tajā redzamajai personai (identitāte un vieta nav pārbaudīta; par to brīdināts), bet 1.01. rītā – iebiedējošu vēstījumu Baltijas valstu iedzīvotājiem, ka NATO tos \"neaizsargās\", bez konkrēta aicinājuma; līdz 1.01. vakaram kanālā bija tikai propagandas un izsmiekla saturs bez jauniem draudiem.",
+      "note": "Pēdējās 30 dienās: VDD 21.12. paziņoja, ka 19.07. dedzināšanu Rīgā veica GRU uzdevumā (lietā aizturēti trīs cilvēki), un Vācijā 20.12. aizturēti divi Latvijas pilsoņi par plānotu dedzināšanu dronu detaļu ražotājam; 31.12. ziņots, ka GRU labā spiegošanā notiesātais elektriķis pārsūdzējis 5,5 gadu cietumsodu (Delfi/LETA 31.12.). Kanāls \"Антифашисты Прибалтики\" 29.12. publicēja video ar aicinājumu Krievijas dienestiem \"pievērst uzmanību\" tajā redzamajai personai (identitāte un vieta nav pārbaudīta; par to brīdināts), bet 1.01. rītā – iebiedējošu vēstījumu, ka NATO Baltijas iedzīvotājus \"neaizsargās\"; kopš 1.01. pēcpusdienas kanālā tikai propagandas un izsmiekla saturs bez jauniem draudiem.",
       "sources": [
         {
           "t": "Delfi 31.12. (spiegošanas lieta)",
@@ -270,16 +263,16 @@
           "t": "The Insider 30.12. (Krievijas izlūki Vīnē)",
           "u": "https://theins.press/en/inv/301189"
         }
-      ]
+      ],
+      "status": 2,
+      "weight": 2
     },
     {
-      "id": "sea",
       "group": "Hibrīddraudi",
-      "name": "Jūras drošība un Kaļiņingrada",
-      "weight": 2,
-      "status": 1,
+      "id": "sea",
       "met": "2026-12-30",
-      "note": "Lietuvas AM 28.12.: NATO iznīcinātāji pārtvēra Krievijas Il-20 un Su-24MR (21.12.) un Il-76 (27.12.) (LRT 28.12.); 26.12. Polija pārtvēra Il-20 virs Baltijas jūras (TVN24), Somija izmeklē 25.12. iespējamo gaisa telpas pārkāpumu pie Porvo (Yle 28.12.). NATO ģenerālis Baltrēns 30.12. minēja Krievijas transporta reisus uz Kaļiņingradu decembrī un plānu tur izvietot vēl 3000–4000 karavīru, bet apstiprinātas papildu karaspēka pārvešanas nav (TVNET 30.12.). Apstiprinātu kabeļu bojājumu vai jaunu jūras incidentu līdz 1.01. vakaram nav.",
+      "name": "Jūras drošība un Kaļiņingrada",
+      "note": "Lietuvas AM 28.12.: NATO iznīcinātāji 27.12. pārtvēra Krievijas Il-76 virs Baltijas jūras (LRT 28.12.). NATO ģenerālis Baltrēns 30.12. minēja Krievijas transporta reisus uz Kaļiņingradu decembrī un plānu tur izvietot vēl 3000–4000 karavīru, bet apstiprinātas papildu karaspēka pārvešanas nav (TVNET 30.12.). Apstiprinātu kabeļu bojājumu vai jaunu jūras incidentu līdz 2.01. naktij nav.",
       "sources": [
         {
           "t": "TVNET 30.12. (Kaļiņingrada)",
@@ -288,30 +281,30 @@
         {
           "t": "LRT 28.12. (pārtveršanas)",
           "u": "https://www.lrt.lt/ru/novosti/17/3158234/istrebiteli-nato-trizhdy-vyletali-na-perekhvat-rossiiskikh-voennykh-samoletov"
-        },
-        {
-          "t": "TVN24 26.12. (Il-20)",
-          "u": "https://tvn24.pl/polska/wladyslaw-kosiniak-kamysz-rosyjski-samolot-il-20-zostal-przechwycony-nad-baltykiem-140-kilometrow-od-leby-st9406319"
-        },
-        {
-          "t": "Jevropeiska pravda 24.12. (tankeris Somijā)",
-          "u": "https://www.eurointegration.com.ua/rus/news/2026/12/24/7252780/"
-        },
-        {
-          "t": "Yle 28.12.",
-          "u": "https://yle.fi/a/74-20264215"
         }
-      ]
+      ],
+      "status": 1,
+      "weight": 2
     },
     {
-      "id": "cyber",
       "group": "Hibrīddraudi",
-      "name": "Kiberdraudi",
-      "weight": 1,
-      "status": 2,
+      "id": "cyber",
       "met": "2027-01-01",
-      "note": "SAB vērtē kiberapdraudējumu Latvijā kā augstu; 18.12. kiberuzbrukums \"Orlen\" traucēja degvielas piegādi Lietuvā, un 22.12. Lietuvas AM apstiprināja, ka Microsoft ievainojamības incidentos skarti ministrijas un armijas serveri (LRT). 31.12. Lietuvas \"Sodra\" paziņoja, ka hakeri ieguvuši piekļuvi vairāku tūkstošu iedzīvotāju personīgajiem kontiem (LRT 31.12.), bet Igaunijas \"Holm Bank\" 30.12. – par kiberuzbrukumu ar klientu datu noplūdi (ERR 31.12.); saikne ar valsti abos gadījumos līdz 1.01. vakaram nav minēta.",
+      "name": "Kiberdraudi",
+      "note": "Lietuvas Valsts digitālo risinājumu aģentūra 1.01. vakarā paziņoja, ka 31.12. uzbrukumā valsts e-pakalpojumu portālam (\"Elektroniniai valdžios vartai\") nozagti ap 2,9 miljoniem lietotāju dati, arī personas kodi; uzbrucēji nav noteikti, premjerministrs Sinkevičs 2.01. sasauc Nacionālās drošības komisiju (15min, ELTA/jp.lt, LSM 1.–2.01.). Tas ir nopietns uzbrukums kaimiņvalsts iestādei, kā arī 31.12. \"Sodra\" un 30.12. Igaunijas \"Holm Bank\" datu noplūdes; SAB vērtē kiberapdraudējumu Latvijā kā augstu.",
       "sources": [
+        {
+          "t": "LSM 2.01. (Lietuvas portāls)",
+          "u": "https://www.lsm.lv/raksts/zinas/arzemes/02.01.2027-kiberuzbrukuma-lietuvas-valsts-pakalpojumu-portalam-nozagti-29-miljonu-lietotaju-dati.a678257/"
+        },
+        {
+          "t": "15min 1.01. (VIISP datu noplūde)",
+          "u": "https://www.15min.lt/verslas/naujiena/mokslas-it/isilauzimas-i-elektroninius-valdzios-vartus-pavogti-milijonu-naudotoju-duomenys-iskaitant-asmens-kodus-1290-2840352"
+        },
+        {
+          "t": "ELTA/jp.lt 1.01. (Nacionālās drošības komisija)",
+          "u": "https://jp.lt/po-naujausios-kibernetines-atakos-m-sinkevicius-saukia-nacionalinio-saugumo-komisijos-posedi/"
+        },
         {
           "t": "LRT 31.12. (Sodra)",
           "u": "https://www.lrt.lt/en/news-in-english/19/3161265/cyberattack-on-lithuania-s-sodra-exposes-data-from-several-thousand-personal-accounts"
@@ -319,44 +312,32 @@
         {
           "t": "ERR 31.12. (Holm Bank)",
           "u": "https://news.err.ee/1610237677/criminals-access-holm-bank-customer-data-in-cyberattack"
-        },
-        {
-          "t": "LRT 23.12. (Lietuvas AM)",
-          "u": "https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers"
-        },
-        {
-          "t": "LRT 18.12. par Orlen",
-          "u": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack"
         }
-      ]
+      ],
+      "status": 2,
+      "weight": 1
     },
     {
-      "id": "dipl",
       "group": "Diplomātiskie",
+      "id": "dipl",
+      "met": "2027-01-02",
       "name": "Vēstniecību evakuācija un brīdinājumi pilsoņiem",
-      "weight": 3,
-      "status": 0,
-      "met": "2027-01-01",
-      "note": "Ziņu par ārvalstu ceļošanas ieteikumu pastiprināšanu Baltijas valstīm, vēstniecību personāla samazināšanu vai aicinājumiem pilsoņiem izbraukt līdz 1.01. vakaram neatradām (1.01. ziņots par Lielbritānijas vēstniecības personāla evakuāciju no Teherānas – tas neattiecas uz Baltiju). Somija 25.12. izsauca Krievijas vēstnieku raķetes incidenta dēļ – tas nav brīdinājums pilsoņiem.",
+      "note": "Ziņu par ārvalstu ceļošanas ieteikumu pastiprināšanu Baltijas valstīm, vēstniecību personāla samazināšanu vai aicinājumiem pilsoņiem izbraukt līdz 2.01. naktij neatradām.",
       "sources": [
         {
           "t": "ASV ceļošanas ieteikumi: Latvija",
           "u": "https://travel.state.gov/en/international-travel/travel-advisories/latvia.html"
-        },
-        {
-          "t": "CP24/AFP 25.12. (vēstnieks)",
-          "u": "https://www.cp24.com/news/world/2026/12/25/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/"
         }
-      ]
+      ],
+      "status": 0,
+      "weight": 3
     },
     {
-      "id": "alert",
       "group": "Civilā aizsardzība",
+      "id": "alert",
+      "met": "2027-01-02",
       "name": "Valsts agrīnās brīdināšanas sistēma",
-      "weight": 3,
-      "status": 0,
-      "met": "2027-01-01",
-      "note": "Pēdējās 7 dienās vietēju vai valsts mēroga brīdinājumu Latvijā neatradām (pārbaudīts arī 1.01. vakarā); pēdējais atrastais vietējais gaisa telpas brīdinājums bija 27.11. (drons Ludzas novadā), plānotā sirēnu un šūnu apraides pārbaude – 25.11.",
+      "note": "Pēdējās 7 dienās vietēju vai valsts mēroga brīdinājumu Latvijā neatradām (pārbaudīts 2.01. naktī); pēdējais atrastais vietējais gaisa telpas brīdinājums bija 27.11. (drons Ludzas novadā), plānotā sirēnu un šūnu apraides pārbaude – 25.11.",
       "sources": [
         {
           "t": "NRA 27.11.",
@@ -366,14 +347,21 @@
           "t": "LV portāls 25.11.",
           "u": "https://lvportals.lv/dienaskartiba/397500-sodien-veikta-valsts-agrinas-bridinasanas-sistemas-parbaude-2026"
         }
-      ]
+      ],
+      "status": 0,
+      "weight": 3
     }
   ],
+  "level": 2,
+  "next": "2027-01-02T07:20:00Z",
+  "summary": "Kopš 1.01. vakara jaunu militāru vai hibrīdincidentu Latvijā neatradām; aizsardzības ministrs 1.01. tiešu Krievijas un NATO sadursmi 2027. gadā neparedz, bet sagaida turpmākas hibrīdoperācijas. Lietuvā 31.12. kiberuzbrukumā valsts e-pakalpojumu portālam nozagti ap 2,9 miljoniem lietotāju dati, uzbrucēji nav noteikti, un 2.01. sanāk Nacionālās drošības komisija. Ukrainā Jaungada pamiers beidzās 1.01. vēlā vakarā, un tūlīt sekoja raķešu trauksme un dronu uzbrukumi; Tuvajos Austrumos ASV un Izraēla 2.01. naktī atsāka triecienus Irānai. Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu, bet hibrīd- un kiberdraudus – kā augstus.",
+  "trend": "down",
+  "updated": "2027-01-02T01:28:00Z",
   "watch": [
-    "Vai pēc Jaungada pamiera beigām (1.01. plkst. 23.01 pēc Latvijas laika) Krievija atsāk masveida triecienus Ukrainai un vai janvārī notiks sarunas Abū Dabī.",
+    "Krievijas triecienu apmērs Ukrainai pēc Jaungada pamiera beigām (1.01. vakarā) un vai janvārī notiks sarunas Abū Dabī.",
+    "Lietuvas Nacionālās drošības komisijas 2.01. secinājumi par 2,9 miljonu lietotāju datu noplūdi un vai uzbrukums tiks piedēvēts kādai valstij; iespējama krāpšana ar nopludinātajiem datiem (arī \"Sodra\" 31.12., \"Holm Bank\" 30.12.).",
     "Vai Krievija tiešām pārvieto papildu 3000–4000 karavīru uz Kaļiņingradu (Baltrēns 30.12.) un vai turpinās lidlauku atjaunošana pie Igaunijas robežas (Herems 30.12.).",
-    "Polijas izmeklēšana par 26.12. pie Hrubešovas nokritušo Krievijas dronu ar kaujas galviņu.",
     "Vai citi lielie prokremliskie kanāli pievienojas Rybar 31.12. aicinājumam pēc eskalācijas pret Eiropu, un jaunas ziņas par iespējamo Krievijas kodolsatelītu.",
-    "Prokremliska kanāla aicinājums pret konkrētu personu (29.12.) un iebiedēšana (1.01.), kā arī krāpšana ar nopludinātajiem klientu datiem (\"Holm Bank\" 30.12., \"Sodra\" 31.12.)."
+    "Prokremliska kanāla aicinājums pret konkrētu personu (29.12.) un iebiedēšana (1.01.)."
   ]
 }
