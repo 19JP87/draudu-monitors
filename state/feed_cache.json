@@ -219,7 +219,8 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610238277"
    }
-  ]
+  ],
+  "fail_since": 1798891261752
  },
  "Postimees": {
   "items": []
