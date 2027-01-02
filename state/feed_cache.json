@@ -2,6 +2,19 @@
  "LSM": {
   "items": [
    {
+    "t": "Krievija mēģina dedzināt mūsu telpas, bet mūsējie mēģina dedzināt mūsu iekšas. Saruna ar biedrības «Tavi draugi» vadītāju Ulvi Noviku",
+    "d": "Februārī apritēs pieci gadi kopš Krievijas pilna mēroga iebrukuma Ukrainā. Ģeneratori, automašīnas, bet arī kafija un šokolāde – tās ir lietas, ko biedrība \"Tavi draugi\" joprojām gādā Ukrainas karavīriem. Tepat Latvijā tā palīdz cilvēkie…",
+    "u": "https://www.lsm.lv/raksts/zinas/latvija/02.01.2027-krievija-megina-dedzinat-musu-telpas-bet-musejie-megina-dedzinat-musu-ieksas-saruna-ar-biedribas-tavi-draugi-vaditaju-ulvi-noviku.a678220/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+    "src": "LSM",
+    "pub": "LSM",
+    "at": 1798875000000,
+    "urgent": false,
+    "sig": [
+     "latvia/invasion"
+    ],
+    "guid": "LSM:678220"
+   },
+   {
     "t": "Igaunija drošības apdraudējuma dēļ pērn no valsts izraidīja 14 cilvēku, pārsvarā Krievijas pilsoņus",
     "d": "Pagājušajā gadā no Igaunijas drošības apdraudējuma dēļ tika izraidīti 14 cilvēki. Lielākā daļa jeb&nbsp;astoņi&nbsp;bija Krievijas pilsoņi.",
     "u": "https://www.lsm.lv/raksts/zinas/arzemes/02.01.2027-igaunija-drosibas-apdraudejuma-del-pern-no-valsts-izraidija-14-cilveku-parsvara-krievijas-pilsonus.a678252/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -147,7 +160,8 @@
   "items": []
  },
  "LRT English": {
-  "items": []
+  "items": [],
+  "fail_since": 1798875956148
  },
  "Baltic Times": {
   "dates": {
@@ -229,7 +243,8 @@
   "items": []
  },
  "TV3": {
-  "items": []
+  "items": [],
+  "fail_since": 1798875956148
  },
  "Telegram: Ateo Breaking": {
   "items": []

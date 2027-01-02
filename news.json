@@ -1,6 +1,16 @@
 {
- "updated": 1798872338544,
+ "updated": 1798875956148,
  "items": [
+  {
+   "t": "Krievija mēģina dedzināt mūsu telpas, bet mūsējie mēģina dedzināt mūsu iekšas. Saruna ar biedrības «Tavi draugi» vadītāju Ulvi Noviku",
+   "d": "Februārī apritēs pieci gadi kopš Krievijas pilna mēroga iebrukuma Ukrainā. Ģeneratori, automašīnas, bet arī kafija un šokolāde – tās ir lietas, ko biedrība \"Tavi draugi\" joprojām gādā Ukrainas karavīriem. Tepat Latvijā tā palīdz cilvēkie…",
+   "u": "https://www.lsm.lv/raksts/zinas/latvija/02.01.2027-krievija-megina-dedzinat-musu-telpas-bet-musejie-megina-dedzinat-musu-ieksas-saruna-ar-biedribas-tavi-draugi-vaditaju-ulvi-noviku.a678220/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "src": "LSM",
+   "at": 1798875000000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Igaunija drošības apdraudējuma dēļ pērn no valsts izraidīja 14 cilvēku, pārsvarā Krievijas pilsoņus",
    "d": "Pagājušajā gadā no Igaunijas drošības apdraudējuma dēļ tika izraidīti 14 cilvēki. Lielākā daļa jeb&nbsp;astoņi&nbsp;bija Krievijas pilsoņi.",
@@ -166,26 +176,6 @@
    "by": []
   },
   {
-   "t": "EBU, Reporters Without Borders criticize dismissal of LRT chief",
-   "d": "The European Broadcasting Union (EBU) and Reporters Without Borders (RSF) have criticised the dismissal of Lithuanian public broadcaster LRT’s director general, Monika Garbačiauskaitė-Budrienė, warning that the decision could undermine m…",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3161269/ebu-reporters-without-borders-criticize-dismissal-of-lrt-chief",
-   "src": "LRT English",
-   "at": 1798721820000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Cyberattack on Lithuania’s Sodra exposes data from several thousand personal accounts",
-   "d": "Lithuania’s State Social Insurance Fund, Sodra, said Thursday that hackers had gained unauthorised access to thousands of residents’ personal accounts and leaked some of their data in a cyber incident.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3161265/cyberattack-on-lithuania-s-sodra-exposes-data-from-several-thousand-personal-accounts",
-   "src": "LRT English",
-   "at": 1798721400000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Ukrainā un Krievijā sācies Jaungada pamiers",
    "d": "Ukrainā un Krievijā stājies spēkā otrais no trim svētku laikā paredzētajiem 48 stundu pamieriem. Aizvadītā nakts Kijivā un citviet Ukrainā pagājusi mierīgi, bez gaisa trauksmes signāliem un ziņām par sadursmēm frontē, vēsta BBC.",
    "u": "https://www.delfi.lv/46713439/arzemes/120148337/ukraina-un-krievija-sacies-jaungada-pamiers",
@@ -241,46 +231,6 @@
    "u": "https://meduza.io/en/news/2026/12/30/russia-and-ukraine-swap-350-prisoners-each-at-the-belarusian-border-continuing-the-war-s-largest-exchange",
    "src": "Meduza",
    "at": 1798655634000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuanian govt approves plan for €200m defence holding company",
-   "d": "Lithuania's government on Wednesday approved in principle a plan to establish a state defence industry holding company that would invest about 200 million euros in military and dual-use production over three years, using state and privat…",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3160237/lithuanian-govt-approves-plan-for-eur200m-defence-holding-company",
-   "src": "LRT English",
-   "at": 1798633200000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuania plans to buy 10 Magura surface combat drones",
-   "d": "Lithuania plans to buy 10 experimental Magura unmanned surface vehicles (USVs) in different configurations to strengthen its maritime defence capabilities.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3160232/lithuania-plans-to-buy-10-magura-surface-combat-drones",
-   "src": "LRT English",
-   "at": 1798632840000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "To firework or not to firework: Lithuanian cities prepare to welcome 2027",
-   "d": "Lithuanian cities are preparing to welcome the New Year with different celebrations, ranging from professional fireworks displays to drone shows and video projections, while also making contingency plans for potential emergencies.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3160071/to-firework-or-not-to-firework-lithuanian-cities-prepare-to-welcome-2027",
-   "src": "LRT English",
-   "at": 1798616580000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
-   "t": "Lithuania’s record defence budget fails to deliver on promises",
-   "d": "The year 2026 began with a record defence budget of €4.8bn, almost 50% more than the previous year. However, it has so far failed to deliver an effective anti-drone defence, with stalling procurement and delivery delays.",
-   "u": "https://www.lrt.lt/en/news-in-english/19/3159124/lithuania-s-record-defence-budget-fails-to-deliver-on-promises",
-   "src": "LRT English",
-   "at": 1798610400000,
    "urgent": false,
    "conf": 1,
    "by": []
