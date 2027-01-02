@@ -42,17 +42,6 @@
     "urgent": false,
     "sig": [],
     "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120148408/isw-putins-visticamak-neiesaistisies-sarunas-par-mieru-ukraina-lidz-2027-gada-pavasarim"
-   },
-   {
-    "t": "Spiegošanā Krievijas labā apsūdzētais elektriķis pārsūdzējis viņam piespriesto cietumsodu",
-    "d": "Spiegošanā Krievijas militārā izlūkdienesta (GRU) interesēs apsūdzētais elektriķis pārsūdzējis Rīgas pilsētas tiesas spriedumu, ar kuru viņam piespriesta brīvības atņemšana uz pieciem ar pusi gadiem, aģentūra LETA noskaidroja tiesā.",
-    "u": "https://www.delfi.lv/161/criminal/120148359/spiegosana-krievijas-laba-apsudzetais-elektrikis-parsudzejis-vinam-piespriesto-cietumsodu",
-    "src": "Delfi",
-    "pub": "Delfi",
-    "at": 1798740849000,
-    "urgent": false,
-    "sig": [],
-    "guid": "Delfi:https://www.delfi.lv/161/criminal/120148359/spiegosana-krievijas-laba-apsudzetais-elektrikis-parsudzejis-vinam-piespriesto-cietumsodu"
    }
   ]
  },
@@ -152,8 +141,7 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610238277"
    }
-  ],
-  "fail_since": 1798869663357
+  ]
  },
  "Postimees": {
   "items": []
@@ -241,8 +229,7 @@
   "items": []
  },
  "TV3": {
-  "items": [],
-  "fail_since": 1798869663357
+  "items": []
  },
  "Telegram: Ateo Breaking": {
   "items": []
