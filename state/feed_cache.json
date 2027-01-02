@@ -174,6 +174,19 @@
  "ERR News": {
   "items": [
    {
+    "t": "Sociologist: Estonia's national defense needs a more human-centered future",
+    "d": "Discussions about the future of Estonia's national defense focus on drones, artillery shells and technology, but greater attention should be paid to people, whose behavior is far less predictable, an Estonian military sociologist argues.",
+    "u": "https://news.err.ee/1610237926/sociologist-estonia-s-national-defense-needs-a-more-human-centered-future",
+    "src": "ERR News",
+    "pub": "ERR",
+    "at": 1798882740000,
+    "urgent": false,
+    "sig": [
+     "estonia/drone"
+    ],
+    "guid": "ERR News:https://news.err.ee/1610237926"
+   },
+   {
     "t": "Estonia and Latvia extend funding for 2 cross-border bus routes",
     "d": "Two bus routes linking border regions in Estonia and Latvia will receive joint funding in 2027, continuing service following an 18-month pilot program.",
     "u": "https://news.err.ee/1610238277/estonia-and-latvia-extend-funding-for-2-cross-border-bus-routes",
@@ -187,8 +200,7 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610238277"
    }
-  ],
-  "fail_since": 1798882254373
+  ]
  },
  "Postimees": {
   "items": []

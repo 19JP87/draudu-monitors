@@ -1,6 +1,16 @@
 {
- "updated": 1798882254373,
+ "updated": 1798883138474,
  "items": [
+  {
+   "t": "Sociologist: Estonia's national defense needs a more human-centered future",
+   "d": "Discussions about the future of Estonia's national defense focus on drones, artillery shells and technology, but greater attention should be paid to people, whose behavior is far less predictable, an Estonian military sociologist argues.",
+   "u": "https://news.err.ee/1610237926/sociologist-estonia-s-national-defense-needs-a-more-human-centered-future",
+   "src": "ERR News",
+   "at": 1798882740000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
   {
    "t": "Krievijas dzīvā spēka zaudējumi Ukrainā sasniedz 1 716 529",
    "d": "Krievijas karaspēka dzīvā spēka zaudējumi Ukrainā līdz sestdienas rītam sasnieguši 1 716 529 karavīrus, ziņo Ukrainas armijas ģenerālštābs.",
@@ -186,6 +196,16 @@
    "by": []
   },
   {
+   "t": "Aimar Ventsel: What do they think about Estonia in Russia?",
+   "d": "Russian state propaganda has convinced much of the country's population that Estonia poses a direct threat to Russia, making it a legitimate target for military attacks in the eyes of many Russians, Aimar Ventsel argues.",
+   "u": "https://news.err.ee/1610237977/aimar-ventsel-what-do-they-think-about-estonia-in-russia",
+   "src": "ERR News",
+   "at": 1798728000000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
    "t": "Finnish police release new photos of downed Russian missile wreckage",
    "d": "After being shot down by the Finnish Air Force, the missile and debris fell to the ground in a remote area of Pyhäjärvi, in the southern part of North Ostrobothnia.",
    "u": "https://yle.fi/a/74-20264669?origin=rss",
@@ -241,6 +261,16 @@
    "u": "https://meduza.io/en/feature/2026/12/31/russia-began-2026-advancing-on-the-battlefield-and-expecting-a-peace-deal-to-hand-it-donbas-ukraine-ended-the-year-counterattacking-and-bringing-the-war-deeper-into-russia",
    "src": "Meduza",
    "at": 1798705394000,
+   "urgent": false,
+   "conf": 1,
+   "by": []
+  },
+  {
+   "t": "Criminals access Holm Bank customer data in cyberattack",
+   "d": "Estonian lender Holm Bank has suffered a cyberattack that leaked some customer data and led to unauthorized credit card transactions, the bank said Wednesday.",
+   "u": "https://news.err.ee/1610237677/criminals-access-holm-bank-customer-data-in-cyberattack",
+   "src": "ERR News",
+   "at": 1798699980000,
    "urgent": false,
    "conf": 1,
    "by": []
