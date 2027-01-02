@@ -72,6 +72,17 @@
  "TVNET": {
   "items": [
    {
+    "t": "Krievijas dzīvā spēka zaudējumi Ukrainā sasniedz 1 716 529",
+    "d": "Krievijas karaspēka dzīvā spēka zaudējumi Ukrainā līdz sestdienas rītam sasnieguši 1 716 529 karavīrus, ziņo Ukrainas armijas ģenerālštābs.",
+    "u": "https://www.tvnet.lv/8610941/krievijas-dziva-speka-zaudejumi-ukraina-sasniedz-1-716-529",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798881194000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8610941"
+   },
+   {
     "t": "Krievijas-Ukrainas karā noslēdzies pamiers",
     "d": "Krievijas-Ukrainas karā piektdienas vakarā noslēdzās gadumijas pamiers, kas ilga 48 stundas, un vēl īsi pirms tā noslēguma Kijivā bija dzirdamas gaisa trauksmes sirēnas.",
     "u": "https://www.tvnet.lv/8610933/krievijas-ukrainas-kara-nosledzies-pamiers",
@@ -176,7 +187,8 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610238277"
    }
-  ]
+  ],
+  "fail_since": 1798882254373
  },
  "Postimees": {
   "items": []
