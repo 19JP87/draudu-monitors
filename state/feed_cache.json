@@ -46,6 +46,17 @@
  "Delfi": {
   "items": [
    {
+    "t": "Gadumijas pamiers noslēdzies; Ukraina ziņo par 16 nogalinātiem civiliedzīvotājiem",
+    "d": "Krievijas-Ukrainas karā piektdienas vakarā noslēdzās gadumijas pamiers, kas ilga 48 stundas, un vēl īsi pirms tā noslēguma Kijivā bija dzirdamas gaisa trauksmes sirēnas.",
+    "u": "https://www.delfi.lv/46713439/arzemes/120148427/gadumijas-pamiers-nosledzies-ukraina-zino-par-16-nogalinatiem-civiliedzivotajiem",
+    "src": "Delfi",
+    "pub": "Delfi",
+    "at": 1798879217000,
+    "urgent": false,
+    "sig": [],
+    "guid": "Delfi:https://www.delfi.lv/46713439/arzemes/120148427/gadumijas-pamiers-nosledzies-ukraina-zino-par-16-nogalinatiem-civiliedzivotajiem"
+   },
+   {
     "t": "ISW: Putins, visticamāk, neiesaistīsies sarunās par mieru Ukrainā līdz 2027. gada pavasarim",
     "d": "Krievijas prezidents Vladimirs Putins, visticamāk, neiesaistīsies jēgpilnās miera sarunās par Maskavas uzsāktā kara izbeigšanu Ukrainā vismaz līdz 2027. gada pavasarim, jo sagaida, ka viņa karaspēkam ziemas laikā izdosies salauzt Ukraina…",
     "u": "https://www.delfi.lv/46713439/arzemes/120148408/isw-putins-visticamak-neiesaistisies-sarunas-par-mieru-ukraina-lidz-2027-gada-pavasarim",
@@ -60,6 +71,17 @@
  },
  "TVNET": {
   "items": [
+   {
+    "t": "Krievijas-Ukrainas karā noslēdzies pamiers",
+    "d": "Krievijas-Ukrainas karā piektdienas vakarā noslēdzās gadumijas pamiers, kas ilga 48 stundas, un vēl īsi pirms tā noslēguma Kijivā bija dzirdamas gaisa trauksmes sirēnas.",
+    "u": "https://www.tvnet.lv/8610933/krievijas-ukrainas-kara-nosledzies-pamiers",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798878998000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8610933"
+   },
    {
     "t": "Kiberuzbrukumā Lietuvas valsts pakalpojumu portālam nozagti 2,9 miljonu lietotāju dati",
     "d": "Kiberuzbrukumā Lietuvas valsts pakalpojumu portālam nozagti 2,9 miljonu lietotāju - fizisko un juridisko personu - dati, piektdien paziņoja Lietuvas Valsts digitālo risinājumu aģentūra.",
