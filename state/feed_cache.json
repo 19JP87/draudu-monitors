@@ -94,17 +94,6 @@
     "urgent": false,
     "sig": [],
     "guid": "TVNET:pm#8610630"
-   },
-   {
-    "t": "Spiegošanā apsūdzētais elektriķis pārsūdzējis viņam piespriesto cietumsodu",
-    "d": "Spiegošanā Krievijas militārā izlūkdienesta (GRU) interesēs apsūdzētais elektriķis pārsūdzējis Rīgas pilsētas tiesas spriedumu, ar kuru viņam piespriesta brīvības atņemšana uz pieciem ar pusi gadiem, aģentūra LETA noskaidroja tiesā.",
-    "u": "https://www.tvnet.lv/8610444/spiegosana-apsudzetais-elektrikis-parsudzejis-vinam-piespriesto-cietumsodu",
-    "src": "TVNET",
-    "pub": "TVNET",
-    "at": 1798736968000,
-    "urgent": false,
-    "sig": [],
-    "guid": "TVNET:pm#8610444"
    }
   ]
  },
@@ -226,8 +215,7 @@
   "items": []
  },
  "Reuters": {
-  "items": [],
-  "fail_since": 1798866063286
+  "items": []
  },
  "TV3": {
   "items": []
