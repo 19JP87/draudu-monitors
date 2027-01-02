@@ -18,7 +18,7 @@
     "u": "https://www.lsm.lv/raksts/zinas/arzemes/02.01.2027-kiberuzbrukuma-lietuvas-valsts-pakalpojumu-portalam-nozagti-29-miljonu-lietotaju-dati.a678257/?utm_source=rss&utm_campaign=rss&utm_medium=links",
     "src": "LSM",
     "pub": "LSM",
-    "at": 1798850183000,
+    "at": 1798850160000,
     "urgent": false,
     "sig": [
      "lithuania/cyber"
@@ -141,8 +141,7 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610238277"
    }
-  ],
-  "fail_since": 1798871452247
+  ]
  },
  "Postimees": {
   "items": []
