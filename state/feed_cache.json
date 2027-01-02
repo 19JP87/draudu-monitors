@@ -225,7 +225,8 @@
   "items": []
  },
  "LRT English": {
-  "items": []
+  "items": [],
+  "fail_since": 1798904749295
  },
  "Baltic Times": {
   "dates": {
