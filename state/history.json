@@ -1410,5 +1410,30 @@
    "dipl": 0,
    "alert": 0
   }
+ },
+ {
+  "at": "2027-01-02T13:28:00Z",
+  "level": 2,
+  "trend": "down",
+  "index": 30,
+  "headline": "Paaugstināta modrība: 2.01. pēcpusdienā jaunu militāru draudu pazīmju Latvijai nav; Lietuva brīdina iedzīvotājus pēc valsts portāla datu noplūdes, Krievija pēc pamiera beigām naktī uzbruka Ukrainai ar raķetēm un 107 droniem.",
+  "summary": "Kopš 2.01. rīta jaunu militāru vai hibrīdincidentu Latvijā un reģionā neatradām; aizsardzības ministrs 1.01. tiešu Krievijas un NATO sadursmi 2027. gadā neparedz, bet sagaida turpmākas hibrīdoperācijas. Lietuvā 2.01. sanāca Nacionālās drošības komisija pēc 31.12. kiberuzbrukuma valsts e-pakalpojumu portālam, kurā iegūti ap 2,9 miljoniem kontu dati, arī bankas kontu dati; NKSC aicina iedzīvotājus uz piesardzību, uzbrucēji publiski nav noteikti. Ukrainā pēc Jaungada pamiera beigām Krievija naktī uz 2.01. uzbruka ar raķetēm un 107 droniem, bet Krievijas prokremliskie kanāli galvenokārt raksta par ASV un Izraēlas jaunajiem triecieniem Irānai. Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu, bet hibrīd- un kiberdraudus – kā augstus.",
+  "changes": [],
+  "ind": {
+   "forces": 1,
+   "mob": 1,
+   "ukr": 1,
+   "blr": 1,
+   "lvintel": 1,
+   "allies": 1,
+   "rhet": 1,
+   "blog": 1,
+   "nuke": 1,
+   "hybrid": 2,
+   "sea": 1,
+   "cyber": 2,
+   "dipl": 0,
+   "alert": 0
+  }
  }
 ]
