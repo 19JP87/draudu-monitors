@@ -2,6 +2,17 @@
  "LSM": {
   "items": [
    {
+    "t": "Noslēdzoties gadumijas pamieram, Krievija uzbrukusi Ukrainai ar raķetēm un 107 droniem",
+    "d": "Krievijas-Ukrainas karā piektdienas, 1.&nbsp;janvāra,&nbsp;vakarā noslēdzās gadumijas pamiers, kas ilga 48 stundas, un vēl īsi pirms tā noslēguma Kijivā bija dzirdamas gaisa trauksmes sirēnas.",
+    "u": "https://www.lsm.lv/raksts/zinas/arzemes/02.01.2027-nosledzoties-gadumijas-pamieram-krievija-uzbrukusi-ukrainai-ar-raketem-un-107-droniem.a678269/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+    "src": "LSM",
+    "pub": "LSM",
+    "at": 1798888680000,
+    "urgent": false,
+    "sig": [],
+    "guid": "LSM:678269"
+   },
+   {
     "t": "Krievija mēģina dedzināt mūsu telpas, bet mūsējie mēģina dedzināt mūsu iekšas. Saruna ar biedrības «Tavi draugi» vadītāju Ulvi Noviku",
     "d": "Februārī apritēs pieci gadi kopš Krievijas pilna mēroga iebrukuma Ukrainā. Ģeneratori, automašīnas, bet arī kafija un šokolāde – tās ir lietas, ko biedrība \"Tavi draugi\" joprojām gādā Ukrainas karavīriem. Tepat Latvijā tā palīdz cilvēkie…",
     "u": "https://www.lsm.lv/raksts/zinas/latvija/02.01.2027-krievija-megina-dedzinat-musu-telpas-bet-musejie-megina-dedzinat-musu-ieksas-saruna-ar-biedribas-tavi-draugi-vaditaju-ulvi-noviku.a678220/?utm_source=rss&utm_campaign=rss&utm_medium=links",
@@ -82,6 +93,17 @@
  },
  "TVNET": {
   "items": [
+   {
+    "t": "Krievija uzbrukusi Ukrainai ar raķetēm un 107 droniem",
+    "d": "Krievijas karaspēks naktī uz sestdienu uzbrucis Ukrainai ar vadāmām aviācijas raķetēm un 107 droniem, pavēstīja Ukrainas gaisa spēki.",
+    "u": "https://www.tvnet.lv/8610981/krievija-uzbrukusi-ukrainai-ar-raketem-un-107-droniem",
+    "src": "TVNET",
+    "pub": "TVNET",
+    "at": 1798888729000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET:pm#8610981"
+   },
    {
     "t": "Krievijas dzīvā spēka zaudējumi Ukrainā sasniedz 1 716 529",
     "d": "Krievijas karaspēka dzīvā spēka zaudējumi Ukrainā līdz sestdienas rītam sasnieguši 1 716 529 karavīrus, ziņo Ukrainas armijas ģenerālštābs.",
@@ -282,7 +304,8 @@
   "items": []
  },
  "Reuters": {
-  "items": []
+  "items": [],
+  "fail_since": 1798889455460
  },
  "TV3": {
   "items": []
