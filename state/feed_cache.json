@@ -155,21 +155,7 @@
   ]
  },
  "TVNET RUS": {
-  "items": [
-   {
-    "t": "Литва: Добиваемся принятия 23-го пакета санкций против РФ к 24 февраля",
-    "d": "Литва намерена добиться принятия \"по-настоящему жесткого\" пакета санкций против России к пятой годовщине полномасштабного вторжения РФ в Украину. В числе приоритетов - новые ограничения в энергетике.",
-    "u": "https://rus.tvnet.lv/8610500/litva-dobivaemsya-prinyatiya-23-go-paketa-sankciy-protiv-rf-k-24-fevralya",
-    "src": "TVNET RUS",
-    "pub": "TVNET",
-    "at": 1798754400000,
-    "urgent": false,
-    "sig": [
-     "lithuania/invasion"
-    ],
-    "guid": "TVNET RUS:pm#8610500"
-   }
-  ]
+  "items": []
  },
  "ERR News": {
   "items": [
@@ -288,7 +274,8 @@
   "items": []
  },
  "TV3": {
-  "items": []
+  "items": [],
+  "fail_since": 1798884061991
  },
  "Telegram: Ateo Breaking": {
   "items": []
