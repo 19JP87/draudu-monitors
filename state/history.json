@@ -1385,5 +1385,30 @@
    "dipl": 0,
    "alert": 0
   }
+ },
+ {
+  "at": "2027-01-02T07:28:00Z",
+  "level": 2,
+  "trend": "down",
+  "index": 30,
+  "headline": "Paaugstināta modrība: 2.01. rītā jaunu militāru draudu pazīmju Latvijai nav; Lietuva izmeklē kiberuzbrukumu valsts e-pakalpojumu portālam, Tuvajos Austrumos ASV un Izraēla atsāka plašus triecienus Irānai.",
+  "summary": "Kopš 2.01. nakts jaunu militāru vai hibrīdincidentu Latvijā un reģionā neatradām; aizsardzības ministrs 1.01. tiešu Krievijas un NATO sadursmi 2027. gadā neparedz, bet sagaida turpmākas hibrīdoperācijas. Lietuvā 2.01. sanāk Nacionālās drošības komisija pēc 31.12. kiberuzbrukuma valsts e-pakalpojumu portālam, kurā nozagti ap 2,9 miljoniem lietotāju dati; uzbrucēji nav noteikti. Ukrainā pēc Jaungada pamiera beigām 1.01. vēlā vakarā karadarbība atsākusies, bet Krievijas prokremliskie kanāli 2.01. rītā galvenokārt raksta par ASV un Izraēlas jaunajiem triecieniem Irānai un Irānas atbildi Persijas līča valstīs. Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu, bet hibrīd- un kiberdraudus – kā augstus.",
+  "changes": [],
+  "ind": {
+   "forces": 1,
+   "mob": 1,
+   "ukr": 1,
+   "blr": 1,
+   "lvintel": 1,
+   "allies": 1,
+   "rhet": 1,
+   "blog": 1,
+   "nuke": 1,
+   "hybrid": 2,
+   "sea": 1,
+   "cyber": 2,
+   "dipl": 0,
+   "alert": 0
+  }
  }
 ]
