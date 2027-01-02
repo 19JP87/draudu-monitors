@@ -1435,5 +1435,30 @@
    "dipl": 0,
    "alert": 0
   }
+ },
+ {
+  "at": "2027-01-02T19:23:00Z",
+  "level": 2,
+  "trend": "down",
+  "index": 30,
+  "headline": "Paaugstināta modrība: 2.01. vakarā jaunu militāru draudu pazīmju Latvijai nav; Tuvajos Austrumos karš paplašinās – Irānas raķetes 2.01. rītā izraisīja trauksmi Kiprā, reģionā turpinās Lietuvas portāla datu noplūdes izmeklēšana.",
+  "summary": "Kopš 2.01. pēcpusdienas jaunu militāru vai hibrīdincidentu Latvijā un Baltijas reģionā neatradām; Latvijas dienesti un aizsardzības ministrs militāru uzbrukumu 2027. gadā vērtē kā maz ticamu, bet hibrīd- un kiberdraudus – kā augstus. Pēc ASV un Izraēlas jaunajiem triecieniem Irānai 2.01. rītā Kiprā, netālu no Lielbritānijas bāzes Akrotiri, fiksētas trīs no Irānas raidītas raķetes, un Grieķija uz Kipru nosūtīja fregati; tas ir ārpus Baltijas, bet novērš sabiedroto uzmanību un resursus. Lietuva turpina izmeklēt 31.12. kiberuzbrukumu valsts e-pakalpojumu portālam (ap 2,9 miljoni kontu), uzbrucēji publiski nav noteikti. Ukrainā Krievija pēc Jaungada pamiera beigām turpina triecienus; Krievijas prokremliskie kanāli 2.01. raksta galvenokārt par Irānu.",
+  "changes": [],
+  "ind": {
+   "forces": 1,
+   "mob": 1,
+   "ukr": 1,
+   "blr": 1,
+   "lvintel": 1,
+   "allies": 1,
+   "rhet": 1,
+   "blog": 1,
+   "nuke": 1,
+   "hybrid": 2,
+   "sea": 1,
+   "cyber": 2,
+   "dipl": 0,
+   "alert": 0
+  }
  }
 ]
