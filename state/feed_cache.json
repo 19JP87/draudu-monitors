@@ -199,7 +199,19 @@
   ]
  },
  "TVNET RUS": {
-  "items": []
+  "items": [
+   {
+    "t": "ГЛАВНОЕ ЗА 2 ЯНВАРЯ ⟩ США напали на Иран, получатели пенсий РФ и Беларуси без льгот на проезд и шторм приближается к Латвии",
+    "d": "Суббота, 2 января - год только начался, а уже полон громких заголовков: Пенсионеры, получающие российские и белорусские пенсии, больше не могут бесплатно ездить в общественном транспорте Риги; шторм \"Эрик\" приблизился к Латвии, но ослаб …",
+    "u": "https://rus.tvnet.lv/8611101/glavnoe-za-2-yanvarya-ssha-napali-na-iran-poluchateli-pensiy-rf-i-belarusi-bez-lgot-na-proezd-i-shtorm-priblizhaetsya-k-latvii",
+    "src": "TVNET RUS",
+    "pub": "TVNET",
+    "at": 1798912815000,
+    "urgent": false,
+    "sig": [],
+    "guid": "TVNET RUS:pm#8611101"
+   }
+  ]
  },
  "ERR News": {
   "items": [
@@ -230,7 +242,8 @@
     ],
     "guid": "ERR News:https://news.err.ee/1610238277"
    }
-  ]
+  ],
+  "fail_since": 1798913737543
  },
  "Postimees": {
   "items": []
@@ -315,8 +328,7 @@
   "items": []
  },
  "Reuters": {
-  "items": [],
-  "fail_since": 1798912864115
+  "items": []
  },
  "TV3": {
   "items": []
