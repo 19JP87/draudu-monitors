@@ -1,5 +1,5 @@
 {
- "updated": 1798851662661,
+ "updated": 1798853430424,
  "items": [
   {
    "t": "Kiberuzbrukumā Lietuvas valsts pakalpojumu portālam nozagti 2,9 miljonu lietotāju dati",
@@ -220,16 +220,6 @@
    "by": []
   },
   {
-   "t": "Criminals access Holm Bank customer data in cyberattack",
-   "d": "Estonian lender Holm Bank has suffered a cyberattack that leaked some customer data and led to unauthorized credit card transactions, the bank said Wednesday.",
-   "u": "https://news.err.ee/1610237677/criminals-access-holm-bank-customer-data-in-cyberattack",
-   "src": "ERR News",
-   "at": 1798699980000,
-   "urgent": false,
-   "conf": 1,
-   "by": []
-  },
-  {
    "t": "Estonia prepares its border defenses, saying Russia is restoring World War II-era airfields less than 200 kilometers away",
    "d": "Russia is restoring World War II-era runways less than 200 kilometers (about 125 miles) from the Estonian border, Estonian Defense Minister Martin Herem said in an interview with the Polish news outlet Wirtualna Polska.",
    "u": "https://meduza.io/en/news/2026/12/30/estonia-prepares-its-border-defenses-saying-russia-is-restoring-world-war-ii-era-airfields-less-than-200-kilometers-away",
@@ -351,11 +341,6 @@
   }
  ],
  "trend": [
-  {
-   "at": "2026-12-26T01:30:00Z",
-   "level": 2,
-   "index": 34
-  },
   {
    "at": "2026-12-26T07:22:00Z",
    "level": 2,
@@ -488,6 +473,11 @@
   },
   {
    "at": "2027-01-01T19:24:00Z",
+   "level": 2,
+   "index": 30
+  },
+  {
+   "at": "2027-01-02T01:28:00Z",
    "level": 2,
    "index": 30
   }

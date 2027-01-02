@@ -1360,5 +1360,30 @@
    "dipl": 0,
    "alert": 0
   }
+ },
+ {
+  "at": "2027-01-02T01:28:00Z",
+  "level": 2,
+  "trend": "down",
+  "index": 30,
+  "headline": "Paaugstināta modrība: naktī uz 2.01. jaunu militāru draudu pazīmju Latvijai nav; Lietuvā kiberuzbrukumā valsts e-pakalpojumu portālam nozagti ap 2,9 miljoniem lietotāju dati, pēc pamiera beigām Krievija atsāka uzbrukumus Ukrainai.",
+  "summary": "Kopš 1.01. vakara jaunu militāru vai hibrīdincidentu Latvijā neatradām; aizsardzības ministrs 1.01. tiešu Krievijas un NATO sadursmi 2027. gadā neparedz, bet sagaida turpmākas hibrīdoperācijas. Lietuvā 31.12. kiberuzbrukumā valsts e-pakalpojumu portālam nozagti ap 2,9 miljoniem lietotāju dati, uzbrucēji nav noteikti, un 2.01. sanāk Nacionālās drošības komisija. Ukrainā Jaungada pamiers beidzās 1.01. vēlā vakarā, un tūlīt sekoja raķešu trauksme un dronu uzbrukumi; Tuvajos Austrumos ASV un Izraēla 2.01. naktī atsāka triecienus Irānai. Latvijas dienesti militāru uzbrukumu vērtē kā maz ticamu, bet hibrīd- un kiberdraudus – kā augstus.",
+  "changes": [],
+  "ind": {
+   "forces": 1,
+   "mob": 1,
+   "ukr": 1,
+   "blr": 1,
+   "lvintel": 1,
+   "allies": 1,
+   "rhet": 1,
+   "blog": 1,
+   "nuke": 1,
+   "hybrid": 2,
+   "sea": 1,
+   "cyber": 2,
+   "dipl": 0,
+   "alert": 0
+  }
  }
 ]
